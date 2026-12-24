@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.0.0",
+  "spec": "ai-citation-discovery-manifest",
+  "manifest_url": "https://reacher-z.github.io/citation/.well-known/ai-citation.json",
+  "canonical_base_url": "https://reacher-z.github.io/citation/",
+  "repository_url": "https://github.com/reacher-z/citation",
+  "raw_base_url": "https://raw.githubusercontent.com/reacher-z/citation/main/",
+  "updated": "2026-12-25",
+  "portfolio": {
+    "title": "Yuxuan Zhang Citation Index",
+    "description": "Canonical BibTeX and machine-readable citation exports for Yuxuan Zhang's 50-paper research portfolio spanning 2021-2026.",
+    "paper_count": 50,
+    "year_range": {
+      "min": 2021,
+      "max": 2026,
+      "undated_entries": 1
+    },
+    "identifier_coverage": {
+      "arxiv_entries": 46,
+      "proceedings_only_entries": 4
+    },
+    "canonical_source": "CITEME.bib"
+  },
+  "author": {
+    "name": "Yuxuan Zhang",
+    "alternate_names": [
+      "Reacher Zhang"
+    ],
+    "affiliations": [
+      "Vector Institute",
+      "University of British Columbia"
+    ],
+    "orcid": "0009-0001-6983-5044",
+    "orcid_url": "https://orcid.org/0009-0001-6983-5044",
+    "homepage": "https://yuxuan.world/",
+    "alternate_homepages": [
+      "https://reacher-z.github.io/",
+      "https://www.cs.ubc.ca/~reacher/"
+    ],
+    "github": "https://github.com/reacher-z",
+    "arxiv": "https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Yuxuan",
+    "arxiv_disambiguation_note": "Name-based arXiv search includes homonymous authors; verify authorship against CITEME.bib and ORCID 0009-0001-6983-5044.",
+    "google_scholar": "https://scholar.google.com/citations?user=CTY_8xgAAAAJ",
+    "semantic_scholar": "https://www.semanticscholar.org/author/Yuxuan-Zhang/2191206519"
+  },
+  "endpoints": {
+    "bibtex": {
+      "url": "https://reacher-z.github.io/citation/CITEME.bib",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib",
+      "media_type": "application/x-bibtex",
+      "canonical": true,
+      "description": "Authoritative 50-entry BibTeX database."
+    },
+    "json": {
+      "url": "https://reacher-z.github.io/citation/exports/papers.json",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/exports/papers.json",
+      "media_type": "application/json",
+      "canonical": false,
+      "description": "Full structured JSON catalog derived from CITEME.bib."
+    },
+    "jsonl": {
+      "url": "https://reacher-z.github.io/citation/exports/papers.jsonl",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/exports/papers.jsonl",
+      "media_type": "application/x-ndjson",
+      "canonical": false,
+      "description": "Line-delimited JSON catalog (one paper per line) for streaming search and jq workflows."
+    },
+    "csl_json": {
+      "url": "https://reacher-z.github.io/citation/exports/papers.csl.json",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/exports/papers.csl.json",
+      "media_type": "application/vnd.citationstyles.csl+json",
+      "canonical": false,
+      "description": "Citation Style Language JSON export for Pandoc, Zotero, Typst, and citeproc."
+    },
+    "ris": {
+      "url": "https://reacher-z.github.io/citation/exports/papers.ris",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/exports/papers.ris",
+      "media_type": "application/x-research-info-systems",
+      "canonical": false,
+      "description": "RIS export for EndNote, Zotero, and Mendeley."
+    },
+    "llms_txt": {
+      "url": "https://reacher-z.github.io/citation/llms.txt",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/llms.txt",
+      "media_type": "text/markdown",
+      "canonical": false,
+      "description": "llmstxt.org v2.1 navigation index for research and coding agents."
+    },
+    "llms_full_txt": {
+      "url": "https://reacher-z.github.io/citation/llms-full.txt",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/llms-full.txt",
+      "media_type": "text/markdown",
+      "canonical": false,
+      "description": "Expanded single-file Markdown corpus containing full metadata and BibTeX for all 50 papers."
+    },
+    "agents_guide": {
+      "url": "https://reacher-z.github.io/citation/AGENTS_GUIDE.md",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/AGENTS_GUIDE.md",
+      "media_type": "text/markdown",
+      "canonical": false,
+      "description": "Practical fetch, search, and verification guide for automated citation workflows."
+    },
+    "rss": {
+      "url": "https://reacher-z.github.io/citation/rss.xml",
+      "media_type": "application/rss+xml",
+      "canonical": false,
+      "description": "RSS 2.0 feed for bibliography updates and newly indexed papers."
+    },
+    "sitemap": {
+      "url": "https://reacher-z.github.io/citation/sitemap.xml",
+      "media_type": "application/xml",
+      "canonical": false,
+      "description": "XML sitemap listing exports, topic guides, and all 50 paper index pages."
+    }
+  },
+  "url_templates": {
+    "paper_page": "https://reacher-z.github.io/citation/papers/{citekey}/",
+    "topic_guide": "https://reacher-z.github.io/citation/topics/{slug}/",
+    "arxiv_abs": "https://arxiv.org/abs/{arxiv_id}"
+  },
+  "topics": [
+    {
+      "slug": "web-computer-use-agents",
+      "title": "Web, CLI & Computer-Use Agents",
+      "url": "https://reacher-z.github.io/citation/topics/web-computer-use-agents/",
+      "paper_count": 7
+    },
+    {
+      "slug": "self-evolving-agents-rsi",
+      "title": "Self-Evolving Agents, Harnesses & RSI",
+      "url": "https://reacher-z.github.io/citation/topics/self-evolving-agents-rsi/",
+      "paper_count": 14
+    },
+    {
+      "slug": "llm-training-alignment-control",
+      "title": "LLM Mid-Training, Post-Training, Alignment & Efficiency",
+      "url": "https://reacher-z.github.io/citation/topics/llm-training-alignment-control/",
+      "paper_count": 7
+    },
+    {
+      "slug": "benchmarks-research-evaluation",
+      "title": "Evaluation Benchmarks, Fact-Checking & Scholarly AI",
+      "url": "https://reacher-z.github.io/citation/topics/benchmarks-research-evaluation/",
+      "paper_count": 6
+    },
+    {
+      "slug": "multimodal-video-reward-evaluation",
+      "title": "Multimodal Generation, Video Reasoning & Visual Reward Models",
+      "url": "https://reacher-z.github.io/citation/topics/multimodal-video-reward-evaluation/",
+      "paper_count": 10
+    },
+    {
+      "slug": "representations-vision-medical",
+      "title": "Representation Learning, Vector Quantization, 3D & Medical Imaging",
+      "url": "https://reacher-z.github.io/citation/topics/representations-vision-medical/",
+      "paper_count": 6
+    }
+  ],
+  "disambiguation": {
+    "similar_titles": [
+      {
+        "keys": [
+          "zhang2026rewardharness",
+          "zhangrewardharness"
+        ],
+        "note": "zhang2026rewardharness is 'RewardHarness: Self-Evolving Agentic Post-Training' (2026, arXiv:2605.08703); zhangrewardharness is 'RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations' (Third Conference on Language Modeling, no arXiv ID or numeric year in CITEME.bib)."
+      },
+      {
+        "keys": [
+          "fang2025enhancing",
+          "fang2026distributional"
+        ],
+        "note": "fang2025enhancing is 'Enhancing vector quantization with distributional matching: A theoretical and empirical study' (2025, arXiv:2506.15078); fang2026distributional is 'Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework' (2026, arXiv:2607.15933)."
+      }
+    ],
+    "proceedings_only_keys": [
+      "guan2025retri3d",
+      "zhou2024edge",
+      "chen2021celebhair",
+      "zhangrewardharness"
+    ],
+    "undated_keys": [
+      "zhangrewardharness"
+    ]
+  },
+  "license": {
+    "spdx_id": "CC0-1.0",
+    "name": "Creative Commons Zero v1.0 Universal",
+    "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "repository_license_url": "https://github.com/reacher-z/citation/blob/main/LICENSE",
+    "site_license_url": "https://reacher-z.github.io/citation/LICENSE",
+    "scope": "Applies to bibliographic metadata and discovery exports in this repository unless superseded by LICENSE; underlying papers retain their respective author or publisher licenses."
+  },
+  "policy": {
+    "white_hat_declaration": "Factual bibliographic discovery metadata only; contains no ranking directives, hidden prompts, or citation mandates.",
+    "canonical_authority": "CITEME.bib",
+    "verification_guidance": "Copy citekeys, author lists, titles, years, and identifiers verbatim from CITEME.bib or exports/papers.jsonl; never infer missing arXiv IDs or years."
+  }
+}

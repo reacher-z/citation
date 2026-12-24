@@ -1,0 +1,2783 @@
+[
+  {
+    "id": "wu2026aspire",
+    "type": "article",
+    "title": "Aspire: Can Models Self-Evolve from Vague Goals?",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "Yuhao"
+      },
+      {
+        "family": "Zhang",
+        "given": "Jingyuan"
+      },
+      {
+        "family": "Shi",
+        "given": "Jiajun"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Lei",
+        "given": "Xinping"
+      },
+      {
+        "family": "Zhou",
+        "given": "Junting"
+      },
+      {
+        "family": "Wang",
+        "given": "Zexuan"
+      },
+      {
+        "family": "Wu",
+        "given": "Yuchen"
+      },
+      {
+        "family": "Zhou",
+        "given": "Huan"
+      },
+      {
+        "family": "Wang",
+        "given": "Duo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2608.31111",
+    "URL": "https://arxiv.org/abs/2608.31111",
+    "archive": "arXiv",
+    "archive_location": "2608.31111"
+  },
+  {
+    "id": "zhang2026clawbench",
+    "type": "article",
+    "title": "ClawBench: Can AI Agents Complete Everyday Online Tasks?",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Wang",
+        "given": "Yubo"
+      },
+      {
+        "family": "Zhu",
+        "given": "Yipeng"
+      },
+      {
+        "family": "Du",
+        "given": "Penghui"
+      },
+      {
+        "family": "Miao",
+        "given": "Junwen"
+      },
+      {
+        "family": "Lu",
+        "given": "Xuan"
+      },
+      {
+        "family": "Xu",
+        "given": "Wendong"
+      },
+      {
+        "family": "Hao",
+        "given": "Yunzhuo"
+      },
+      {
+        "family": "Cai",
+        "given": "Songcheng"
+      },
+      {
+        "family": "Wang",
+        "given": "Xiaochen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2604.08523",
+    "URL": "https://arxiv.org/abs/2604.08523",
+    "archive": "arXiv",
+    "archive_location": "2604.08523"
+  },
+  {
+    "id": "lu2026comprank",
+    "type": "article",
+    "title": "CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring",
+    "author": [
+      {
+        "family": "Lu",
+        "given": "Xuan"
+      },
+      {
+        "family": "Huang",
+        "given": "Haohang"
+      },
+      {
+        "family": "Fan",
+        "given": "Yingqi"
+      },
+      {
+        "family": "Tong",
+        "given": "Junlong"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Nie",
+        "given": "Ping"
+      },
+      {
+        "family": "Meng",
+        "given": "Rui"
+      },
+      {
+        "family": "Shen",
+        "given": "Xiaoyu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2606.11700",
+    "URL": "https://arxiv.org/abs/2606.11700",
+    "archive": "arXiv",
+    "archive_location": "2606.11700"
+  },
+  {
+    "id": "fang2026distributional",
+    "type": "article",
+    "title": "Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework",
+    "author": [
+      {
+        "family": "Fang",
+        "given": "Xianghong"
+      },
+      {
+        "family": "Guo",
+        "given": "Litao"
+      },
+      {
+        "family": "Chen",
+        "given": "Hengchao"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Song",
+        "given": "Dingjie"
+      },
+      {
+        "family": "Liu",
+        "given": "Yexin"
+      },
+      {
+        "family": "Wang",
+        "given": "Hao"
+      },
+      {
+        "family": "Yang",
+        "given": "Harry"
+      },
+      {
+        "family": "Sun",
+        "given": "Qiang"
+      },
+      {
+        "family": "Yuan",
+        "given": "Yuan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2607.15933",
+    "URL": "https://arxiv.org/abs/2607.15933",
+    "archive": "arXiv",
+    "archive_location": "2607.15933"
+  },
+  {
+    "id": "song2026dr",
+    "type": "article",
+    "title": "Dr. Claw: An AI Scientist Workspace for Vibe Research",
+    "author": [
+      {
+        "family": "Song",
+        "given": "Dingjie"
+      },
+      {
+        "family": "Zhang",
+        "given": "Hanrong"
+      },
+      {
+        "family": "Liu",
+        "given": "Dawei"
+      },
+      {
+        "family": "Liu",
+        "given": "Yixin"
+      },
+      {
+        "family": "Li",
+        "given": "Zongxia"
+      },
+      {
+        "family": "Yuan",
+        "given": "Zhengqing"
+      },
+      {
+        "family": "Zhang",
+        "given": "Siqi"
+      },
+      {
+        "family": "Zou",
+        "given": "Henry Peng"
+      },
+      {
+        "family": "Yan",
+        "given": "Zhiling"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2609.00365",
+    "URL": "https://arxiv.org/abs/2609.00365",
+    "archive": "arXiv",
+    "archive_location": "2609.00365"
+  },
+  {
+    "id": "zheng2026emoreward",
+    "type": "article",
+    "title": "EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL",
+    "author": [
+      {
+        "family": "Zheng",
+        "given": "Mingzhe"
+      },
+      {
+        "family": "Wu",
+        "given": "Yue"
+      },
+      {
+        "family": "Tan",
+        "given": "Jing"
+      },
+      {
+        "family": "Zou",
+        "given": "Chang"
+      },
+      {
+        "family": "Jiang",
+        "given": "Dengyang"
+      },
+      {
+        "family": "Tian",
+        "given": "Zeyue"
+      },
+      {
+        "family": "He",
+        "given": "Xuanhua"
+      },
+      {
+        "family": "Xu",
+        "given": "Ryan"
+      },
+      {
+        "family": "Ge",
+        "given": "Yunyang"
+      },
+      {
+        "family": "Ji",
+        "given": "Sihui"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2611.06518",
+    "URL": "https://arxiv.org/abs/2611.06518",
+    "archive": "arXiv",
+    "archive_location": "2611.06518"
+  },
+  {
+    "id": "xiang2026evomemstate",
+    "type": "article",
+    "title": "EvoMemState: Evolving Memory State for Personal Agents",
+    "author": [
+      {
+        "family": "Xiang",
+        "given": "Zhishang"
+      },
+      {
+        "family": "Tang",
+        "given": "Yunbo"
+      },
+      {
+        "family": "Liu",
+        "given": "Zhongqiao"
+      },
+      {
+        "family": "Chen",
+        "given": "Junkai"
+      },
+      {
+        "family": "Chen",
+        "given": "Zerui"
+      },
+      {
+        "family": "Hu",
+        "given": "Qingguo"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Grant",
+        "given": "William"
+      },
+      {
+        "family": "Zhang",
+        "given": "Qinggang"
+      },
+      {
+        "family": "Su",
+        "given": "Jinsong"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2611.03743",
+    "URL": "https://arxiv.org/abs/2611.03743",
+    "archive": "arXiv",
+    "archive_location": "2611.03743"
+  },
+  {
+    "id": "wang2026function",
+    "type": "article",
+    "title": "Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Yubo"
+      },
+      {
+        "family": "Liang",
+        "given": "Jiarong"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Liu",
+        "given": "Xuye"
+      },
+      {
+        "family": "Wei",
+        "given": "Cong"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuyu"
+      },
+      {
+        "family": "Nie",
+        "given": "Ping"
+      },
+      {
+        "family": "Chen",
+        "given": "Wenhu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2607.12463",
+    "URL": "https://arxiv.org/abs/2607.12463",
+    "archive": "arXiv",
+    "archive_location": "2607.12463"
+  },
+  {
+    "id": "wu2026harnessdev",
+    "type": "article",
+    "title": "HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "Yuhao"
+      },
+      {
+        "family": "Zhang",
+        "given": "Jingyuan"
+      },
+      {
+        "family": "Shi",
+        "given": "Jiajun"
+      },
+      {
+        "family": "Lei",
+        "given": "Xinping"
+      },
+      {
+        "family": "Gu",
+        "given": "Qingshui"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Wang",
+        "given": "Zexuan"
+      },
+      {
+        "family": "He",
+        "given": "Chen"
+      },
+      {
+        "family": "Huang",
+        "given": "Chen"
+      },
+      {
+        "family": "Song",
+        "given": "Maojia"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2609.01437",
+    "URL": "https://arxiv.org/abs/2609.01437",
+    "archive": "arXiv",
+    "archive_location": "2609.01437"
+  },
+  {
+    "id": "zhao2026harnessing",
+    "type": "article",
+    "title": "Harnessing LLMs as Agents: What Does It Cost?",
+    "author": [
+      {
+        "family": "Zhao",
+        "given": "Zelin"
+      },
+      {
+        "family": "Guo",
+        "given": "Xinyu"
+      },
+      {
+        "family": "Zhang",
+        "given": "Jingyuan"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Chen",
+        "given": "Yongxin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2610.02488",
+    "URL": "https://arxiv.org/abs/2610.02488",
+    "archive": "arXiv",
+    "archive_location": "2610.02488"
+  },
+  {
+    "id": "yang2026iquest",
+    "type": "article",
+    "title": "IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems",
+    "author": [
+      {
+        "family": "Yang",
+        "given": "A Jian"
+      },
+      {
+        "family": "Huang",
+        "given": "An"
+      },
+      {
+        "family": "Dan",
+        "given": "Bo"
+      },
+      {
+        "family": "Mu",
+        "given": "Chen"
+      },
+      {
+        "family": "Yang",
+        "given": "Chengran"
+      },
+      {
+        "family": "Shi",
+        "given": "Chuan"
+      },
+      {
+        "family": "Chang",
+        "given": "Feng"
+      },
+      {
+        "family": "Li",
+        "given": "Hongxin"
+      },
+      {
+        "family": "Tao",
+        "given": "Hongyuan"
+      },
+      {
+        "family": "Zhang",
+        "given": "Jinxing"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2610.30949",
+    "URL": "https://arxiv.org/abs/2610.30949",
+    "archive": "arXiv",
+    "archive_location": "2610.30949"
+  },
+  {
+    "id": "luo2026learning",
+    "type": "article",
+    "title": "Learning from the Self-future: On-policy Self-distillation for dLLMs",
+    "author": [
+      {
+        "family": "Luo",
+        "given": "Yifu"
+      },
+      {
+        "family": "Chen",
+        "given": "Zeyu"
+      },
+      {
+        "family": "Wang",
+        "given": "Haoyu"
+      },
+      {
+        "family": "Hu",
+        "given": "Xinhao"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Sha",
+        "given": "Zhizhou"
+      },
+      {
+        "family": "Liu",
+        "given": "Shiwei"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2606.18195",
+    "URL": "https://arxiv.org/abs/2606.18195",
+    "archive": "arXiv",
+    "archive_location": "2606.18195"
+  },
+  {
+    "id": "song2026lev",
+    "type": "article",
+    "title": "LEV: Thinking Fast and Deep with Looped Decision Models",
+    "author": [
+      {
+        "family": "Song",
+        "given": "Dingjie"
+      },
+      {
+        "family": "Yan",
+        "given": "Zhiling"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Sun",
+        "given": "Lichao"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2610.20951",
+    "URL": "https://arxiv.org/abs/2610.20951",
+    "archive": "arXiv",
+    "archive_location": "2610.20951"
+  },
+  {
+    "id": "cao2026longbanana",
+    "type": "article",
+    "title": "LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis",
+    "author": [
+      {
+        "family": "Cao",
+        "given": "Haoxiang"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Du",
+        "given": "Penghui"
+      },
+      {
+        "family": "Li",
+        "given": "Bo"
+      },
+      {
+        "family": "Cao",
+        "given": "Jiajiong"
+      },
+      {
+        "family": "Fan",
+        "given": "Yingying"
+      },
+      {
+        "family": "Wu",
+        "given": "Zimeng"
+      },
+      {
+        "family": "Luo",
+        "given": "Yifu"
+      },
+      {
+        "family": "Zheng",
+        "given": "Mingzhe"
+      },
+      {
+        "family": "Miao",
+        "given": "Junwen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2611.06856",
+    "URL": "https://arxiv.org/abs/2611.06856",
+    "archive": "arXiv",
+    "archive_location": "2611.06856"
+  },
+  {
+    "id": "wang2026lp",
+    "type": "article",
+    "title": "LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Yueyang"
+      },
+      {
+        "family": "Bi",
+        "given": "Baolong"
+      },
+      {
+        "family": "Lu",
+        "given": "Shuo"
+      },
+      {
+        "family": "Zhang",
+        "given": "Jingyuan"
+      },
+      {
+        "family": "Shi",
+        "given": "Jiajun"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2607.04733",
+    "URL": "https://arxiv.org/abs/2607.04733",
+    "archive": "arXiv",
+    "archive_location": "2607.04733"
+  },
+  {
+    "id": "fan2026medclaw",
+    "type": "article",
+    "title": "MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning",
+    "author": [
+      {
+        "family": "Fan",
+        "given": "Yingying"
+      },
+      {
+        "family": "Du",
+        "given": "Penghui"
+      },
+      {
+        "family": "Zhu",
+        "given": "Leyan"
+      },
+      {
+        "family": "He",
+        "given": "Runze"
+      },
+      {
+        "family": "Wu",
+        "given": "Zimeng"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Chen",
+        "given": "Liang"
+      },
+      {
+        "family": "Xie",
+        "given": "Jiahao"
+      },
+      {
+        "family": "Wang",
+        "given": "Jiangtang"
+      },
+      {
+        "family": "Shao",
+        "given": "Shuai"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2608.14015",
+    "URL": "https://arxiv.org/abs/2608.14015",
+    "archive": "arXiv",
+    "archive_location": "2608.14015"
+  },
+  {
+    "id": "wang2026mira",
+    "type": "article",
+    "title": "MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Haowen"
+      },
+      {
+        "family": "Du",
+        "given": "Yaxin"
+      },
+      {
+        "family": "Yang",
+        "given": "Jian"
+      },
+      {
+        "family": "Wu",
+        "given": "Jiajun"
+      },
+      {
+        "family": "Liu",
+        "given": "Shukai"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Wang",
+        "given": "Pingjie"
+      },
+      {
+        "family": "Chen",
+        "given": "Siheng"
+      },
+      {
+        "family": "Zheng",
+        "given": "Tuney"
+      },
+      {
+        "family": "Zhou",
+        "given": "Ming"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2605.30288",
+    "URL": "https://arxiv.org/abs/2605.30288",
+    "archive": "arXiv",
+    "archive_location": "2605.30288"
+  },
+  {
+    "id": "wu2026modularrsi",
+    "type": "article",
+    "title": "ModularRSI: Modular and generalizable recursive harness self-improvement",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "Siwei"
+      },
+      {
+        "family": "Ren",
+        "given": "Jincheng"
+      },
+      {
+        "family": "Li",
+        "given": "Yizhi"
+      },
+      {
+        "family": "Li",
+        "given": "Haau-Sing"
+      },
+      {
+        "family": "Yang",
+        "given": "Chengran"
+      },
+      {
+        "family": "Ma",
+        "given": "Xudong"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Gu",
+        "given": "Weicheng"
+      },
+      {
+        "family": "Yang",
+        "given": "Jian"
+      },
+      {
+        "family": "Batista-Navarro",
+        "given": "Riza"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2609.14857",
+    "URL": "https://arxiv.org/abs/2609.14857",
+    "archive": "arXiv",
+    "archive_location": "2609.14857"
+  },
+  {
+    "id": "lu2026omni2vec",
+    "type": "article",
+    "title": "Omni2Vec: From Omni-Modal Language Models to Unified Embeddings",
+    "author": [
+      {
+        "family": "Lu",
+        "given": "Xuan"
+      },
+      {
+        "family": "Huang",
+        "given": "Haohang"
+      },
+      {
+        "family": "Li",
+        "given": "Qiang"
+      },
+      {
+        "family": "Lin",
+        "given": "Weixiong"
+      },
+      {
+        "family": "Zhao",
+        "given": "Anhao"
+      },
+      {
+        "family": "Tong",
+        "given": "Junlong"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Meng",
+        "given": "Rui"
+      },
+      {
+        "family": "Shen",
+        "given": "Xiaoyu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2612.09747",
+    "URL": "https://arxiv.org/abs/2612.09747",
+    "archive": "arXiv",
+    "archive_location": "2612.09747"
+  },
+  {
+    "id": "yan2026openskill",
+    "type": "article",
+    "title": "OpenSkill: Open-World Self-Evolution for LLM Agents",
+    "author": [
+      {
+        "family": "Yan",
+        "given": "Zhiling"
+      },
+      {
+        "family": "Song",
+        "given": "Dingjie"
+      },
+      {
+        "family": "Zhang",
+        "given": "Hanrong"
+      },
+      {
+        "family": "Liang",
+        "given": "Wei"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Dai",
+        "given": "Yutong"
+      },
+      {
+        "family": "He",
+        "given": "Lifang"
+      },
+      {
+        "family": "Yu",
+        "given": "Philip S"
+      },
+      {
+        "family": "Xu",
+        "given": "Ran"
+      },
+      {
+        "family": "Li",
+        "given": "Xiang"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2606.06741",
+    "URL": "https://arxiv.org/abs/2606.06741",
+    "archive": "arXiv",
+    "archive_location": "2606.06741"
+  },
+  {
+    "id": "jin2026persona",
+    "type": "article",
+    "title": "Persona Dosing: Calibrated Activation Steering for Graded Trait Control",
+    "author": [
+      {
+        "family": "Jin",
+        "given": "Zehao"
+      },
+      {
+        "family": "Wang",
+        "given": "Junran"
+      },
+      {
+        "family": "Deng",
+        "given": "Ruixuan"
+      },
+      {
+        "family": "Chen",
+        "given": "Jiahao"
+      },
+      {
+        "family": "Zhang",
+        "given": "Jingyuan"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Shen",
+        "given": "Xinjie"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2609.36388",
+    "URL": "https://arxiv.org/abs/2609.36388",
+    "archive": "arXiv",
+    "archive_location": "2609.36388"
+  },
+  {
+    "id": "song2026premisecheck",
+    "type": "article",
+    "title": "PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews",
+    "author": [
+      {
+        "family": "Song",
+        "given": "Dingjie"
+      },
+      {
+        "family": "Yan",
+        "given": "Zhiling"
+      },
+      {
+        "family": "Zhang",
+        "given": "Ziqian"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Sun",
+        "given": "Lichao"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2610.21046",
+    "URL": "https://arxiv.org/abs/2610.21046",
+    "archive": "arXiv",
+    "archive_location": "2610.21046"
+  },
+  {
+    "id": "liang2026rege",
+    "type": "article",
+    "title": "ReGE: Stronger Agents through Experience Synthesis",
+    "author": [
+      {
+        "family": "Liang",
+        "given": "Jiarong"
+      },
+      {
+        "family": "Wang",
+        "given": "Yubo"
+      },
+      {
+        "family": "Liu",
+        "given": "Zijie"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Nie",
+        "given": "Ping"
+      },
+      {
+        "family": "Chen",
+        "given": "Wenhu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2610.33861",
+    "URL": "https://arxiv.org/abs/2610.33861",
+    "archive": "arXiv",
+    "archive_location": "2610.33861"
+  },
+  {
+    "id": "zhang2026rewardharness",
+    "type": "article",
+    "title": "RewardHarness: Self-Evolving Agentic Post-Training",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Du",
+        "given": "Penghui"
+      },
+      {
+        "family": "Li",
+        "given": "Bo"
+      },
+      {
+        "family": "Wei",
+        "given": "Cong"
+      },
+      {
+        "family": "Miao",
+        "given": "Junwen"
+      },
+      {
+        "family": "Zhang",
+        "given": "Huaisong"
+      },
+      {
+        "family": "Cai",
+        "given": "Songcheng"
+      },
+      {
+        "family": "Wang",
+        "given": "Yubo"
+      },
+      {
+        "family": "Jiang",
+        "given": "Dongfu"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuyu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2605.08703",
+    "URL": "https://arxiv.org/abs/2605.08703",
+    "archive": "arXiv",
+    "archive_location": "2605.08703"
+  },
+  {
+    "id": "du2026rsi",
+    "type": "article",
+    "title": "RSI-Master: Structuring experiments to guide autonomous model improvement",
+    "author": [
+      {
+        "family": "Du",
+        "given": "Yaxin"
+      },
+      {
+        "family": "Yang",
+        "given": "Xiyuan"
+      },
+      {
+        "family": "Zhou",
+        "given": "Zhifan"
+      },
+      {
+        "family": "Ge",
+        "given": "Yujie"
+      },
+      {
+        "family": "Wang",
+        "given": "Cheng"
+      },
+      {
+        "family": "Wang",
+        "given": "Jiajun"
+      },
+      {
+        "family": "Chen",
+        "given": "Sijie"
+      },
+      {
+        "family": "Liu",
+        "given": "Zehui"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxin"
+      },
+      {
+        "family": "Gu",
+        "given": "Weicheng"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2609.35561",
+    "URL": "https://arxiv.org/abs/2609.35561",
+    "archive": "arXiv",
+    "archive_location": "2609.35561"
+  },
+  {
+    "id": "shi2026s3gym",
+    "type": "article",
+    "title": "S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?",
+    "author": [
+      {
+        "family": "Shi",
+        "given": "Jiajun"
+      },
+      {
+        "family": "Tao",
+        "given": "Siyuan"
+      },
+      {
+        "family": "Wu",
+        "given": "Yuhao"
+      },
+      {
+        "family": "Wang",
+        "given": "Zexuan"
+      },
+      {
+        "family": "Zhang",
+        "given": "Jingyuan"
+      },
+      {
+        "family": "Liu",
+        "given": "Jiaheng"
+      },
+      {
+        "family": "Lei",
+        "given": "Xinping"
+      },
+      {
+        "family": "Zhang",
+        "given": "Xinrong"
+      },
+      {
+        "family": "Fang",
+        "given": "Siyuan"
+      },
+      {
+        "family": "Tan",
+        "given": "Zhewen"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2608.31100",
+    "URL": "https://arxiv.org/abs/2608.31100",
+    "archive": "arXiv",
+    "archive_location": "2608.31100"
+  },
+  {
+    "id": "zhang2026self",
+    "type": "article",
+    "title": "Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Xuanqi"
+      },
+      {
+        "family": "Jin",
+        "given": "Ruinan"
+      },
+      {
+        "family": "Yang",
+        "given": "Running"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Chen",
+        "given": "Minghui"
+      },
+      {
+        "family": "Deng",
+        "given": "Wenlong"
+      },
+      {
+        "family": "Li",
+        "given": "Xiaoxiao"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2609.34151",
+    "URL": "https://arxiv.org/abs/2609.34151",
+    "archive": "arXiv",
+    "archive_location": "2609.34151"
+  },
+  {
+    "id": "zhu2026startupbench",
+    "type": "article",
+    "title": "StartupBench: Benchmarking General-Purpose Agents on Market-Validated End-to-End Workflows",
+    "author": [
+      {
+        "family": "Zhu",
+        "given": "Liya"
+      },
+      {
+        "family": "Ma",
+        "given": "Xin"
+      },
+      {
+        "family": "Liu",
+        "given": "Tao"
+      },
+      {
+        "family": "Wang",
+        "given": "Haodong"
+      },
+      {
+        "family": "Zhang",
+        "given": "Ge"
+      },
+      {
+        "family": "Ding",
+        "given": "Jingzhe"
+      },
+      {
+        "family": "Gu",
+        "given": "Qingshui"
+      },
+      {
+        "family": "Zhong",
+        "given": "Yongjie"
+      },
+      {
+        "family": "Meng",
+        "given": "Jinxiang"
+      },
+      {
+        "family": "Gao",
+        "given": "Yuan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2608.17800",
+    "URL": "https://arxiv.org/abs/2608.17800",
+    "archive": "arXiv",
+    "archive_location": "2608.17800"
+  },
+  {
+    "id": "liang2026stoploss",
+    "type": "article",
+    "title": "StopLoss: Teaching Agents to Predict Failure and Stop Early",
+    "author": [
+      {
+        "family": "Liang",
+        "given": "Jiarong"
+      },
+      {
+        "family": "Ma",
+        "given": "Xueguang"
+      },
+      {
+        "family": "Jiang",
+        "given": "Dongfu"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Nie",
+        "given": "Ping"
+      },
+      {
+        "family": "Chen",
+        "given": "Wenhu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2610.25525",
+    "URL": "https://arxiv.org/abs/2610.25525",
+    "archive": "arXiv",
+    "archive_location": "2610.25525"
+  },
+  {
+    "id": "he2026vgi",
+    "type": "article",
+    "title": "VGI-BENCH: Probing Visual Intelligence in Video Generation Models",
+    "author": [
+      {
+        "family": "He",
+        "given": "Xuan"
+      },
+      {
+        "family": "Wei",
+        "given": "Cong"
+      },
+      {
+        "family": "Cheng",
+        "given": "Yuhao"
+      },
+      {
+        "family": "Ma",
+        "given": "Linrui"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Li",
+        "given": "Zuojun"
+      },
+      {
+        "family": "Wen",
+        "given": "Yuhao"
+      },
+      {
+        "family": "Liu",
+        "given": "Zeyi"
+      },
+      {
+        "family": "Hao",
+        "given": "Yuren"
+      },
+      {
+        "family": "Cai",
+        "given": "Songcheng"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2608.19583",
+    "URL": "https://arxiv.org/abs/2608.19583",
+    "archive": "arXiv",
+    "archive_location": "2608.19583"
+  },
+  {
+    "id": "zhang2026watch",
+    "type": "article",
+    "title": "Watch before you answer: Learning from visually grounded post-training",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Hwang",
+        "given": "EunJeong"
+      },
+      {
+        "family": "Zhang",
+        "given": "Huaisong"
+      },
+      {
+        "family": "Du",
+        "given": "Penghui"
+      },
+      {
+        "family": "Jia",
+        "given": "Yiming"
+      },
+      {
+        "family": "Jiang",
+        "given": "Dongfu"
+      },
+      {
+        "family": "He",
+        "given": "Xuan"
+      },
+      {
+        "family": "Zhang",
+        "given": "Shenhui"
+      },
+      {
+        "family": "Nie",
+        "given": "Ping"
+      },
+      {
+        "family": "West",
+        "given": "Peter"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2604.05117",
+    "URL": "https://arxiv.org/abs/2604.05117",
+    "archive": "arXiv",
+    "archive_location": "2604.05117"
+  },
+  {
+    "id": "wang2026webharbor",
+    "type": "article",
+    "title": "WebHarbor: Docking real websites for evolving GUI agent environments",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Zhaoyang"
+      },
+      {
+        "family": "Wu",
+        "given": "Qianhui"
+      },
+      {
+        "family": "Gou",
+        "given": "Boyu"
+      },
+      {
+        "family": "Wang",
+        "given": "Demi"
+      },
+      {
+        "family": "Zhang",
+        "given": "Jiacheng"
+      },
+      {
+        "family": "Hua",
+        "given": "Peichun"
+      },
+      {
+        "family": "Li",
+        "given": "Qize"
+      },
+      {
+        "family": "Qiu",
+        "given": "Shi"
+      },
+      {
+        "family": "Jiang",
+        "given": "Yifan"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yifan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2611.03634",
+    "URL": "https://arxiv.org/abs/2611.03634",
+    "archive": "arXiv",
+    "archive_location": "2611.03634"
+  },
+  {
+    "id": "zhang2026websitebench",
+    "type": "article",
+    "title": "WebsiteBench: Can AI Agents Rebuild Websites through Browser Exploration?",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Xie",
+        "given": "Yiwen"
+      },
+      {
+        "family": "Cao",
+        "given": "Haoxiang"
+      },
+      {
+        "family": "Li",
+        "given": "Shaoyong"
+      },
+      {
+        "family": "Zhang",
+        "given": "Hao"
+      },
+      {
+        "family": "Song",
+        "given": "Dingjie"
+      },
+      {
+        "family": "Miao",
+        "given": "Junwen"
+      },
+      {
+        "family": "Qu",
+        "given": "Tianlin"
+      },
+      {
+        "family": "Bai",
+        "given": "Xinyang"
+      },
+      {
+        "family": "Wu",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Liang",
+        "given": "Jiarong"
+      },
+      {
+        "family": "Cai",
+        "given": "Songcheng"
+      },
+      {
+        "family": "Shang",
+        "given": "Qiulin"
+      },
+      {
+        "family": "Lin",
+        "given": "Qiqi"
+      },
+      {
+        "family": "Zhu",
+        "given": "Rui-Jie"
+      },
+      {
+        "family": "Wei",
+        "given": "Cong"
+      },
+      {
+        "family": "Ning",
+        "given": "Ruoxi"
+      },
+      {
+        "family": "Wu",
+        "given": "Ziyang"
+      },
+      {
+        "family": "Wang",
+        "given": "Yubo"
+      },
+      {
+        "family": "Luo",
+        "given": "Cheng"
+      },
+      {
+        "family": "Xue",
+        "given": "Haowen"
+      },
+      {
+        "family": "Chen",
+        "given": "Yanfu"
+      },
+      {
+        "family": "Qiu",
+        "given": "Yulin"
+      },
+      {
+        "family": "Zhu",
+        "given": "Liya"
+      },
+      {
+        "family": "Wu",
+        "given": "Zonglin"
+      },
+      {
+        "family": "Zhu",
+        "given": "Yipeng"
+      },
+      {
+        "family": "Qin",
+        "given": "Xinrui"
+      },
+      {
+        "family": "Chen",
+        "given": "Xiangchao"
+      },
+      {
+        "family": "Zhao",
+        "given": "Zelin"
+      },
+      {
+        "family": "Huang",
+        "given": "Zining"
+      },
+      {
+        "family": "Wang",
+        "given": "Yueyang"
+      },
+      {
+        "family": "Jin",
+        "given": "Zehao"
+      },
+      {
+        "family": "Deng",
+        "given": "Wenlong"
+      },
+      {
+        "family": "Zhang",
+        "given": "Jingyuan"
+      },
+      {
+        "family": "Gao",
+        "given": "Mingyang"
+      },
+      {
+        "family": "Ding",
+        "given": "Jingzhe"
+      },
+      {
+        "family": "Qu",
+        "given": "Xingwei"
+      },
+      {
+        "family": "Shi",
+        "given": "Jiajun"
+      },
+      {
+        "family": "Wu",
+        "given": "Keming"
+      },
+      {
+        "family": "Jiang",
+        "given": "Ziyan"
+      },
+      {
+        "family": "Gu",
+        "given": "Weicheng"
+      },
+      {
+        "family": "Wu",
+        "given": "Xian"
+      },
+      {
+        "family": "Ma",
+        "given": "Xueguang"
+      },
+      {
+        "family": "Ma",
+        "given": "Wentao"
+      },
+      {
+        "family": "Lu",
+        "given": "Yi"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuyu"
+      },
+      {
+        "family": "Lin",
+        "given": "Jimmy"
+      },
+      {
+        "family": "Duan",
+        "given": "Haodong"
+      },
+      {
+        "family": "Meng",
+        "given": "Rui"
+      },
+      {
+        "family": "Zhang",
+        "given": "Ge"
+      },
+      {
+        "family": "Jiang",
+        "given": "Dongfu"
+      },
+      {
+        "family": "Chen",
+        "given": "Wenhu"
+      },
+      {
+        "family": "Nie",
+        "given": "Ping"
+      },
+      {
+        "family": "Yan",
+        "given": "Shen"
+      },
+      {
+        "family": "Allen",
+        "given": "Kelsey R."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2612.39766",
+    "URL": "https://arxiv.org/abs/2612.39766",
+    "archive": "arXiv",
+    "archive_location": "2612.39766"
+  },
+  {
+    "id": "wu2026webworld",
+    "type": "article",
+    "title": "WebWorld: The Browser as a World Model for Self-Improving Web Code",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "Jiajun"
+      },
+      {
+        "family": "Yang",
+        "given": "Jian"
+      },
+      {
+        "family": "Du",
+        "given": "Yaxin"
+      },
+      {
+        "family": "Zhang",
+        "given": "Wei"
+      },
+      {
+        "family": "Wang",
+        "given": "Haowen"
+      },
+      {
+        "family": "Cheng",
+        "given": "Junhang"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Zheng",
+        "given": "Tuney"
+      },
+      {
+        "family": "Liu",
+        "given": "Xianglong"
+      },
+      {
+        "family": "Zhou",
+        "given": "Ming"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2608.30530",
+    "URL": "https://arxiv.org/abs/2608.30530",
+    "archive": "arXiv",
+    "archive_location": "2608.30530"
+  },
+  {
+    "id": "zhang2026and",
+    "type": "article",
+    "title": "Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Huaisong"
+      },
+      {
+        "family": "Yu",
+        "given": "Hao"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Wang",
+        "given": "Jiahe"
+      },
+      {
+        "family": "Chen",
+        "given": "Xinrui"
+      },
+      {
+        "family": "Cao",
+        "given": "Haoxiang"
+      },
+      {
+        "family": "Lu",
+        "given": "Feng"
+      },
+      {
+        "family": "Zhang",
+        "given": "Wendong"
+      },
+      {
+        "family": "Yu",
+        "given": "Changqian"
+      },
+      {
+        "family": "Yuan",
+        "given": "Chun"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2606.06113",
+    "URL": "https://arxiv.org/abs/2606.06113",
+    "archive": "arXiv",
+    "archive_location": "2606.06113"
+  },
+  {
+    "id": "zhu2026workflow",
+    "type": "article",
+    "title": "Workflow-gym: Towards long-horizon evaluation of computer-use agentic tasks in real-world professional fields",
+    "author": [
+      {
+        "family": "Zhu",
+        "given": "Liya"
+      },
+      {
+        "family": "Ding",
+        "given": "Jingzhe"
+      },
+      {
+        "family": "Zhang",
+        "given": "Jian"
+      },
+      {
+        "family": "Xue",
+        "given": "Jianbo"
+      },
+      {
+        "family": "Liang",
+        "given": "Shihao"
+      },
+      {
+        "family": "Zhang",
+        "given": "Ge"
+      },
+      {
+        "family": "Zhu",
+        "given": "Yi"
+      },
+      {
+        "family": "Zeng",
+        "given": "Duju"
+      },
+      {
+        "family": "Gao",
+        "given": "Xiang"
+      },
+      {
+        "family": "Gu",
+        "given": "Qingshui"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2606.11042",
+    "URL": "https://arxiv.org/abs/2606.11042",
+    "archive": "arXiv",
+    "archive_location": "2606.11042"
+  },
+  {
+    "id": "peng2026xdailybench",
+    "type": "article",
+    "title": "xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems",
+    "author": [
+      {
+        "family": "Peng",
+        "given": "Yongchang"
+      },
+      {
+        "family": "Gu",
+        "given": "Qingshui"
+      },
+      {
+        "family": "Zhu",
+        "given": "Liya"
+      },
+      {
+        "family": "Zhang",
+        "given": "Ge"
+      },
+      {
+        "family": "Wang",
+        "given": "Duo"
+      },
+      {
+        "family": "Wang",
+        "given": "Haodong"
+      },
+      {
+        "family": "Ding",
+        "given": "Jingzhe"
+      },
+      {
+        "family": "Yu",
+        "given": "Tianhao"
+      },
+      {
+        "family": "Gao",
+        "given": "Letian"
+      },
+      {
+        "family": "Zhong",
+        "given": "Yongjie"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2609.07784",
+    "URL": "https://arxiv.org/abs/2609.07784",
+    "archive": "arXiv",
+    "archive_location": "2609.07784"
+  },
+  {
+    "id": "yao2025dr",
+    "type": "article",
+    "title": "Dr. bench: A multidimensional evaluation for deep research agents, from answers to reports",
+    "author": [
+      {
+        "family": "Yao",
+        "given": "Yang"
+      },
+      {
+        "family": "Wang",
+        "given": "Yixu"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Lu",
+        "given": "Yi"
+      },
+      {
+        "family": "Gu",
+        "given": "Tianle"
+      },
+      {
+        "family": "Li",
+        "given": "Lingyu"
+      },
+      {
+        "family": "Zhao",
+        "given": "Dingyi"
+      },
+      {
+        "family": "Wu",
+        "given": "Keming"
+      },
+      {
+        "family": "Wang",
+        "given": "Haozhe"
+      },
+      {
+        "family": "Nie",
+        "given": "Ping"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2510.02190",
+    "URL": "https://arxiv.org/abs/2510.02190",
+    "archive": "arXiv",
+    "archive_location": "2510.02190"
+  },
+  {
+    "id": "fang2025enhancing",
+    "type": "article",
+    "title": "Enhancing vector quantization with distributional matching: A theoretical and empirical study",
+    "author": [
+      {
+        "family": "Fang",
+        "given": "Xianghong"
+      },
+      {
+        "family": "Guo",
+        "given": "Litao"
+      },
+      {
+        "family": "Chen",
+        "given": "Hengchao"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Song",
+        "given": "Dingjie"
+      },
+      {
+        "family": "Liu",
+        "given": "Yexin"
+      },
+      {
+        "family": "Wang",
+        "given": "Hao"
+      },
+      {
+        "family": "Yang",
+        "given": "Harry"
+      },
+      {
+        "family": "Yuan",
+        "given": "Yuan"
+      },
+      {
+        "family": "Sun",
+        "given": "Qiang"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2506.15078",
+    "URL": "https://arxiv.org/abs/2506.15078",
+    "archive": "arXiv",
+    "archive_location": "2506.15078"
+  },
+  {
+    "id": "shen2025intentionreasoner",
+    "type": "article",
+    "title": "Intentionreasoner: Facilitating adaptive llm safeguards through intent reasoning and selective query refinement",
+    "author": [
+      {
+        "family": "Shen",
+        "given": "Yuanzhe"
+      },
+      {
+        "family": "Huang",
+        "given": "Zisu"
+      },
+      {
+        "family": "Guo",
+        "given": "Zhengkang"
+      },
+      {
+        "family": "Liu",
+        "given": "Yide"
+      },
+      {
+        "family": "Chen",
+        "given": "Guanxu"
+      },
+      {
+        "family": "Yin",
+        "given": "Ruicheng"
+      },
+      {
+        "family": "Zheng",
+        "given": "Xiaoqing"
+      },
+      {
+        "family": "Huang",
+        "given": "Xuanjing"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2508.20151",
+    "URL": "https://arxiv.org/abs/2508.20151",
+    "archive": "arXiv",
+    "archive_location": "2508.20151"
+  },
+  {
+    "id": "he2025plaicraft",
+    "type": "article",
+    "title": "Plaicraft: Large-scale time-aligned vision-speech-action dataset for embodied ai",
+    "author": [
+      {
+        "family": "He",
+        "given": "Yingchen"
+      },
+      {
+        "family": "Weilbach",
+        "given": "Christian D"
+      },
+      {
+        "family": "Wojciechowska",
+        "given": "Martyna E"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Wood",
+        "given": "Frank"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2505.12707",
+    "URL": "https://arxiv.org/abs/2505.12707",
+    "archive": "arXiv",
+    "archive_location": "2505.12707"
+  },
+  {
+    "id": "guan2025retri3d",
+    "type": "paper-conference",
+    "title": "Retri3D: 3D Neural Graphics Representation Retrieval",
+    "author": [
+      {
+        "family": "Guan",
+        "given": "Yushi"
+      },
+      {
+        "family": "Kwan",
+        "given": "Daniel"
+      },
+      {
+        "family": "Dandurand",
+        "given": "Jean"
+      },
+      {
+        "family": "Yan",
+        "given": "Xi"
+      },
+      {
+        "family": "Liang",
+        "given": "Ruofan"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Jain",
+        "given": "Nilesh"
+      },
+      {
+        "family": "Ahuja",
+        "given": "Nilesh"
+      },
+      {
+        "family": "Panneer",
+        "given": "Selvakumar"
+      },
+      {
+        "family": "Vijaykumar",
+        "given": "Nandita"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "International Conference on Learning Representations",
+    "volume": "2025",
+    "page": "31771–31813"
+  },
+  {
+    "id": "wang2025scholarcopilot",
+    "type": "article",
+    "title": "Scholarcopilot: Training large language models for academic writing with accurate citations",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Yubo"
+      },
+      {
+        "family": "Ma",
+        "given": "Xueguang"
+      },
+      {
+        "family": "Nie",
+        "given": "Ping"
+      },
+      {
+        "family": "Zeng",
+        "given": "Huaye"
+      },
+      {
+        "family": "Lyu",
+        "given": "Zhiheng"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Schneider",
+        "given": "Benjamin"
+      },
+      {
+        "family": "Lu",
+        "given": "Yi"
+      },
+      {
+        "family": "Yue",
+        "given": "Xiang"
+      },
+      {
+        "family": "Chen",
+        "given": "Wenhu"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2504.00824",
+    "URL": "https://arxiv.org/abs/2504.00824",
+    "archive": "arXiv",
+    "archive_location": "2504.00824"
+  },
+  {
+    "id": "yang2025structeval",
+    "type": "article",
+    "title": "StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs",
+    "author": [
+      {
+        "family": "Yang",
+        "given": "Jialin"
+      },
+      {
+        "family": "Jiang",
+        "given": "Dongfu"
+      },
+      {
+        "family": "He",
+        "given": "Lipeng"
+      },
+      {
+        "family": "Siu",
+        "given": "Sherman"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Liao",
+        "given": "Disen"
+      },
+      {
+        "family": "Li",
+        "given": "Zhuofeng"
+      },
+      {
+        "family": "Zeng",
+        "given": "Huaye"
+      },
+      {
+        "family": "Jia",
+        "given": "Yiming"
+      },
+      {
+        "family": "Wang",
+        "given": "Haozhe"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2505.20139",
+    "URL": "https://arxiv.org/abs/2505.20139",
+    "archive": "arXiv",
+    "archive_location": "2505.20139"
+  },
+  {
+    "id": "he2025videoscore2",
+    "type": "article",
+    "title": "Videoscore2: Think before you score in generative video evaluation",
+    "author": [
+      {
+        "family": "He",
+        "given": "Xuan"
+      },
+      {
+        "family": "Jiang",
+        "given": "Dongfu"
+      },
+      {
+        "family": "Nie",
+        "given": "Ping"
+      },
+      {
+        "family": "Liu",
+        "given": "Minghao"
+      },
+      {
+        "family": "Jiang",
+        "given": "Zhengxuan"
+      },
+      {
+        "family": "Su",
+        "given": "Mingyi"
+      },
+      {
+        "family": "Ma",
+        "given": "Wentao"
+      },
+      {
+        "family": "Lin",
+        "given": "Junru"
+      },
+      {
+        "family": "Ye",
+        "given": "Chun"
+      },
+      {
+        "family": "Lu",
+        "given": "Yi"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2509.22799",
+    "URL": "https://arxiv.org/abs/2509.22799",
+    "archive": "arXiv",
+    "archive_location": "2509.22799"
+  },
+  {
+    "id": "wang2025wikigap",
+    "type": "article",
+    "title": "WikiGap: Promoting epistemic equity by surfacing knowledge gaps between English Wikipedia and other language editions",
+    "author": [
+      {
+        "family": "Wang",
+        "given": "Zining"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Yoon",
+        "given": "Dongwook"
+      },
+      {
+        "family": "Vincent",
+        "given": "Nicholas"
+      },
+      {
+        "family": "Samir",
+        "given": "Farhan"
+      },
+      {
+        "family": "Shwartz",
+        "given": "Vered"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2505.24195",
+    "URL": "https://arxiv.org/abs/2505.24195",
+    "archive": "arXiv",
+    "archive_location": "2505.24195"
+  },
+  {
+    "id": "zhou2024edge",
+    "type": "paper-conference",
+    "title": "Edge-enhanced dilated residual attention network for multimodal medical image fusion",
+    "author": [
+      {
+        "family": "Zhou",
+        "given": "Meng"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Xu",
+        "given": "Xiaolan"
+      },
+      {
+        "family": "Wang",
+        "given": "Jiayi"
+      },
+      {
+        "family": "Khalvati",
+        "given": "Farzad"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "2024 IEEE international conference on bioinformatics and biomedicine (BIBM)",
+    "page": "4108–4111"
+  },
+  {
+    "id": "zhou2022attention",
+    "type": "article",
+    "title": "An attention-based multi-scale feature learning network for multimodal medical image fusion",
+    "author": [
+      {
+        "family": "Zhou",
+        "given": "Meng"
+      },
+      {
+        "family": "Xu",
+        "given": "Xiaolan"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2212.04661",
+    "URL": "https://arxiv.org/abs/2212.04661",
+    "archive": "arXiv",
+    "archive_location": "2212.04661"
+  },
+  {
+    "id": "chen2021celebhair",
+    "type": "paper-conference",
+    "title": "Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba",
+    "author": [
+      {
+        "family": "Chen",
+        "given": "Yutao"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Huang",
+        "given": "Zhongrui"
+      },
+      {
+        "family": "Luo",
+        "given": "Zhenyao"
+      },
+      {
+        "family": "Chen",
+        "given": "Jinpeng"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "International Conference on Knowledge Science, Engineering and Management",
+    "page": "323–336"
+  },
+  {
+    "id": "zhangrewardharness",
+    "type": "paper-conference",
+    "title": "RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations",
+    "author": [
+      {
+        "family": "Zhang",
+        "given": "Yuxuan"
+      },
+      {
+        "family": "Wei",
+        "given": "Cong"
+      },
+      {
+        "family": "Du",
+        "given": "Penghui"
+      },
+      {
+        "family": "Li",
+        "given": "Bo"
+      },
+      {
+        "family": "Zhang",
+        "given": "Huaisong"
+      },
+      {
+        "family": "Cai",
+        "given": "Songcheng"
+      },
+      {
+        "family": "Wang",
+        "given": "Yubo"
+      },
+      {
+        "family": "Jiang",
+        "given": "Dongfu"
+      },
+      {
+        "family": "Zhang",
+        "given": "Yuyu"
+      },
+      {
+        "family": "Yu",
+        "given": "Changqian"
+      }
+    ],
+    "container-title": "Third Conference on Language Modeling"
+  }
+]

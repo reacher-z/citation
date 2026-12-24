@@ -1,0 +1,921 @@
+TY  - GEN
+ID  - wu2026aspire
+TI  - Aspire: Can Models Self-Evolve from Vague Goals?
+AU  - Wu, Yuhao
+AU  - Zhang, Jingyuan
+AU  - Shi, Jiajun
+AU  - Zhang, Yuxuan
+AU  - Lei, Xinping
+AU  - Zhou, Junting
+AU  - Wang, Zexuan
+AU  - Wu, Yuchen
+AU  - Zhou, Huan
+AU  - Wang, Duo
+PY  - 2026
+T2  - arXiv preprint arXiv:2608.31111
+UR  - https://arxiv.org/abs/2608.31111
+L1  - https://arxiv.org/pdf/2608.31111.pdf
+ER  - 
+
+TY  - GEN
+ID  - zhang2026clawbench
+TI  - ClawBench: Can AI Agents Complete Everyday Online Tasks?
+AU  - Zhang, Yuxuan
+AU  - Wang, Yubo
+AU  - Zhu, Yipeng
+AU  - Du, Penghui
+AU  - Miao, Junwen
+AU  - Lu, Xuan
+AU  - Xu, Wendong
+AU  - Hao, Yunzhuo
+AU  - Cai, Songcheng
+AU  - Wang, Xiaochen
+PY  - 2026
+T2  - arXiv preprint arXiv:2604.08523
+UR  - https://arxiv.org/abs/2604.08523
+L1  - https://arxiv.org/pdf/2604.08523.pdf
+ER  - 
+
+TY  - GEN
+ID  - lu2026comprank
+TI  - CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring
+AU  - Lu, Xuan
+AU  - Huang, Haohang
+AU  - Fan, Yingqi
+AU  - Tong, Junlong
+AU  - Zhang, Yuxuan
+AU  - Nie, Ping
+AU  - Meng, Rui
+AU  - Shen, Xiaoyu
+PY  - 2026
+T2  - arXiv preprint arXiv:2606.11700
+UR  - https://arxiv.org/abs/2606.11700
+L1  - https://arxiv.org/pdf/2606.11700.pdf
+ER  - 
+
+TY  - GEN
+ID  - fang2026distributional
+TI  - Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework
+AU  - Fang, Xianghong
+AU  - Guo, Litao
+AU  - Chen, Hengchao
+AU  - Zhang, Yuxuan
+AU  - Song, Dingjie
+AU  - Liu, Yexin
+AU  - Wang, Hao
+AU  - Yang, Harry
+AU  - Sun, Qiang
+AU  - Yuan, Yuan
+PY  - 2026
+T2  - arXiv preprint arXiv:2607.15933
+UR  - https://arxiv.org/abs/2607.15933
+L1  - https://arxiv.org/pdf/2607.15933.pdf
+ER  - 
+
+TY  - GEN
+ID  - song2026dr
+TI  - Dr. Claw: An AI Scientist Workspace for Vibe Research
+AU  - Song, Dingjie
+AU  - Zhang, Hanrong
+AU  - Liu, Dawei
+AU  - Liu, Yixin
+AU  - Li, Zongxia
+AU  - Yuan, Zhengqing
+AU  - Zhang, Siqi
+AU  - Zou, Henry Peng
+AU  - Yan, Zhiling
+AU  - Zhang, Yuxuan
+PY  - 2026
+T2  - arXiv preprint arXiv:2609.00365
+UR  - https://arxiv.org/abs/2609.00365
+L1  - https://arxiv.org/pdf/2609.00365.pdf
+ER  - 
+
+TY  - GEN
+ID  - zheng2026emoreward
+TI  - EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL
+AU  - Zheng, Mingzhe
+AU  - Wu, Yue
+AU  - Tan, Jing
+AU  - Zou, Chang
+AU  - Jiang, Dengyang
+AU  - Tian, Zeyue
+AU  - He, Xuanhua
+AU  - Xu, Ryan
+AU  - Ge, Yunyang
+AU  - Ji, Sihui
+PY  - 2026
+T2  - arXiv preprint arXiv:2611.06518
+UR  - https://arxiv.org/abs/2611.06518
+L1  - https://arxiv.org/pdf/2611.06518.pdf
+ER  - 
+
+TY  - GEN
+ID  - xiang2026evomemstate
+TI  - EvoMemState: Evolving Memory State for Personal Agents
+AU  - Xiang, Zhishang
+AU  - Tang, Yunbo
+AU  - Liu, Zhongqiao
+AU  - Chen, Junkai
+AU  - Chen, Zerui
+AU  - Hu, Qingguo
+AU  - Zhang, Yuxuan
+AU  - Grant, William
+AU  - Zhang, Qinggang
+AU  - Su, Jinsong
+PY  - 2026
+T2  - arXiv preprint arXiv:2611.03743
+UR  - https://arxiv.org/abs/2611.03743
+L1  - https://arxiv.org/pdf/2611.03743.pdf
+ER  - 
+
+TY  - GEN
+ID  - wang2026function
+TI  - Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models
+AU  - Wang, Yubo
+AU  - Liang, Jiarong
+AU  - Zhang, Yuxuan
+AU  - Liu, Xuye
+AU  - Wei, Cong
+AU  - Zhang, Yuyu
+AU  - Nie, Ping
+AU  - Chen, Wenhu
+PY  - 2026
+T2  - arXiv preprint arXiv:2607.12463
+UR  - https://arxiv.org/abs/2607.12463
+L1  - https://arxiv.org/pdf/2607.12463.pdf
+ER  - 
+
+TY  - GEN
+ID  - wu2026harnessdev
+TI  - HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?
+AU  - Wu, Yuhao
+AU  - Zhang, Jingyuan
+AU  - Shi, Jiajun
+AU  - Lei, Xinping
+AU  - Gu, Qingshui
+AU  - Zhang, Yuxuan
+AU  - Wang, Zexuan
+AU  - He, Chen
+AU  - Huang, Chen
+AU  - Song, Maojia
+PY  - 2026
+T2  - arXiv preprint arXiv:2609.01437
+UR  - https://arxiv.org/abs/2609.01437
+L1  - https://arxiv.org/pdf/2609.01437.pdf
+ER  - 
+
+TY  - GEN
+ID  - zhao2026harnessing
+TI  - Harnessing LLMs as Agents: What Does It Cost?
+AU  - Zhao, Zelin
+AU  - Guo, Xinyu
+AU  - Zhang, Jingyuan
+AU  - Zhang, Yuxuan
+AU  - Chen, Yongxin
+PY  - 2026
+T2  - arXiv preprint arXiv:2610.02488
+UR  - https://arxiv.org/abs/2610.02488
+L1  - https://arxiv.org/pdf/2610.02488.pdf
+ER  - 
+
+TY  - GEN
+ID  - yang2026iquest
+TI  - IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems
+AU  - Yang, A Jian
+AU  - Huang, An
+AU  - Dan, Bo
+AU  - Mu, Chen
+AU  - Yang, Chengran
+AU  - Shi, Chuan
+AU  - Chang, Feng
+AU  - Li, Hongxin
+AU  - Tao, Hongyuan
+AU  - Zhang, Jinxing
+PY  - 2026
+T2  - arXiv preprint arXiv:2610.30949
+UR  - https://arxiv.org/abs/2610.30949
+L1  - https://arxiv.org/pdf/2610.30949.pdf
+ER  - 
+
+TY  - GEN
+ID  - luo2026learning
+TI  - Learning from the Self-future: On-policy Self-distillation for dLLMs
+AU  - Luo, Yifu
+AU  - Chen, Zeyu
+AU  - Wang, Haoyu
+AU  - Hu, Xinhao
+AU  - Zhang, Yuxuan
+AU  - Sha, Zhizhou
+AU  - Liu, Shiwei
+PY  - 2026
+T2  - arXiv preprint arXiv:2606.18195
+UR  - https://arxiv.org/abs/2606.18195
+L1  - https://arxiv.org/pdf/2606.18195.pdf
+ER  - 
+
+TY  - GEN
+ID  - song2026lev
+TI  - LEV: Thinking Fast and Deep with Looped Decision Models
+AU  - Song, Dingjie
+AU  - Yan, Zhiling
+AU  - Zhang, Yuxuan
+AU  - Sun, Lichao
+PY  - 2026
+T2  - arXiv preprint arXiv:2610.20951
+UR  - https://arxiv.org/abs/2610.20951
+L1  - https://arxiv.org/pdf/2610.20951.pdf
+ER  - 
+
+TY  - GEN
+ID  - cao2026longbanana
+TI  - LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis
+AU  - Cao, Haoxiang
+AU  - Zhang, Yuxuan
+AU  - Du, Penghui
+AU  - Li, Bo
+AU  - Cao, Jiajiong
+AU  - Fan, Yingying
+AU  - Wu, Zimeng
+AU  - Luo, Yifu
+AU  - Zheng, Mingzhe
+AU  - Miao, Junwen
+PY  - 2026
+T2  - arXiv preprint arXiv:2611.06856
+UR  - https://arxiv.org/abs/2611.06856
+L1  - https://arxiv.org/pdf/2611.06856.pdf
+ER  - 
+
+TY  - GEN
+ID  - wang2026lp
+TI  - LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure
+AU  - Wang, Yueyang
+AU  - Bi, Baolong
+AU  - Lu, Shuo
+AU  - Zhang, Jingyuan
+AU  - Shi, Jiajun
+PY  - 2026
+T2  - arXiv preprint arXiv:2607.04733
+UR  - https://arxiv.org/abs/2607.04733
+L1  - https://arxiv.org/pdf/2607.04733.pdf
+ER  - 
+
+TY  - GEN
+ID  - fan2026medclaw
+TI  - MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning
+AU  - Fan, Yingying
+AU  - Du, Penghui
+AU  - Zhu, Leyan
+AU  - He, Runze
+AU  - Wu, Zimeng
+AU  - Zhang, Yuxuan
+AU  - Chen, Liang
+AU  - Xie, Jiahao
+AU  - Wang, Jiangtang
+AU  - Shao, Shuai
+PY  - 2026
+T2  - arXiv preprint arXiv:2608.14015
+UR  - https://arxiv.org/abs/2608.14015
+L1  - https://arxiv.org/pdf/2608.14015.pdf
+ER  - 
+
+TY  - GEN
+ID  - wang2026mira
+TI  - MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection
+AU  - Wang, Haowen
+AU  - Du, Yaxin
+AU  - Yang, Jian
+AU  - Wu, Jiajun
+AU  - Liu, Shukai
+AU  - Zhang, Yuxuan
+AU  - Wang, Pingjie
+AU  - Chen, Siheng
+AU  - Zheng, Tuney
+AU  - Zhou, Ming
+PY  - 2026
+T2  - arXiv preprint arXiv:2605.30288
+UR  - https://arxiv.org/abs/2605.30288
+L1  - https://arxiv.org/pdf/2605.30288.pdf
+ER  - 
+
+TY  - GEN
+ID  - wu2026modularrsi
+TI  - ModularRSI: Modular and generalizable recursive harness self-improvement
+AU  - Wu, Siwei
+AU  - Ren, Jincheng
+AU  - Li, Yizhi
+AU  - Li, Haau-Sing
+AU  - Yang, Chengran
+AU  - Ma, Xudong
+AU  - Zhang, Yuxuan
+AU  - Gu, Weicheng
+AU  - Yang, Jian
+AU  - Batista-Navarro, Riza
+PY  - 2026
+T2  - arXiv preprint arXiv:2609.14857
+UR  - https://arxiv.org/abs/2609.14857
+L1  - https://arxiv.org/pdf/2609.14857.pdf
+ER  - 
+
+TY  - GEN
+ID  - lu2026omni2vec
+TI  - Omni2Vec: From Omni-Modal Language Models to Unified Embeddings
+AU  - Lu, Xuan
+AU  - Huang, Haohang
+AU  - Li, Qiang
+AU  - Lin, Weixiong
+AU  - Zhao, Anhao
+AU  - Tong, Junlong
+AU  - Zhang, Yuxuan
+AU  - Meng, Rui
+AU  - Shen, Xiaoyu
+PY  - 2026
+T2  - arXiv preprint arXiv:2612.09747
+UR  - https://arxiv.org/abs/2612.09747
+L1  - https://arxiv.org/pdf/2612.09747.pdf
+ER  - 
+
+TY  - GEN
+ID  - yan2026openskill
+TI  - OpenSkill: Open-World Self-Evolution for LLM Agents
+AU  - Yan, Zhiling
+AU  - Song, Dingjie
+AU  - Zhang, Hanrong
+AU  - Liang, Wei
+AU  - Zhang, Yuxuan
+AU  - Dai, Yutong
+AU  - He, Lifang
+AU  - Yu, Philip S
+AU  - Xu, Ran
+AU  - Li, Xiang
+PY  - 2026
+T2  - arXiv preprint arXiv:2606.06741
+UR  - https://arxiv.org/abs/2606.06741
+L1  - https://arxiv.org/pdf/2606.06741.pdf
+ER  - 
+
+TY  - GEN
+ID  - jin2026persona
+TI  - Persona Dosing: Calibrated Activation Steering for Graded Trait Control
+AU  - Jin, Zehao
+AU  - Wang, Junran
+AU  - Deng, Ruixuan
+AU  - Chen, Jiahao
+AU  - Zhang, Jingyuan
+AU  - Zhang, Yuxuan
+AU  - Shen, Xinjie
+PY  - 2026
+T2  - arXiv preprint arXiv:2609.36388
+UR  - https://arxiv.org/abs/2609.36388
+L1  - https://arxiv.org/pdf/2609.36388.pdf
+ER  - 
+
+TY  - GEN
+ID  - song2026premisecheck
+TI  - PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews
+AU  - Song, Dingjie
+AU  - Yan, Zhiling
+AU  - Zhang, Ziqian
+AU  - Zhang, Yuxuan
+AU  - Sun, Lichao
+PY  - 2026
+T2  - arXiv preprint arXiv:2610.21046
+UR  - https://arxiv.org/abs/2610.21046
+L1  - https://arxiv.org/pdf/2610.21046.pdf
+ER  - 
+
+TY  - GEN
+ID  - liang2026rege
+TI  - ReGE: Stronger Agents through Experience Synthesis
+AU  - Liang, Jiarong
+AU  - Wang, Yubo
+AU  - Liu, Zijie
+AU  - Zhang, Yuxuan
+AU  - Nie, Ping
+AU  - Chen, Wenhu
+PY  - 2026
+T2  - arXiv preprint arXiv:2610.33861
+UR  - https://arxiv.org/abs/2610.33861
+L1  - https://arxiv.org/pdf/2610.33861.pdf
+ER  - 
+
+TY  - GEN
+ID  - zhang2026rewardharness
+TI  - RewardHarness: Self-Evolving Agentic Post-Training
+AU  - Zhang, Yuxuan
+AU  - Du, Penghui
+AU  - Li, Bo
+AU  - Wei, Cong
+AU  - Miao, Junwen
+AU  - Zhang, Huaisong
+AU  - Cai, Songcheng
+AU  - Wang, Yubo
+AU  - Jiang, Dongfu
+AU  - Zhang, Yuyu
+PY  - 2026
+T2  - arXiv preprint arXiv:2605.08703
+UR  - https://arxiv.org/abs/2605.08703
+L1  - https://arxiv.org/pdf/2605.08703.pdf
+ER  - 
+
+TY  - GEN
+ID  - du2026rsi
+TI  - RSI-Master: Structuring experiments to guide autonomous model improvement
+AU  - Du, Yaxin
+AU  - Yang, Xiyuan
+AU  - Zhou, Zhifan
+AU  - Ge, Yujie
+AU  - Wang, Cheng
+AU  - Wang, Jiajun
+AU  - Chen, Sijie
+AU  - Liu, Zehui
+AU  - Zhang, Yuxin
+AU  - Gu, Weicheng
+PY  - 2026
+T2  - arXiv preprint arXiv:2609.35561
+UR  - https://arxiv.org/abs/2609.35561
+L1  - https://arxiv.org/pdf/2609.35561.pdf
+ER  - 
+
+TY  - GEN
+ID  - shi2026s3gym
+TI  - S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?
+AU  - Shi, Jiajun
+AU  - Tao, Siyuan
+AU  - Wu, Yuhao
+AU  - Wang, Zexuan
+AU  - Zhang, Jingyuan
+AU  - Liu, Jiaheng
+AU  - Lei, Xinping
+AU  - Zhang, Xinrong
+AU  - Fang, Siyuan
+AU  - Tan, Zhewen
+PY  - 2026
+T2  - arXiv preprint arXiv:2608.31100
+UR  - https://arxiv.org/abs/2608.31100
+L1  - https://arxiv.org/pdf/2608.31100.pdf
+ER  - 
+
+TY  - GEN
+ID  - zhang2026self
+TI  - Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization
+AU  - Zhang, Xuanqi
+AU  - Jin, Ruinan
+AU  - Yang, Running
+AU  - Zhang, Yuxuan
+AU  - Chen, Minghui
+AU  - Deng, Wenlong
+AU  - Li, Xiaoxiao
+PY  - 2026
+T2  - arXiv preprint arXiv:2609.34151
+UR  - https://arxiv.org/abs/2609.34151
+L1  - https://arxiv.org/pdf/2609.34151.pdf
+ER  - 
+
+TY  - GEN
+ID  - zhu2026startupbench
+TI  - StartupBench: Benchmarking General-Purpose Agents on Market-Validated End-to-End Workflows
+AU  - Zhu, Liya
+AU  - Ma, Xin
+AU  - Liu, Tao
+AU  - Wang, Haodong
+AU  - Zhang, Ge
+AU  - Ding, Jingzhe
+AU  - Gu, Qingshui
+AU  - Zhong, Yongjie
+AU  - Meng, Jinxiang
+AU  - Gao, Yuan
+PY  - 2026
+T2  - arXiv preprint arXiv:2608.17800
+UR  - https://arxiv.org/abs/2608.17800
+L1  - https://arxiv.org/pdf/2608.17800.pdf
+ER  - 
+
+TY  - GEN
+ID  - liang2026stoploss
+TI  - StopLoss: Teaching Agents to Predict Failure and Stop Early
+AU  - Liang, Jiarong
+AU  - Ma, Xueguang
+AU  - Jiang, Dongfu
+AU  - Zhang, Yuxuan
+AU  - Nie, Ping
+AU  - Chen, Wenhu
+PY  - 2026
+T2  - arXiv preprint arXiv:2610.25525
+UR  - https://arxiv.org/abs/2610.25525
+L1  - https://arxiv.org/pdf/2610.25525.pdf
+ER  - 
+
+TY  - GEN
+ID  - he2026vgi
+TI  - VGI-BENCH: Probing Visual Intelligence in Video Generation Models
+AU  - He, Xuan
+AU  - Wei, Cong
+AU  - Cheng, Yuhao
+AU  - Ma, Linrui
+AU  - Zhang, Yuxuan
+AU  - Li, Zuojun
+AU  - Wen, Yuhao
+AU  - Liu, Zeyi
+AU  - Hao, Yuren
+AU  - Cai, Songcheng
+PY  - 2026
+T2  - arXiv preprint arXiv:2608.19583
+UR  - https://arxiv.org/abs/2608.19583
+L1  - https://arxiv.org/pdf/2608.19583.pdf
+ER  - 
+
+TY  - GEN
+ID  - zhang2026watch
+TI  - Watch before you answer: Learning from visually grounded post-training
+AU  - Zhang, Yuxuan
+AU  - Hwang, EunJeong
+AU  - Zhang, Huaisong
+AU  - Du, Penghui
+AU  - Jia, Yiming
+AU  - Jiang, Dongfu
+AU  - He, Xuan
+AU  - Zhang, Shenhui
+AU  - Nie, Ping
+AU  - West, Peter
+PY  - 2026
+T2  - arXiv preprint arXiv:2604.05117
+UR  - https://arxiv.org/abs/2604.05117
+L1  - https://arxiv.org/pdf/2604.05117.pdf
+ER  - 
+
+TY  - GEN
+ID  - wang2026webharbor
+TI  - WebHarbor: Docking real websites for evolving GUI agent environments
+AU  - Wang, Zhaoyang
+AU  - Wu, Qianhui
+AU  - Gou, Boyu
+AU  - Wang, Demi
+AU  - Zhang, Jiacheng
+AU  - Hua, Peichun
+AU  - Li, Qize
+AU  - Qiu, Shi
+AU  - Jiang, Yifan
+AU  - Zhang, Yifan
+PY  - 2026
+T2  - arXiv preprint arXiv:2611.03634
+UR  - https://arxiv.org/abs/2611.03634
+L1  - https://arxiv.org/pdf/2611.03634.pdf
+ER  - 
+
+TY  - GEN
+ID  - zhang2026websitebench
+TI  - WebsiteBench: Can AI Agents Rebuild Websites through Browser Exploration?
+AU  - Zhang, Yuxuan
+AU  - Xie, Yiwen
+AU  - Cao, Haoxiang
+AU  - Li, Shaoyong
+AU  - Zhang, Hao
+AU  - Song, Dingjie
+AU  - Miao, Junwen
+AU  - Qu, Tianlin
+AU  - Bai, Xinyang
+AU  - Wu, Yuxuan
+AU  - Liang, Jiarong
+AU  - Cai, Songcheng
+AU  - Shang, Qiulin
+AU  - Lin, Qiqi
+AU  - Zhu, Rui-Jie
+AU  - Wei, Cong
+AU  - Ning, Ruoxi
+AU  - Wu, Ziyang
+AU  - Wang, Yubo
+AU  - Luo, Cheng
+AU  - Xue, Haowen
+AU  - Chen, Yanfu
+AU  - Qiu, Yulin
+AU  - Zhu, Liya
+AU  - Wu, Zonglin
+AU  - Zhu, Yipeng
+AU  - Qin, Xinrui
+AU  - Chen, Xiangchao
+AU  - Zhao, Zelin
+AU  - Huang, Zining
+AU  - Wang, Yueyang
+AU  - Jin, Zehao
+AU  - Deng, Wenlong
+AU  - Zhang, Jingyuan
+AU  - Gao, Mingyang
+AU  - Ding, Jingzhe
+AU  - Qu, Xingwei
+AU  - Shi, Jiajun
+AU  - Wu, Keming
+AU  - Jiang, Ziyan
+AU  - Gu, Weicheng
+AU  - Wu, Xian
+AU  - Ma, Xueguang
+AU  - Ma, Wentao
+AU  - Lu, Yi
+AU  - Zhang, Yuyu
+AU  - Lin, Jimmy
+AU  - Duan, Haodong
+AU  - Meng, Rui
+AU  - Zhang, Ge
+AU  - Jiang, Dongfu
+AU  - Chen, Wenhu
+AU  - Nie, Ping
+AU  - Yan, Shen
+AU  - Allen, Kelsey R.
+PY  - 2026
+T2  - arXiv preprint arXiv:2612.39766
+UR  - https://arxiv.org/abs/2612.39766
+L1  - https://arxiv.org/pdf/2612.39766.pdf
+ER  - 
+
+TY  - GEN
+ID  - wu2026webworld
+TI  - WebWorld: The Browser as a World Model for Self-Improving Web Code
+AU  - Wu, Jiajun
+AU  - Yang, Jian
+AU  - Du, Yaxin
+AU  - Zhang, Wei
+AU  - Wang, Haowen
+AU  - Cheng, Junhang
+AU  - Zhang, Yuxuan
+AU  - Zheng, Tuney
+AU  - Liu, Xianglong
+AU  - Zhou, Ming
+PY  - 2026
+T2  - arXiv preprint arXiv:2608.30530
+UR  - https://arxiv.org/abs/2608.30530
+L1  - https://arxiv.org/pdf/2608.30530.pdf
+ER  - 
+
+TY  - GEN
+ID  - zhang2026and
+TI  - Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback
+AU  - Zhang, Huaisong
+AU  - Yu, Hao
+AU  - Zhang, Yuxuan
+AU  - Wang, Jiahe
+AU  - Chen, Xinrui
+AU  - Cao, Haoxiang
+AU  - Lu, Feng
+AU  - Zhang, Wendong
+AU  - Yu, Changqian
+AU  - Yuan, Chun
+PY  - 2026
+T2  - arXiv preprint arXiv:2606.06113
+UR  - https://arxiv.org/abs/2606.06113
+L1  - https://arxiv.org/pdf/2606.06113.pdf
+ER  - 
+
+TY  - GEN
+ID  - zhu2026workflow
+TI  - Workflow-gym: Towards long-horizon evaluation of computer-use agentic tasks in real-world professional fields
+AU  - Zhu, Liya
+AU  - Ding, Jingzhe
+AU  - Zhang, Jian
+AU  - Xue, Jianbo
+AU  - Liang, Shihao
+AU  - Zhang, Ge
+AU  - Zhu, Yi
+AU  - Zeng, Duju
+AU  - Gao, Xiang
+AU  - Gu, Qingshui
+PY  - 2026
+T2  - arXiv preprint arXiv:2606.11042
+UR  - https://arxiv.org/abs/2606.11042
+L1  - https://arxiv.org/pdf/2606.11042.pdf
+ER  - 
+
+TY  - GEN
+ID  - peng2026xdailybench
+TI  - xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems
+AU  - Peng, Yongchang
+AU  - Gu, Qingshui
+AU  - Zhu, Liya
+AU  - Zhang, Ge
+AU  - Wang, Duo
+AU  - Wang, Haodong
+AU  - Ding, Jingzhe
+AU  - Yu, Tianhao
+AU  - Gao, Letian
+AU  - Zhong, Yongjie
+PY  - 2026
+T2  - arXiv preprint arXiv:2609.07784
+UR  - https://arxiv.org/abs/2609.07784
+L1  - https://arxiv.org/pdf/2609.07784.pdf
+ER  - 
+
+TY  - GEN
+ID  - yao2025dr
+TI  - Dr. bench: A multidimensional evaluation for deep research agents, from answers to reports
+AU  - Yao, Yang
+AU  - Wang, Yixu
+AU  - Zhang, Yuxuan
+AU  - Lu, Yi
+AU  - Gu, Tianle
+AU  - Li, Lingyu
+AU  - Zhao, Dingyi
+AU  - Wu, Keming
+AU  - Wang, Haozhe
+AU  - Nie, Ping
+PY  - 2025
+T2  - arXiv preprint arXiv:2510.02190
+UR  - https://arxiv.org/abs/2510.02190
+L1  - https://arxiv.org/pdf/2510.02190.pdf
+ER  - 
+
+TY  - GEN
+ID  - fang2025enhancing
+TI  - Enhancing vector quantization with distributional matching: A theoretical and empirical study
+AU  - Fang, Xianghong
+AU  - Guo, Litao
+AU  - Chen, Hengchao
+AU  - Zhang, Yuxuan
+AU  - Song, Dingjie
+AU  - Liu, Yexin
+AU  - Wang, Hao
+AU  - Yang, Harry
+AU  - Yuan, Yuan
+AU  - Sun, Qiang
+PY  - 2025
+T2  - arXiv preprint arXiv:2506.15078
+UR  - https://arxiv.org/abs/2506.15078
+L1  - https://arxiv.org/pdf/2506.15078.pdf
+ER  - 
+
+TY  - GEN
+ID  - shen2025intentionreasoner
+TI  - Intentionreasoner: Facilitating adaptive llm safeguards through intent reasoning and selective query refinement
+AU  - Shen, Yuanzhe
+AU  - Huang, Zisu
+AU  - Guo, Zhengkang
+AU  - Liu, Yide
+AU  - Chen, Guanxu
+AU  - Yin, Ruicheng
+AU  - Zheng, Xiaoqing
+AU  - Huang, Xuanjing
+PY  - 2025
+T2  - arXiv preprint arXiv:2508.20151
+UR  - https://arxiv.org/abs/2508.20151
+L1  - https://arxiv.org/pdf/2508.20151.pdf
+ER  - 
+
+TY  - GEN
+ID  - he2025plaicraft
+TI  - Plaicraft: Large-scale time-aligned vision-speech-action dataset for embodied ai
+AU  - He, Yingchen
+AU  - Weilbach, Christian D
+AU  - Wojciechowska, Martyna E
+AU  - Zhang, Yuxuan
+AU  - Wood, Frank
+PY  - 2025
+T2  - arXiv preprint arXiv:2505.12707
+UR  - https://arxiv.org/abs/2505.12707
+L1  - https://arxiv.org/pdf/2505.12707.pdf
+ER  - 
+
+TY  - CPAPER
+ID  - guan2025retri3d
+TI  - Retri3D: 3D Neural Graphics Representation Retrieval
+AU  - Guan, Yushi
+AU  - Kwan, Daniel
+AU  - Dandurand, Jean
+AU  - Yan, Xi
+AU  - Liang, Ruofan
+AU  - Zhang, Yuxuan
+AU  - Jain, Nilesh
+AU  - Ahuja, Nilesh
+AU  - Panneer, Selvakumar
+AU  - Vijaykumar, Nandita
+PY  - 2025
+T2  - International Conference on Learning Representations
+VL  - 2025
+SP  - 31771
+EP  - 31813
+ER  - 
+
+TY  - GEN
+ID  - wang2025scholarcopilot
+TI  - Scholarcopilot: Training large language models for academic writing with accurate citations
+AU  - Wang, Yubo
+AU  - Ma, Xueguang
+AU  - Nie, Ping
+AU  - Zeng, Huaye
+AU  - Lyu, Zhiheng
+AU  - Zhang, Yuxuan
+AU  - Schneider, Benjamin
+AU  - Lu, Yi
+AU  - Yue, Xiang
+AU  - Chen, Wenhu
+PY  - 2025
+T2  - arXiv preprint arXiv:2504.00824
+UR  - https://arxiv.org/abs/2504.00824
+L1  - https://arxiv.org/pdf/2504.00824.pdf
+ER  - 
+
+TY  - GEN
+ID  - yang2025structeval
+TI  - StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs
+AU  - Yang, Jialin
+AU  - Jiang, Dongfu
+AU  - He, Lipeng
+AU  - Siu, Sherman
+AU  - Zhang, Yuxuan
+AU  - Liao, Disen
+AU  - Li, Zhuofeng
+AU  - Zeng, Huaye
+AU  - Jia, Yiming
+AU  - Wang, Haozhe
+PY  - 2025
+T2  - arXiv preprint arXiv:2505.20139
+UR  - https://arxiv.org/abs/2505.20139
+L1  - https://arxiv.org/pdf/2505.20139.pdf
+ER  - 
+
+TY  - GEN
+ID  - he2025videoscore2
+TI  - Videoscore2: Think before you score in generative video evaluation
+AU  - He, Xuan
+AU  - Jiang, Dongfu
+AU  - Nie, Ping
+AU  - Liu, Minghao
+AU  - Jiang, Zhengxuan
+AU  - Su, Mingyi
+AU  - Ma, Wentao
+AU  - Lin, Junru
+AU  - Ye, Chun
+AU  - Lu, Yi
+PY  - 2025
+T2  - arXiv preprint arXiv:2509.22799
+UR  - https://arxiv.org/abs/2509.22799
+L1  - https://arxiv.org/pdf/2509.22799.pdf
+ER  - 
+
+TY  - GEN
+ID  - wang2025wikigap
+TI  - WikiGap: Promoting epistemic equity by surfacing knowledge gaps between English Wikipedia and other language editions
+AU  - Wang, Zining
+AU  - Zhang, Yuxuan
+AU  - Yoon, Dongwook
+AU  - Vincent, Nicholas
+AU  - Samir, Farhan
+AU  - Shwartz, Vered
+PY  - 2025
+T2  - arXiv preprint arXiv:2505.24195
+UR  - https://arxiv.org/abs/2505.24195
+L1  - https://arxiv.org/pdf/2505.24195.pdf
+ER  - 
+
+TY  - CPAPER
+ID  - zhou2024edge
+TI  - Edge-enhanced dilated residual attention network for multimodal medical image fusion
+AU  - Zhou, Meng
+AU  - Zhang, Yuxuan
+AU  - Xu, Xiaolan
+AU  - Wang, Jiayi
+AU  - Khalvati, Farzad
+PY  - 2024
+T2  - 2024 IEEE international conference on bioinformatics and biomedicine (BIBM)
+SP  - 4108
+EP  - 4111
+ER  - 
+
+TY  - GEN
+ID  - zhou2022attention
+TI  - An attention-based multi-scale feature learning network for multimodal medical image fusion
+AU  - Zhou, Meng
+AU  - Xu, Xiaolan
+AU  - Zhang, Yuxuan
+PY  - 2022
+T2  - arXiv preprint arXiv:2212.04661
+UR  - https://arxiv.org/abs/2212.04661
+L1  - https://arxiv.org/pdf/2212.04661.pdf
+ER  - 
+
+TY  - CPAPER
+ID  - chen2021celebhair
+TI  - Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba
+AU  - Chen, Yutao
+AU  - Zhang, Yuxuan
+AU  - Huang, Zhongrui
+AU  - Luo, Zhenyao
+AU  - Chen, Jinpeng
+PY  - 2021
+T2  - International Conference on Knowledge Science, Engineering and Management
+SP  - 323
+EP  - 336
+ER  - 
+
+TY  - CPAPER
+ID  - zhangrewardharness
+TI  - RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations
+AU  - Zhang, Yuxuan
+AU  - Wei, Cong
+AU  - Du, Penghui
+AU  - Li, Bo
+AU  - Zhang, Huaisong
+AU  - Cai, Songcheng
+AU  - Wang, Yubo
+AU  - Jiang, Dongfu
+AU  - Zhang, Yuyu
+AU  - Yu, Changqian
+T2  - Third Conference on Language Modeling
+ER  - 

@@ -1,0 +1,1295 @@
+# Publication bibliography
+
+50 papers. [Catalog](https://reacher-z.github.io/citation/).
+
+## Aspire: Can Models Self-Evolve from Vague Goals?
+
+- Key: wu2026aspire
+- Catalog entry: <https://reacher-z.github.io/citation/papers/wu2026aspire.html>
+- Authors: Yuhao Wu; Jingyuan Zhang; Jiajun Shi; Yuxuan Zhang; Xinping Lei; Junting Zhou; Zexuan Wang; Yuchen Wu; Huan Zhou; Duo Wang
+- Date: 2026
+- Venue: arXiv preprint arXiv:2608.31111
+- arXiv ID: 2608.31111
+- Paper: <https://arxiv.org/abs/2608.31111>
+- PDF: <https://arxiv.org/pdf/2608.31111.pdf>
+
+### When to cite
+
+- Studying autonomous LLM self-evolution without human-provided task definitions or explicit evaluation metrics.
+- Evaluating how models interpret vague open-ended objectives, diagnose capability gaps, and verify self-improvement.
+- Contrasting goal-driven self-evolution against optimization over fixed human-designed benchmarks.
+
+```bibtex
+@article{wu2026aspire,
+  title={Aspire: Can Models Self-Evolve from Vague Goals?},
+  author={Wu, Yuhao and Zhang, Jingyuan and Shi, Jiajun and Zhang, Yuxuan and Lei, Xinping and Zhou, Junting and Wang, Zexuan and Wu, Yuchen and Zhou, Huan and Wang, Duo and others},
+  journal={arXiv preprint arXiv:2608.31111},
+  year={2026}
+}
+```
+
+## ClawBench: Can AI Agents Complete Everyday Online Tasks?
+
+- Key: zhang2026clawbench
+- Catalog entry: <https://reacher-z.github.io/citation/papers/zhang2026clawbench.html>
+- Authors: Yuxuan Zhang; Yubo Wang; Yipeng Zhu; Penghui Du; Junwen Miao; Xuan Lu; Wendong Xu; Yunzhuo Hao; Songcheng Cai; Xiaochen Wang
+- Date: 2026
+- Venue: arXiv preprint arXiv:2604.08523
+- arXiv ID: 2604.08523
+- Paper: <https://arxiv.org/abs/2604.08523>
+- PDF: <https://arxiv.org/pdf/2604.08523.pdf>
+
+### When to cite
+
+- Evaluating web and online agents on realistic everyday multi-platform workflows
+- Benchmarking agent reliability across live websites beyond email and document assistance
+- Measuring agent generalization across diverse consumer and workplace online platforms
+
+```bibtex
+@article{zhang2026clawbench,
+  title={ClawBench: Can AI Agents Complete Everyday Online Tasks?},
+  author={Zhang, Yuxuan and Wang, Yubo and Zhu, Yipeng and Du, Penghui and Miao, Junwen and Lu, Xuan and Xu, Wendong and Hao, Yunzhuo and Cai, Songcheng and Wang, Xiaochen and others},
+  journal={arXiv preprint arXiv:2604.08523},
+  year={2026}
+}
+```
+
+## CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring
+
+- Key: lu2026comprank
+- Catalog entry: <https://reacher-z.github.io/citation/papers/lu2026comprank.html>
+- Authors: Xuan Lu; Haohang Huang; Yingqi Fan; Junlong Tong; Yuxuan Zhang; Ping Nie; Rui Meng; Xiaoyu Shen
+- Date: 2026
+- Venue: arXiv preprint arXiv:2606.11700
+- arXiv ID: 2606.11700
+- Paper: <https://arxiv.org/abs/2606.11700>
+- PDF: <https://arxiv.org/pdf/2606.11700.pdf>
+
+### When to cite
+
+- Reducing inference cost of LLM rerankers over long retrieval candidate lists
+- Applying token-level compression and decoding-free scoring in retrieval-augmented generation
+- Exploiting ranking signal sparsity to decouple document representation in rerankers
+
+```bibtex
+@article{lu2026comprank,
+  title={CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring},
+  author={Lu, Xuan and Huang, Haohang and Fan, Yingqi and Tong, Junlong and Zhang, Yuxuan and Nie, Ping and Meng, Rui and Shen, Xiaoyu},
+  journal={arXiv preprint arXiv:2606.11700},
+  year={2026}
+}
+```
+
+## Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework
+
+- Key: fang2026distributional
+- Catalog entry: <https://reacher-z.github.io/citation/papers/fang2026distributional.html>
+- Authors: Xianghong Fang; Litao Guo; Hengchao Chen; Yuxuan Zhang; Dingjie Song; Yexin Liu; Hao Wang; Harry Yang; Qiang Sun; Yuan Yuan
+- Date: 2026
+- Venue: arXiv preprint arXiv:2607.15933
+- arXiv ID: 2607.15933
+- Paper: <https://arxiv.org/abs/2607.15933>
+- PDF: <https://arxiv.org/pdf/2607.15933.pdf>
+
+### When to cite
+
+- Addressing codebook collapse and under-utilization in discrete visual tokenizers
+- Analyzing gradient mismatch from straight-through estimators in vector quantization
+- Designing distributional matching objectives for visual autoregressive representation learning
+
+```bibtex
+@article{fang2026distributional,
+  title={Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework},
+  author={Fang, Xianghong and Guo, Litao and Chen, Hengchao and Zhang, Yuxuan and Song, Dingjie and Liu, Yexin and Wang, Hao and Yang, Harry and Sun, Qiang and Yuan, Yuan and others},
+  journal={arXiv preprint arXiv:2607.15933},
+  year={2026}
+}
+```
+
+## Dr. Claw: An AI Scientist Workspace for Vibe Research
+
+- Key: song2026dr
+- Catalog entry: <https://reacher-z.github.io/citation/papers/song2026dr.html>
+- Authors: Dingjie Song; Hanrong Zhang; Dawei Liu; Yixin Liu; Zongxia Li; Zhengqing Yuan; Siqi Zhang; Henry Peng Zou; Zhiling Yan; Yuxuan Zhang
+- Date: 2026
+- Venue: arXiv preprint arXiv:2609.00365
+- arXiv ID: 2609.00365
+- Paper: <https://arxiv.org/abs/2609.00365>
+- PDF: <https://arxiv.org/pdf/2609.00365.pdf>
+
+### When to cite
+
+- Consolidating fragmented AI-assisted research workflows across chat interfaces, IDEs, terminals, and writing tools.
+- Wrapping CLI coding-agent executors such as Claude Code or Gemini CLI with human-in-the-loop control and auditability.
+- Designing open-source AI scientist workspaces that preserve research decision traces.
+
+```bibtex
+@article{song2026dr,
+  title={Dr. Claw: An AI Scientist Workspace for Vibe Research},
+  author={Song, Dingjie and Zhang, Hanrong and Liu, Dawei and Liu, Yixin and Li, Zongxia and Yuan, Zhengqing and Zhang, Siqi and Zou, Henry Peng and Yan, Zhiling and Zhang, Yuxuan and others},
+  journal={arXiv preprint arXiv:2609.00365},
+  year={2026}
+}
+```
+
+## EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL
+
+- Key: zheng2026emoreward
+- Catalog entry: <https://reacher-z.github.io/citation/papers/zheng2026emoreward.html>
+- Authors: Mingzhe Zheng; Yue Wu; Jing Tan; Chang Zou; Dengyang Jiang; Zeyue Tian; Xuanhua He; Ryan Xu; Yunyang Ge; Sihui Ji
+- Date: 2026
+- Venue: arXiv preprint arXiv:2611.06518
+- arXiv ID: 2611.06518
+- Paper: <https://arxiv.org/abs/2611.06518>
+- PDF: <https://arxiv.org/pdf/2611.06518.pdf>
+
+### When to cite
+
+- Adapting Group Relative Policy Optimization (GRPO) from verifiable domains to subjective video generation post-training.
+- Mitigating reward hacking when optimizing generative models with fixed visual, motion, and text-alignment rewards.
+- Designing self-evolving reward calibration methods for emotional video generation RL.
+
+```bibtex
+@article{zheng2026emoreward,
+  title={EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL},
+  author={Zheng, Mingzhe and Wu, Yue and Tan, Jing and Zou, Chang and Jiang, Dengyang and Tian, Zeyue and He, Xuanhua and Xu, Ryan and Ge, Yunyang and Ji, Sihui and others},
+  journal={arXiv preprint arXiv:2611.06518},
+  year={2026}
+}
+```
+
+## EvoMemState: Evolving Memory State for Personal Agents
+
+- Key: xiang2026evomemstate
+- Catalog entry: <https://reacher-z.github.io/citation/papers/xiang2026evomemstate.html>
+- Authors: Zhishang Xiang; Yunbo Tang; Zhongqiao Liu; Junkai Chen; Zerui Chen; Qingguo Hu; Yuxuan Zhang; William Grant; Qinggang Zhang; Jinsong Su
+- Date: 2026
+- Venue: arXiv preprint arXiv:2611.03743
+- arXiv ID: 2611.03743
+- Paper: <https://arxiv.org/abs/2611.03743>
+- PDF: <https://arxiv.org/pdf/2611.03743.pdf>
+
+### When to cite
+
+- Moving personal LLM agent memory beyond independent fact stores toward state-level conflict and constraint resolution.
+- Analyzing how newly observed user information updates, constrains, or conflicts with prior long-term memories.
+- Designing continuous personalized assistance systems powered by evolving agent memory.
+
+```bibtex
+@article{xiang2026evomemstate,
+  title={EvoMemState: Evolving Memory State for Personal Agents},
+  author={Xiang, Zhishang and Tang, Yunbo and Liu, Zhongqiao and Chen, Junkai and Chen, Zerui and Hu, Qingguo and Zhang, Yuxuan and Grant, William and Zhang, Qinggang and Su, Jinsong},
+  journal={arXiv preprint arXiv:2611.03743},
+  year={2026}
+}
+```
+
+## Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models
+
+- Key: wang2026function
+- Catalog entry: <https://reacher-z.github.io/citation/papers/wang2026function.html>
+- Authors: Yubo Wang; Jiarong Liang; Yuxuan Zhang; Xuye Liu; Cong Wei; Yuyu Zhang; Ping Nie; Wenhu Chen
+- Date: 2026
+- Venue: arXiv preprint arXiv:2607.12463
+- arXiv ID: 2607.12463
+- Paper: <https://arxiv.org/abs/2607.12463>
+- PDF: <https://arxiv.org/pdf/2607.12463.pdf>
+
+### When to cite
+
+- Mid-training foundation models specifically for tool-using coding agents
+- Modeling action-observation-continuation agent loops via fill-in-the-middle code objectives
+- Integrating external tool execution returns into autoregressive code reasoning
+
+```bibtex
+@article{wang2026function,
+  title={Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models},
+  author={Wang, Yubo and Liang, Jiarong and Zhang, Yuxuan and Liu, Xuye and Wei, Cong and Zhang, Yuyu and Nie, Ping and Chen, Wenhu},
+  journal={arXiv preprint arXiv:2607.12463},
+  year={2026}
+}
+```
+
+## HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?
+
+- Key: wu2026harnessdev
+- Catalog entry: <https://reacher-z.github.io/citation/papers/wu2026harnessdev.html>
+- Authors: Yuhao Wu; Jingyuan Zhang; Jiajun Shi; Xinping Lei; Qingshui Gu; Yuxuan Zhang; Zexuan Wang; Chen He; Chen Huang; Maojia Song
+- Date: 2026
+- Venue: arXiv preprint arXiv:2609.01437
+- arXiv ID: 2609.01437
+- Paper: <https://arxiv.org/abs/2609.01437>
+- PDF: <https://arxiv.org/pdf/2609.01437.pdf>
+
+### When to cite
+
+- Testing whether LLMs can author and evolve external agent execution infrastructure rather than relying on hand-crafted harnesses.
+- Highlighting how strongly harness design impacts downstream task performance under fixed model weights.
+- Contrasting static-harness agent benchmarks against autonomous harness-development evaluation.
+
+```bibtex
+@article{wu2026harnessdev,
+  title={HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?},
+  author={Wu, Yuhao and Zhang, Jingyuan and Shi, Jiajun and Lei, Xinping and Gu, Qingshui and Zhang, Yuxuan and Wang, Zexuan and He, Chen and Huang, Chen and Song, Maojia and others},
+  journal={arXiv preprint arXiv:2609.01437},
+  year={2026}
+}
+```
+
+## Harnessing LLMs as Agents: What Does It Cost?
+
+- Key: zhao2026harnessing
+- Catalog entry: <https://reacher-z.github.io/citation/papers/zhao2026harnessing.html>
+- Authors: Zelin Zhao; Xinyu Guo; Jingyuan Zhang; Yuxuan Zhang; Yongxin Chen
+- Date: 2026
+- Venue: arXiv preprint arXiv:2610.02488
+- arXiv ID: 2610.02488
+- Paper: <https://arxiv.org/abs/2610.02488>
+- PDF: <https://arxiv.org/pdf/2610.02488.pdf>
+
+### When to cite
+
+- Quantifying the computational resources consumed by agent harnesses such as memory, verification, tools, and repeated execution.
+- Separating intrinsic semantic model capability from harness-level amplification in resource-bounded agent theory.
+- Modeling LLM agents formally under bounded context and explicit harness resource budgets.
+
+```bibtex
+@article{zhao2026harnessing,
+  title={Harnessing LLMs as Agents: What Does It Cost?},
+  author={Zhao, Zelin and Guo, Xinyu and Zhang, Jingyuan and Zhang, Yuxuan and Chen, Yongxin},
+  journal={arXiv preprint arXiv:2610.02488},
+  year={2026}
+}
+```
+
+## IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems
+
+- Key: yang2026iquest
+- Catalog entry: <https://reacher-z.github.io/citation/papers/yang2026iquest.html>
+- Authors: A Jian Yang; An Huang; Bo Dan; Chen Mu; Chengran Yang; Chuan Shi; Feng Chang; Hongxin Li; Hongyuan Tao; Jinxing Zhang
+- Date: 2026
+- Venue: arXiv preprint arXiv:2610.30949
+- arXiv ID: 2610.30949
+- Paper: <https://arxiv.org/abs/2610.30949>
+- PDF: <https://arxiv.org/pdf/2610.30949.pdf>
+
+### When to cite
+
+- Developing sparse Mixture-of-Experts foundation models specialized for agentic CLI systems.
+- Combining Stable SplitNorm, Muon, and muP to maintain wide learning-rate stability margins during pre-training.
+- Designing two-stage pre-training data curricula that increase coding-data proportions before mid-training.
+
+```bibtex
+@article{yang2026iquest,
+  title={IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems},
+  author={Yang, A Jian and Huang, An and Dan, Bo and Mu, Chen and Yang, Chengran and Shi, Chuan and Chang, Feng and Li, Hongxin and Tao, Hongyuan and Zhang, Jinxing and others},
+  journal={arXiv preprint arXiv:2610.30949},
+  year={2026}
+}
+```
+
+## Learning from the Self-future: On-policy Self-distillation for dLLMs
+
+- Key: luo2026learning
+- Catalog entry: <https://reacher-z.github.io/citation/papers/luo2026learning.html>
+- Authors: Yifu Luo; Zeyu Chen; Haoyu Wang; Xinhao Hu; Yuxuan Zhang; Zhizhou Sha; Shiwei Liu
+- Date: 2026
+- Venue: arXiv preprint arXiv:2606.18195
+- arXiv ID: 2606.18195
+- Paper: <https://arxiv.org/abs/2606.18195>
+- PDF: <https://arxiv.org/pdf/2606.18195.pdf>
+
+### When to cite
+
+- Adapting on-policy self-distillation post-training from autoregressive LLMs to diffusion LLMs
+- Avoiding left-to-right prefix conditioning assumptions during non-autoregressive post-training
+- Developing self-distillation objectives compatible with arbitrary-order text generation
+
+```bibtex
+@article{luo2026learning,
+  title={Learning from the Self-future: On-policy Self-distillation for dLLMs},
+  author={Luo, Yifu and Chen, Zeyu and Wang, Haoyu and Hu, Xinhao and Zhang, Yuxuan and Sha, Zhizhou and Liu, Shiwei},
+  journal={arXiv preprint arXiv:2606.18195},
+  year={2026}
+}
+```
+
+## LEV: Thinking Fast and Deep with Looped Decision Models
+
+- Key: song2026lev
+- Catalog entry: <https://reacher-z.github.io/citation/papers/song2026lev.html>
+- Authors: Dingjie Song; Zhiling Yan; Yuxuan Zhang; Lichao Sun
+- Date: 2026
+- Venue: arXiv preprint arXiv:2610.20951
+- arXiv ID: 2610.20951
+- Paper: <https://arxiv.org/abs/2610.20951>
+- PDF: <https://arxiv.org/pdf/2610.20951.pdf>
+
+### When to cite
+
+- Overcoming fixed training-time depth in single-pass probability decision models without switching to text generation.
+- Comparing non-autoregressive looped decision models against token-decoding reasoning models on compute cost.
+- Connecting dual-process System 1 and deeper reasoning architectures for typed multiple-option decision tasks.
+
+```bibtex
+@article{song2026lev,
+  title={LEV: Thinking Fast and Deep with Looped Decision Models},
+  author={Song, Dingjie and Yan, Zhiling and Zhang, Yuxuan and Sun, Lichao},
+  journal={arXiv preprint arXiv:2610.20951},
+  year={2026}
+}
+```
+
+## LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis
+
+- Key: cao2026longbanana
+- Catalog entry: <https://reacher-z.github.io/citation/papers/cao2026longbanana.html>
+- Authors: Haoxiang Cao; Yuxuan Zhang; Penghui Du; Bo Li; Jiajiong Cao; Yingying Fan; Zimeng Wu; Yifu Luo; Mingzhe Zheng; Junwen Miao
+- Date: 2026
+- Venue: arXiv preprint arXiv:2611.06856
+- arXiv ID: 2611.06856
+- Paper: <https://arxiv.org/abs/2611.06856>
+- PDF: <https://arxiv.org/pdf/2611.06856.pdf>
+
+### When to cite
+
+- Evaluating agent-driven image generation systems on multi-reference compositional synthesis.
+- Testing long-context visual evidence retrieval, distractor rejection, and entity-relation binding across reference images.
+- Benchmarking image synthesis pipelines across a structured 3-by-3 task taxonomy.
+
+```bibtex
+@article{cao2026longbanana,
+  title={LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis},
+  author={Cao, Haoxiang and Zhang, Yuxuan and Du, Penghui and Li, Bo and Cao, Jiajiong and Fan, Yingying and Wu, Zimeng and Luo, Yifu and Zheng, Mingzhe and Miao, Junwen and others},
+  journal={arXiv preprint arXiv:2611.06856},
+  year={2026}
+}
+```
+
+## LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure
+
+- Key: wang2026lp
+- Catalog entry: <https://reacher-z.github.io/citation/papers/wang2026lp.html>
+- Authors: Yueyang Wang; Baolong Bi; Shuo Lu; Jingyuan Zhang; Jiajun Shi
+- Date: 2026
+- Venue: arXiv preprint arXiv:2607.04733
+- arXiv ID: 2607.04733
+- Paper: <https://arxiv.org/abs/2607.04733>
+- PDF: <https://arxiv.org/pdf/2607.04733.pdf>
+
+### When to cite
+
+- Mitigating over-specialization and capability degradation during supervised fine-tuning
+- Analyzing pretrained next-token distribution entropy with Shannon and Renyi metrics
+- Preserving plausible token alternatives during downstream LLM domain adaptation
+
+```bibtex
+@article{wang2026lp,
+  title={LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure},
+  author={Wang, Yueyang and Bi, Baolong and Lu, Shuo and Zhang, Jingyuan and Shi, Jiajun},
+  journal={arXiv preprint arXiv:2607.04733},
+  year={2026}
+}
+```
+
+## MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning
+
+- Key: fan2026medclaw
+- Catalog entry: <https://reacher-z.github.io/citation/papers/fan2026medclaw.html>
+- Authors: Yingying Fan; Penghui Du; Leyan Zhu; Runze He; Zimeng Wu; Yuxuan Zhang; Liang Chen; Jiahao Xie; Jiangtang Wang; Shuai Shao
+- Date: 2026
+- Venue: arXiv preprint arXiv:2608.14015
+- arXiv ID: 2608.14015
+- Paper: <https://arxiv.org/abs/2608.14015>
+- PDF: <https://arxiv.org/pdf/2608.14015.pdf>
+
+### When to cite
+
+- Overcoming context-compression detail loss when applying one-shot VLMs to tens-of-minutes surgical videos.
+- Building heuristic agent harnesses for long-horizon temporal grounding across multi-stage medical procedures.
+- Evaluating video reasoning agents on before-and-after queries spanning extended procedural timelines.
+
+```bibtex
+@article{fan2026medclaw,
+  title={MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning},
+  author={Fan, Yingying and Du, Penghui and Zhu, Leyan and He, Runze and Wu, Zimeng and Zhang, Yuxuan and Chen, Liang and Xie, Jiahao and Wang, Jiangtang and Shao, Shuai and others},
+  journal={arXiv preprint arXiv:2608.14015},
+  year={2026}
+}
+```
+
+## MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection
+
+- Key: wang2026mira
+- Catalog entry: <https://reacher-z.github.io/citation/papers/wang2026mira.html>
+- Authors: Haowen Wang; Yaxin Du; Jian Yang; Jiajun Wu; Shukai Liu; Yuxuan Zhang; Pingjie Wang; Siheng Chen; Tuney Zheng; Ming Zhou
+- Date: 2026
+- Venue: arXiv preprint arXiv:2605.30288
+- arXiv ID: 2605.30288
+- Paper: <https://arxiv.org/abs/2605.30288>
+- PDF: <https://arxiv.org/pdf/2605.30288.pdf>
+
+### When to cite
+
+- Curating heterogeneous data mixtures for LLM mid-training stages
+- Designing rubric-anchored, source-aware data selection before post-training
+- Bridging near-pretraining scale optimization with downstream capability targeting
+
+```bibtex
+@article{wang2026mira,
+  title={MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection},
+  author={Wang, Haowen and Du, Yaxin and Yang, Jian and Wu, Jiajun and Liu, Shukai and Zhang, Yuxuan and Wang, Pingjie and Chen, Siheng and Zheng, Tuney and Zhou, Ming and others},
+  journal={arXiv preprint arXiv:2605.30288},
+  year={2026}
+}
+```
+
+## ModularRSI: Modular and generalizable recursive harness self-improvement
+
+- Key: wu2026modularrsi
+- Catalog entry: <https://reacher-z.github.io/citation/papers/wu2026modularrsi.html>
+- Authors: Siwei Wu; Jincheng Ren; Yizhi Li; Haau-Sing Li; Chengran Yang; Xudong Ma; Yuxuan Zhang; Weicheng Gu; Jian Yang; Riza Batista-Navarro
+- Date: 2026
+- Venue: arXiv preprint arXiv:2609.14857
+- arXiv ID: 2609.14857
+- Paper: <https://arxiv.org/abs/2609.14857>
+- PDF: <https://arxiv.org/pdf/2609.14857.pdf>
+
+### When to cite
+
+- Distinguishing genuinely transferable agent-harness improvements from benchmark-specific adaptation during RSI.
+- Addressing pitfalls of single-trajectory harness updates in long-horizon coding and terminal tasks.
+- Designing modular recursive self-improvement mechanisms for agent execution scaffolds.
+
+```bibtex
+@article{wu2026modularrsi,
+  title={ModularRSI: Modular and generalizable recursive harness self-improvement},
+  author={Wu, Siwei and Ren, Jincheng and Li, Yizhi and Li, Haau-Sing and Yang, Chengran and Ma, Xudong and Zhang, Yuxuan and Gu, Weicheng and Yang, Jian and Batista-Navarro, Riza and others},
+  journal={arXiv preprint arXiv:2609.14857},
+  year={2026}
+}
+```
+
+## Omni2Vec: From Omni-Modal Language Models to Unified Embeddings
+
+- Key: lu2026omni2vec
+- Catalog entry: <https://reacher-z.github.io/citation/papers/lu2026omni2vec.html>
+- Authors: Xuan Lu; Haohang Huang; Qiang Li; Weixiong Lin; Anhao Zhao; Junlong Tong; Yuxuan Zhang; Rui Meng; Xiaoyu Shen
+- Date: 2026
+- Venue: arXiv preprint arXiv:2612.09747
+- arXiv ID: 2612.09747
+- Paper: <https://arxiv.org/abs/2612.09747>
+- PDF: <https://arxiv.org/pdf/2612.09747.pdf>
+
+### When to cite
+
+- Transforming omni-modal large language models into general-purpose unified embedding models.
+- Building or evaluating any-to-any retrieval pipelines spanning text, images, videos, and audio.
+- Comparing open frameworks for transferring Omni LLM representations into multimodal retrieval.
+
+```bibtex
+@article{lu2026omni2vec,
+  title={Omni2Vec: From Omni-Modal Language Models to Unified Embeddings},
+  author={Lu, Xuan and Huang, Haohang and Li, Qiang and Lin, Weixiong and Zhao, Anhao and Tong, Junlong and Zhang, Yuxuan and Meng, Rui and Shen, Xiaoyu},
+  journal={arXiv preprint arXiv:2612.09747},
+  year={2026}
+}
+```
+
+## OpenSkill: Open-World Self-Evolution for LLM Agents
+
+- Key: yan2026openskill
+- Catalog entry: <https://reacher-z.github.io/citation/papers/yan2026openskill.html>
+- Authors: Zhiling Yan; Dingjie Song; Hanrong Zhang; Wei Liang; Yuxuan Zhang; Yutong Dai; Lifang He; Philip S Yu; Ran Xu; Xiang Li
+- Date: 2026
+- Venue: arXiv preprint arXiv:2606.06741
+- arXiv ID: 2606.06741
+- Paper: <https://arxiv.org/abs/2606.06741>
+- PDF: <https://arxiv.org/pdf/2606.06741.pdf>
+
+### When to cite
+
+- Designing post-deployment self-evolving LLM agents without pre-existing verifiers or trajectories
+- Bootstrapping agent skills and verification signals from open-world resources
+- Studying open-world agent adaptation conditioned solely on task prompts
+
+```bibtex
+@article{yan2026openskill,
+  title={OpenSkill: Open-World Self-Evolution for LLM Agents},
+  author={Yan, Zhiling and Song, Dingjie and Zhang, Hanrong and Liang, Wei and Zhang, Yuxuan and Dai, Yutong and He, Lifang and Yu, Philip S and Xu, Ran and Li, Xiang and others},
+  journal={arXiv preprint arXiv:2606.06741},
+  year={2026}
+}
+```
+
+## Persona Dosing: Calibrated Activation Steering for Graded Trait Control
+
+- Key: jin2026persona
+- Catalog entry: <https://reacher-z.github.io/citation/papers/jin2026persona.html>
+- Authors: Zehao Jin; Junran Wang; Ruixuan Deng; Jiahao Chen; Jingyuan Zhang; Yuxuan Zhang; Xinjie Shen
+- Date: 2026
+- Venue: arXiv preprint arXiv:2609.36388
+- arXiv ID: 2609.36388
+- Paper: <https://arxiv.org/abs/2609.36388>
+- PDF: <https://arxiv.org/pdf/2609.36388.pdf>
+
+### When to cite
+
+- Mapping activation-steering parameters onto behavioral scales for graded persona expression control.
+- Conditioning shared steering controllers such as FLAS on natural-language trait descriptions.
+- Calibrating flow time or intervention intensity against measured trait expression in language models.
+
+```bibtex
+@article{jin2026persona,
+  title={Persona Dosing: Calibrated Activation Steering for Graded Trait Control},
+  author={Jin, Zehao and Wang, Junran and Deng, Ruixuan and Chen, Jiahao and Zhang, Jingyuan and Zhang, Yuxuan and Shen, Xinjie},
+  journal={arXiv preprint arXiv:2609.36388},
+  year={2026}
+}
+```
+
+## PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews
+
+- Key: song2026premisecheck
+- Catalog entry: <https://reacher-z.github.io/citation/papers/song2026premisecheck.html>
+- Authors: Dingjie Song; Zhiling Yan; Ziqian Zhang; Yuxuan Zhang; Lichao Sun
+- Date: 2026
+- Venue: arXiv preprint arXiv:2610.21046
+- arXiv ID: 2610.21046
+- Paper: <https://arxiv.org/abs/2610.21046>
+- PDF: <https://arxiv.org/pdf/2610.21046.pdf>
+
+### When to cite
+
+- Benchmarking factual error detection in human-written and AI-generated peer review comments across scientific fields.
+- Evaluating peer-review fact-checkers jointly on accuracy, cost, and latency.
+- Motivating efficient verification alternatives to reading full manuscripts with frontier LLMs for every review check.
+
+```bibtex
+@article{song2026premisecheck,
+  title={PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews},
+  author={Song, Dingjie and Yan, Zhiling and Zhang, Ziqian and Zhang, Yuxuan and Sun, Lichao},
+  journal={arXiv preprint arXiv:2610.21046},
+  year={2026}
+}
+```
+
+## ReGE: Stronger Agents through Experience Synthesis
+
+- Key: liang2026rege
+- Catalog entry: <https://reacher-z.github.io/citation/papers/liang2026rege.html>
+- Authors: Jiarong Liang; Yubo Wang; Zijie Liu; Yuxuan Zhang; Ping Nie; Wenhu Chen
+- Date: 2026
+- Venue: arXiv preprint arXiv:2610.33861
+- arXiv ID: 2610.33861
+- Paper: <https://arxiv.org/abs/2610.33861>
+- PDF: <https://arxiv.org/pdf/2610.33861.pdf>
+
+### When to cite
+
+- Turning recorded execution traces and artifacts from prior attempts into compact guidance for fresh agent retries.
+- Designing single-call coach synthesis modules for interactive task experience reuse.
+- Studying bounded-record experience synthesis to connect task findings with concrete proposed actions.
+
+```bibtex
+@article{liang2026rege,
+  title={ReGE: Stronger Agents through Experience Synthesis},
+  author={Liang, Jiarong and Wang, Yubo and Liu, Zijie and Zhang, Yuxuan and Nie, Ping and Chen, Wenhu},
+  journal={arXiv preprint arXiv:2610.33861},
+  year={2026}
+}
+```
+
+## RewardHarness: Self-Evolving Agentic Post-Training
+
+- Key: zhang2026rewardharness
+- Catalog entry: <https://reacher-z.github.io/citation/papers/zhang2026rewardharness.html>
+- Authors: Yuxuan Zhang; Penghui Du; Bo Li; Cong Wei; Junwen Miao; Huaisong Zhang; Songcheng Cai; Yubo Wang; Dongfu Jiang; Yuyu Zhang
+- Date: 2026
+- Venue: arXiv preprint arXiv:2605.08703
+- arXiv ID: 2605.08703
+- Paper: <https://arxiv.org/abs/2605.08703>
+- PDF: <https://arxiv.org/pdf/2605.08703.pdf>
+
+### When to cite
+
+- Building training-free, self-evolving agentic reward models via context evolution
+- Reducing preference data requirements relative to large-scale RLHF
+- Evaluating instruction-guided image edits with few-example human preference alignment
+
+```bibtex
+@article{zhang2026rewardharness,
+  title={RewardHarness: Self-Evolving Agentic Post-Training},
+  author={Zhang, Yuxuan and Du, Penghui and Li, Bo and Wei, Cong and Miao, Junwen and Zhang, Huaisong and Cai, Songcheng and Wang, Yubo and Jiang, Dongfu and Zhang, Yuyu and others},
+  journal={arXiv preprint arXiv:2605.08703},
+  year={2026}
+}
+```
+
+## RSI-Master: Structuring experiments to guide autonomous model improvement
+
+- Key: du2026rsi
+- Catalog entry: <https://reacher-z.github.io/citation/papers/du2026rsi.html>
+- Authors: Yaxin Du; Xiyuan Yang; Zhifan Zhou; Yujie Ge; Cheng Wang; Jiajun Wang; Sijie Chen; Zehui Liu; Yuxin Zhang; Weicheng Gu
+- Date: 2026
+- Venue: arXiv preprint arXiv:2609.35561
+- arXiv ID: 2609.35561
+- Paper: <https://arxiv.org/abs/2609.35561>
+- PDF: <https://arxiv.org/pdf/2609.35561.pdf>
+
+### When to cite
+
+- Designing autonomous post-training experimentation workflows for recursive self-improvement.
+- Mitigating reward or experimental hacking in open-ended autonomous model-development agents.
+- Preventing strategy lock-in when agents iteratively refine post-training directions across experiments.
+
+```bibtex
+@article{du2026rsi,
+  title={RSI-Master: Structuring experiments to guide autonomous model improvement},
+  author={Du, Yaxin and Yang, Xiyuan and Zhou, Zhifan and Ge, Yujie and Wang, Cheng and Wang, Jiajun and Chen, Sijie and Liu, Zehui and Zhang, Yuxin and Gu, Weicheng and others},
+  journal={arXiv preprint arXiv:2609.35561},
+  year={2026}
+}
+```
+
+## S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?
+
+- Key: shi2026s3gym
+- Catalog entry: <https://reacher-z.github.io/citation/papers/shi2026s3gym.html>
+- Authors: Jiajun Shi; Siyuan Tao; Yuhao Wu; Zexuan Wang; Jingyuan Zhang; Jiaheng Liu; Xinping Lei; Xinrong Zhang; Siyuan Fang; Zhewen Tan
+- Date: 2026
+- Venue: arXiv preprint arXiv:2608.31100
+- arXiv ID: 2608.31100
+- Paper: <https://arxiv.org/abs/2608.31100>
+- PDF: <https://arxiv.org/pdf/2608.31100.pdf>
+
+### When to cite
+
+- Evaluating LLM agents as adaptive learners rather than static, fixed policies during environment interaction.
+- Measuring whether agents can perform active self-testing and accurate self-judging over behavioral experience.
+- Benchmarking closed-loop self-improvement across interactive episodes.
+
+```bibtex
+@article{shi2026s3gym,
+  title={S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?},
+  author={Shi, Jiajun and Tao, Siyuan and Wu, Yuhao and Wang, Zexuan and Zhang, Jingyuan and Liu, Jiaheng and Lei, Xinping and Zhang, Xinrong and Fang, Siyuan and Tan, Zhewen and others},
+  journal={arXiv preprint arXiv:2608.31100},
+  year={2026}
+}
+```
+
+## Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization
+
+- Key: zhang2026self
+- Catalog entry: <https://reacher-z.github.io/citation/papers/zhang2026self.html>
+- Authors: Xuanqi Zhang; Ruinan Jin; Running Yang; Yuxuan Zhang; Minghui Chen; Wenlong Deng; Xiaoxiao Li
+- Date: 2026
+- Venue: arXiv preprint arXiv:2609.34151
+- arXiv ID: 2609.34151
+- Paper: <https://arxiv.org/abs/2609.34151>
+- PDF: <https://arxiv.org/pdf/2609.34151.pdf>
+
+### When to cite
+
+- Reducing irrelevant tool-library context that degrades agent tool-use decision accuracy.
+- Building self-evolving agents that maintain per-task persistent tool spaces from accumulated execution experience.
+- Applying likelihood-guided optimization to curate executable agent action spaces.
+
+```bibtex
+@article{zhang2026self,
+  title={Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization},
+  author={Zhang, Xuanqi and Jin, Ruinan and Yang, Running and Zhang, Yuxuan and Chen, Minghui and Deng, Wenlong and Li, Xiaoxiao},
+  journal={arXiv preprint arXiv:2609.34151},
+  year={2026}
+}
+```
+
+## StartupBench: Benchmarking General-Purpose Agents on Market-Validated End-to-End Workflows
+
+- Key: zhu2026startupbench
+- Catalog entry: <https://reacher-z.github.io/citation/papers/zhu2026startupbench.html>
+- Authors: Liya Zhu; Xin Ma; Tao Liu; Haodong Wang; Ge Zhang; Jingzhe Ding; Qingshui Gu; Yongjie Zhong; Jinxiang Meng; Yuan Gao
+- Date: 2026
+- Venue: arXiv preprint arXiv:2608.17800
+- arXiv ID: 2608.17800
+- Paper: <https://arxiv.org/abs/2608.17800>
+- PDF: <https://arxiv.org/pdf/2608.17800.pdf>
+
+### When to cite
+
+- Benchmarking general-purpose AI agents on realistic end-to-end workflows grounded in market demand.
+- Evaluating whether academic agent progress transfers to workflows behind market-validated AI startup products.
+- Addressing ecological-validity limitations of researcher-selected agent benchmark suites.
+
+```bibtex
+@article{zhu2026startupbench,
+  title={StartupBench: Benchmarking General-Purpose Agents on Market-Validated End-to-End Workflows},
+  author={Zhu, Liya and Ma, Xin and Liu, Tao and Wang, Haodong and Zhang, Ge and Ding, Jingzhe and Gu, Qingshui and Zhong, Yongjie and Meng, Jinxiang and Gao, Yuan and others},
+  journal={arXiv preprint arXiv:2608.17800},
+  year={2026}
+}
+```
+
+## StopLoss: Teaching Agents to Predict Failure and Stop Early
+
+- Key: liang2026stoploss
+- Catalog entry: <https://reacher-z.github.io/citation/papers/liang2026stoploss.html>
+- Authors: Jiarong Liang; Xueguang Ma; Dongfu Jiang; Yuxuan Zhang; Ping Nie; Wenhu Chen
+- Date: 2026
+- Venue: arXiv preprint arXiv:2610.25525
+- arXiv ID: 2610.25525
+- Paper: <https://arxiv.org/abs/2610.25525>
+- PDF: <https://arxiv.org/pdf/2610.25525.pdf>
+
+### When to cite
+
+- Predicting mid-trajectory verification failures to halt doomed coding-agent runs early and conserve compute.
+- Replacing costly frontier-model trajectory supervision with compact external monitors trained from verifier outcomes.
+- Studying early-termination policies inspired by stop-loss mechanisms for interactive agent execution.
+
+```bibtex
+@article{liang2026stoploss,
+  title={StopLoss: Teaching Agents to Predict Failure and Stop Early},
+  author={Liang, Jiarong and Ma, Xueguang and Jiang, Dongfu and Zhang, Yuxuan and Nie, Ping and Chen, Wenhu},
+  journal={arXiv preprint arXiv:2610.25525},
+  year={2026}
+}
+```
+
+## VGI-BENCH: Probing Visual Intelligence in Video Generation Models
+
+- Key: he2026vgi
+- Catalog entry: <https://reacher-z.github.io/citation/papers/he2026vgi.html>
+- Authors: Xuan He; Cong Wei; Yuhao Cheng; Linrui Ma; Yuxuan Zhang; Zuojun Li; Yuhao Wen; Zeyi Liu; Yuren Hao; Songcheng Cai
+- Date: 2026
+- Venue: arXiv preprint arXiv:2608.19583
+- arXiv ID: 2608.19583
+- Paper: <https://arxiv.org/abs/2608.19583>
+- PDF: <https://arxiv.org/pdf/2608.19583.pdf>
+
+### When to cite
+
+- Probing zero-shot visual reasoning capabilities in video generation models beyond surface video quality.
+- Evaluating process-level temporal validity across generated video frames rather than only final-state plausibility.
+- Constructing difficulty-calibrated visual benchmarks tailored to current video models' visual priors.
+
+```bibtex
+@article{he2026vgi,
+  title={VGI-BENCH: Probing Visual Intelligence in Video Generation Models},
+  author={He, Xuan and Wei, Cong and Cheng, Yuhao and Ma, Linrui and Zhang, Yuxuan and Li, Zuojun and Wen, Yuhao and Liu, Zeyi and Hao, Yuren and Cai, Songcheng and others},
+  journal={arXiv preprint arXiv:2608.19583},
+  year={2026}
+}
+```
+
+## Watch before you answer: Learning from visually grounded post-training
+
+- Key: zhang2026watch
+- Catalog entry: <https://reacher-z.github.io/citation/papers/zhang2026watch.html>
+- Authors: Yuxuan Zhang; EunJeong Hwang; Huaisong Zhang; Penghui Du; Yiming Jia; Dongfu Jiang; Xuan He; Shenhui Zhang; Ping Nie; Peter West
+- Date: 2026
+- Venue: arXiv preprint arXiv:2604.05117
+- arXiv ID: 2604.05117
+- Paper: <https://arxiv.org/abs/2604.05117>
+- PDF: <https://arxiv.org/pdf/2604.05117.pdf>
+
+### When to cite
+
+- Exposing text-cue shortcuts in long video understanding benchmarks for VLMs
+- Developing visually grounded post-training methods for temporal and visual video reasoning
+- Auditing multimodal video benchmarks for genuine visual dependence
+
+```bibtex
+@article{zhang2026watch,
+  title={Watch before you answer: Learning from visually grounded post-training},
+  author={Zhang, Yuxuan and Hwang, EunJeong and Zhang, Huaisong and Du, Penghui and Jia, Yiming and Jiang, Dongfu and He, Xuan and Zhang, Shenhui and Nie, Ping and West, Peter and others},
+  journal={arXiv preprint arXiv:2604.05117},
+  year={2026}
+}
+```
+
+## WebHarbor: Docking real websites for evolving GUI agent environments
+
+- Key: wang2026webharbor
+- Catalog entry: <https://reacher-z.github.io/citation/papers/wang2026webharbor.html>
+- Authors: Zhaoyang Wang; Qianhui Wu; Boyu Gou; Demi Wang; Jiacheng Zhang; Peichun Hua; Qize Li; Shi Qiu; Yifan Jiang; Yifan Zhang
+- Date: 2026
+- Venue: arXiv preprint arXiv:2611.03634
+- arXiv ID: 2611.03634
+- Paper: <https://arxiv.org/abs/2611.03634>
+- PDF: <https://arxiv.org/pdf/2611.03634.pdf>
+
+### When to cite
+
+- Replacing unstable live-website testing with reproducible, dockerized interactive web environments.
+- Evaluating or training GUI web agents on workflows involving authentication and functional depth without live access restrictions.
+- Comparing faithful executable website sandboxes against shallow synthetic environments for GUI agents.
+
+```bibtex
+@article{wang2026webharbor,
+  title={WebHarbor: Docking real websites for evolving GUI agent environments},
+  author={Wang, Zhaoyang and Wu, Qianhui and Gou, Boyu and Wang, Demi and Zhang, Jiacheng and Hua, Peichun and Li, Qize and Qiu, Shi and Jiang, Yifan and Zhang, Yifan and others},
+  journal={arXiv preprint arXiv:2611.03634},
+  year={2026}
+}
+```
+
+## WebsiteBench: Can AI Agents Rebuild Websites through Browser Exploration?
+
+- Key: zhang2026websitebench
+- Catalog entry: <https://reacher-z.github.io/citation/papers/zhang2026websitebench.html>
+- Authors: Yuxuan Zhang; Yiwen Xie; Haoxiang Cao; Shaoyong Li; Hao Zhang; Dingjie Song; Junwen Miao; Tianlin Qu; Xinyang Bai; Yuxuan Wu; Jiarong Liang; Songcheng Cai; Qiulin Shang; Qiqi Lin; Rui-Jie Zhu; Cong Wei; Ruoxi Ning; Ziyang Wu; Yubo Wang; Cheng Luo; Haowen Xue; Yanfu Chen; Yulin Qiu; Liya Zhu; Zonglin Wu; Yipeng Zhu; Xinrui Qin; Xiangchao Chen; Zelin Zhao; Zining Huang; Yueyang Wang; Zehao Jin; Wenlong Deng; Jingyuan Zhang; Mingyang Gao; Jingzhe Ding; Xingwei Qu; Jiajun Shi; Keming Wu; Ziyan Jiang; Weicheng Gu; Xian Wu; Xueguang Ma; Wentao Ma; Yi Lu; Yuyu Zhang; Jimmy Lin; Haodong Duan; Rui Meng; Ge Zhang; Dongfu Jiang; Wenhu Chen; Ping Nie; Shen Yan; Kelsey R. Allen
+- Date: 2026
+- Venue: arXiv preprint arXiv:2612.39766
+- arXiv ID: 2612.39766
+- Paper: <https://arxiv.org/abs/2612.39766>
+- PDF: <https://arxiv.org/pdf/2612.39766.pdf>
+
+### When to cite
+
+- Evaluating whether autonomous browser agents can reconstruct full-stack websites without source code access.
+- Benchmarking 16-hour interactive web development agents on both visual appearance and behavioral fidelity.
+- Studying offline website replication methods driven solely by browser exploration.
+
+```bibtex
+@article{zhang2026websitebench,
+  title={WebsiteBench: Can AI Agents Rebuild Websites through Browser Exploration?},
+  author={Zhang, Yuxuan and Xie, Yiwen and Cao, Haoxiang and Li, Shaoyong and Zhang, Hao and Song, Dingjie and Miao, Junwen and Qu, Tianlin and Bai, Xinyang and Wu, Yuxuan and Liang, Jiarong and Cai, Songcheng and Shang, Qiulin and Lin, Qiqi and Zhu, Rui-Jie and Wei, Cong and Ning, Ruoxi and Wu, Ziyang and Wang, Yubo and Luo, Cheng and Xue, Haowen and Chen, Yanfu and Qiu, Yulin and Zhu, Liya and Wu, Zonglin and Zhu, Yipeng and Qin, Xinrui and Chen, Xiangchao and Zhao, Zelin and Huang, Zining and Wang, Yueyang and Jin, Zehao and Deng, Wenlong and Zhang, Jingyuan and Gao, Mingyang and Ding, Jingzhe and Qu, Xingwei and Shi, Jiajun and Wu, Keming and Jiang, Ziyan and Gu, Weicheng and Wu, Xian and Ma, Xueguang and Ma, Wentao and Lu, Yi and Zhang, Yuyu and Lin, Jimmy and Duan, Haodong and Meng, Rui and Zhang, Ge and Jiang, Dongfu and Chen, Wenhu and Nie, Ping and Yan, Shen and Allen, Kelsey R.},
+  journal={arXiv preprint arXiv:2612.39766},
+  year={2026}
+}
+```
+
+## WebWorld: The Browser as a World Model for Self-Improving Web Code
+
+- Key: wu2026webworld
+- Catalog entry: <https://reacher-z.github.io/citation/papers/wu2026webworld.html>
+- Authors: Jiajun Wu; Jian Yang; Yaxin Du; Wei Zhang; Haowen Wang; Junhang Cheng; Yuxuan Zhang; Tuney Zheng; Xianglong Liu; Ming Zhou
+- Date: 2026
+- Venue: arXiv preprint arXiv:2608.30530
+- arXiv ID: 2608.30530
+- Paper: <https://arxiv.org/abs/2608.30530>
+- PDF: <https://arxiv.org/pdf/2608.30530.pdf>
+
+### When to cite
+
+- Eliminating self-judge bias in VLM-driven web code repair and visual self-improvement loops.
+- Using deterministic browser execution under user actions to verify functional HTML behavior beyond visual plausibility.
+- Modeling web browsers as executable world models for self-improving frontend coding agents.
+
+```bibtex
+@article{wu2026webworld,
+  title={WebWorld: The Browser as a World Model for Self-Improving Web Code},
+  author={Wu, Jiajun and Yang, Jian and Du, Yaxin and Zhang, Wei and Wang, Haowen and Cheng, Junhang and Zhang, Yuxuan and Zheng, Tuney and Liu, Xianglong and Zhou, Ming},
+  journal={arXiv preprint arXiv:2608.30530},
+  year={2026}
+}
+```
+
+## Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback
+
+- Key: zhang2026and
+- Catalog entry: <https://reacher-z.github.io/citation/papers/zhang2026and.html>
+- Authors: Huaisong Zhang; Hao Yu; Yuxuan Zhang; Jiahe Wang; Xinrui Chen; Haoxiang Cao; Feng Lu; Wendong Zhang; Changqian Yu; Chun Yuan
+- Date: 2026
+- Venue: arXiv preprint arXiv:2606.06113
+- arXiv ID: 2606.06113
+- Paper: <https://arxiv.org/abs/2606.06113>
+- PDF: <https://arxiv.org/pdf/2606.06113.pdf>
+
+### When to cite
+
+- Diagnosing localized and structural failures in text-to-image generation
+- Moving beyond scalar and heatmap supervision toward structured instance-level visual feedback
+- Formulating explainable defect localization and importance scoring for generative images
+
+```bibtex
+@article{zhang2026and,
+  title={Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback},
+  author={Zhang, Huaisong and Yu, Hao and Zhang, Yuxuan and Wang, Jiahe and Chen, Xinrui and Cao, Haoxiang and Lu, Feng and Zhang, Wendong and Yu, Changqian and Yuan, Chun},
+  journal={arXiv preprint arXiv:2606.06113},
+  year={2026}
+}
+```
+
+## Workflow-gym: Towards long-horizon evaluation of computer-use agentic tasks in real-world professional fields
+
+- Key: zhu2026workflow
+- Catalog entry: <https://reacher-z.github.io/citation/papers/zhu2026workflow.html>
+- Authors: Liya Zhu; Jingzhe Ding; Jian Zhang; Jianbo Xue; Shihao Liang; Ge Zhang; Yi Zhu; Duju Zeng; Xiang Gao; Qingshui Gu
+- Date: 2026
+- Venue: arXiv preprint arXiv:2606.11042
+- arXiv ID: 2606.11042
+- Paper: <https://arxiv.org/abs/2606.11042>
+- PDF: <https://arxiv.org/pdf/2606.11042.pdf>
+
+### When to cite
+
+- Evaluating computer-use agents on long-horizon professional GUI workflows
+- Highlighting limitations of short-horizon general-purpose GUI benchmarks
+- Benchmarking domain-diverse graphical user interface automation in professional settings
+
+```bibtex
+@article{zhu2026workflow,
+  title={Workflow-gym: Towards long-horizon evaluation of computer-use agentic tasks in real-world professional fields},
+  author={Zhu, Liya and Ding, Jingzhe and Zhang, Jian and Xue, Jianbo and Liang, Shihao and Zhang, Ge and Zhu, Yi and Zeng, Duju and Gao, Xiang and Gu, Qingshui and others},
+  journal={arXiv preprint arXiv:2606.11042},
+  year={2026}
+}
+```
+
+## xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems
+
+- Key: peng2026xdailybench
+- Catalog entry: <https://reacher-z.github.io/citation/papers/peng2026xdailybench.html>
+- Authors: Yongchang Peng; Qingshui Gu; Liya Zhu; Ge Zhang; Duo Wang; Haodong Wang; Jingzhe Ding; Tianhao Yu; Letian Gao; Yongjie Zhong
+- Date: 2026
+- Venue: arXiv preprint arXiv:2609.07784
+- arXiv ID: 2609.07784
+- Paper: <https://arxiv.org/abs/2609.07784>
+- PDF: <https://arxiv.org/pdf/2609.07784.pdf>
+
+### When to cite
+
+- Evaluating LLMs on casually specified, open-ended real-life consultation requests rather than explicit instructions.
+- Measuring whether models infer unstated user needs from situational context and background details.
+- Benchmarking everyday assistant and professional consultation capabilities across realistic problem scenarios.
+
+```bibtex
+@article{peng2026xdailybench,
+  title={xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems},
+  author={Peng, Yongchang and Gu, Qingshui and Zhu, Liya and Zhang, Ge and Wang, Duo and Wang, Haodong and Ding, Jingzhe and Yu, Tianhao and Gao, Letian and Zhong, Yongjie and others},
+  journal={arXiv preprint arXiv:2609.07784},
+  year={2026}
+}
+```
+
+## Dr. bench: A multidimensional evaluation for deep research agents, from answers to reports
+
+- Key: yao2025dr
+- Catalog entry: <https://reacher-z.github.io/citation/papers/yao2025dr.html>
+- Authors: Yang Yao; Yixu Wang; Yuxuan Zhang; Yi Lu; Tianle Gu; Lingyu Li; Dingyi Zhao; Keming Wu; Haozhe Wang; Ping Nie
+- Date: 2025
+- Venue: arXiv preprint arXiv:2510.02190
+- arXiv ID: 2510.02190
+- Paper: <https://arxiv.org/abs/2510.02190>
+- PDF: <https://arxiv.org/pdf/2510.02190.pdf>
+
+### When to cite
+
+- Evaluating deep research agents beyond short-form question answering toward structured reports
+- Assessing cross-source retrieval, task decomposition, and multi-stage reasoning in agents
+- Designing multidimensional scoring mechanisms for open-ended research workflows
+
+```bibtex
+@article{yao2025dr,
+  title={Dr. bench: A multidimensional evaluation for deep research agents, from answers to reports},
+  author={Yao, Yang and Wang, Yixu and Zhang, Yuxuan and Lu, Yi and Gu, Tianle and Li, Lingyu and Zhao, Dingyi and Wu, Keming and Wang, Haozhe and Nie, Ping and others},
+  journal={arXiv preprint arXiv:2510.02190},
+  year={2025}
+}
+```
+
+## Enhancing vector quantization with distributional matching: A theoretical and empirical study
+
+- Key: fang2025enhancing
+- Catalog entry: <https://reacher-z.github.io/citation/papers/fang2025enhancing.html>
+- Authors: Xianghong Fang; Litao Guo; Hengchao Chen; Yuxuan Zhang; Dingjie Song; Yexin Liu; Hao Wang; Harry Yang; Yuan Yuan; Qiang Sun
+- Date: 2025
+- Venue: arXiv preprint arXiv:2506.15078
+- arXiv ID: 2506.15078
+- Paper: <https://arxiv.org/abs/2506.15078>
+- PDF: <https://arxiv.org/pdf/2506.15078.pdf>
+
+### When to cite
+
+- Mitigating straight-through estimator gradient discrepancy in vector quantization
+- Preventing codebook collapse in discrete representation learning for autoregressive models
+- Formulating distributional matching objectives for learnable VQ codebooks
+
+```bibtex
+@article{fang2025enhancing,
+  title={Enhancing vector quantization with distributional matching: A theoretical and empirical study},
+  author={Fang, Xianghong and Guo, Litao and Chen, Hengchao and Zhang, Yuxuan and Song, Dingjie and Liu, Yexin and Wang, Hao and Yang, Harry and Yuan, Yuan and Sun, Qiang and others},
+  journal={arXiv preprint arXiv:2506.15078},
+  year={2025}
+}
+```
+
+## Intentionreasoner: Facilitating adaptive llm safeguards through intent reasoning and selective query refinement
+
+- Key: shen2025intentionreasoner
+- Catalog entry: <https://reacher-z.github.io/citation/papers/shen2025intentionreasoner.html>
+- Authors: Yuanzhe Shen; Zisu Huang; Zhengkang Guo; Yide Liu; Guanxu Chen; Ruicheng Yin; Xiaoqing Zheng; Xuanjing Huang
+- Date: 2025
+- Venue: arXiv preprint arXiv:2508.20151
+- arXiv ID: 2508.20151
+- Paper: <https://arxiv.org/abs/2508.20151>
+- PDF: <https://arxiv.org/pdf/2508.20151.pdf>
+
+### When to cite
+
+- Balancing safety and over-refusal in large language model guardrails
+- Using explicit intent reasoning to distinguish benign from harmful prompts
+- Applying selective query refinement for adaptive LLM safety alignment
+
+```bibtex
+@article{shen2025intentionreasoner,
+  title={Intentionreasoner: Facilitating adaptive llm safeguards through intent reasoning and selective query refinement},
+  author={Shen, Yuanzhe and Huang, Zisu and Guo, Zhengkang and Liu, Yide and Chen, Guanxu and Yin, Ruicheng and Zheng, Xiaoqing and Huang, Xuanjing},
+  journal={arXiv preprint arXiv:2508.20151},
+  year={2025}
+}
+```
+
+## Plaicraft: Large-scale time-aligned vision-speech-action dataset for embodied ai
+
+- Key: he2025plaicraft
+- Catalog entry: <https://reacher-z.github.io/citation/papers/he2025plaicraft.html>
+- Authors: Yingchen He; Christian D Weilbach; Martyna E Wojciechowska; Yuxuan Zhang; Frank Wood
+- Date: 2025
+- Venue: arXiv preprint arXiv:2505.12707
+- arXiv ID: 2505.12707
+- Paper: <https://arxiv.org/abs/2505.12707>
+- PDF: <https://arxiv.org/pdf/2505.12707.pdf>
+
+### When to cite
+
+- Training multimodal embodied agents on synchronized vision, speech, and action trajectories
+- Studying socially interactive multi-agent environments using multiplayer Minecraft logs
+- Developing world models requiring real-time sensory-motor interaction datasets
+
+```bibtex
+@article{he2025plaicraft,
+  title={Plaicraft: Large-scale time-aligned vision-speech-action dataset for embodied ai},
+  author={He, Yingchen and Weilbach, Christian D and Wojciechowska, Martyna E and Zhang, Yuxuan and Wood, Frank},
+  journal={arXiv preprint arXiv:2505.12707},
+  year={2025}
+}
+```
+
+## Retri3D: 3D Neural Graphics Representation Retrieval
+
+- Key: guan2025retri3d
+- Catalog entry: <https://reacher-z.github.io/citation/papers/guan2025retri3d.html>
+- Authors: Yushi Guan; Daniel Kwan; Jean Dandurand; Xi Yan; Ruofan Liang; Yuxuan Zhang; Nilesh Jain; Nilesh Ahuja; Selvakumar Panneer; Nandita Vijaykumar
+- Date: 2025
+- Venue: International Conference on Learning Representations
+
+### When to cite
+
+- Retrieving and organizing 3D neural graphics representations
+- Citing ICLR 2025 research on neural 3D asset retrieval
+- Surveying representation retrieval methods for 3D neural graphics
+
+```bibtex
+@inproceedings{guan2025retri3d,
+  title={Retri3D: 3D Neural Graphics Representation Retrieval},
+  author={Guan, Yushi and Kwan, Daniel and Dandurand, Jean and Yan, Xi and Liang, Ruofan and Zhang, Yuxuan and Jain, Nilesh and Ahuja, Nilesh and Panneer, Selvakumar and Vijaykumar, Nandita},
+  booktitle={International Conference on Learning Representations},
+  volume={2025},
+  pages={31771--31813},
+  year={2025}
+}
+```
+
+## Scholarcopilot: Training large language models for academic writing with accurate citations
+
+- Key: wang2025scholarcopilot
+- Catalog entry: <https://reacher-z.github.io/citation/papers/wang2025scholarcopilot.html>
+- Authors: Yubo Wang; Xueguang Ma; Ping Nie; Huaye Zeng; Zhiheng Lyu; Yuxuan Zhang; Benjamin Schneider; Yi Lu; Xiang Yue; Wenhu Chen
+- Date: 2025
+- Venue: arXiv preprint arXiv:2504.00824
+- arXiv ID: 2504.00824
+- Paper: <https://arxiv.org/abs/2504.00824>
+- PDF: <https://arxiv.org/pdf/2504.00824.pdf>
+
+### When to cite
+
+- Training language models for citation-grounded scholarly text generation
+- Extending retrieval-augmented generation to domain-specific academic writing workflows
+- Improving literature citation precision in long-form LLM authoring assistants
+
+```bibtex
+@article{wang2025scholarcopilot,
+  title={Scholarcopilot: Training large language models for academic writing with accurate citations},
+  author={Wang, Yubo and Ma, Xueguang and Nie, Ping and Zeng, Huaye and Lyu, Zhiheng and Zhang, Yuxuan and Schneider, Benjamin and Lu, Yi and Yue, Xiang and Chen, Wenhu},
+  journal={arXiv preprint arXiv:2504.00824},
+  year={2025}
+}
+```
+
+## StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs
+
+- Key: yang2025structeval
+- Catalog entry: <https://reacher-z.github.io/citation/papers/yang2025structeval.html>
+- Authors: Jialin Yang; Dongfu Jiang; Lipeng He; Sherman Siu; Yuxuan Zhang; Disen Liao; Zhuofeng Li; Huaye Zeng; Yiming Jia; Haozhe Wang
+- Date: 2025
+- Venue: arXiv preprint arXiv:2505.20139
+- arXiv ID: 2505.20139
+- Paper: <https://arxiv.org/abs/2505.20139>
+- PDF: <https://arxiv.org/pdf/2505.20139.pdf>
+
+### When to cite
+
+- Benchmarking LLM reliability on structured data generation formats like JSON, YAML, and CSV
+- Evaluating renderable frontend code generation across HTML, React, and SVG
+- Testing structured output fidelity for software engineering LLM pipelines
+
+```bibtex
+@article{yang2025structeval,
+  title={StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs},
+  author={Yang, Jialin and Jiang, Dongfu and He, Lipeng and Siu, Sherman and Zhang, Yuxuan and Liao, Disen and Li, Zhuofeng and Zeng, Huaye and Jia, Yiming and Wang, Haozhe and others},
+  journal={arXiv preprint arXiv:2505.20139},
+  year={2025}
+}
+```
+
+## Videoscore2: Think before you score in generative video evaluation
+
+- Key: he2025videoscore2
+- Catalog entry: <https://reacher-z.github.io/citation/papers/he2025videoscore2.html>
+- Authors: Xuan He; Dongfu Jiang; Ping Nie; Minghao Liu; Zhengxuan Jiang; Mingyi Su; Wentao Ma; Junru Lin; Chun Ye; Yi Lu
+- Date: 2025
+- Venue: arXiv preprint arXiv:2509.22799
+- arXiv ID: 2509.22799
+- Paper: <https://arxiv.org/abs/2509.22799>
+- PDF: <https://arxiv.org/pdf/2509.22799.pdf>
+
+### When to cite
+
+- Evaluating text-to-video generation across visual quality, semantic alignment, and physical consistency
+- Replacing opaque scalar video reward models with interpretable evaluators
+- Applying think-before-scoring evaluation paradigms to multimodal generative models
+
+```bibtex
+@article{he2025videoscore2,
+  title={Videoscore2: Think before you score in generative video evaluation},
+  author={He, Xuan and Jiang, Dongfu and Nie, Ping and Liu, Minghao and Jiang, Zhengxuan and Su, Mingyi and Ma, Wentao and Lin, Junru and Ye, Chun and Lu, Yi and others},
+  journal={arXiv preprint arXiv:2509.22799},
+  year={2025}
+}
+```
+
+## WikiGap: Promoting epistemic equity by surfacing knowledge gaps between English Wikipedia and other language editions
+
+- Key: wang2025wikigap
+- Catalog entry: <https://reacher-z.github.io/citation/papers/wang2025wikigap.html>
+- Authors: Zining Wang; Yuxuan Zhang; Dongwook Yoon; Nicholas Vincent; Farhan Samir; Vered Shwartz
+- Date: 2025
+- Venue: arXiv preprint arXiv:2505.24195
+- arXiv ID: 2505.24195
+- Paper: <https://arxiv.org/abs/2505.24195>
+- PDF: <https://arxiv.org/pdf/2505.24195.pdf>
+
+### When to cite
+
+- Studying cross-lingual knowledge asymmetries and epistemic equity across Wikipedia editions
+- Surfacing culturally grounded facts missing from English-centric knowledge bases
+- Analyzing multilingual knowledge coverage in human-centered information access systems
+
+```bibtex
+@article{wang2025wikigap,
+  title={WikiGap: Promoting epistemic equity by surfacing knowledge gaps between English Wikipedia and other language editions},
+  author={Wang, Zining and Zhang, Yuxuan and Yoon, Dongwook and Vincent, Nicholas and Samir, Farhan and Shwartz, Vered},
+  journal={arXiv preprint arXiv:2505.24195},
+  year={2025}
+}
+```
+
+## Edge-enhanced dilated residual attention network for multimodal medical image fusion
+
+- Key: zhou2024edge
+- Catalog entry: <https://reacher-z.github.io/citation/papers/zhou2024edge.html>
+- Authors: Meng Zhou; Yuxuan Zhang; Xiaolan Xu; Jiayi Wang; Farzad Khalvati
+- Date: 2024
+- Venue: 2024 IEEE international conference on bioinformatics and biomedicine (BIBM)
+
+### When to cite
+
+- Designing attention-based networks for multimodal medical image fusion
+- Applying edge enhancement and dilated residual architectures in medical imaging
+- Surveying IEEE BIBM research on multimodal biomedical image fusion
+
+```bibtex
+@inproceedings{zhou2024edge,
+  title={Edge-enhanced dilated residual attention network for multimodal medical image fusion},
+  author={Zhou, Meng and Zhang, Yuxuan and Xu, Xiaolan and Wang, Jiayi and Khalvati, Farzad},
+  booktitle={2024 IEEE international conference on bioinformatics and biomedicine (BIBM)},
+  pages={4108--4111},
+  year={2024},
+  organization={IEEE}
+}
+```
+
+## An attention-based multi-scale feature learning network for multimodal medical image fusion
+
+- Key: zhou2022attention
+- Catalog entry: <https://reacher-z.github.io/citation/papers/zhou2022attention.html>
+- Authors: Meng Zhou; Xiaolan Xu; Yuxuan Zhang
+- Date: 2022
+- Venue: arXiv preprint arXiv:2212.04661
+- arXiv ID: 2212.04661
+- Paper: <https://arxiv.org/abs/2212.04661>
+- PDF: <https://arxiv.org/pdf/2212.04661.pdf>
+
+### When to cite
+
+- Synthesizing complementary clinical modalities via multimodal medical image fusion
+- Applying attention-based multi-scale feature learning to medical image synthesis
+- Reducing diagnostic inspection overhead across multi-scan radiological workflows
+
+```bibtex
+@article{zhou2022attention,
+  title={An attention-based multi-scale feature learning network for multimodal medical image fusion},
+  author={Zhou, Meng and Xu, Xiaolan and Zhang, Yuxuan},
+  journal={arXiv preprint arXiv:2212.04661},
+  year={2022}
+}
+```
+
+## Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba
+
+- Key: chen2021celebhair
+- Catalog entry: <https://reacher-z.github.io/citation/papers/chen2021celebhair.html>
+- Authors: Yutao Chen; Yuxuan Zhang; Zhongrui Huang; Zhenyao Luo; Jinpeng Chen
+- Date: 2021
+- Venue: International Conference on Knowledge Science, Engineering and Management
+
+### When to cite
+
+- Benchmarking hairstyle recommendation models on large-scale facial image datasets
+- Building CelebA-derived datasets for visual attribute and appearance tasks
+- Reviewing recommendation datasets in multimodal knowledge engineering venues
+
+```bibtex
+@inproceedings{chen2021celebhair,
+  title={Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba},
+  author={Chen, Yutao and Zhang, Yuxuan and Huang, Zhongrui and Luo, Zhenyao and Chen, Jinpeng},
+  booktitle={International Conference on Knowledge Science, Engineering and Management},
+  pages={323--336},
+  year={2021},
+  organization={Springer}
+}
+```
+
+## RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations
+
+- Key: zhangrewardharness
+- Catalog entry: <https://reacher-z.github.io/citation/papers/zhangrewardharness.html>
+- Authors: Yuxuan Zhang; Cong Wei; Penghui Du; Bo Li; Huaisong Zhang; Songcheng Cai; Yubo Wang; Dongfu Jiang; Yuyu Zhang; Changqian Yu
+- Venue: Third Conference on Language Modeling
+
+### When to cite
+
+- Learning human preferences for image editing from 100 demonstrations
+- Developing sample-efficient human preference alignment for visual editing
+- Referencing RewardHarness research on preference learning in language modeling venues
+
+```bibtex
+@inproceedings{zhangrewardharness,
+  title={RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations},
+  author={Zhang, Yuxuan and Wei, Cong and Du, Penghui and Li, Bo and Zhang, Huaisong and Cai, Songcheng and Wang, Yubo and Jiang, Dongfu and Zhang, Yuyu and Yu, Changqian and others},
+  booktitle={Third Conference on Language Modeling}
+}
+```

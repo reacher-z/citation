@@ -1,0 +1,101 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "@id": "https://github.com/reacher-z/citation",
+  "identifier": "https://github.com/reacher-z/citation",
+  "name": "Yuxuan Zhang Research Bibliography and Citation Index",
+  "description": "Open, machine-readable bibliography, BibTeX archive, and static research index of 50 academic papers (2021-2026) by Yuxuan Zhang (University of British Columbia / TIGER-Lab) spanning agentic AI, web/GUI/CLI agent benchmarks, recursive self-improvement, RL post-training, reward modeling, multimodal and video generation evaluation, unified embeddings, vector quantization, and AI for science. Repository code is MIT-licensed; bibliographic metadata are dedicated to the public domain under CC0-1.0.",
+  "version": "2026.12",
+  "dateCreated": "2026-12-25",
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "url": "https://reacher-z.github.io/citation/",
+  "codeRepository": "https://github.com/reacher-z/citation",
+  "issueTracker": "https://github.com/reacher-z/citation/issues",
+  "readme": "https://github.com/reacher-z/citation/blob/main/README.md",
+  "license": [
+    "https://spdx.org/licenses/MIT",
+    "https://spdx.org/licenses/CC0-1.0"
+  ],
+  "isAccessibleForFree": true,
+  "developmentStatus": "https://www.repostatus.org/#active",
+  "applicationCategory": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+  "applicationSubCategory": "https://en.wikipedia.org/wiki/Bibliography",
+  "programmingLanguage": [
+    "BibTeX",
+    "Markdown",
+    "JSON",
+    "YAML",
+    "HTML"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0001-6983-5044",
+      "givenName": "Yuxuan",
+      "familyName": "Zhang",
+      "email": "reacher.zh@gmail.com",
+      "url": "https://yuxuan.world",
+      "sameAs": [
+        "https://orcid.org/0009-0001-6983-5044",
+        "https://scholar.google.com/citations?user=CTY_8xgAAAAJ",
+        "https://www.semanticscholar.org/author/Yuxuan-Zhang/2191206519",
+        "https://github.com/reacher-z"
+      ],
+      "affiliation": [
+        {
+          "@type": "Organization",
+          "name": "University of British Columbia",
+          "url": "https://www.ubc.ca/"
+        },
+        {
+          "@type": "Organization",
+          "name": "TIGER-Lab"
+        }
+      ]
+    }
+  ],
+  "maintainer": {
+    "@type": "Person",
+    "@id": "https://orcid.org/0009-0001-6983-5044",
+    "givenName": "Yuxuan",
+    "familyName": "Zhang",
+    "email": "reacher.zh@gmail.com",
+    "url": "https://yuxuan.world"
+  },
+  "copyrightHolder": {
+    "@type": "Person",
+    "@id": "https://orcid.org/0009-0001-6983-5044",
+    "givenName": "Yuxuan",
+    "familyName": "Zhang"
+  },
+  "copyrightYear": 2026,
+  "relatedLink": [
+    "https://yuxuan.world",
+    "https://yuxuan.world/publications/",
+    "https://yuxuan.world/research/papers/catalog.json",
+    "https://scholar.google.com/citations?user=CTY_8xgAAAAJ",
+    "https://www.semanticscholar.org/author/Yuxuan-Zhang/2191206519",
+    "https://orcid.org/0009-0001-6983-5044"
+  ],
+  "keywords": [
+    "bibliography",
+    "BibTeX",
+    "academic papers",
+    "agentic AI",
+    "AI agents",
+    "large language models",
+    "reinforcement learning",
+    "recursive self-improvement",
+    "self-evolving agents",
+    "computer-use agents",
+    "post-training",
+    "reward modeling",
+    "agent benchmarks",
+    "LLM evaluation",
+    "multimodal AI",
+    "video generation",
+    "vector quantization",
+    "AI for science"
+  ]
+}

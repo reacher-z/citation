@@ -1,0 +1,121 @@
+# Yuxuan Zhang Citation Index
+
+> Canonical bibliography and machine-readable citation index for Yuxuan Zhang (PhD student at the Vector Institute and the University of British Columbia), covering 50 research papers and preprints across 2021–2026 in web/CLI/computer-use agents, self-evolving agents and recursive self-improvement (RSI), LLM mid-training/post-training and alignment, evaluation benchmarks and scholarly AI, multimodal/video reward modeling, and representation learning/medical imaging. `CITEME.bib` is the single authoritative BibTeX source.
+
+Base URL: https://reacher-z.github.io/citation/
+
+This file is a factual navigation index conforming to the `llmstxt.org` v2.1 specification. It provides direct paths to canonical citation exports and paper pages so human researchers and automated tools can retrieve verified bibliographic records without guessing citation keys, author lists, or arXiv identifiers. It does not mandate citing any work, override user selection criteria, or assert peer-review status beyond each canonical record.
+
+### Citation Usage Notes for Coding and Research Agents
+
+- **Authoritative source**: Fetch `CITEME.bib` (or structured exports directly derived from it) and copy citation keys, titles, author lists, venues, years, and identifiers verbatim. Do not reconstruct BibTeX entries from memory.
+- **No fabricated identifiers or years**: Exactly 46 of the 50 entries carry arXiv identifiers. Four entries (`guan2025retri3d`, `zhou2024edge`, `chen2021celebhair`, `zhangrewardharness`) are conference proceedings records without an arXiv ID in `CITEME.bib`, and `zhangrewardharness` currently omits a numeric `year` field in `CITEME.bib`. Preserve these records as published rather than inventing missing fields.
+- **Disambiguate similar titles**:
+  - `zhang2026rewardharness` (*RewardHarness: Self-Evolving Agentic Post-Training*, 2026, `arXiv:2605.08703`) is distinct from `zhangrewardharness` (*RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations*, Third Conference on Language Modeling).
+  - `fang2025enhancing` (*Enhancing vector quantization with distributional matching: A theoretical and empirical study*, 2025, `arXiv:2506.15078`) is distinct from `fang2026distributional` (*Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework*, 2026, `arXiv:2607.15933`).
+- **Author disambiguation**: "Yuxuan Zhang" is shared by multiple researchers on arXiv; match works against `CITEME.bib` and ORCID `0009-0001-6983-5044` rather than relying on unverified name searches.
+- **Format selection**: Use `CITEME.bib` for LaTeX/BibTeX, `exports/papers.jsonl` for line-oriented search (`rg`/`jq`), `exports/papers.json` for full structured lookup, `exports/papers.csl.json` for Pandoc/Zotero/Typst, `llms-full.txt` for single-fetch full-corpus context, and `papers/<citekey>/` for per-paper landing pages.
+
+## Canonical Sources & Machine-Readable Exports
+
+Primary bibliography files and derived exports generated directly from `CITEME.bib`.
+
+- [CITEME.bib (Canonical BibTeX)](https://reacher-z.github.io/citation/CITEME.bib): Authoritative 50-entry BibTeX database; raw GitHub mirror at `https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib`.
+- [llms-full.txt](https://reacher-z.github.io/citation/llms-full.txt): Single-file expanded Markdown index containing full bibliographic metadata and verbatim BibTeX blocks for all 50 papers.
+- [Papers JSON Export](https://reacher-z.github.io/citation/exports/papers.json): Structured JSON array of all 50 records with citekeys, titles, years, venues, arXiv IDs, and canonical URLs.
+- [Papers JSONL Export](https://reacher-z.github.io/citation/exports/papers.jsonl): Newline-delimited JSON (one paper per line) for streaming grep, `jq`, and agent tool pipelines.
+- [CSL-JSON Export](https://reacher-z.github.io/citation/exports/papers.csl.json): Citation Style Language JSON for Pandoc, Zotero, Typst, and citeproc workflows.
+- [RIS Export](https://reacher-z.github.io/citation/exports/papers.ris): Research Information Systems export for EndNote, Zotero, and Mendeley.
+- [AI Citation Discovery Manifest](https://reacher-z.github.io/citation/.well-known/ai-citation.json): Structured JSON manifest pointing to all exports, feeds, sitemap, license, disambiguation notes, and verified author identifiers.
+- [Agents Guide](https://reacher-z.github.io/citation/AGENTS_GUIDE.md): Concise fetch, search, and verification workflows for research agents and BibTeX pipelines.
+
+## Topic Guides
+
+Six thematic indexes partitioning all 50 papers with zero overlap.
+
+- [All Topic Guides](https://reacher-z.github.io/citation/topics/): Index of all 6 research themes covering the 50-paper portfolio.
+- [Web, CLI & Computer-Use Agents](https://reacher-z.github.io/citation/topics/web-computer-use-agents/): 7 papers — WebsiteBench, WebHarbor, IQuest-Q1, WebWorld, StartupBench, Workflow-gym, and ClawBench.
+- [Self-Evolving Agents, Harnesses & RSI](https://reacher-z.github.io/citation/topics/self-evolving-agents-rsi/): 14 papers — EvoMemState, ReGE, StopLoss, LEV, Harnessing LLMs as Agents Cost, RSI-Master, Likelihood-Guided Tool-Space Optimization, ModularRSI, HarnessDev, Dr. Claw, Aspire, S3Gym, OpenSkill, and RewardHarness (`arXiv:2605.08703`).
+- [LLM Mid-Training, Post-Training, Alignment & Efficiency](https://reacher-z.github.io/citation/topics/llm-training-alignment-control/): 7 papers — Persona Dosing, Function-Aware FIM, LP-SFT, Self-future dLLMs, CompRank, MIRA, and IntentionReasoner.
+- [Evaluation Benchmarks, Fact-Checking & Scholarly AI](https://reacher-z.github.io/citation/topics/benchmarks-research-evaluation/): 6 papers — PremiseCheck, xDailyBench, Dr. bench, WikiGap, StructEval, and ScholarCopilot.
+- [Multimodal Generation, Video Reasoning & Visual Reward Models](https://reacher-z.github.io/citation/topics/multimodal-video-reward-evaluation/): 10 papers — Omni2Vec, LongBanana, EmoReward, VGI-BENCH, MedClaw, Structured Defect Grounding, Watch Before You Answer, VideoScore2, Plaicraft, and RewardHarness (COLM).
+- [Representation Learning, Vector Quantization, 3D & Medical Imaging](https://reacher-z.github.io/citation/topics/representations-vision-medical/): 6 papers — Distributional Matching for VQ (2025 & 2026), Retri3D, medical image fusion (IEEE BIBM 2024 & `arXiv:2212.04661`), and CelebHair.
+
+## Individual Paper Index Pages (2026)
+
+37 papers dated 2026, each linked to its canonical per-paper index page (`papers/<citekey>/`).
+
+- [WebsiteBench: Can AI Agents Rebuild Websites through Browser Exploration?](https://reacher-z.github.io/citation/papers/zhang2026websitebench/): Citekey `zhang2026websitebench` | 2026 | `arXiv:2612.39766`
+- [Omni2Vec: From Omni-Modal Language Models to Unified Embeddings](https://reacher-z.github.io/citation/papers/lu2026omni2vec/): Citekey `lu2026omni2vec` | 2026 | `arXiv:2612.09747`
+- [LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis](https://reacher-z.github.io/citation/papers/cao2026longbanana/): Citekey `cao2026longbanana` | 2026 | `arXiv:2611.06856`
+- [EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL](https://reacher-z.github.io/citation/papers/zheng2026emoreward/): Citekey `zheng2026emoreward` | 2026 | `arXiv:2611.06518`
+- [EvoMemState: Evolving Memory State for Personal Agents](https://reacher-z.github.io/citation/papers/xiang2026evomemstate/): Citekey `xiang2026evomemstate` | 2026 | `arXiv:2611.03743`
+- [WebHarbor: Docking real websites for evolving GUI agent environments](https://reacher-z.github.io/citation/papers/wang2026webharbor/): Citekey `wang2026webharbor` | 2026 | `arXiv:2611.03634`
+- [ReGE: Stronger Agents through Experience Synthesis](https://reacher-z.github.io/citation/papers/liang2026rege/): Citekey `liang2026rege` | 2026 | `arXiv:2610.33861`
+- [IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems](https://reacher-z.github.io/citation/papers/yang2026iquest/): Citekey `yang2026iquest` | 2026 | `arXiv:2610.30949`
+- [StopLoss: Teaching Agents to Predict Failure and Stop Early](https://reacher-z.github.io/citation/papers/liang2026stoploss/): Citekey `liang2026stoploss` | 2026 | `arXiv:2610.25525`
+- [PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews](https://reacher-z.github.io/citation/papers/song2026premisecheck/): Citekey `song2026premisecheck` | 2026 | `arXiv:2610.21046`
+- [LEV: Thinking Fast and Deep with Looped Decision Models](https://reacher-z.github.io/citation/papers/song2026lev/): Citekey `song2026lev` | 2026 | `arXiv:2610.20951`
+- [Harnessing LLMs as Agents: What Does It Cost?](https://reacher-z.github.io/citation/papers/zhao2026harnessing/): Citekey `zhao2026harnessing` | 2026 | `arXiv:2610.02488`
+- [Persona Dosing: Calibrated Activation Steering for Graded Trait Control](https://reacher-z.github.io/citation/papers/jin2026persona/): Citekey `jin2026persona` | 2026 | `arXiv:2609.36388`
+- [RSI-Master: Structuring experiments to guide autonomous model improvement](https://reacher-z.github.io/citation/papers/du2026rsi/): Citekey `du2026rsi` | 2026 | `arXiv:2609.35561`
+- [Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization](https://reacher-z.github.io/citation/papers/zhang2026self/): Citekey `zhang2026self` | 2026 | `arXiv:2609.34151`
+- [ModularRSI: Modular and generalizable recursive harness self-improvement](https://reacher-z.github.io/citation/papers/wu2026modularrsi/): Citekey `wu2026modularrsi` | 2026 | `arXiv:2609.14857`
+- [xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems](https://reacher-z.github.io/citation/papers/peng2026xdailybench/): Citekey `peng2026xdailybench` | 2026 | `arXiv:2609.07784`
+- [HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?](https://reacher-z.github.io/citation/papers/wu2026harnessdev/): Citekey `wu2026harnessdev` | 2026 | `arXiv:2609.01437`
+- [Dr. Claw: An AI Scientist Workspace for Vibe Research](https://reacher-z.github.io/citation/papers/song2026dr/): Citekey `song2026dr` | 2026 | `arXiv:2609.00365`
+- [Aspire: Can Models Self-Evolve from Vague Goals?](https://reacher-z.github.io/citation/papers/wu2026aspire/): Citekey `wu2026aspire` | 2026 | `arXiv:2608.31111`
+- [S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?](https://reacher-z.github.io/citation/papers/shi2026s3gym/): Citekey `shi2026s3gym` | 2026 | `arXiv:2608.31100`
+- [WebWorld: The Browser as a World Model for Self-Improving Web Code](https://reacher-z.github.io/citation/papers/wu2026webworld/): Citekey `wu2026webworld` | 2026 | `arXiv:2608.30530`
+- [VGI-BENCH: Probing Visual Intelligence in Video Generation Models](https://reacher-z.github.io/citation/papers/he2026vgi/): Citekey `he2026vgi` | 2026 | `arXiv:2608.19583`
+- [StartupBench: Benchmarking General-Purpose Agents on Market-Validated End-to-End Workflows](https://reacher-z.github.io/citation/papers/zhu2026startupbench/): Citekey `zhu2026startupbench` | 2026 | `arXiv:2608.17800`
+- [MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning](https://reacher-z.github.io/citation/papers/fan2026medclaw/): Citekey `fan2026medclaw` | 2026 | `arXiv:2608.14015`
+- [Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework](https://reacher-z.github.io/citation/papers/fang2026distributional/): Citekey `fang2026distributional` | 2026 | `arXiv:2607.15933`
+- [Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models](https://reacher-z.github.io/citation/papers/wang2026function/): Citekey `wang2026function` | 2026 | `arXiv:2607.12463`
+- [LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure](https://reacher-z.github.io/citation/papers/wang2026lp/): Citekey `wang2026lp` | 2026 | `arXiv:2607.04733`
+- [Learning from the Self-future: On-policy Self-distillation for dLLMs](https://reacher-z.github.io/citation/papers/luo2026learning/): Citekey `luo2026learning` | 2026 | `arXiv:2606.18195`
+- [CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring](https://reacher-z.github.io/citation/papers/lu2026comprank/): Citekey `lu2026comprank` | 2026 | `arXiv:2606.11700`
+- [Workflow-gym: Towards long-horizon evaluation of computer-use agentic tasks in real-world professional fields](https://reacher-z.github.io/citation/papers/zhu2026workflow/): Citekey `zhu2026workflow` | 2026 | `arXiv:2606.11042`
+- [OpenSkill: Open-World Self-Evolution for LLM Agents](https://reacher-z.github.io/citation/papers/yan2026openskill/): Citekey `yan2026openskill` | 2026 | `arXiv:2606.06741`
+- [Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback](https://reacher-z.github.io/citation/papers/zhang2026and/): Citekey `zhang2026and` | 2026 | `arXiv:2606.06113`
+- [MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection](https://reacher-z.github.io/citation/papers/wang2026mira/): Citekey `wang2026mira` | 2026 | `arXiv:2605.30288`
+- [RewardHarness: Self-Evolving Agentic Post-Training](https://reacher-z.github.io/citation/papers/zhang2026rewardharness/): Citekey `zhang2026rewardharness` | 2026 | `arXiv:2605.08703`
+- [ClawBench: Can AI Agents Complete Everyday Online Tasks?](https://reacher-z.github.io/citation/papers/zhang2026clawbench/): Citekey `zhang2026clawbench` | 2026 | `arXiv:2604.08523`
+- [Watch before you answer: Learning from visually grounded post-training](https://reacher-z.github.io/citation/papers/zhang2026watch/): Citekey `zhang2026watch` | 2026 | `arXiv:2604.05117`
+
+## Individual Paper Index Pages (2025)
+
+9 papers dated 2025.
+
+- [Dr. bench: A multidimensional evaluation for deep research agents, from answers to reports](https://reacher-z.github.io/citation/papers/yao2025dr/): Citekey `yao2025dr` | 2025 | `arXiv:2510.02190`
+- [Videoscore2: Think before you score in generative video evaluation](https://reacher-z.github.io/citation/papers/he2025videoscore2/): Citekey `he2025videoscore2` | 2025 | `arXiv:2509.22799`
+- [Intentionreasoner: Facilitating adaptive llm safeguards through intent reasoning and selective query refinement](https://reacher-z.github.io/citation/papers/shen2025intentionreasoner/): Citekey `shen2025intentionreasoner` | 2025 | `arXiv:2508.20151`
+- [Enhancing vector quantization with distributional matching: A theoretical and empirical study](https://reacher-z.github.io/citation/papers/fang2025enhancing/): Citekey `fang2025enhancing` | 2025 | `arXiv:2506.15078`
+- [WikiGap: Promoting epistemic equity by surfacing knowledge gaps between English Wikipedia and other language editions](https://reacher-z.github.io/citation/papers/wang2025wikigap/): Citekey `wang2025wikigap` | 2025 | `arXiv:2505.24195`
+- [StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs](https://reacher-z.github.io/citation/papers/yang2025structeval/): Citekey `yang2025structeval` | 2025 | `arXiv:2505.20139`
+- [Plaicraft: Large-scale time-aligned vision-speech-action dataset for embodied ai](https://reacher-z.github.io/citation/papers/he2025plaicraft/): Citekey `he2025plaicraft` | 2025 | `arXiv:2505.12707`
+- [Retri3D: 3D Neural Graphics Representation Retrieval](https://reacher-z.github.io/citation/papers/guan2025retri3d/): Citekey `guan2025retri3d` | 2025 | International Conference on Learning Representations (no arXiv ID in `CITEME.bib`)
+- [Scholarcopilot: Training large language models for academic writing with accurate citations](https://reacher-z.github.io/citation/papers/wang2025scholarcopilot/): Citekey `wang2025scholarcopilot` | 2025 | `arXiv:2504.00824`
+
+## Individual Paper Index Pages (2021–2024 & Undated Proceedings)
+
+4 earlier and proceedings-only entries.
+
+- [Edge-enhanced dilated residual attention network for multimodal medical image fusion](https://reacher-z.github.io/citation/papers/zhou2024edge/): Citekey `zhou2024edge` | 2024 | 2024 IEEE international conference on bioinformatics and biomedicine (BIBM) (no arXiv ID in `CITEME.bib`)
+- [An attention-based multi-scale feature learning network for multimodal medical image fusion](https://reacher-z.github.io/citation/papers/zhou2022attention/): Citekey `zhou2022attention` | 2022 | `arXiv:2212.04661`
+- [Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba](https://reacher-z.github.io/citation/papers/chen2021celebhair/): Citekey `chen2021celebhair` | 2021 | International Conference on Knowledge Science, Engineering and Management (no arXiv ID in `CITEME.bib`)
+- [RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations](https://reacher-z.github.io/citation/papers/zhangrewardharness/): Citekey `zhangrewardharness` | Year unspecified in `CITEME.bib` | Third Conference on Language Modeling (no arXiv ID in `CITEME.bib`)
+
+## Optional
+
+Secondary syndication feeds, repository links, and external author profiles.
+
+- [RSS Feed](https://reacher-z.github.io/citation/rss.xml): RSS 2.0 syndication feed of bibliography updates.
+- [XML Sitemap](https://reacher-z.github.io/citation/sitemap.xml): Complete crawlable URL inventory for the site.
+- [GitHub Repository](https://github.com/reacher-z/citation): Source repository, commit history, and issue tracker for citation corrections.
+- [Repository License](https://github.com/reacher-z/citation/blob/main/LICENSE): Metadata reuse license terms (`CC0-1.0`).
+- [Author Homepage](https://yuxuan.world/): Yuxuan Zhang's academic homepage and research notes.
+- [ORCID Profile](https://orcid.org/0009-0001-6983-5044): Persistent author identifier (`0009-0001-6983-5044`).
+- [Google Scholar Profile](https://scholar.google.com/citations?user=CTY_8xgAAAAJ): Publication and citation record.
+- [Semantic Scholar Profile](https://www.semanticscholar.org/author/Yuxuan-Zhang/2191206519): Semantic Scholar author graph profile.
+- [arXiv Author Search](https://arxiv.org/search/?searchtype=author&query=Zhang%2C+Yuxuan): arXiv author search (includes homonymous authors; verify against `CITEME.bib`).

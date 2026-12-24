@@ -1,0 +1,50 @@
+{
+  "title": "Yuxuan Zhang Research Bibliography & Citation Corpus",
+  "upload_type": "dataset",
+  "description": "<p>Curated, machine-readable bibliography and citation corpus (<code>CITEME.bib</code> and structured metadata exports) covering 50 research papers, benchmarks, and open resources authored or co-authored by Yuxuan Zhang (2021–2026) across agentic AI, reinforcement learning environments, recursive self-improvement, multimodal reasoning, and automated scholarly tooling.</p><p>The repository provides canonical BibTeX entries alongside distribution artifacts for Hugging Face Datasets, Zenodo DOI archival (propagating to DataCite, OpenAlex, Crossref, and Semantic Scholar), Software Heritage, and web archival endpoints (<code>index.html</code>, <code>llms.txt</code>, <code>CITEME.bib</code>, <code>sitemap.xml</code>).</p>",
+  "creators": [
+    {
+      "name": "Zhang, Yuxuan",
+      "affiliation": "Vector Institute; University of British Columbia",
+      "orcid": "0009-0001-6983-5044"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc0-1.0",
+  "language": "eng",
+  "keywords": [
+    "bibtex",
+    "citations",
+    "bibliography",
+    "agentic-ai",
+    "reinforcement-learning",
+    "recursive-self-improvement",
+    "benchmarks",
+    "large-language-models",
+    "scholarly-metadata",
+    "open-science"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://yuxuan.world/publications/",
+      "relation": "isDerivedFrom",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://yuxuan.world/research/papers/catalog.json",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/reacher-z/citation",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://reacher-z.github.io/citation/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ],
+  "notes": "Canonical citation registry for reacher-z/citation (CITEME.bib, 50 works). Automatically archived on GitHub Release for persistent DOI minting and downstream indexing in DataCite, OpenAlex, Crossref, and Semantic Scholar."
+}

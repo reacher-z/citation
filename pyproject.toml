@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reacher-citation"
+version = "0.1.0"
+description = "Offline citation CLI and stdio MCP server for CITEME.bib"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/reacher-z/citation"
+
+[project.scripts]
+reacher-cite = "reacher_citation.cite_cli:main"
+reacher-citation-mcp = "reacher_citation.mcp_citation_server:main"
+
+[tool.setuptools]
+packages = ["reacher_citation"]
+package-dir = {reacher_citation = "tools"}

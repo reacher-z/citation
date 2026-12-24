@@ -1,0 +1,71 @@
+cff-version: 1.2.0
+type: dataset
+title: "Yuxuan Zhang Research Bibliography and Citation Index"
+message: "If you use this bibliography, citation index, or structured research metadata, please cite this repository using these metadata and cite the underlying individual papers where appropriate."
+version: "2026.12"
+date-released: "2026-12-25"
+authors:
+  - family-names: "Zhang"
+    given-names: "Yuxuan"
+    alias: "reacher-z"
+    affiliation: "University of British Columbia; TIGER-Lab"
+    email: "reacher.zh@gmail.com"
+    orcid: "https://orcid.org/0009-0001-6983-5044"
+    website: "https://yuxuan.world"
+contact:
+  - family-names: "Zhang"
+    given-names: "Yuxuan"
+    affiliation: "University of British Columbia; TIGER-Lab"
+    email: "reacher.zh@gmail.com"
+    orcid: "https://orcid.org/0009-0001-6983-5044"
+    website: "https://yuxuan.world"
+repository-code: "https://github.com/reacher-z/citation"
+url: "https://reacher-z.github.io/citation/"
+identifiers:
+  - type: url
+    value: "https://github.com/reacher-z/citation"
+    description: "Canonical GitHub source repository"
+  - type: url
+    value: "https://reacher-z.github.io/citation/"
+    description: "Published static bibliography and structured research index"
+  - type: url
+    value: "https://yuxuan.world"
+    description: "Author homepage and canonical publication catalog"
+  - type: url
+    value: "https://scholar.google.com/citations?user=CTY_8xgAAAAJ"
+    description: "Author Google Scholar profile"
+  - type: url
+    value: "https://www.semanticscholar.org/author/Yuxuan-Zhang/2191206519"
+    description: "Author Semantic Scholar profile"
+abstract: >-
+  Structured bibliography, BibTeX archive, and machine-readable research index
+  covering 50 academic papers (2021-2026) authored or co-authored by Yuxuan Zhang
+  (University of British Columbia / TIGER-Lab). Research topics span agentic AI,
+  web/GUI/CLI agent benchmarks and environments, recursive self-improvement,
+  self-evolving agent harnesses, reinforcement learning and post-training, reward
+  modeling, multimodal and video generation evaluation, unified embeddings, vector
+  quantization, embodied AI, medical image fusion, and AI for science. Repository
+  code is licensed under MIT and bibliographic metadata are dedicated to the public
+  domain under CC0-1.0.
+keywords:
+  - bibliography
+  - bibtex
+  - academic-papers
+  - agentic-ai
+  - ai-agents
+  - large-language-models
+  - reinforcement-learning
+  - recursive-self-improvement
+  - self-evolving-agents
+  - computer-use-agents
+  - post-training
+  - reward-modeling
+  - benchmarks
+  - llm-evaluation
+  - multimodal-ai
+  - video-generation
+  - vector-quantization
+  - ai-for-science
+license:
+  - MIT
+  - CC0-1.0
