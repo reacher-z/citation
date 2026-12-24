@@ -52,4 +52,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://reacher-z.github.io/citation/sitemap.xml
+Sitemap: https://yuxuan.world/citation/sitemap.xml

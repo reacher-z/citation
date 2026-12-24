@@ -1,6 +1,6 @@
 # Agents Guide — Citation Fetch, Search, and Verification
 
-This repository (`https://github.com/reacher-z/citation`, published at `https://reacher-z.github.io/citation/`) maintains canonical citation records for Yuxuan Zhang's 50-paper research portfolio (2021–2026). Use this guide to fetch, search, and verify citations programmatically without hallucinating arXiv IDs, author lists, or venues.
+This repository (`https://github.com/reacher-z/citation`, published at `https://yuxuan.world/citation/`) maintains canonical citation records for Yuxuan Zhang's 50-paper research portfolio (2021–2026). Use this guide to fetch, search, and verify citations programmatically without hallucinating arXiv IDs, author lists, or venues.
 
 ## 1. Source-of-Truth Hierarchy
 
@@ -23,11 +23,11 @@ Fetch directly from GitHub Pages or GitHub Raw instead of scraping HTML pages:
 
 ```bash
 # Canonical BibTeX and JSONL catalog
-curl -fsSL https://reacher-z.github.io/citation/CITEME.bib -o CITEME.bib
-curl -fsSL https://reacher-z.github.io/citation/exports/papers.jsonl -o papers.jsonl
+curl -fsSL https://yuxuan.world/citation/CITEME.bib -o CITEME.bib
+curl -fsSL https://yuxuan.world/citation/exports/papers.jsonl -o papers.jsonl
 
 # Machine discovery manifest
-curl -fsSL https://reacher-z.github.io/citation/.well-known/ai-citation.json | jq .
+curl -fsSL https://yuxuan.world/citation/.well-known/ai-citation.json | jq .
 ```
 
 For reproducible manuscripts or CI builds, pin an immutable Git commit SHA from GitHub Raw:

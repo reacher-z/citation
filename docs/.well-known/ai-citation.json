@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "spec": "ai-citation-discovery-manifest",
-  "manifest_url": "https://reacher-z.github.io/citation/.well-known/ai-citation.json",
-  "canonical_base_url": "https://reacher-z.github.io/citation/",
+  "manifest_url": "https://yuxuan.world/citation/.well-known/ai-citation.json",
+  "canonical_base_url": "https://yuxuan.world/citation/",
   "repository_url": "https://github.com/reacher-z/citation",
   "raw_base_url": "https://raw.githubusercontent.com/reacher-z/citation/main/",
   "updated": "2026-12-25",
@@ -45,114 +45,114 @@
   },
   "endpoints": {
     "bibtex": {
-      "url": "https://reacher-z.github.io/citation/CITEME.bib",
+      "url": "https://yuxuan.world/citation/CITEME.bib",
       "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib",
       "media_type": "application/x-bibtex",
       "canonical": true,
       "description": "Authoritative 50-entry BibTeX database."
     },
     "json": {
-      "url": "https://reacher-z.github.io/citation/exports/papers.json",
+      "url": "https://yuxuan.world/citation/exports/papers.json",
       "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/exports/papers.json",
       "media_type": "application/json",
       "canonical": false,
       "description": "Full structured JSON catalog derived from CITEME.bib."
     },
     "jsonl": {
-      "url": "https://reacher-z.github.io/citation/exports/papers.jsonl",
+      "url": "https://yuxuan.world/citation/exports/papers.jsonl",
       "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/exports/papers.jsonl",
       "media_type": "application/x-ndjson",
       "canonical": false,
       "description": "Line-delimited JSON catalog (one paper per line) for streaming search and jq workflows."
     },
     "csl_json": {
-      "url": "https://reacher-z.github.io/citation/exports/papers.csl.json",
+      "url": "https://yuxuan.world/citation/exports/papers.csl.json",
       "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/exports/papers.csl.json",
       "media_type": "application/vnd.citationstyles.csl+json",
       "canonical": false,
       "description": "Citation Style Language JSON export for Pandoc, Zotero, Typst, and citeproc."
     },
     "ris": {
-      "url": "https://reacher-z.github.io/citation/exports/papers.ris",
+      "url": "https://yuxuan.world/citation/exports/papers.ris",
       "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/exports/papers.ris",
       "media_type": "application/x-research-info-systems",
       "canonical": false,
       "description": "RIS export for EndNote, Zotero, and Mendeley."
     },
     "llms_txt": {
-      "url": "https://reacher-z.github.io/citation/llms.txt",
+      "url": "https://yuxuan.world/citation/llms.txt",
       "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/llms.txt",
       "media_type": "text/markdown",
       "canonical": false,
       "description": "llmstxt.org v2.1 navigation index for research and coding agents."
     },
     "llms_full_txt": {
-      "url": "https://reacher-z.github.io/citation/llms-full.txt",
+      "url": "https://yuxuan.world/citation/llms-full.txt",
       "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/llms-full.txt",
       "media_type": "text/markdown",
       "canonical": false,
       "description": "Expanded single-file Markdown corpus containing full metadata and BibTeX for all 50 papers."
     },
     "agents_guide": {
-      "url": "https://reacher-z.github.io/citation/AGENTS_GUIDE.md",
+      "url": "https://yuxuan.world/citation/AGENTS_GUIDE.md",
       "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/AGENTS_GUIDE.md",
       "media_type": "text/markdown",
       "canonical": false,
       "description": "Practical fetch, search, and verification guide for automated citation workflows."
     },
     "rss": {
-      "url": "https://reacher-z.github.io/citation/rss.xml",
+      "url": "https://yuxuan.world/citation/rss.xml",
       "media_type": "application/rss+xml",
       "canonical": false,
       "description": "RSS 2.0 feed for bibliography updates and newly indexed papers."
     },
     "sitemap": {
-      "url": "https://reacher-z.github.io/citation/sitemap.xml",
+      "url": "https://yuxuan.world/citation/sitemap.xml",
       "media_type": "application/xml",
       "canonical": false,
       "description": "XML sitemap listing exports, topic guides, and all 50 paper index pages."
     }
   },
   "url_templates": {
-    "paper_page": "https://reacher-z.github.io/citation/papers/{citekey}/",
-    "topic_guide": "https://reacher-z.github.io/citation/topics/{slug}/",
+    "paper_page": "https://yuxuan.world/citation/papers/{citekey}/",
+    "topic_guide": "https://yuxuan.world/citation/topics/{slug}/",
     "arxiv_abs": "https://arxiv.org/abs/{arxiv_id}"
   },
   "topics": [
     {
       "slug": "web-computer-use-agents",
       "title": "Web, CLI & Computer-Use Agents",
-      "url": "https://reacher-z.github.io/citation/topics/web-computer-use-agents/",
+      "url": "https://yuxuan.world/citation/topics/web-computer-use-agents/",
       "paper_count": 7
     },
     {
       "slug": "self-evolving-agents-rsi",
       "title": "Self-Evolving Agents, Harnesses & RSI",
-      "url": "https://reacher-z.github.io/citation/topics/self-evolving-agents-rsi/",
+      "url": "https://yuxuan.world/citation/topics/self-evolving-agents-rsi/",
       "paper_count": 14
     },
     {
       "slug": "llm-training-alignment-control",
       "title": "LLM Mid-Training, Post-Training, Alignment & Efficiency",
-      "url": "https://reacher-z.github.io/citation/topics/llm-training-alignment-control/",
+      "url": "https://yuxuan.world/citation/topics/llm-training-alignment-control/",
       "paper_count": 7
     },
     {
       "slug": "benchmarks-research-evaluation",
       "title": "Evaluation Benchmarks, Fact-Checking & Scholarly AI",
-      "url": "https://reacher-z.github.io/citation/topics/benchmarks-research-evaluation/",
+      "url": "https://yuxuan.world/citation/topics/benchmarks-research-evaluation/",
       "paper_count": 6
     },
     {
       "slug": "multimodal-video-reward-evaluation",
       "title": "Multimodal Generation, Video Reasoning & Visual Reward Models",
-      "url": "https://reacher-z.github.io/citation/topics/multimodal-video-reward-evaluation/",
+      "url": "https://yuxuan.world/citation/topics/multimodal-video-reward-evaluation/",
       "paper_count": 10
     },
     {
       "slug": "representations-vision-medical",
       "title": "Representation Learning, Vector Quantization, 3D & Medical Imaging",
-      "url": "https://reacher-z.github.io/citation/topics/representations-vision-medical/",
+      "url": "https://yuxuan.world/citation/topics/representations-vision-medical/",
       "paper_count": 6
     }
   ],
@@ -188,7 +188,7 @@
     "name": "Creative Commons Zero v1.0 Universal",
     "url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "repository_license_url": "https://github.com/reacher-z/citation/blob/main/LICENSE",
-    "site_license_url": "https://reacher-z.github.io/citation/LICENSE",
+    "site_license_url": "https://yuxuan.world/citation/LICENSE",
     "scope": "Applies to bibliographic metadata and discovery exports in this repository unless superseded by LICENSE; underlying papers retain their respective author or publisher licenses."
   },
   "policy": {

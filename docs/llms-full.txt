@@ -1,11 +1,11 @@
 # Publication bibliography
 
-50 papers. [Catalog](https://reacher-z.github.io/citation/).
+50 papers. [Catalog](https://yuxuan.world/citation/).
 
 ## Aspire: Can Models Self-Evolve from Vague Goals?
 
 - Key: wu2026aspire
-- Catalog entry: <https://reacher-z.github.io/citation/papers/wu2026aspire.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/wu2026aspire.html>
 - Authors: Yuhao Wu; Jingyuan Zhang; Jiajun Shi; Yuxuan Zhang; Xinping Lei; Junting Zhou; Zexuan Wang; Yuchen Wu; Huan Zhou; Duo Wang
 - Date: 2026
 - Venue: arXiv preprint arXiv:2608.31111
@@ -31,7 +31,7 @@
 ## ClawBench: Can AI Agents Complete Everyday Online Tasks?
 
 - Key: zhang2026clawbench
-- Catalog entry: <https://reacher-z.github.io/citation/papers/zhang2026clawbench.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/zhang2026clawbench.html>
 - Authors: Yuxuan Zhang; Yubo Wang; Yipeng Zhu; Penghui Du; Junwen Miao; Xuan Lu; Wendong Xu; Yunzhuo Hao; Songcheng Cai; Xiaochen Wang
 - Date: 2026
 - Venue: arXiv preprint arXiv:2604.08523
@@ -57,7 +57,7 @@
 ## CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring
 
 - Key: lu2026comprank
-- Catalog entry: <https://reacher-z.github.io/citation/papers/lu2026comprank.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/lu2026comprank.html>
 - Authors: Xuan Lu; Haohang Huang; Yingqi Fan; Junlong Tong; Yuxuan Zhang; Ping Nie; Rui Meng; Xiaoyu Shen
 - Date: 2026
 - Venue: arXiv preprint arXiv:2606.11700
@@ -83,7 +83,7 @@
 ## Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework
 
 - Key: fang2026distributional
-- Catalog entry: <https://reacher-z.github.io/citation/papers/fang2026distributional.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/fang2026distributional.html>
 - Authors: Xianghong Fang; Litao Guo; Hengchao Chen; Yuxuan Zhang; Dingjie Song; Yexin Liu; Hao Wang; Harry Yang; Qiang Sun; Yuan Yuan
 - Date: 2026
 - Venue: arXiv preprint arXiv:2607.15933
@@ -109,7 +109,7 @@
 ## Dr. Claw: An AI Scientist Workspace for Vibe Research
 
 - Key: song2026dr
-- Catalog entry: <https://reacher-z.github.io/citation/papers/song2026dr.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/song2026dr.html>
 - Authors: Dingjie Song; Hanrong Zhang; Dawei Liu; Yixin Liu; Zongxia Li; Zhengqing Yuan; Siqi Zhang; Henry Peng Zou; Zhiling Yan; Yuxuan Zhang
 - Date: 2026
 - Venue: arXiv preprint arXiv:2609.00365
@@ -135,7 +135,7 @@
 ## EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL
 
 - Key: zheng2026emoreward
-- Catalog entry: <https://reacher-z.github.io/citation/papers/zheng2026emoreward.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/zheng2026emoreward.html>
 - Authors: Mingzhe Zheng; Yue Wu; Jing Tan; Chang Zou; Dengyang Jiang; Zeyue Tian; Xuanhua He; Ryan Xu; Yunyang Ge; Sihui Ji
 - Date: 2026
 - Venue: arXiv preprint arXiv:2611.06518
@@ -161,7 +161,7 @@
 ## EvoMemState: Evolving Memory State for Personal Agents
 
 - Key: xiang2026evomemstate
-- Catalog entry: <https://reacher-z.github.io/citation/papers/xiang2026evomemstate.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/xiang2026evomemstate.html>
 - Authors: Zhishang Xiang; Yunbo Tang; Zhongqiao Liu; Junkai Chen; Zerui Chen; Qingguo Hu; Yuxuan Zhang; William Grant; Qinggang Zhang; Jinsong Su
 - Date: 2026
 - Venue: arXiv preprint arXiv:2611.03743
@@ -187,7 +187,7 @@
 ## Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models
 
 - Key: wang2026function
-- Catalog entry: <https://reacher-z.github.io/citation/papers/wang2026function.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/wang2026function.html>
 - Authors: Yubo Wang; Jiarong Liang; Yuxuan Zhang; Xuye Liu; Cong Wei; Yuyu Zhang; Ping Nie; Wenhu Chen
 - Date: 2026
 - Venue: arXiv preprint arXiv:2607.12463
@@ -213,7 +213,7 @@
 ## HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?
 
 - Key: wu2026harnessdev
-- Catalog entry: <https://reacher-z.github.io/citation/papers/wu2026harnessdev.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/wu2026harnessdev.html>
 - Authors: Yuhao Wu; Jingyuan Zhang; Jiajun Shi; Xinping Lei; Qingshui Gu; Yuxuan Zhang; Zexuan Wang; Chen He; Chen Huang; Maojia Song
 - Date: 2026
 - Venue: arXiv preprint arXiv:2609.01437
@@ -239,7 +239,7 @@
 ## Harnessing LLMs as Agents: What Does It Cost?
 
 - Key: zhao2026harnessing
-- Catalog entry: <https://reacher-z.github.io/citation/papers/zhao2026harnessing.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/zhao2026harnessing.html>
 - Authors: Zelin Zhao; Xinyu Guo; Jingyuan Zhang; Yuxuan Zhang; Yongxin Chen
 - Date: 2026
 - Venue: arXiv preprint arXiv:2610.02488
@@ -265,7 +265,7 @@
 ## IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems
 
 - Key: yang2026iquest
-- Catalog entry: <https://reacher-z.github.io/citation/papers/yang2026iquest.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/yang2026iquest.html>
 - Authors: A Jian Yang; An Huang; Bo Dan; Chen Mu; Chengran Yang; Chuan Shi; Feng Chang; Hongxin Li; Hongyuan Tao; Jinxing Zhang
 - Date: 2026
 - Venue: arXiv preprint arXiv:2610.30949
@@ -291,7 +291,7 @@
 ## Learning from the Self-future: On-policy Self-distillation for dLLMs
 
 - Key: luo2026learning
-- Catalog entry: <https://reacher-z.github.io/citation/papers/luo2026learning.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/luo2026learning.html>
 - Authors: Yifu Luo; Zeyu Chen; Haoyu Wang; Xinhao Hu; Yuxuan Zhang; Zhizhou Sha; Shiwei Liu
 - Date: 2026
 - Venue: arXiv preprint arXiv:2606.18195
@@ -317,7 +317,7 @@
 ## LEV: Thinking Fast and Deep with Looped Decision Models
 
 - Key: song2026lev
-- Catalog entry: <https://reacher-z.github.io/citation/papers/song2026lev.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/song2026lev.html>
 - Authors: Dingjie Song; Zhiling Yan; Yuxuan Zhang; Lichao Sun
 - Date: 2026
 - Venue: arXiv preprint arXiv:2610.20951
@@ -343,7 +343,7 @@
 ## LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis
 
 - Key: cao2026longbanana
-- Catalog entry: <https://reacher-z.github.io/citation/papers/cao2026longbanana.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/cao2026longbanana.html>
 - Authors: Haoxiang Cao; Yuxuan Zhang; Penghui Du; Bo Li; Jiajiong Cao; Yingying Fan; Zimeng Wu; Yifu Luo; Mingzhe Zheng; Junwen Miao
 - Date: 2026
 - Venue: arXiv preprint arXiv:2611.06856
@@ -369,7 +369,7 @@
 ## LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure
 
 - Key: wang2026lp
-- Catalog entry: <https://reacher-z.github.io/citation/papers/wang2026lp.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/wang2026lp.html>
 - Authors: Yueyang Wang; Baolong Bi; Shuo Lu; Jingyuan Zhang; Jiajun Shi
 - Date: 2026
 - Venue: arXiv preprint arXiv:2607.04733
@@ -395,7 +395,7 @@
 ## MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning
 
 - Key: fan2026medclaw
-- Catalog entry: <https://reacher-z.github.io/citation/papers/fan2026medclaw.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/fan2026medclaw.html>
 - Authors: Yingying Fan; Penghui Du; Leyan Zhu; Runze He; Zimeng Wu; Yuxuan Zhang; Liang Chen; Jiahao Xie; Jiangtang Wang; Shuai Shao
 - Date: 2026
 - Venue: arXiv preprint arXiv:2608.14015
@@ -421,7 +421,7 @@
 ## MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection
 
 - Key: wang2026mira
-- Catalog entry: <https://reacher-z.github.io/citation/papers/wang2026mira.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/wang2026mira.html>
 - Authors: Haowen Wang; Yaxin Du; Jian Yang; Jiajun Wu; Shukai Liu; Yuxuan Zhang; Pingjie Wang; Siheng Chen; Tuney Zheng; Ming Zhou
 - Date: 2026
 - Venue: arXiv preprint arXiv:2605.30288
@@ -447,7 +447,7 @@
 ## ModularRSI: Modular and generalizable recursive harness self-improvement
 
 - Key: wu2026modularrsi
-- Catalog entry: <https://reacher-z.github.io/citation/papers/wu2026modularrsi.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/wu2026modularrsi.html>
 - Authors: Siwei Wu; Jincheng Ren; Yizhi Li; Haau-Sing Li; Chengran Yang; Xudong Ma; Yuxuan Zhang; Weicheng Gu; Jian Yang; Riza Batista-Navarro
 - Date: 2026
 - Venue: arXiv preprint arXiv:2609.14857
@@ -473,7 +473,7 @@
 ## Omni2Vec: From Omni-Modal Language Models to Unified Embeddings
 
 - Key: lu2026omni2vec
-- Catalog entry: <https://reacher-z.github.io/citation/papers/lu2026omni2vec.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/lu2026omni2vec.html>
 - Authors: Xuan Lu; Haohang Huang; Qiang Li; Weixiong Lin; Anhao Zhao; Junlong Tong; Yuxuan Zhang; Rui Meng; Xiaoyu Shen
 - Date: 2026
 - Venue: arXiv preprint arXiv:2612.09747
@@ -499,7 +499,7 @@
 ## OpenSkill: Open-World Self-Evolution for LLM Agents
 
 - Key: yan2026openskill
-- Catalog entry: <https://reacher-z.github.io/citation/papers/yan2026openskill.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/yan2026openskill.html>
 - Authors: Zhiling Yan; Dingjie Song; Hanrong Zhang; Wei Liang; Yuxuan Zhang; Yutong Dai; Lifang He; Philip S Yu; Ran Xu; Xiang Li
 - Date: 2026
 - Venue: arXiv preprint arXiv:2606.06741
@@ -525,7 +525,7 @@
 ## Persona Dosing: Calibrated Activation Steering for Graded Trait Control
 
 - Key: jin2026persona
-- Catalog entry: <https://reacher-z.github.io/citation/papers/jin2026persona.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/jin2026persona.html>
 - Authors: Zehao Jin; Junran Wang; Ruixuan Deng; Jiahao Chen; Jingyuan Zhang; Yuxuan Zhang; Xinjie Shen
 - Date: 2026
 - Venue: arXiv preprint arXiv:2609.36388
@@ -551,7 +551,7 @@
 ## PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews
 
 - Key: song2026premisecheck
-- Catalog entry: <https://reacher-z.github.io/citation/papers/song2026premisecheck.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/song2026premisecheck.html>
 - Authors: Dingjie Song; Zhiling Yan; Ziqian Zhang; Yuxuan Zhang; Lichao Sun
 - Date: 2026
 - Venue: arXiv preprint arXiv:2610.21046
@@ -577,7 +577,7 @@
 ## ReGE: Stronger Agents through Experience Synthesis
 
 - Key: liang2026rege
-- Catalog entry: <https://reacher-z.github.io/citation/papers/liang2026rege.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/liang2026rege.html>
 - Authors: Jiarong Liang; Yubo Wang; Zijie Liu; Yuxuan Zhang; Ping Nie; Wenhu Chen
 - Date: 2026
 - Venue: arXiv preprint arXiv:2610.33861
@@ -603,7 +603,7 @@
 ## RewardHarness: Self-Evolving Agentic Post-Training
 
 - Key: zhang2026rewardharness
-- Catalog entry: <https://reacher-z.github.io/citation/papers/zhang2026rewardharness.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/zhang2026rewardharness.html>
 - Authors: Yuxuan Zhang; Penghui Du; Bo Li; Cong Wei; Junwen Miao; Huaisong Zhang; Songcheng Cai; Yubo Wang; Dongfu Jiang; Yuyu Zhang
 - Date: 2026
 - Venue: arXiv preprint arXiv:2605.08703
@@ -629,7 +629,7 @@
 ## RSI-Master: Structuring experiments to guide autonomous model improvement
 
 - Key: du2026rsi
-- Catalog entry: <https://reacher-z.github.io/citation/papers/du2026rsi.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/du2026rsi.html>
 - Authors: Yaxin Du; Xiyuan Yang; Zhifan Zhou; Yujie Ge; Cheng Wang; Jiajun Wang; Sijie Chen; Zehui Liu; Yuxin Zhang; Weicheng Gu
 - Date: 2026
 - Venue: arXiv preprint arXiv:2609.35561
@@ -655,7 +655,7 @@
 ## S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?
 
 - Key: shi2026s3gym
-- Catalog entry: <https://reacher-z.github.io/citation/papers/shi2026s3gym.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/shi2026s3gym.html>
 - Authors: Jiajun Shi; Siyuan Tao; Yuhao Wu; Zexuan Wang; Jingyuan Zhang; Jiaheng Liu; Xinping Lei; Xinrong Zhang; Siyuan Fang; Zhewen Tan
 - Date: 2026
 - Venue: arXiv preprint arXiv:2608.31100
@@ -681,7 +681,7 @@
 ## Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization
 
 - Key: zhang2026self
-- Catalog entry: <https://reacher-z.github.io/citation/papers/zhang2026self.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/zhang2026self.html>
 - Authors: Xuanqi Zhang; Ruinan Jin; Running Yang; Yuxuan Zhang; Minghui Chen; Wenlong Deng; Xiaoxiao Li
 - Date: 2026
 - Venue: arXiv preprint arXiv:2609.34151
@@ -707,7 +707,7 @@
 ## StartupBench: Benchmarking General-Purpose Agents on Market-Validated End-to-End Workflows
 
 - Key: zhu2026startupbench
-- Catalog entry: <https://reacher-z.github.io/citation/papers/zhu2026startupbench.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/zhu2026startupbench.html>
 - Authors: Liya Zhu; Xin Ma; Tao Liu; Haodong Wang; Ge Zhang; Jingzhe Ding; Qingshui Gu; Yongjie Zhong; Jinxiang Meng; Yuan Gao
 - Date: 2026
 - Venue: arXiv preprint arXiv:2608.17800
@@ -733,7 +733,7 @@
 ## StopLoss: Teaching Agents to Predict Failure and Stop Early
 
 - Key: liang2026stoploss
-- Catalog entry: <https://reacher-z.github.io/citation/papers/liang2026stoploss.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/liang2026stoploss.html>
 - Authors: Jiarong Liang; Xueguang Ma; Dongfu Jiang; Yuxuan Zhang; Ping Nie; Wenhu Chen
 - Date: 2026
 - Venue: arXiv preprint arXiv:2610.25525
@@ -759,7 +759,7 @@
 ## VGI-BENCH: Probing Visual Intelligence in Video Generation Models
 
 - Key: he2026vgi
-- Catalog entry: <https://reacher-z.github.io/citation/papers/he2026vgi.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/he2026vgi.html>
 - Authors: Xuan He; Cong Wei; Yuhao Cheng; Linrui Ma; Yuxuan Zhang; Zuojun Li; Yuhao Wen; Zeyi Liu; Yuren Hao; Songcheng Cai
 - Date: 2026
 - Venue: arXiv preprint arXiv:2608.19583
@@ -785,7 +785,7 @@
 ## Watch before you answer: Learning from visually grounded post-training
 
 - Key: zhang2026watch
-- Catalog entry: <https://reacher-z.github.io/citation/papers/zhang2026watch.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/zhang2026watch.html>
 - Authors: Yuxuan Zhang; EunJeong Hwang; Huaisong Zhang; Penghui Du; Yiming Jia; Dongfu Jiang; Xuan He; Shenhui Zhang; Ping Nie; Peter West
 - Date: 2026
 - Venue: arXiv preprint arXiv:2604.05117
@@ -811,7 +811,7 @@
 ## WebHarbor: Docking real websites for evolving GUI agent environments
 
 - Key: wang2026webharbor
-- Catalog entry: <https://reacher-z.github.io/citation/papers/wang2026webharbor.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/wang2026webharbor.html>
 - Authors: Zhaoyang Wang; Qianhui Wu; Boyu Gou; Demi Wang; Jiacheng Zhang; Peichun Hua; Qize Li; Shi Qiu; Yifan Jiang; Yifan Zhang
 - Date: 2026
 - Venue: arXiv preprint arXiv:2611.03634
@@ -837,7 +837,7 @@
 ## WebsiteBench: Can AI Agents Rebuild Websites through Browser Exploration?
 
 - Key: zhang2026websitebench
-- Catalog entry: <https://reacher-z.github.io/citation/papers/zhang2026websitebench.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/zhang2026websitebench.html>
 - Authors: Yuxuan Zhang; Yiwen Xie; Haoxiang Cao; Shaoyong Li; Hao Zhang; Dingjie Song; Junwen Miao; Tianlin Qu; Xinyang Bai; Yuxuan Wu; Jiarong Liang; Songcheng Cai; Qiulin Shang; Qiqi Lin; Rui-Jie Zhu; Cong Wei; Ruoxi Ning; Ziyang Wu; Yubo Wang; Cheng Luo; Haowen Xue; Yanfu Chen; Yulin Qiu; Liya Zhu; Zonglin Wu; Yipeng Zhu; Xinrui Qin; Xiangchao Chen; Zelin Zhao; Zining Huang; Yueyang Wang; Zehao Jin; Wenlong Deng; Jingyuan Zhang; Mingyang Gao; Jingzhe Ding; Xingwei Qu; Jiajun Shi; Keming Wu; Ziyan Jiang; Weicheng Gu; Xian Wu; Xueguang Ma; Wentao Ma; Yi Lu; Yuyu Zhang; Jimmy Lin; Haodong Duan; Rui Meng; Ge Zhang; Dongfu Jiang; Wenhu Chen; Ping Nie; Shen Yan; Kelsey R. Allen
 - Date: 2026
 - Venue: arXiv preprint arXiv:2612.39766
@@ -863,7 +863,7 @@
 ## WebWorld: The Browser as a World Model for Self-Improving Web Code
 
 - Key: wu2026webworld
-- Catalog entry: <https://reacher-z.github.io/citation/papers/wu2026webworld.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/wu2026webworld.html>
 - Authors: Jiajun Wu; Jian Yang; Yaxin Du; Wei Zhang; Haowen Wang; Junhang Cheng; Yuxuan Zhang; Tuney Zheng; Xianglong Liu; Ming Zhou
 - Date: 2026
 - Venue: arXiv preprint arXiv:2608.30530
@@ -889,7 +889,7 @@
 ## Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback
 
 - Key: zhang2026and
-- Catalog entry: <https://reacher-z.github.io/citation/papers/zhang2026and.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/zhang2026and.html>
 - Authors: Huaisong Zhang; Hao Yu; Yuxuan Zhang; Jiahe Wang; Xinrui Chen; Haoxiang Cao; Feng Lu; Wendong Zhang; Changqian Yu; Chun Yuan
 - Date: 2026
 - Venue: arXiv preprint arXiv:2606.06113
@@ -915,7 +915,7 @@
 ## Workflow-gym: Towards long-horizon evaluation of computer-use agentic tasks in real-world professional fields
 
 - Key: zhu2026workflow
-- Catalog entry: <https://reacher-z.github.io/citation/papers/zhu2026workflow.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/zhu2026workflow.html>
 - Authors: Liya Zhu; Jingzhe Ding; Jian Zhang; Jianbo Xue; Shihao Liang; Ge Zhang; Yi Zhu; Duju Zeng; Xiang Gao; Qingshui Gu
 - Date: 2026
 - Venue: arXiv preprint arXiv:2606.11042
@@ -941,7 +941,7 @@
 ## xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems
 
 - Key: peng2026xdailybench
-- Catalog entry: <https://reacher-z.github.io/citation/papers/peng2026xdailybench.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/peng2026xdailybench.html>
 - Authors: Yongchang Peng; Qingshui Gu; Liya Zhu; Ge Zhang; Duo Wang; Haodong Wang; Jingzhe Ding; Tianhao Yu; Letian Gao; Yongjie Zhong
 - Date: 2026
 - Venue: arXiv preprint arXiv:2609.07784
@@ -967,7 +967,7 @@
 ## Dr. bench: A multidimensional evaluation for deep research agents, from answers to reports
 
 - Key: yao2025dr
-- Catalog entry: <https://reacher-z.github.io/citation/papers/yao2025dr.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/yao2025dr.html>
 - Authors: Yang Yao; Yixu Wang; Yuxuan Zhang; Yi Lu; Tianle Gu; Lingyu Li; Dingyi Zhao; Keming Wu; Haozhe Wang; Ping Nie
 - Date: 2025
 - Venue: arXiv preprint arXiv:2510.02190
@@ -993,7 +993,7 @@
 ## Enhancing vector quantization with distributional matching: A theoretical and empirical study
 
 - Key: fang2025enhancing
-- Catalog entry: <https://reacher-z.github.io/citation/papers/fang2025enhancing.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/fang2025enhancing.html>
 - Authors: Xianghong Fang; Litao Guo; Hengchao Chen; Yuxuan Zhang; Dingjie Song; Yexin Liu; Hao Wang; Harry Yang; Yuan Yuan; Qiang Sun
 - Date: 2025
 - Venue: arXiv preprint arXiv:2506.15078
@@ -1019,7 +1019,7 @@
 ## Intentionreasoner: Facilitating adaptive llm safeguards through intent reasoning and selective query refinement
 
 - Key: shen2025intentionreasoner
-- Catalog entry: <https://reacher-z.github.io/citation/papers/shen2025intentionreasoner.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/shen2025intentionreasoner.html>
 - Authors: Yuanzhe Shen; Zisu Huang; Zhengkang Guo; Yide Liu; Guanxu Chen; Ruicheng Yin; Xiaoqing Zheng; Xuanjing Huang
 - Date: 2025
 - Venue: arXiv preprint arXiv:2508.20151
@@ -1045,7 +1045,7 @@
 ## Plaicraft: Large-scale time-aligned vision-speech-action dataset for embodied ai
 
 - Key: he2025plaicraft
-- Catalog entry: <https://reacher-z.github.io/citation/papers/he2025plaicraft.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/he2025plaicraft.html>
 - Authors: Yingchen He; Christian D Weilbach; Martyna E Wojciechowska; Yuxuan Zhang; Frank Wood
 - Date: 2025
 - Venue: arXiv preprint arXiv:2505.12707
@@ -1071,7 +1071,7 @@
 ## Retri3D: 3D Neural Graphics Representation Retrieval
 
 - Key: guan2025retri3d
-- Catalog entry: <https://reacher-z.github.io/citation/papers/guan2025retri3d.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/guan2025retri3d.html>
 - Authors: Yushi Guan; Daniel Kwan; Jean Dandurand; Xi Yan; Ruofan Liang; Yuxuan Zhang; Nilesh Jain; Nilesh Ahuja; Selvakumar Panneer; Nandita Vijaykumar
 - Date: 2025
 - Venue: International Conference on Learning Representations
@@ -1096,7 +1096,7 @@
 ## Scholarcopilot: Training large language models for academic writing with accurate citations
 
 - Key: wang2025scholarcopilot
-- Catalog entry: <https://reacher-z.github.io/citation/papers/wang2025scholarcopilot.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/wang2025scholarcopilot.html>
 - Authors: Yubo Wang; Xueguang Ma; Ping Nie; Huaye Zeng; Zhiheng Lyu; Yuxuan Zhang; Benjamin Schneider; Yi Lu; Xiang Yue; Wenhu Chen
 - Date: 2025
 - Venue: arXiv preprint arXiv:2504.00824
@@ -1122,7 +1122,7 @@
 ## StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs
 
 - Key: yang2025structeval
-- Catalog entry: <https://reacher-z.github.io/citation/papers/yang2025structeval.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/yang2025structeval.html>
 - Authors: Jialin Yang; Dongfu Jiang; Lipeng He; Sherman Siu; Yuxuan Zhang; Disen Liao; Zhuofeng Li; Huaye Zeng; Yiming Jia; Haozhe Wang
 - Date: 2025
 - Venue: arXiv preprint arXiv:2505.20139
@@ -1148,7 +1148,7 @@
 ## Videoscore2: Think before you score in generative video evaluation
 
 - Key: he2025videoscore2
-- Catalog entry: <https://reacher-z.github.io/citation/papers/he2025videoscore2.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/he2025videoscore2.html>
 - Authors: Xuan He; Dongfu Jiang; Ping Nie; Minghao Liu; Zhengxuan Jiang; Mingyi Su; Wentao Ma; Junru Lin; Chun Ye; Yi Lu
 - Date: 2025
 - Venue: arXiv preprint arXiv:2509.22799
@@ -1174,7 +1174,7 @@
 ## WikiGap: Promoting epistemic equity by surfacing knowledge gaps between English Wikipedia and other language editions
 
 - Key: wang2025wikigap
-- Catalog entry: <https://reacher-z.github.io/citation/papers/wang2025wikigap.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/wang2025wikigap.html>
 - Authors: Zining Wang; Yuxuan Zhang; Dongwook Yoon; Nicholas Vincent; Farhan Samir; Vered Shwartz
 - Date: 2025
 - Venue: arXiv preprint arXiv:2505.24195
@@ -1200,7 +1200,7 @@
 ## Edge-enhanced dilated residual attention network for multimodal medical image fusion
 
 - Key: zhou2024edge
-- Catalog entry: <https://reacher-z.github.io/citation/papers/zhou2024edge.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/zhou2024edge.html>
 - Authors: Meng Zhou; Yuxuan Zhang; Xiaolan Xu; Jiayi Wang; Farzad Khalvati
 - Date: 2024
 - Venue: 2024 IEEE international conference on bioinformatics and biomedicine (BIBM)
@@ -1225,7 +1225,7 @@
 ## An attention-based multi-scale feature learning network for multimodal medical image fusion
 
 - Key: zhou2022attention
-- Catalog entry: <https://reacher-z.github.io/citation/papers/zhou2022attention.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/zhou2022attention.html>
 - Authors: Meng Zhou; Xiaolan Xu; Yuxuan Zhang
 - Date: 2022
 - Venue: arXiv preprint arXiv:2212.04661
@@ -1251,7 +1251,7 @@
 ## Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba
 
 - Key: chen2021celebhair
-- Catalog entry: <https://reacher-z.github.io/citation/papers/chen2021celebhair.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/chen2021celebhair.html>
 - Authors: Yutao Chen; Yuxuan Zhang; Zhongrui Huang; Zhenyao Luo; Jinpeng Chen
 - Date: 2021
 - Venue: International Conference on Knowledge Science, Engineering and Management
@@ -1276,7 +1276,7 @@
 ## RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations
 
 - Key: zhangrewardharness
-- Catalog entry: <https://reacher-z.github.io/citation/papers/zhangrewardharness.html>
+- Catalog entry: <https://yuxuan.world/citation/papers/zhangrewardharness.html>
 - Authors: Yuxuan Zhang; Cong Wei; Penghui Du; Bo Li; Huaisong Zhang; Songcheng Cai; Yubo Wang; Dongfu Jiang; Yuyu Zhang; Changqian Yu
 - Venue: Third Conference on Language Modeling
 

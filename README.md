@@ -4,7 +4,7 @@
 
 Rather than serving as an unannotated reference dump, this repository connects primary citation records with expository synthesis so academic authors, benchmark maintainers, and LLM/agent retrievers can cite individual papers reliably and trace how concepts evolve across the broader research program.
 
-- **Web Portal (GitHub Pages):** [https://reacher-z.github.io/citation/](https://reacher-z.github.io/citation/)
+- **Web Portal (GitHub Pages):** [https://yuxuan.world/citation/](https://yuxuan.world/citation/)
 - **Canonical BibTeX Anthology:** [`CITEME.bib`](CITEME.bib)
 - **LLM Navigation Index:** [`llms.txt`](llms.txt)
 - **Structured JSONL Catalog:** [`exports/papers.jsonl`](exports/papers.jsonl)
@@ -44,7 +44,7 @@ curl -fsSL https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib 
 curl -fsSL https://raw.githubusercontent.com/reacher-z/citation/main/exports/papers.jsonl -o papers.jsonl
 
 # Fetch the LLM-oriented index and repository citation file
-curl -fsSL https://reacher-z.github.io/citation/llms.txt
+curl -fsSL https://yuxuan.world/citation/llms.txt
 curl -fsSL https://raw.githubusercontent.com/reacher-z/citation/main/CITATION.cff
 ```
 
@@ -197,6 +197,6 @@ The sixth pillar addresses inference control, safety alignment, data curation, f
 
 - [`CITEME.bib`](CITEME.bib): Master BibTeX database keyed by the 50 identifiers tabulated above (`du2026rsi`, `wu2026modularrsi`, etc.). Note that `zhangrewardharness` carries no explicit year marker (`?`) in the catalog and is listed by its conference venue (*Third Conference on Language Modeling*).
 - [`exports/papers.jsonl`](exports/papers.jsonl): Structured JSONL export for programmatic indexing and retrieval workflows.
-- [`llms.txt`](llms.txt) & [GitHub Pages](https://reacher-z.github.io/citation/): Entry points designed for LLM crawlers and interactive web navigation.
+- [`llms.txt`](llms.txt) & [GitHub Pages](https://yuxuan.world/citation/): Entry points designed for LLM crawlers and interactive web navigation.
 - [`topics/OVERVIEW.md`](topics/OVERVIEW.md): Narrative synthesis and cross-pillar routing matrix linking all 50 publications.
 - [`CITATION.cff`](CITATION.cff): Machine-readable citation metadata for citing this repository.

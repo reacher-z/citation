@@ -20,13 +20,13 @@ contact:
     orcid: "https://orcid.org/0009-0001-6983-5044"
     website: "https://yuxuan.world"
 repository-code: "https://github.com/reacher-z/citation"
-url: "https://reacher-z.github.io/citation/"
+url: "https://yuxuan.world/citation/"
 identifiers:
   - type: url
     value: "https://github.com/reacher-z/citation"
     description: "Canonical GitHub source repository"
   - type: url
-    value: "https://reacher-z.github.io/citation/"
+    value: "https://yuxuan.world/citation/"
     description: "Published static bibliography and structured research index"
   - type: url
     value: "https://yuxuan.world"

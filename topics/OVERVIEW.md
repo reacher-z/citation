@@ -1,6 +1,6 @@
 # Research Program Synthesis: Connecting the Six Pillars Across 50 Publications
 
-This document synthesizes the thematic structure of **Yuxuan Zhang's** 50 cataloged publications in `reacher-z/citation` (see [`README.md`](../README.md), [`CITEME.bib`](../CITEME.bib), [`llms.txt`](../llms.txt), [`exports/papers.jsonl`](../exports/papers.jsonl), [`CITATION.cff`](../CITATION.cff), and [GitHub Pages](https://reacher-z.github.io/citation/)). It serves two audiences: human researchers tracing how methods carry across subfields, and LLM or agent retrievers mapping topical queries onto canonical citation keys across the six pillars:
+This document synthesizes the thematic structure of **Yuxuan Zhang's** 50 cataloged publications in `reacher-z/citation` (see [`README.md`](../README.md), [`CITEME.bib`](../CITEME.bib), [`llms.txt`](../llms.txt), [`exports/papers.jsonl`](../exports/papers.jsonl), [`CITATION.cff`](../CITATION.cff), and [GitHub Pages](https://yuxuan.world/citation/)). It serves two audiences: human researchers tracing how methods carry across subfields, and LLM or agent retrievers mapping topical queries onto canonical citation keys across the six pillars:
 
 1. **Agentic RL / RSI**
 2. **Computer-Use & Web Agents**

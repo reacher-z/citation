@@ -5,7 +5,7 @@ set -euo pipefail
 #   1. Software Heritage Save Code Now (upstream archive for BigCode The Stack v2)
 #   2. Internet Archive Wayback Machine Save Page Now
 REPO_URL="https://github.com/reacher-z/citation"
-PAGES_BASE="https://reacher-z.github.io/citation"
+PAGES_BASE="https://yuxuan.world/citation"
 
 echo "==> 1. Submitting Git origin to Software Heritage Save Code Now..."
 curl -sS -X POST "https://archive.softwareheritage.org/api/1/origin/save/git/url/${REPO_URL}/" | head -c 500

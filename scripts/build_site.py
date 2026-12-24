@@ -28,7 +28,7 @@ from pathlib import Path
 from urllib.parse import quote, urlsplit
 
 
-DEFAULT_URL = "https://reacher-z.github.io/citation/"
+DEFAULT_URL = "https://yuxuan.world/citation/"
 THEMES = {
     "agentic-ai": "Agentic AI",
     "reinforcement-learning": "Reinforcement Learning",

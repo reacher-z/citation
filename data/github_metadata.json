@@ -1,7 +1,7 @@
 {
   "repository": "reacher-z/citation",
   "description": "Machine-readable bibliography, BibTeX archive, and citation index for 50 academic papers (2021-2026) by Yuxuan Zhang (UBC / TIGER-Lab) on agentic AI, web & CLI benchmarks, recursive self-improvement, RL post-training, reward modeling, multimodal & video evaluation, and AI for science. MIT code; CC0-1.0 metadata.",
-  "homepage": "https://reacher-z.github.io/citation/",
+  "homepage": "https://yuxuan.world/citation/",
   "topics": [
     "bibliography",
     "bibtex",
