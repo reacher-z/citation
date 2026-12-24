@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement (shen2025intentionreasoner) — Yuxuan Zhang</title>
+  <meta name="description" content="The rapid advancement of large language models (LLMs) has driven their adoption across diverse domains, yet their ability to generate harmful content poses significant safety challenges. While extensive research has focused on mitigating…">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://reacher-z.github.io/citation/papers/shen2025intentionreasoner.html">
+  <link rel="alternate" type="text/markdown" title="Markdown version (shen2025intentionreasoner.md)" href="shen2025intentionreasoner.md">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX entry (shen2025intentionreasoner.bib)" href="shen2025intentionreasoner.bib">
+  <link rel="alternate" type="application/atom+xml" title="Yuxuan Zhang Publications Atom Feed" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Yuxuan Zhang Publications RSS Feed" href="../rss.xml">
+  <link rel="stylesheet" href="../style.css">
+  <!-- Google Scholar / Highwire Press Metadata -->
+  <meta name="citation_title" content="IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement">
+  <meta name="citation_author" content="Yuanzhe Shen">
+  <meta name="citation_author" content="Zisu Huang">
+  <meta name="citation_author" content="Zhengkang Guo">
+  <meta name="citation_author" content="Yide Liu">
+  <meta name="citation_author" content="Guanxu Chen">
+  <meta name="citation_author" content="Ruicheng Yin">
+  <meta name="citation_author" content="Xiaoqing Zheng">
+  <meta name="citation_author" content="Xuanjing Huang">
+  <meta name="citation_publication_date" content="2025/08/27">
+  <meta name="citation_online_date" content="2025/08/27">
+  <meta name="citation_arxiv_id" content="2508.20151">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2508.20151.pdf">
+  <meta name="citation_abstract_html_url" content="https://reacher-z.github.io/citation/papers/shen2025intentionreasoner.html">
+  <meta name="citation_doi" content="10.48550/arxiv.2508.20151">
+  <meta name="citation_journal_title" content="arXiv preprint arXiv:2508.20151">
+  <meta name="citation_keywords" content="LLM safeguards; intent reasoning; selective query refinement; over-refusal mitigation; multi-reward RL; Post-Training, Reward Modeling &amp; Reasoning; cs.AI; Artificial Intelligence">
+  <!-- Dublin Core Metadata -->
+  <meta name="DC.title" content="IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement">
+  <meta name="DC.creator" content="Yuanzhe Shen">
+  <meta name="DC.creator" content="Zisu Huang">
+  <meta name="DC.creator" content="Zhengkang Guo">
+  <meta name="DC.creator" content="Yide Liu">
+  <meta name="DC.creator" content="Guanxu Chen">
+  <meta name="DC.creator" content="Ruicheng Yin">
+  <meta name="DC.creator" content="Xiaoqing Zheng">
+  <meta name="DC.creator" content="Xuanjing Huang">
+  <meta name="DC.date" content="2025-08-27">
+  <meta name="DC.identifier" content="https://reacher-z.github.io/citation/papers/shen2025intentionreasoner.html">
+  <meta name="DC.identifier" content="arXiv:2508.20151">
+  <meta name="DC.identifier" content="doi:10.48550/arxiv.2508.20151">
+  <meta name="DC.description" content="The rapid advancement of large language models (LLMs) has driven their adoption across diverse domains, yet their ability to generate harmful content poses significant safety challenges. While extensive research has focused on mitigating harmful outputs, such efforts often come at the cost of excessively rejecting harmless prompts. Striking a balance among safety, over-refusal, and utility remains a critical challenge. In this work, we introduce IntentionReasoner, a novel safeguard mechanism that leverages a dedicated guard model to perform intent reasoning, multi-level safety classification, and query rewriting to neutralize potentially harmful intent in edge-case queries. Specifically, we first construct a comprehensive dataset comprising approximately 163,000 queries, each annotated with intent reasoning, safety labels, and rewritten versions. Supervised fine-tuning is then applied to equip the guard model with foundational capabilities in format adherence, intent analysis, and safe rewriting. Finally, we apply a tailored multi-reward optimization strategy that integrates rule-based heuristics and reward model signals within a reinforcement learning framework to further enhance performance. Extensive experiments show that IntentionReasoner excels in multiple safeguard benchmarks, generation quality evaluations, and jailbreak attack scenarios, significantly enhancing safety while effectively reducing over-refusal rates and improving the quality of responses.">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.language" content="en">
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Yuxuan Zhang Citation Index">
+  <meta property="og:title" content="IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement">
+  <meta property="og:description" content="The rapid advancement of large language models (LLMs) has driven their adoption across diverse domains, yet their ability to generate harmful content poses significant safety challenges. While extensive research has focused on mitigating…">
+  <meta property="og:url" content="https://reacher-z.github.io/citation/papers/shen2025intentionreasoner.html">
+  <meta property="article:published_time" content="2025-08-27">
+  <meta property="article:author" content="Yuanzhe Shen">
+  <meta property="article:author" content="Zisu Huang">
+  <meta property="article:author" content="Zhengkang Guo">
+  <meta property="article:author" content="Yide Liu">
+  <meta property="article:author" content="Guanxu Chen">
+  <meta property="article:author" content="Ruicheng Yin">
+  <meta property="article:author" content="Xiaoqing Zheng">
+  <meta property="article:author" content="Xuanjing Huang">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="@ReacherZhang">
+  <meta name="twitter:title" content="IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement">
+  <meta name="twitter:description" content="The rapid advancement of large language models (LLMs) has driven their adoption across diverse domains, yet their ability to generate harmful content poses significant safety challenges. While extensive research has focused on mitigating…">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://reacher-z.github.io/citation/papers/shen2025intentionreasoner.html#article",
+  "headline": "IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement",
+  "name": "IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yuanzhe Shen"
+    },
+    {
+      "@type": "Person",
+      "name": "Zisu Huang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhengkang Guo"
+    },
+    {
+      "@type": "Person",
+      "name": "Yide Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Guanxu Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Ruicheng Yin"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaoqing Zheng"
+    },
+    {
+      "@type": "Person",
+      "name": "Xuanjing Huang"
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "BibTeX Citekey",
+      "value": "shen2025intentionreasoner"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "arXiv",
+      "value": "arXiv:2508.20151"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arxiv.2508.20151"
+    }
+  ],
+  "url": "https://reacher-z.github.io/citation/papers/shen2025intentionreasoner.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://reacher-z.github.io/citation/papers/shen2025intentionreasoner.html"
+  },
+  "inLanguage": "en",
+  "keywords": [
+    "LLM safeguards",
+    "intent reasoning",
+    "selective query refinement",
+    "over-refusal mitigation",
+    "multi-reward RL",
+    "Post-Training, Reward Modeling & Reasoning",
+    "cs.AI",
+    "Artificial Intelligence"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Yuxuan Zhang Research Publication & Citation Catalog",
+    "url": "https://reacher-z.github.io/citation/"
+  },
+  "datePublished": "2025-08-27",
+  "dateModified": "2025-08-27",
+  "abstract": "The rapid advancement of large language models (LLMs) has driven their adoption across diverse domains, yet their ability to generate harmful content poses significant safety challenges. While extensive research has focused on mitigating harmful outputs, such efforts often come at the cost of excessively rejecting harmless prompts. Striking a balance among safety, over-refusal, and utility remains a critical challenge. In this work, we introduce IntentionReasoner, a novel safeguard mechanism that leverages a dedicated guard model to perform intent reasoning, multi-level safety classification, and query rewriting to neutralize potentially harmful intent in edge-case queries. Specifically, we first construct a comprehensive dataset comprising approximately 163,000 queries, each annotated with intent reasoning, safety labels, and rewritten versions. Supervised fine-tuning is then applied to equip the guard model with foundational capabilities in format adherence, intent analysis, and safe rewriting. Finally, we apply a tailored multi-reward optimization strategy that integrates rule-based heuristics and reward model signals within a reinforcement learning framework to further enhance performance. Extensive experiments show that IntentionReasoner excels in multiple safeguard benchmarks, generation quality evaluations, and jailbreak attack scenarios, significantly enhancing safety while effectively reducing over-refusal rates and improving the quality of responses.",
+  "description": "The rapid advancement of large language models (LLMs) has driven their adoption across diverse domains, yet their ability to generate harmful content poses significant safety challenges. While extensive research has focused on mitigating…",
+  "sameAs": [
+    "https://arxiv.org/abs/2508.20151",
+    "https://arxiv.org/html/2508.20151",
+    "https://doi.org/10.48550/arxiv.2508.20151"
+  ],
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://arxiv.org/pdf/2508.20151.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "publication": {
+    "@type": "Periodical",
+    "name": "arXiv preprint arXiv:2508.20151"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://reacher-z.github.io/citation/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Post-Training, Reward Modeling & Reasoning",
+      "item": "https://reacher-z.github.io/citation/topics/post-training-reasoning.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement",
+      "item": "https://reacher-z.github.io/citation/papers/shen2025intentionreasoner.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="../index.html">
+      <span>Yuxuan Zhang</span>
+      <span class="site-brand-sub">/ citation</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html#topics">Topics</a>
+      <a href="../index.html#papers">Papers</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../api/v1/papers.json">JSON API</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../feed.xml">Atom Feed</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme: Auto</button>
+    </nav>
+  </div>
+</header>
+<main id="main-content" class="container container-narrow">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a><span class="breadcrumb-sep">/</span><a href="../topics/post-training-reasoning.html">Post-Training, Reward Modeling &amp; Reasoning</a><span class="breadcrumb-sep">/</span><span aria-current="page">shen2025intentionreasoner</span>
+  </nav>
+
+  <article>
+    <header class="paper-detail-header">
+      <div class="paper-badges"><span class="badge badge-year">2025</span><span class="badge badge-key">shen2025intentionreasoner</span><span class="badge badge-arxiv">arXiv:2508.20151</span><span class="badge">cs.AI</span></div>
+      <h1 class="paper-detail-title">IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement</h1>
+      <p class="paper-detail-authors"><span class="author-name">Yuanzhe Shen</span>, <span class="author-name">Zisu Huang</span>, <span class="author-name">Zhengkang Guo</span>, <span class="author-name">Yide Liu</span>, <span class="author-name">Guanxu Chen</span>, <span class="author-name">Ruicheng Yin</span>, <span class="author-name">Xiaoqing Zheng</span>, <span class="author-name">Xuanjing Huang</span></p>
+      <div class="meta-table">
+        <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>shen2025intentionreasoner</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Aug 27, 2025</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">arXiv preprint arXiv:2508.20151</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2508.20151" rel="noopener">arXiv:2508.20151</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.48550/arxiv.2508.20151" rel="noopener">10.48550/arxiv.2508.20151</a></div></div><div><div class="meta-item-label">Notes</div><div class="meta-item-value">17 pages, 9 figures</div></div>
+      </div>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2508.20151" rel="noopener">arXiv Abstract</a><a class="btn" href="https://arxiv.org/pdf/2508.20151.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2508.20151" rel="noopener">arXiv HTML</a><a class="btn" href="shen2025intentionreasoner.md">Markdown (.md)</a><a class="btn" href="shen2025intentionreasoner.bib">BibTeX (.bib)</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+      </div>
+    </header>
+
+    <section class="detail-section" aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <div class="abstract-box"><p>The rapid advancement of large language models (LLMs) has driven their adoption across diverse domains, yet their ability to generate harmful content poses significant safety challenges. While extensive research has focused on mitigating harmful outputs, such efforts often come at the cost of excessively rejecting harmless prompts. Striking a balance among safety, over-refusal, and utility remains a critical challenge. In this work, we introduce IntentionReasoner, a novel safeguard mechanism that leverages a dedicated guard model to perform intent reasoning, multi-level safety classification, and query rewriting to neutralize potentially harmful intent in edge-case queries. Specifically, we first construct a comprehensive dataset comprising approximately 163,000 queries, each annotated with intent reasoning, safety labels, and rewritten versions. Supervised fine-tuning is then applied to equip the guard model with foundational capabilities in format adherence, intent analysis, and safe rewriting. Finally, we apply a tailored multi-reward optimization strategy that integrates rule-based heuristics and reward model signals within a reinforcement learning framework to further enhance performance. Extensive experiments show that IntentionReasoner excels in multiple safeguard benchmarks, generation quality evaluations, and jailbreak attack scenarios, significantly enhancing safety while effectively reducing over-refusal rates and improving the quality of responses.</p></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="topics-heading">
+      <h2 id="topics-heading">Research Topics</h2>
+      <div class="topic-pills"><a class="topic-pill" href="../topics/post-training-reasoning.html">Post-Training, Reward Modeling &amp; Reasoning</a></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="bibtex-heading">
+      <h2 id="bibtex-heading">BibTeX Citation</h2>
+      <div class="bibtex-tabs" role="tablist" aria-label="BibTeX format tabs">
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-bibtex-exact" data-tab-target="panel-bibtex-exact">Canonical BibTeX (CITEME.bib)</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-bibtex-enriched" data-tab-target="panel-bibtex-enriched">Enriched BibTeX (Full Authors &amp; URLs)</button>
+      </div>
+
+      <div id="panel-bibtex-exact" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Exact CITEME.bib entry · shen2025intentionreasoner</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-exact">Copy BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-exact">@article{shen2025intentionreasoner,
+  title={Intentionreasoner: Facilitating adaptive llm safeguards through intent reasoning and selective query refinement},
+  author={Shen, Yuanzhe and Huang, Zisu and Guo, Zhengkang and Liu, Yide and Chen, Guanxu and Yin, Ruicheng and Zheng, Xiaoqing and Huang, Xuanjing},
+  journal={arXiv preprint arXiv:2508.20151},
+  year={2025}
+}</code></pre>
+      </div>
+
+      <div id="panel-bibtex-enriched" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Enriched BibTeX (eprint, URL, full authors) · shen2025intentionreasoner</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-enriched">@article{shen2025intentionreasoner,
+  title={IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement},
+  author={Yuanzhe Shen and Zisu Huang and Zhengkang Guo and Yide Liu and Guanxu Chen and Ruicheng Yin and Xiaoqing Zheng and Xuanjing Huang},
+  journal={arXiv preprint arXiv:2508.20151},
+  year={2025},
+  eprint={2508.20151},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  doi={10.48550/arxiv.2508.20151},
+  url={https://arxiv.org/abs/2508.20151}
+}</code></pre>
+      </div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related Papers in Same Topic</h2>
+      <div class="related-grid">
+        <article class="related-card">
+  <div class="related-meta">zheng2026emoreward · Nov 4, 2026 · arXiv:2611.06518</div>
+  <h3><a href="zheng2026emoreward.html">EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Mingzhe Zheng</span>, <span class="author-name">Yue Wu</span>, <span class="author-name">Jing Tan</span>, <span class="author-name">Chang Zou</span> <span class="author-more">+ 18 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">liang2026stoploss · Oct 18, 2026 · arXiv:2610.25525</div>
+  <h3><a href="liang2026stoploss.html">StopLoss: Teaching Agents to Predict Failure and Stop Early</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Jiarong Liang</span>, <span class="author-name">Xueguang Ma</span>, <span class="author-name">Dongfu Jiang</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 2 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">song2026lev · Oct 14, 2026 · arXiv:2610.20951</div>
+  <h3><a href="song2026lev.html">LEV: Thinking Fast and Deep with Looped Decision Models</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Dingjie Song</span>, <span class="author-name">Zhiling Yan</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Lichao Sun</span></p>
+</article><article class="related-card">
+  <div class="related-meta">jin2026persona · Sep 28, 2026 · arXiv:2609.36388</div>
+  <h3><a href="jin2026persona.html">Persona Dosing: Calibrated Activation Steering for Graded Trait Control</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Zehao Jin</span>, <span class="author-name">Junran Wang</span>, <span class="author-name">Ruixuan Deng</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 3 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">du2026rsi · Sep 28, 2026 · arXiv:2609.35561</div>
+  <h3><a href="du2026rsi.html">RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yaxin Du</span>, <span class="author-name">Xiyuan Yang</span>, <span class="author-name">Zhifan Zhou</span>, <span class="author-name">Yujie Ge</span> <span class="author-more">+ 9 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">wang2026function · Jul 14, 2026 · arXiv:2607.12463</div>
+  <h3><a href="wang2026function.html">Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yubo Wang</span>, <span class="author-name">Jiarong Liang</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Xuye Liu</span> <span class="author-more">+ 4 more</span></p>
+</article>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-23.
+    </div>
+    <div class="footer-links">
+      <a href="https://yuxuan.world">Homepage</a>
+      <a href="https://github.com/reacher-z">GitHub</a>
+      <a href="https://x.com/ReacherZhang">X / Twitter</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../llms-full.txt">llms-full.txt</a>
+      <a href="../api/v1/papers.json">API</a>
+      <a href="../feed.xml">Atom</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  if (!btn) return;
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem('citation-theme'); } catch(e) {}
+  if (saved === 'light' || saved === 'dark') {
+    root.setAttribute('data-theme', saved);
+    btn.textContent = saved === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+  }
+  btn.addEventListener('click', function(){
+    var current = root.getAttribute('data-theme');
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = current === 'dark' ? 'light' : (current === 'light' ? 'dark' : (prefersDark ? 'light' : 'dark'));
+    root.setAttribute('data-theme', next);
+    btn.textContent = next === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+    try { localStorage.setItem('citation-theme', next); } catch(e) {}
+  });
+})();
+</script>
+<script>
+(function(){
+  
+function copyTextToClipboard(text, btn) {
+  var original = btn.getAttribute('data-label') || btn.textContent;
+  btn.setAttribute('data-label', original);
+  function markCopied() {
+    btn.textContent = 'Copied!';
+    setTimeout(function(){ btn.textContent = original; }, 1600);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(markCopied, function(){
+      fallbackCopy(text, markCopied);
+    });
+  } else {
+    fallbackCopy(text, markCopied);
+  }
+}
+function fallbackCopy(text, done) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  document.body.removeChild(ta);
+  done();
+}
+
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest('.copy-btn');
+    if (btn) {
+      var targetId = btn.getAttribute('data-copy-target');
+      var el = targetId ? document.getElementById(targetId) : null;
+      if (el) copyTextToClipboard(el.textContent, btn);
+      return;
+    }
+    var tab = ev.target.closest('[data-tab-target]');
+    if (tab) {
+      var panelId = tab.getAttribute('data-tab-target');
+      var tabs = document.querySelectorAll('[data-tab-target]');
+      tabs.forEach(function(t){
+        var isCurrent = t === tab;
+        t.setAttribute('aria-selected', isCurrent ? 'true' : 'false');
+        var p = document.getElementById(t.getAttribute('data-tab-target'));
+        if (p) p.hidden = !isCurrent;
+      });
+    }
+  });
+  // Progressive enhancement: collapse enriched tab initially only when JS is active
+  var enrichedPanel = document.getElementById('panel-bibtex-enriched');
+  if (enrichedPanel) enrichedPanel.hidden = true;
+})();
+</script>
+</body>
+</html>

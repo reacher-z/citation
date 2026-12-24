@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>StructEval: Benchmarking LLMs&#x27; Capabilities to Generate Structural Outputs (yang2025structeval) — Yuxuan Zhang</title>
+  <meta name="description" content="As Large Language Models (LLMs) become integral to software development workflows, their ability to generate structured outputs has become critically important. We introduce StructEval, a comprehensive benchmark for evaluating LLMs&#x27;…">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://reacher-z.github.io/citation/papers/yang2025structeval.html">
+  <link rel="alternate" type="text/markdown" title="Markdown version (yang2025structeval.md)" href="yang2025structeval.md">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX entry (yang2025structeval.bib)" href="yang2025structeval.bib">
+  <link rel="alternate" type="application/atom+xml" title="Yuxuan Zhang Publications Atom Feed" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Yuxuan Zhang Publications RSS Feed" href="../rss.xml">
+  <link rel="stylesheet" href="../style.css">
+  <!-- Google Scholar / Highwire Press Metadata -->
+  <meta name="citation_title" content="StructEval: Benchmarking LLMs&#x27; Capabilities to Generate Structural Outputs">
+  <meta name="citation_author" content="Jialin Yang">
+  <meta name="citation_author" content="Dongfu Jiang">
+  <meta name="citation_author" content="Lipeng He">
+  <meta name="citation_author" content="Sherman Siu">
+  <meta name="citation_author" content="Yuxuan Zhang">
+  <meta name="citation_author" content="Disen Liao">
+  <meta name="citation_author" content="Zhuofeng Li">
+  <meta name="citation_author" content="Huaye Zeng">
+  <meta name="citation_author" content="Yiming Jia">
+  <meta name="citation_author" content="Haozhe Wang">
+  <meta name="citation_author" content="Benjamin Schneider">
+  <meta name="citation_author" content="Chi Ruan">
+  <meta name="citation_author" content="Wentao Ma">
+  <meta name="citation_author" content="Zhiheng Lyu">
+  <meta name="citation_author" content="Yifei Wang">
+  <meta name="citation_author" content="Yi Lu">
+  <meta name="citation_author" content="Quy Duc Do">
+  <meta name="citation_author" content="Ziyan Jiang">
+  <meta name="citation_author" content="Ping Nie">
+  <meta name="citation_author" content="Wenhu Chen">
+  <meta name="citation_publication_date" content="2025/05/26">
+  <meta name="citation_online_date" content="2025/05/26">
+  <meta name="citation_arxiv_id" content="2505.20139">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2505.20139.pdf">
+  <meta name="citation_abstract_html_url" content="https://reacher-z.github.io/citation/papers/yang2025structeval.html">
+  <meta name="citation_doi" content="10.48550/arxiv.2505.20139">
+  <meta name="citation_journal_title" content="arXiv preprint arXiv:2505.20139">
+  <meta name="citation_keywords" content="structured output generation; format adherence; JSON/YAML/HTML/SVG; format conversion; LLM benchmark; Agent Benchmarks &amp; Real-World Evaluation; cs.SE; Software Engineering; cs.AI; Artificial Intelligence; cs.CL; Computation and Language">
+  <!-- Dublin Core Metadata -->
+  <meta name="DC.title" content="StructEval: Benchmarking LLMs&#x27; Capabilities to Generate Structural Outputs">
+  <meta name="DC.creator" content="Jialin Yang">
+  <meta name="DC.creator" content="Dongfu Jiang">
+  <meta name="DC.creator" content="Lipeng He">
+  <meta name="DC.creator" content="Sherman Siu">
+  <meta name="DC.creator" content="Yuxuan Zhang">
+  <meta name="DC.creator" content="Disen Liao">
+  <meta name="DC.creator" content="Zhuofeng Li">
+  <meta name="DC.creator" content="Huaye Zeng">
+  <meta name="DC.creator" content="Yiming Jia">
+  <meta name="DC.creator" content="Haozhe Wang">
+  <meta name="DC.creator" content="Benjamin Schneider">
+  <meta name="DC.creator" content="Chi Ruan">
+  <meta name="DC.creator" content="Wentao Ma">
+  <meta name="DC.creator" content="Zhiheng Lyu">
+  <meta name="DC.creator" content="Yifei Wang">
+  <meta name="DC.creator" content="Yi Lu">
+  <meta name="DC.creator" content="Quy Duc Do">
+  <meta name="DC.creator" content="Ziyan Jiang">
+  <meta name="DC.creator" content="Ping Nie">
+  <meta name="DC.creator" content="Wenhu Chen">
+  <meta name="DC.date" content="2025-05-26">
+  <meta name="DC.identifier" content="https://reacher-z.github.io/citation/papers/yang2025structeval.html">
+  <meta name="DC.identifier" content="arXiv:2505.20139">
+  <meta name="DC.identifier" content="doi:10.48550/arxiv.2505.20139">
+  <meta name="DC.description" content="As Large Language Models (LLMs) become integral to software development workflows, their ability to generate structured outputs has become critically important. We introduce StructEval, a comprehensive benchmark for evaluating LLMs&#x27; capabilities in producing both non-renderable (JSON, YAML, CSV) and renderable (HTML, React, SVG) structured formats. Unlike prior benchmarks, StructEval systematically evaluates structural fidelity across diverse formats through two paradigms: 1) generation tasks, producing structured output from natural language prompts, and 2) conversion tasks, translating between structured formats. Our benchmark encompasses 18 formats and 44 types of task, with novel metrics for format adherence and structural correctness. Results reveal significant performance gaps-even state-of-the-art models like o1-mini achieve only 75.58 average score, with open-source alternatives lagging approximately 10 points behind. We find generation tasks more challenging than conversion tasks, and producing correct visual content more difficult than generating text-only structures.">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.language" content="en">
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Yuxuan Zhang Citation Index">
+  <meta property="og:title" content="StructEval: Benchmarking LLMs&#x27; Capabilities to Generate Structural Outputs">
+  <meta property="og:description" content="As Large Language Models (LLMs) become integral to software development workflows, their ability to generate structured outputs has become critically important. We introduce StructEval, a comprehensive benchmark for evaluating LLMs&#x27;…">
+  <meta property="og:url" content="https://reacher-z.github.io/citation/papers/yang2025structeval.html">
+  <meta property="article:published_time" content="2025-05-26">
+  <meta property="article:author" content="Jialin Yang">
+  <meta property="article:author" content="Dongfu Jiang">
+  <meta property="article:author" content="Lipeng He">
+  <meta property="article:author" content="Sherman Siu">
+  <meta property="article:author" content="Yuxuan Zhang">
+  <meta property="article:author" content="Disen Liao">
+  <meta property="article:author" content="Zhuofeng Li">
+  <meta property="article:author" content="Huaye Zeng">
+  <meta property="article:author" content="Yiming Jia">
+  <meta property="article:author" content="Haozhe Wang">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="@ReacherZhang">
+  <meta name="twitter:title" content="StructEval: Benchmarking LLMs&#x27; Capabilities to Generate Structural Outputs">
+  <meta name="twitter:description" content="As Large Language Models (LLMs) become integral to software development workflows, their ability to generate structured outputs has become critically important. We introduce StructEval, a comprehensive benchmark for evaluating LLMs&#x27;…">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://reacher-z.github.io/citation/papers/yang2025structeval.html#article",
+  "headline": "StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs",
+  "name": "StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Jialin Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Dongfu Jiang"
+    },
+    {
+      "@type": "Person",
+      "name": "Lipeng He"
+    },
+    {
+      "@type": "Person",
+      "name": "Sherman Siu"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuxuan Zhang",
+      "url": "https://yuxuan.world",
+      "sameAs": [
+        "https://github.com/reacher-z",
+        "https://yuxuan.world",
+        "https://x.com/ReacherZhang"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Disen Liao"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhuofeng Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Huaye Zeng"
+    },
+    {
+      "@type": "Person",
+      "name": "Yiming Jia"
+    },
+    {
+      "@type": "Person",
+      "name": "Haozhe Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Benjamin Schneider"
+    },
+    {
+      "@type": "Person",
+      "name": "Chi Ruan"
+    },
+    {
+      "@type": "Person",
+      "name": "Wentao Ma"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhiheng Lyu"
+    },
+    {
+      "@type": "Person",
+      "name": "Yifei Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yi Lu"
+    },
+    {
+      "@type": "Person",
+      "name": "Quy Duc Do"
+    },
+    {
+      "@type": "Person",
+      "name": "Ziyan Jiang"
+    },
+    {
+      "@type": "Person",
+      "name": "Ping Nie"
+    },
+    {
+      "@type": "Person",
+      "name": "Wenhu Chen"
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "BibTeX Citekey",
+      "value": "yang2025structeval"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "arXiv",
+      "value": "arXiv:2505.20139"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arxiv.2505.20139"
+    }
+  ],
+  "url": "https://reacher-z.github.io/citation/papers/yang2025structeval.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://reacher-z.github.io/citation/papers/yang2025structeval.html"
+  },
+  "inLanguage": "en",
+  "keywords": [
+    "structured output generation",
+    "format adherence",
+    "JSON/YAML/HTML/SVG",
+    "format conversion",
+    "LLM benchmark",
+    "Agent Benchmarks & Real-World Evaluation",
+    "cs.SE",
+    "Software Engineering",
+    "cs.AI",
+    "Artificial Intelligence",
+    "cs.CL",
+    "Computation and Language"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Yuxuan Zhang Research Publication & Citation Catalog",
+    "url": "https://reacher-z.github.io/citation/"
+  },
+  "datePublished": "2025-05-26",
+  "dateModified": "2026-04-02",
+  "abstract": "As Large Language Models (LLMs) become integral to software development workflows, their ability to generate structured outputs has become critically important. We introduce StructEval, a comprehensive benchmark for evaluating LLMs' capabilities in producing both non-renderable (JSON, YAML, CSV) and renderable (HTML, React, SVG) structured formats. Unlike prior benchmarks, StructEval systematically evaluates structural fidelity across diverse formats through two paradigms: 1) generation tasks, producing structured output from natural language prompts, and 2) conversion tasks, translating between structured formats. Our benchmark encompasses 18 formats and 44 types of task, with novel metrics for format adherence and structural correctness. Results reveal significant performance gaps-even state-of-the-art models like o1-mini achieve only 75.58 average score, with open-source alternatives lagging approximately 10 points behind. We find generation tasks more challenging than conversion tasks, and producing correct visual content more difficult than generating text-only structures.",
+  "description": "As Large Language Models (LLMs) become integral to software development workflows, their ability to generate structured outputs has become critically important. We introduce StructEval, a comprehensive benchmark for evaluating LLMs'…",
+  "sameAs": [
+    "https://arxiv.org/abs/2505.20139",
+    "https://arxiv.org/html/2505.20139",
+    "https://doi.org/10.48550/arxiv.2505.20139"
+  ],
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://arxiv.org/pdf/2505.20139.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "publication": {
+    "@type": "Periodical",
+    "name": "TMLR 2026"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://reacher-z.github.io/citation/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Agent Benchmarks & Real-World Evaluation",
+      "item": "https://reacher-z.github.io/citation/topics/agent-benchmarks.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs",
+      "item": "https://reacher-z.github.io/citation/papers/yang2025structeval.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="../index.html">
+      <span>Yuxuan Zhang</span>
+      <span class="site-brand-sub">/ citation</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html#topics">Topics</a>
+      <a href="../index.html#papers">Papers</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../api/v1/papers.json">JSON API</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../feed.xml">Atom Feed</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme: Auto</button>
+    </nav>
+  </div>
+</header>
+<main id="main-content" class="container container-narrow">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a><span class="breadcrumb-sep">/</span><a href="../topics/agent-benchmarks.html">Agent Benchmarks &amp; Real-World Evaluation</a><span class="breadcrumb-sep">/</span><span aria-current="page">yang2025structeval</span>
+  </nav>
+
+  <article>
+    <header class="paper-detail-header">
+      <div class="paper-badges"><span class="badge badge-year">2025</span><span class="badge badge-key">yang2025structeval</span><span class="badge badge-venue">TMLR 2026</span><span class="badge badge-arxiv">arXiv:2505.20139</span><span class="badge">cs.SE</span><span class="badge">cs.AI</span><span class="badge">cs.CL</span></div>
+      <h1 class="paper-detail-title">StructEval: Benchmarking LLMs&#x27; Capabilities to Generate Structural Outputs</h1>
+      <p class="paper-detail-authors"><span class="author-name">Jialin Yang</span>, <span class="author-name">Dongfu Jiang</span>, <span class="author-name">Lipeng He</span>, <span class="author-name">Sherman Siu</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Disen Liao</span>, <span class="author-name">Zhuofeng Li</span>, <span class="author-name">Huaye Zeng</span>, <span class="author-name">Yiming Jia</span>, <span class="author-name">Haozhe Wang</span>, <span class="author-name">Benjamin Schneider</span>, <span class="author-name">Chi Ruan</span>, <span class="author-name">Wentao Ma</span>, <span class="author-name">Zhiheng Lyu</span>, <span class="author-name">Yifei Wang</span>, <span class="author-name">Yi Lu</span>, <span class="author-name">Quy Duc Do</span>, <span class="author-name">Ziyan Jiang</span>, <span class="author-name">Ping Nie</span>, <span class="author-name">Wenhu Chen</span></p>
+      <div class="meta-table">
+        <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>yang2025structeval</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">May 26, 2025</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">TMLR 2026</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2505.20139" rel="noopener">arXiv:2505.20139</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.48550/arxiv.2505.20139" rel="noopener">10.48550/arxiv.2505.20139</a></div></div><div><div class="meta-item-label">Notes</div><div class="meta-item-value">24 pages, 8 figures, 14 tables</div></div>
+      </div>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2505.20139" rel="noopener">arXiv Abstract</a><a class="btn" href="https://arxiv.org/pdf/2505.20139.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2505.20139" rel="noopener">arXiv HTML</a><a class="btn" href="yang2025structeval.md">Markdown (.md)</a><a class="btn" href="yang2025structeval.bib">BibTeX (.bib)</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+      </div>
+    </header>
+
+    <section class="detail-section" aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <div class="abstract-box"><p>As Large Language Models (LLMs) become integral to software development workflows, their ability to generate structured outputs has become critically important. We introduce StructEval, a comprehensive benchmark for evaluating LLMs&#x27; capabilities in producing both non-renderable (JSON, YAML, CSV) and renderable (HTML, React, SVG) structured formats. Unlike prior benchmarks, StructEval systematically evaluates structural fidelity across diverse formats through two paradigms: 1) generation tasks, producing structured output from natural language prompts, and 2) conversion tasks, translating between structured formats. Our benchmark encompasses 18 formats and 44 types of task, with novel metrics for format adherence and structural correctness. Results reveal significant performance gaps-even state-of-the-art models like o1-mini achieve only 75.58 average score, with open-source alternatives lagging approximately 10 points behind. We find generation tasks more challenging than conversion tasks, and producing correct visual content more difficult than generating text-only structures.</p></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="topics-heading">
+      <h2 id="topics-heading">Research Topics</h2>
+      <div class="topic-pills"><a class="topic-pill" href="../topics/agent-benchmarks.html">Agent Benchmarks &amp; Real-World Evaluation</a></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="bibtex-heading">
+      <h2 id="bibtex-heading">BibTeX Citation</h2>
+      <div class="bibtex-tabs" role="tablist" aria-label="BibTeX format tabs">
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-bibtex-exact" data-tab-target="panel-bibtex-exact">Canonical BibTeX (CITEME.bib)</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-bibtex-enriched" data-tab-target="panel-bibtex-enriched">Enriched BibTeX (Full Authors &amp; URLs)</button>
+      </div>
+
+      <div id="panel-bibtex-exact" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Exact CITEME.bib entry · yang2025structeval</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-exact">Copy BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-exact">@article{yang2025structeval,
+  title={StructEval: Benchmarking LLMs&#x27; Capabilities to Generate Structural Outputs},
+  author={Yang, Jialin and Jiang, Dongfu and He, Lipeng and Siu, Sherman and Zhang, Yuxuan and Liao, Disen and Li, Zhuofeng and Zeng, Huaye and Jia, Yiming and Wang, Haozhe and others},
+  journal={arXiv preprint arXiv:2505.20139},
+  year={2025}
+}</code></pre>
+      </div>
+
+      <div id="panel-bibtex-enriched" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Enriched BibTeX (eprint, URL, full authors) · yang2025structeval</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-enriched">@article{yang2025structeval,
+  title={StructEval: Benchmarking LLMs&#x27; Capabilities to Generate Structural Outputs},
+  author={Jialin Yang and Dongfu Jiang and Lipeng He and Sherman Siu and Yuxuan Zhang and Disen Liao and Zhuofeng Li and Huaye Zeng and Yiming Jia and Haozhe Wang and Benjamin Schneider and Chi Ruan and Wentao Ma and Zhiheng Lyu and Yifei Wang and Yi Lu and Quy Duc Do and Ziyan Jiang and Ping Nie and Wenhu Chen},
+  journal={arXiv preprint arXiv:2505.20139},
+  year={2025},
+  eprint={2505.20139},
+  archivePrefix={arXiv},
+  primaryClass={cs.SE},
+  doi={10.48550/arxiv.2505.20139},
+  url={https://arxiv.org/abs/2505.20139}
+}</code></pre>
+      </div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related Papers in Same Topic</h2>
+      <div class="related-grid">
+        <article class="related-card">
+  <div class="related-meta">zhang2026websitebench · Dec 23, 2026 · arXiv:2612.39766</div>
+  <h3><a href="zhang2026websitebench.html">WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Yiwen Xie</span>, <span class="author-name">Haoxiang Cao</span>, <span class="author-name">Shaoyong Li</span> <span class="author-more">+ 51 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">wang2026webharbor · Nov 2, 2026 · arXiv:2611.03634</div>
+  <h3><a href="wang2026webharbor.html">WebHarbor: Docking Real Websites for Evolving GUI Agent Environments</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Zhaoyang Wang</span>, <span class="author-name">Qianhui Wu</span>, <span class="author-name">Boyu Gou</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 53 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">song2026premisecheck · Oct 15, 2026 · arXiv:2610.21046</div>
+  <h3><a href="song2026premisecheck.html">PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Dingjie Song</span>, <span class="author-name">Zhiling Yan</span>, <span class="author-name">Ziqian Zhang</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 1 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">wu2026harnessdev · Sep 1, 2026 · arXiv:2609.01437</div>
+  <h3><a href="wu2026harnessdev.html">HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yuhao Wu</span>, <span class="author-name">Jingyuan Zhang</span>, <span class="author-name">Jiajun Shi</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 15 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhang2026clawbench · Apr 9, 2026 · arXiv:2604.08523</div>
+  <h3><a href="zhang2026clawbench.html">ClawBench: Can AI Agents Complete Everyday Online Tasks?</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Yubo Wang</span>, <span class="author-name">Yipeng Zhu</span>, <span class="author-name">Penghui Du</span> <span class="author-more">+ 24 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">yao2025dr · Oct 2, 2025 · arXiv:2510.02190</div>
+  <h3><a href="yao2025dr.html">Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yang Yao</span>, <span class="author-name">Yixu Wang</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Yi Lu</span> <span class="author-more">+ 8 more</span></p>
+</article>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-23.
+    </div>
+    <div class="footer-links">
+      <a href="https://yuxuan.world">Homepage</a>
+      <a href="https://github.com/reacher-z">GitHub</a>
+      <a href="https://x.com/ReacherZhang">X / Twitter</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../llms-full.txt">llms-full.txt</a>
+      <a href="../api/v1/papers.json">API</a>
+      <a href="../feed.xml">Atom</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  if (!btn) return;
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem('citation-theme'); } catch(e) {}
+  if (saved === 'light' || saved === 'dark') {
+    root.setAttribute('data-theme', saved);
+    btn.textContent = saved === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+  }
+  btn.addEventListener('click', function(){
+    var current = root.getAttribute('data-theme');
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = current === 'dark' ? 'light' : (current === 'light' ? 'dark' : (prefersDark ? 'light' : 'dark'));
+    root.setAttribute('data-theme', next);
+    btn.textContent = next === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+    try { localStorage.setItem('citation-theme', next); } catch(e) {}
+  });
+})();
+</script>
+<script>
+(function(){
+  
+function copyTextToClipboard(text, btn) {
+  var original = btn.getAttribute('data-label') || btn.textContent;
+  btn.setAttribute('data-label', original);
+  function markCopied() {
+    btn.textContent = 'Copied!';
+    setTimeout(function(){ btn.textContent = original; }, 1600);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(markCopied, function(){
+      fallbackCopy(text, markCopied);
+    });
+  } else {
+    fallbackCopy(text, markCopied);
+  }
+}
+function fallbackCopy(text, done) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  document.body.removeChild(ta);
+  done();
+}
+
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest('.copy-btn');
+    if (btn) {
+      var targetId = btn.getAttribute('data-copy-target');
+      var el = targetId ? document.getElementById(targetId) : null;
+      if (el) copyTextToClipboard(el.textContent, btn);
+      return;
+    }
+    var tab = ev.target.closest('[data-tab-target]');
+    if (tab) {
+      var panelId = tab.getAttribute('data-tab-target');
+      var tabs = document.querySelectorAll('[data-tab-target]');
+      tabs.forEach(function(t){
+        var isCurrent = t === tab;
+        t.setAttribute('aria-selected', isCurrent ? 'true' : 'false');
+        var p = document.getElementById(t.getAttribute('data-tab-target'));
+        if (p) p.hidden = !isCurrent;
+      });
+    }
+  });
+  // Progressive enhancement: collapse enriched tab initially only when JS is active
+  var enrichedPanel = document.getElementById('panel-bibtex-enriched');
+  if (enrichedPanel) enrichedPanel.hidden = true;
+})();
+</script>
+</body>
+</html>

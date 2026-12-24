@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning (fan2026medclaw) — Yuxuan Zhang</title>
+  <meta name="description" content="Understanding tens-of-minutes surgical videos requires long-horizon temporal reasoning, answering what happens before, after, or across stages of a procedure by grounding the question in visual evidence spread across time. Existing…">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://reacher-z.github.io/citation/papers/fan2026medclaw.html">
+  <link rel="alternate" type="text/markdown" title="Markdown version (fan2026medclaw.md)" href="fan2026medclaw.md">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX entry (fan2026medclaw.bib)" href="fan2026medclaw.bib">
+  <link rel="alternate" type="application/atom+xml" title="Yuxuan Zhang Publications Atom Feed" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Yuxuan Zhang Publications RSS Feed" href="../rss.xml">
+  <link rel="stylesheet" href="../style.css">
+  <!-- Google Scholar / Highwire Press Metadata -->
+  <meta name="citation_title" content="MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning">
+  <meta name="citation_author" content="Yingying Fan">
+  <meta name="citation_author" content="Penghui Du">
+  <meta name="citation_author" content="Leyan Zhu">
+  <meta name="citation_author" content="Runze He">
+  <meta name="citation_author" content="Zimeng Wu">
+  <meta name="citation_author" content="Yuxuan Zhang">
+  <meta name="citation_author" content="Liang Chen">
+  <meta name="citation_author" content="Jiahao Xie">
+  <meta name="citation_author" content="Jiangtang Wang">
+  <meta name="citation_author" content="Shuai Shao">
+  <meta name="citation_author" content="Anchao Yang">
+  <meta name="citation_author" content="Yutong Bai">
+  <meta name="citation_author" content="Yan Wang">
+  <meta name="citation_publication_date" content="2026/08/14">
+  <meta name="citation_online_date" content="2026/08/14">
+  <meta name="citation_arxiv_id" content="2608.14015">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2608.14015.pdf">
+  <meta name="citation_abstract_html_url" content="https://reacher-z.github.io/citation/papers/fan2026medclaw.html">
+  <meta name="citation_doi" content="10.48550/arxiv.2608.14015">
+  <meta name="citation_journal_title" content="arXiv preprint arXiv:2608.14015">
+  <meta name="citation_keywords" content="surgical video reasoning; agent harness; heuristic skill distillation; long-horizon video; MedClawBench; Medical Imaging, Surgical Video, 3D Graphics &amp; Visual Representation; Self-Evolving Agents &amp; Agent Harnesses; Multimodal Video, Image Synthesis &amp; Visual Evaluation; cs.CV; Computer Vision; cs.AI; Artificial Intelligence">
+  <!-- Dublin Core Metadata -->
+  <meta name="DC.title" content="MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning">
+  <meta name="DC.creator" content="Yingying Fan">
+  <meta name="DC.creator" content="Penghui Du">
+  <meta name="DC.creator" content="Leyan Zhu">
+  <meta name="DC.creator" content="Runze He">
+  <meta name="DC.creator" content="Zimeng Wu">
+  <meta name="DC.creator" content="Yuxuan Zhang">
+  <meta name="DC.creator" content="Liang Chen">
+  <meta name="DC.creator" content="Jiahao Xie">
+  <meta name="DC.creator" content="Jiangtang Wang">
+  <meta name="DC.creator" content="Shuai Shao">
+  <meta name="DC.creator" content="Anchao Yang">
+  <meta name="DC.creator" content="Yutong Bai">
+  <meta name="DC.creator" content="Yan Wang">
+  <meta name="DC.date" content="2026-08-14">
+  <meta name="DC.identifier" content="https://reacher-z.github.io/citation/papers/fan2026medclaw.html">
+  <meta name="DC.identifier" content="arXiv:2608.14015">
+  <meta name="DC.identifier" content="doi:10.48550/arxiv.2608.14015">
+  <meta name="DC.description" content="Understanding tens-of-minutes surgical videos requires long-horizon temporal reasoning, answering what happens before, after, or across stages of a procedure by grounding the question in visual evidence spread across time. Existing approaches handle this poorly: a one-shot vision-language model (VLM) compresses the whole procedure to fit its context window and loses the detail a &quot;before&quot; or &quot;after&quot; question depends on, while video agents that train the model where to look are data-hungry and transfer poorly to out-of-domain surgery. We build an agent harness that separates reasoning from perception and improves by evolving context rather than optimizing weights. A text-only orchestrator plans which evidence to gather and issues an auditable sequence of tool calls, while frozen vision-language sub-agents execute each call over the pixels, viewing, cropping, inspecting frames, and retrieving external knowledge. We further propose a gradient-free, reward-gated Heuristic Skill Distillation loop that mines the agent&#x27;s own low-scoring traces and keeps a candidate skill only when it raises a validation reward, yielding reusable retrieval skills, notably directed re-look. Growing an external skill library rather than tuning weights, the loop adapts from only about 100 labeled examples, far fewer than supervised or reinforcement fine-tuning requires. To evaluate this agent, we introduce MedClawBench, a de-leaked, doctor-grounded benchmark of 1,123 questions over self-built long neurosurgery recordings and a held-out public lecture-video test split. Across both datasets and all four evaluation dimensions, our agent consistently outperforms one-shot VLMs and general video-agent frameworks, with the largest gains on the long, out-of-domain neurosurgery videos. Project page: https://fyycs.github.io/medclaw/.">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.language" content="en">
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Yuxuan Zhang Citation Index">
+  <meta property="og:title" content="MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning">
+  <meta property="og:description" content="Understanding tens-of-minutes surgical videos requires long-horizon temporal reasoning, answering what happens before, after, or across stages of a procedure by grounding the question in visual evidence spread across time. Existing…">
+  <meta property="og:url" content="https://reacher-z.github.io/citation/papers/fan2026medclaw.html">
+  <meta property="article:published_time" content="2026-08-14">
+  <meta property="article:author" content="Yingying Fan">
+  <meta property="article:author" content="Penghui Du">
+  <meta property="article:author" content="Leyan Zhu">
+  <meta property="article:author" content="Runze He">
+  <meta property="article:author" content="Zimeng Wu">
+  <meta property="article:author" content="Yuxuan Zhang">
+  <meta property="article:author" content="Liang Chen">
+  <meta property="article:author" content="Jiahao Xie">
+  <meta property="article:author" content="Jiangtang Wang">
+  <meta property="article:author" content="Shuai Shao">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="@ReacherZhang">
+  <meta name="twitter:title" content="MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning">
+  <meta name="twitter:description" content="Understanding tens-of-minutes surgical videos requires long-horizon temporal reasoning, answering what happens before, after, or across stages of a procedure by grounding the question in visual evidence spread across time. Existing…">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://reacher-z.github.io/citation/papers/fan2026medclaw.html#article",
+  "headline": "MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning",
+  "name": "MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yingying Fan"
+    },
+    {
+      "@type": "Person",
+      "name": "Penghui Du"
+    },
+    {
+      "@type": "Person",
+      "name": "Leyan Zhu"
+    },
+    {
+      "@type": "Person",
+      "name": "Runze He"
+    },
+    {
+      "@type": "Person",
+      "name": "Zimeng Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuxuan Zhang",
+      "url": "https://yuxuan.world",
+      "sameAs": [
+        "https://github.com/reacher-z",
+        "https://yuxuan.world",
+        "https://x.com/ReacherZhang"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Liang Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiahao Xie"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiangtang Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Shuai Shao"
+    },
+    {
+      "@type": "Person",
+      "name": "Anchao Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yutong Bai"
+    },
+    {
+      "@type": "Person",
+      "name": "Yan Wang"
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "BibTeX Citekey",
+      "value": "fan2026medclaw"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "arXiv",
+      "value": "arXiv:2608.14015"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arxiv.2608.14015"
+    }
+  ],
+  "url": "https://reacher-z.github.io/citation/papers/fan2026medclaw.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://reacher-z.github.io/citation/papers/fan2026medclaw.html"
+  },
+  "inLanguage": "en",
+  "keywords": [
+    "surgical video reasoning",
+    "agent harness",
+    "heuristic skill distillation",
+    "long-horizon video",
+    "MedClawBench",
+    "Medical Imaging, Surgical Video, 3D Graphics & Visual Representation",
+    "Self-Evolving Agents & Agent Harnesses",
+    "Multimodal Video, Image Synthesis & Visual Evaluation",
+    "cs.CV",
+    "Computer Vision",
+    "cs.AI",
+    "Artificial Intelligence"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Yuxuan Zhang Research Publication & Citation Catalog",
+    "url": "https://reacher-z.github.io/citation/"
+  },
+  "datePublished": "2026-08-14",
+  "dateModified": "2026-08-14",
+  "abstract": "Understanding tens-of-minutes surgical videos requires long-horizon temporal reasoning, answering what happens before, after, or across stages of a procedure by grounding the question in visual evidence spread across time. Existing approaches handle this poorly: a one-shot vision-language model (VLM) compresses the whole procedure to fit its context window and loses the detail a \"before\" or \"after\" question depends on, while video agents that train the model where to look are data-hungry and transfer poorly to out-of-domain surgery. We build an agent harness that separates reasoning from perception and improves by evolving context rather than optimizing weights. A text-only orchestrator plans which evidence to gather and issues an auditable sequence of tool calls, while frozen vision-language sub-agents execute each call over the pixels, viewing, cropping, inspecting frames, and retrieving external knowledge. We further propose a gradient-free, reward-gated Heuristic Skill Distillation loop that mines the agent's own low-scoring traces and keeps a candidate skill only when it raises a validation reward, yielding reusable retrieval skills, notably directed re-look. Growing an external skill library rather than tuning weights, the loop adapts from only about 100 labeled examples, far fewer than supervised or reinforcement fine-tuning requires. To evaluate this agent, we introduce MedClawBench, a de-leaked, doctor-grounded benchmark of 1,123 questions over self-built long neurosurgery recordings and a held-out public lecture-video test split. Across both datasets and all four evaluation dimensions, our agent consistently outperforms one-shot VLMs and general video-agent frameworks, with the largest gains on the long, out-of-domain neurosurgery videos. Project page: https://fyycs.github.io/medclaw/.",
+  "description": "Understanding tens-of-minutes surgical videos requires long-horizon temporal reasoning, answering what happens before, after, or across stages of a procedure by grounding the question in visual evidence spread across time. Existing…",
+  "sameAs": [
+    "https://arxiv.org/abs/2608.14015",
+    "https://arxiv.org/html/2608.14015",
+    "https://fyycs.github.io/medclaw/",
+    "https://doi.org/10.48550/arxiv.2608.14015"
+  ],
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://arxiv.org/pdf/2608.14015.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "publication": {
+    "@type": "Periodical",
+    "name": "arXiv preprint arXiv:2608.14015"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://reacher-z.github.io/citation/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Medical Imaging, Surgical Video, 3D Graphics & Visual Representation",
+      "item": "https://reacher-z.github.io/citation/topics/vision-medical-3d.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning",
+      "item": "https://reacher-z.github.io/citation/papers/fan2026medclaw.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="../index.html">
+      <span>Yuxuan Zhang</span>
+      <span class="site-brand-sub">/ citation</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html#topics">Topics</a>
+      <a href="../index.html#papers">Papers</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../api/v1/papers.json">JSON API</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../feed.xml">Atom Feed</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme: Auto</button>
+    </nav>
+  </div>
+</header>
+<main id="main-content" class="container container-narrow">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a><span class="breadcrumb-sep">/</span><a href="../topics/vision-medical-3d.html">Medical Imaging, Surgical Video, 3D Graphics &amp; Visual Representation</a><span class="breadcrumb-sep">/</span><span aria-current="page">fan2026medclaw</span>
+  </nav>
+
+  <article>
+    <header class="paper-detail-header">
+      <div class="paper-badges"><span class="badge badge-year">2026</span><span class="badge badge-key">fan2026medclaw</span><span class="badge badge-arxiv">arXiv:2608.14015</span><span class="badge">cs.CV</span><span class="badge">cs.AI</span></div>
+      <h1 class="paper-detail-title">MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning</h1>
+      <p class="paper-detail-authors"><span class="author-name">Yingying Fan</span>, <span class="author-name">Penghui Du</span>, <span class="author-name">Leyan Zhu</span>, <span class="author-name">Runze He</span>, <span class="author-name">Zimeng Wu</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Liang Chen</span>, <span class="author-name">Jiahao Xie</span>, <span class="author-name">Jiangtang Wang</span>, <span class="author-name">Shuai Shao</span>, <span class="author-name">Anchao Yang</span>, <span class="author-name">Yutong Bai</span>, <span class="author-name">Yan Wang</span></p>
+      <div class="meta-table">
+        <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>fan2026medclaw</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Aug 14, 2026</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">arXiv preprint arXiv:2608.14015</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2608.14015" rel="noopener">arXiv:2608.14015</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.48550/arxiv.2608.14015" rel="noopener">10.48550/arxiv.2608.14015</a></div></div>
+      </div>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2608.14015" rel="noopener">arXiv Abstract</a><a class="btn" href="https://arxiv.org/pdf/2608.14015.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2608.14015" rel="noopener">arXiv HTML</a><a class="btn" href="https://fyycs.github.io/medclaw/" rel="noopener">Project Page</a><a class="btn" href="fan2026medclaw.md">Markdown (.md)</a><a class="btn" href="fan2026medclaw.bib">BibTeX (.bib)</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+      </div>
+    </header>
+
+    <section class="detail-section" aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <div class="abstract-box"><p>Understanding tens-of-minutes surgical videos requires long-horizon temporal reasoning, answering what happens before, after, or across stages of a procedure by grounding the question in visual evidence spread across time. Existing approaches handle this poorly: a one-shot vision-language model (VLM) compresses the whole procedure to fit its context window and loses the detail a &quot;before&quot; or &quot;after&quot; question depends on, while video agents that train the model where to look are data-hungry and transfer poorly to out-of-domain surgery. We build an agent harness that separates reasoning from perception and improves by evolving context rather than optimizing weights. A text-only orchestrator plans which evidence to gather and issues an auditable sequence of tool calls, while frozen vision-language sub-agents execute each call over the pixels, viewing, cropping, inspecting frames, and retrieving external knowledge. We further propose a gradient-free, reward-gated Heuristic Skill Distillation loop that mines the agent&#x27;s own low-scoring traces and keeps a candidate skill only when it raises a validation reward, yielding reusable retrieval skills, notably directed re-look. Growing an external skill library rather than tuning weights, the loop adapts from only about 100 labeled examples, far fewer than supervised or reinforcement fine-tuning requires. To evaluate this agent, we introduce MedClawBench, a de-leaked, doctor-grounded benchmark of 1,123 questions over self-built long neurosurgery recordings and a held-out public lecture-video test split. Across both datasets and all four evaluation dimensions, our agent consistently outperforms one-shot VLMs and general video-agent frameworks, with the largest gains on the long, out-of-domain neurosurgery videos. Project page: https://fyycs.github.io/medclaw/.</p></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="topics-heading">
+      <h2 id="topics-heading">Research Topics</h2>
+      <div class="topic-pills"><a class="topic-pill" href="../topics/vision-medical-3d.html">Medical Imaging, Surgical Video, 3D Graphics &amp; Visual Representation</a><a class="topic-pill" href="../topics/self-evolving-agents.html">Self-Evolving Agents &amp; Agent Harnesses</a><a class="topic-pill" href="../topics/multimodal-video-image.html">Multimodal Video, Image Synthesis &amp; Visual Evaluation</a></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="bibtex-heading">
+      <h2 id="bibtex-heading">BibTeX Citation</h2>
+      <div class="bibtex-tabs" role="tablist" aria-label="BibTeX format tabs">
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-bibtex-exact" data-tab-target="panel-bibtex-exact">Canonical BibTeX (CITEME.bib)</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-bibtex-enriched" data-tab-target="panel-bibtex-enriched">Enriched BibTeX (Full Authors &amp; URLs)</button>
+      </div>
+
+      <div id="panel-bibtex-exact" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Exact CITEME.bib entry · fan2026medclaw</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-exact">Copy BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-exact">@article{fan2026medclaw,
+  title={MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning},
+  author={Fan, Yingying and Du, Penghui and Zhu, Leyan and He, Runze and Wu, Zimeng and Zhang, Yuxuan and Chen, Liang and Xie, Jiahao and Wang, Jiangtang and Shao, Shuai and others},
+  journal={arXiv preprint arXiv:2608.14015},
+  year={2026}
+}</code></pre>
+      </div>
+
+      <div id="panel-bibtex-enriched" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Enriched BibTeX (eprint, URL, full authors) · fan2026medclaw</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-enriched">@article{fan2026medclaw,
+  title={MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning},
+  author={Yingying Fan and Penghui Du and Leyan Zhu and Runze He and Zimeng Wu and Yuxuan Zhang and Liang Chen and Jiahao Xie and Jiangtang Wang and Shuai Shao and Anchao Yang and Yutong Bai and Yan Wang},
+  journal={arXiv preprint arXiv:2608.14015},
+  year={2026},
+  eprint={2608.14015},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  doi={10.48550/arxiv.2608.14015},
+  url={https://arxiv.org/abs/2608.14015}
+}</code></pre>
+      </div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related Papers in Same Topic</h2>
+      <div class="related-grid">
+        <article class="related-card">
+  <div class="related-meta">zheng2026emoreward · Nov 4, 2026 · arXiv:2611.06518</div>
+  <h3><a href="zheng2026emoreward.html">EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Mingzhe Zheng</span>, <span class="author-name">Yue Wu</span>, <span class="author-name">Jing Tan</span>, <span class="author-name">Chang Zou</span> <span class="author-more">+ 18 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhang2026rewardharness · May 9, 2026 · arXiv:2605.08703</div>
+  <h3><a href="zhang2026rewardharness.html">RewardHarness: Self-Evolving Agentic Post-Training</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Cong Wei</span>, <span class="author-name">Penghui Du</span>, <span class="author-name">Bo Li</span> <span class="author-more">+ 10 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">he2025plaicraft · May 19, 2025 · arXiv:2505.12707</div>
+  <h3><a href="he2025plaicraft.html">PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yingchen He</span>, <span class="author-name">Christian D. Weilbach</span>, <span class="author-name">Martyna E. Wojciechowska</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 6 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhangrewardharness · Jul 8, 2026</div>
+  <h3><a href="zhangrewardharness.html">RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Cong Wei</span>, <span class="author-name">Penghui Du</span>, <span class="author-name">Bo Li</span> <span class="author-more">+ 9 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">song2026dr · Aug 31, 2026 · arXiv:2609.00365</div>
+  <h3><a href="song2026dr.html">Dr. Claw: An AI Scientist Workspace for Vibe Research</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Dingjie Song</span>, <span class="author-name">Hanrong Zhang</span>, <span class="author-name">Dawei Liu</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 9 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">he2026vgi · Aug 20, 2026 · arXiv:2608.19583</div>
+  <h3><a href="he2026vgi.html">VGI-Bench: Probing Visual Intelligence in Video Generation Models</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Xuan He</span>, <span class="author-name">Cong Wei</span>, <span class="author-name">Yuhao Cheng</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 19 more</span></p>
+</article>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-23.
+    </div>
+    <div class="footer-links">
+      <a href="https://yuxuan.world">Homepage</a>
+      <a href="https://github.com/reacher-z">GitHub</a>
+      <a href="https://x.com/ReacherZhang">X / Twitter</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../llms-full.txt">llms-full.txt</a>
+      <a href="../api/v1/papers.json">API</a>
+      <a href="../feed.xml">Atom</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  if (!btn) return;
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem('citation-theme'); } catch(e) {}
+  if (saved === 'light' || saved === 'dark') {
+    root.setAttribute('data-theme', saved);
+    btn.textContent = saved === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+  }
+  btn.addEventListener('click', function(){
+    var current = root.getAttribute('data-theme');
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = current === 'dark' ? 'light' : (current === 'light' ? 'dark' : (prefersDark ? 'light' : 'dark'));
+    root.setAttribute('data-theme', next);
+    btn.textContent = next === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+    try { localStorage.setItem('citation-theme', next); } catch(e) {}
+  });
+})();
+</script>
+<script>
+(function(){
+  
+function copyTextToClipboard(text, btn) {
+  var original = btn.getAttribute('data-label') || btn.textContent;
+  btn.setAttribute('data-label', original);
+  function markCopied() {
+    btn.textContent = 'Copied!';
+    setTimeout(function(){ btn.textContent = original; }, 1600);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(markCopied, function(){
+      fallbackCopy(text, markCopied);
+    });
+  } else {
+    fallbackCopy(text, markCopied);
+  }
+}
+function fallbackCopy(text, done) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  document.body.removeChild(ta);
+  done();
+}
+
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest('.copy-btn');
+    if (btn) {
+      var targetId = btn.getAttribute('data-copy-target');
+      var el = targetId ? document.getElementById(targetId) : null;
+      if (el) copyTextToClipboard(el.textContent, btn);
+      return;
+    }
+    var tab = ev.target.closest('[data-tab-target]');
+    if (tab) {
+      var panelId = tab.getAttribute('data-tab-target');
+      var tabs = document.querySelectorAll('[data-tab-target]');
+      tabs.forEach(function(t){
+        var isCurrent = t === tab;
+        t.setAttribute('aria-selected', isCurrent ? 'true' : 'false');
+        var p = document.getElementById(t.getAttribute('data-tab-target'));
+        if (p) p.hidden = !isCurrent;
+      });
+    }
+  });
+  // Progressive enhancement: collapse enriched tab initially only when JS is active
+  var enrichedPanel = document.getElementById('panel-bibtex-enriched');
+  if (enrichedPanel) enrichedPanel.hidden = true;
+})();
+</script>
+</body>
+</html>

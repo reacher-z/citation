@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VGI-Bench: Probing Visual Intelligence in Video Generation Models (he2026vgi) — Yuxuan Zhang</title>
+  <meta name="description" content="Recent studies suggest that video generation models can exhibit certain forms of zero-shot visual reasoning through generated frames. Yet reliable evaluation remains challenging: benchmarks should adopt inputs aligned with the visual…">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://reacher-z.github.io/citation/papers/he2026vgi.html">
+  <link rel="alternate" type="text/markdown" title="Markdown version (he2026vgi.md)" href="he2026vgi.md">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX entry (he2026vgi.bib)" href="he2026vgi.bib">
+  <link rel="alternate" type="application/atom+xml" title="Yuxuan Zhang Publications Atom Feed" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Yuxuan Zhang Publications RSS Feed" href="../rss.xml">
+  <link rel="stylesheet" href="../style.css">
+  <!-- Google Scholar / Highwire Press Metadata -->
+  <meta name="citation_title" content="VGI-Bench: Probing Visual Intelligence in Video Generation Models">
+  <meta name="citation_author" content="Xuan He">
+  <meta name="citation_author" content="Cong Wei">
+  <meta name="citation_author" content="Yuhao Cheng">
+  <meta name="citation_author" content="Linrui Ma">
+  <meta name="citation_author" content="Yuxuan Zhang">
+  <meta name="citation_author" content="Zuojun Li">
+  <meta name="citation_author" content="Yuhao Wen">
+  <meta name="citation_author" content="Jize Jiang">
+  <meta name="citation_author" content="Zeyi Liu">
+  <meta name="citation_author" content="Yuren Hao">
+  <meta name="citation_author" content="Songcheng Cai">
+  <meta name="citation_author" content="Keming Wu">
+  <meta name="citation_author" content="Penghui Du">
+  <meta name="citation_author" content="Kai Zou">
+  <meta name="citation_author" content="Rui Yang">
+  <meta name="citation_author" content="Chenkai Sun">
+  <meta name="citation_author" content="Ke Yang">
+  <meta name="citation_author" content="Ping Nie">
+  <meta name="citation_author" content="Kelsey R Allen">
+  <meta name="citation_author" content="Chenglong Wang">
+  <meta name="citation_author" content="Michel Galley">
+  <meta name="citation_author" content="Jianfeng Gao">
+  <meta name="citation_author" content="ChengXiang Zhai">
+  <meta name="citation_publication_date" content="2026/08/20">
+  <meta name="citation_online_date" content="2026/08/20">
+  <meta name="citation_arxiv_id" content="2608.19583">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2608.19583.pdf">
+  <meta name="citation_abstract_html_url" content="https://reacher-z.github.io/citation/papers/he2026vgi.html">
+  <meta name="citation_doi" content="10.18653/2026.emnlp-main.1770">
+  <meta name="citation_journal_title" content="arXiv preprint arXiv:2608.19583">
+  <meta name="citation_keywords" content="video generation; visual reasoning; visual intelligence benchmark; failure analysis; denoising dynamics; Agent Benchmarks &amp; Real-World Evaluation; Multimodal Video, Image Synthesis &amp; Visual Evaluation; cs.CV; Computer Vision; cs.AI; Artificial Intelligence">
+  <!-- Dublin Core Metadata -->
+  <meta name="DC.title" content="VGI-Bench: Probing Visual Intelligence in Video Generation Models">
+  <meta name="DC.creator" content="Xuan He">
+  <meta name="DC.creator" content="Cong Wei">
+  <meta name="DC.creator" content="Yuhao Cheng">
+  <meta name="DC.creator" content="Linrui Ma">
+  <meta name="DC.creator" content="Yuxuan Zhang">
+  <meta name="DC.creator" content="Zuojun Li">
+  <meta name="DC.creator" content="Yuhao Wen">
+  <meta name="DC.creator" content="Jize Jiang">
+  <meta name="DC.creator" content="Zeyi Liu">
+  <meta name="DC.creator" content="Yuren Hao">
+  <meta name="DC.creator" content="Songcheng Cai">
+  <meta name="DC.creator" content="Keming Wu">
+  <meta name="DC.creator" content="Penghui Du">
+  <meta name="DC.creator" content="Kai Zou">
+  <meta name="DC.creator" content="Rui Yang">
+  <meta name="DC.creator" content="Chenkai Sun">
+  <meta name="DC.creator" content="Ke Yang">
+  <meta name="DC.creator" content="Ping Nie">
+  <meta name="DC.creator" content="Kelsey R Allen">
+  <meta name="DC.creator" content="Chenglong Wang">
+  <meta name="DC.creator" content="Michel Galley">
+  <meta name="DC.creator" content="Jianfeng Gao">
+  <meta name="DC.creator" content="ChengXiang Zhai">
+  <meta name="DC.date" content="2026-08-20">
+  <meta name="DC.identifier" content="https://reacher-z.github.io/citation/papers/he2026vgi.html">
+  <meta name="DC.identifier" content="arXiv:2608.19583">
+  <meta name="DC.identifier" content="doi:10.18653/2026.emnlp-main.1770">
+  <meta name="DC.description" content="Recent studies suggest that video generation models can exhibit certain forms of zero-shot visual reasoning through generated frames. Yet reliable evaluation remains challenging: benchmarks should adopt inputs aligned with the visual priors of current video models, require valid evolving processes rather than only plausible final states, and calibrate task difficulty to remain challenging yet partly feasible. To this end, we introduce VGI-bench, containing 27 tasks and 810 instances, organized by a two-level taxonomy of task domains and skill tags for fine-grained evaluation of visual reasoning capabilities of video generation models. Our evaluations show that current generative systems can solve a subset of visually grounded reasoning tasks, but remain far from reliable, with even the strongest model, Seedance 2.0, achieving only 51.0% under our evaluation criteria. Our analysis further explore the output failure modes, input condition sensitivity, performance transfer boundary from synthetic fine-tuning, and internal denoising perspective revealing limited self-correction, where later steps mainly refine early hypotheses rather than correct reasoning errors. We hope VGI-bench will help stimulate the development of next-generation video generation models. Website: https://hexuan21.github.io/VGI-Bench/">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.language" content="en">
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Yuxuan Zhang Citation Index">
+  <meta property="og:title" content="VGI-Bench: Probing Visual Intelligence in Video Generation Models">
+  <meta property="og:description" content="Recent studies suggest that video generation models can exhibit certain forms of zero-shot visual reasoning through generated frames. Yet reliable evaluation remains challenging: benchmarks should adopt inputs aligned with the visual…">
+  <meta property="og:url" content="https://reacher-z.github.io/citation/papers/he2026vgi.html">
+  <meta property="article:published_time" content="2026-08-20">
+  <meta property="article:author" content="Xuan He">
+  <meta property="article:author" content="Cong Wei">
+  <meta property="article:author" content="Yuhao Cheng">
+  <meta property="article:author" content="Linrui Ma">
+  <meta property="article:author" content="Yuxuan Zhang">
+  <meta property="article:author" content="Zuojun Li">
+  <meta property="article:author" content="Yuhao Wen">
+  <meta property="article:author" content="Jize Jiang">
+  <meta property="article:author" content="Zeyi Liu">
+  <meta property="article:author" content="Yuren Hao">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="@ReacherZhang">
+  <meta name="twitter:title" content="VGI-Bench: Probing Visual Intelligence in Video Generation Models">
+  <meta name="twitter:description" content="Recent studies suggest that video generation models can exhibit certain forms of zero-shot visual reasoning through generated frames. Yet reliable evaluation remains challenging: benchmarks should adopt inputs aligned with the visual…">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://reacher-z.github.io/citation/papers/he2026vgi.html#article",
+  "headline": "VGI-Bench: Probing Visual Intelligence in Video Generation Models",
+  "name": "VGI-Bench: Probing Visual Intelligence in Video Generation Models",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Xuan He"
+    },
+    {
+      "@type": "Person",
+      "name": "Cong Wei"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuhao Cheng"
+    },
+    {
+      "@type": "Person",
+      "name": "Linrui Ma"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuxuan Zhang",
+      "url": "https://yuxuan.world",
+      "sameAs": [
+        "https://github.com/reacher-z",
+        "https://yuxuan.world",
+        "https://x.com/ReacherZhang"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Zuojun Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuhao Wen"
+    },
+    {
+      "@type": "Person",
+      "name": "Jize Jiang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zeyi Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuren Hao"
+    },
+    {
+      "@type": "Person",
+      "name": "Songcheng Cai"
+    },
+    {
+      "@type": "Person",
+      "name": "Keming Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Penghui Du"
+    },
+    {
+      "@type": "Person",
+      "name": "Kai Zou"
+    },
+    {
+      "@type": "Person",
+      "name": "Rui Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Chenkai Sun"
+    },
+    {
+      "@type": "Person",
+      "name": "Ke Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Ping Nie"
+    },
+    {
+      "@type": "Person",
+      "name": "Kelsey R Allen"
+    },
+    {
+      "@type": "Person",
+      "name": "Chenglong Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Michel Galley"
+    },
+    {
+      "@type": "Person",
+      "name": "Jianfeng Gao"
+    },
+    {
+      "@type": "Person",
+      "name": "ChengXiang Zhai"
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "BibTeX Citekey",
+      "value": "he2026vgi"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "arXiv",
+      "value": "arXiv:2608.19583"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.18653/2026.emnlp-main.1770"
+    }
+  ],
+  "url": "https://reacher-z.github.io/citation/papers/he2026vgi.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://reacher-z.github.io/citation/papers/he2026vgi.html"
+  },
+  "inLanguage": "en",
+  "keywords": [
+    "video generation",
+    "visual reasoning",
+    "visual intelligence benchmark",
+    "failure analysis",
+    "denoising dynamics",
+    "Agent Benchmarks & Real-World Evaluation",
+    "Multimodal Video, Image Synthesis & Visual Evaluation",
+    "cs.CV",
+    "Computer Vision",
+    "cs.AI",
+    "Artificial Intelligence"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Yuxuan Zhang Research Publication & Citation Catalog",
+    "url": "https://reacher-z.github.io/citation/"
+  },
+  "datePublished": "2026-08-20",
+  "dateModified": "2026-08-26",
+  "abstract": "Recent studies suggest that video generation models can exhibit certain forms of zero-shot visual reasoning through generated frames. Yet reliable evaluation remains challenging: benchmarks should adopt inputs aligned with the visual priors of current video models, require valid evolving processes rather than only plausible final states, and calibrate task difficulty to remain challenging yet partly feasible. To this end, we introduce VGI-bench, containing 27 tasks and 810 instances, organized by a two-level taxonomy of task domains and skill tags for fine-grained evaluation of visual reasoning capabilities of video generation models. Our evaluations show that current generative systems can solve a subset of visually grounded reasoning tasks, but remain far from reliable, with even the strongest model, Seedance 2.0, achieving only 51.0% under our evaluation criteria. Our analysis further explore the output failure modes, input condition sensitivity, performance transfer boundary from synthetic fine-tuning, and internal denoising perspective revealing limited self-correction, where later steps mainly refine early hypotheses rather than correct reasoning errors. We hope VGI-bench will help stimulate the development of next-generation video generation models. Website: https://hexuan21.github.io/VGI-Bench/",
+  "description": "Recent studies suggest that video generation models can exhibit certain forms of zero-shot visual reasoning through generated frames. Yet reliable evaluation remains challenging: benchmarks should adopt inputs aligned with the visual…",
+  "sameAs": [
+    "https://arxiv.org/abs/2608.19583",
+    "https://arxiv.org/html/2608.19583",
+    "https://hexuan21.github.io/VGI-Bench/",
+    "https://doi.org/10.18653/2026.emnlp-main.1770"
+  ],
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://arxiv.org/pdf/2608.19583.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "publication": {
+    "@type": "Periodical",
+    "name": "EMNLP 2026"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://reacher-z.github.io/citation/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Agent Benchmarks & Real-World Evaluation",
+      "item": "https://reacher-z.github.io/citation/topics/agent-benchmarks.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "VGI-Bench: Probing Visual Intelligence in Video Generation Models",
+      "item": "https://reacher-z.github.io/citation/papers/he2026vgi.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="../index.html">
+      <span>Yuxuan Zhang</span>
+      <span class="site-brand-sub">/ citation</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html#topics">Topics</a>
+      <a href="../index.html#papers">Papers</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../api/v1/papers.json">JSON API</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../feed.xml">Atom Feed</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme: Auto</button>
+    </nav>
+  </div>
+</header>
+<main id="main-content" class="container container-narrow">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a><span class="breadcrumb-sep">/</span><a href="../topics/agent-benchmarks.html">Agent Benchmarks &amp; Real-World Evaluation</a><span class="breadcrumb-sep">/</span><span aria-current="page">he2026vgi</span>
+  </nav>
+
+  <article>
+    <header class="paper-detail-header">
+      <div class="paper-badges"><span class="badge badge-year">2026</span><span class="badge badge-key">he2026vgi</span><span class="badge badge-venue">EMNLP 2026</span><span class="badge badge-arxiv">arXiv:2608.19583</span><span class="badge">cs.CV</span><span class="badge">cs.AI</span></div>
+      <h1 class="paper-detail-title">VGI-Bench: Probing Visual Intelligence in Video Generation Models</h1>
+      <p class="paper-detail-authors"><span class="author-name">Xuan He</span>, <span class="author-name">Cong Wei</span>, <span class="author-name">Yuhao Cheng</span>, <span class="author-name">Linrui Ma</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Zuojun Li</span>, <span class="author-name">Yuhao Wen</span>, <span class="author-name">Jize Jiang</span>, <span class="author-name">Zeyi Liu</span>, <span class="author-name">Yuren Hao</span>, <span class="author-name">Songcheng Cai</span>, <span class="author-name">Keming Wu</span>, <span class="author-name">Penghui Du</span>, <span class="author-name">Kai Zou</span>, <span class="author-name">Rui Yang</span>, <span class="author-name">Chenkai Sun</span>, <span class="author-name">Ke Yang</span>, <span class="author-name">Ping Nie</span>, <span class="author-name">Kelsey R Allen</span>, <span class="author-name">Chenglong Wang</span>, <span class="author-name">Michel Galley</span>, <span class="author-name">Jianfeng Gao</span>, <span class="author-name">ChengXiang Zhai</span></p>
+      <div class="meta-table">
+        <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>he2026vgi</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Aug 20, 2026</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">EMNLP 2026</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2608.19583" rel="noopener">arXiv:2608.19583</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.18653/2026.emnlp-main.1770" rel="noopener">10.18653/2026.emnlp-main.1770</a></div></div>
+      </div>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2608.19583" rel="noopener">arXiv Abstract</a><a class="btn" href="https://arxiv.org/pdf/2608.19583.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2608.19583" rel="noopener">arXiv HTML</a><a class="btn" href="https://hexuan21.github.io/VGI-Bench/" rel="noopener">Project Page</a><a class="btn" href="he2026vgi.md">Markdown (.md)</a><a class="btn" href="he2026vgi.bib">BibTeX (.bib)</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+      </div>
+    </header>
+
+    <section class="detail-section" aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <div class="abstract-box"><p>Recent studies suggest that video generation models can exhibit certain forms of zero-shot visual reasoning through generated frames. Yet reliable evaluation remains challenging: benchmarks should adopt inputs aligned with the visual priors of current video models, require valid evolving processes rather than only plausible final states, and calibrate task difficulty to remain challenging yet partly feasible. To this end, we introduce VGI-bench, containing 27 tasks and 810 instances, organized by a two-level taxonomy of task domains and skill tags for fine-grained evaluation of visual reasoning capabilities of video generation models. Our evaluations show that current generative systems can solve a subset of visually grounded reasoning tasks, but remain far from reliable, with even the strongest model, Seedance 2.0, achieving only 51.0% under our evaluation criteria. Our analysis further explore the output failure modes, input condition sensitivity, performance transfer boundary from synthetic fine-tuning, and internal denoising perspective revealing limited self-correction, where later steps mainly refine early hypotheses rather than correct reasoning errors. We hope VGI-bench will help stimulate the development of next-generation video generation models. Website: https://hexuan21.github.io/VGI-Bench/</p></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="topics-heading">
+      <h2 id="topics-heading">Research Topics</h2>
+      <div class="topic-pills"><a class="topic-pill" href="../topics/agent-benchmarks.html">Agent Benchmarks &amp; Real-World Evaluation</a><a class="topic-pill" href="../topics/multimodal-video-image.html">Multimodal Video, Image Synthesis &amp; Visual Evaluation</a></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="bibtex-heading">
+      <h2 id="bibtex-heading">BibTeX Citation</h2>
+      <div class="bibtex-tabs" role="tablist" aria-label="BibTeX format tabs">
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-bibtex-exact" data-tab-target="panel-bibtex-exact">Canonical BibTeX (CITEME.bib)</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-bibtex-enriched" data-tab-target="panel-bibtex-enriched">Enriched BibTeX (Full Authors &amp; URLs)</button>
+      </div>
+
+      <div id="panel-bibtex-exact" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Exact CITEME.bib entry · he2026vgi</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-exact">Copy BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-exact">@article{he2026vgi,
+  title={VGI-BENCH: Probing Visual Intelligence in Video Generation Models},
+  author={He, Xuan and Wei, Cong and Cheng, Yuhao and Ma, Linrui and Zhang, Yuxuan and Li, Zuojun and Wen, Yuhao and Liu, Zeyi and Hao, Yuren and Cai, Songcheng and others},
+  journal={arXiv preprint arXiv:2608.19583},
+  year={2026}
+}</code></pre>
+      </div>
+
+      <div id="panel-bibtex-enriched" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Enriched BibTeX (eprint, URL, full authors) · he2026vgi</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-enriched">@article{he2026vgi,
+  title={VGI-Bench: Probing Visual Intelligence in Video Generation Models},
+  author={Xuan He and Cong Wei and Yuhao Cheng and Linrui Ma and Yuxuan Zhang and Zuojun Li and Yuhao Wen and Jize Jiang and Zeyi Liu and Yuren Hao and Songcheng Cai and Keming Wu and Penghui Du and Kai Zou and Rui Yang and Chenkai Sun and Ke Yang and Ping Nie and Kelsey R Allen and Chenglong Wang and Michel Galley and Jianfeng Gao and ChengXiang Zhai},
+  journal={arXiv preprint arXiv:2608.19583},
+  year={2026},
+  eprint={2608.19583},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  doi={10.18653/2026.emnlp-main.1770},
+  url={https://arxiv.org/abs/2608.19583}
+}</code></pre>
+      </div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related Papers in Same Topic</h2>
+      <div class="related-grid">
+        <article class="related-card">
+  <div class="related-meta">cao2026longbanana · Nov 4, 2026 · arXiv:2611.06856</div>
+  <h3><a href="cao2026longbanana.html">LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Haoxiang Cao</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Penghui Du</span>, <span class="author-name">Bo Li</span> <span class="author-more">+ 15 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zheng2026emoreward · Nov 4, 2026 · arXiv:2611.06518</div>
+  <h3><a href="zheng2026emoreward.html">EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Mingzhe Zheng</span>, <span class="author-name">Yue Wu</span>, <span class="author-name">Jing Tan</span>, <span class="author-name">Chang Zou</span> <span class="author-more">+ 18 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">fan2026medclaw · Aug 14, 2026 · arXiv:2608.14015</div>
+  <h3><a href="fan2026medclaw.html">MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yingying Fan</span>, <span class="author-name">Penghui Du</span>, <span class="author-name">Leyan Zhu</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 9 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhang2026rewardharness · May 9, 2026 · arXiv:2605.08703</div>
+  <h3><a href="zhang2026rewardharness.html">RewardHarness: Self-Evolving Agentic Post-Training</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Cong Wei</span>, <span class="author-name">Penghui Du</span>, <span class="author-name">Bo Li</span> <span class="author-more">+ 10 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhang2026watch · Apr 6, 2026 · arXiv:2604.05117</div>
+  <h3><a href="zhang2026watch.html">Watch Before You Answer: Learning from Visually Grounded Post-Training</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">EunJeong Hwang</span>, <span class="author-name">Huaisong Zhang</span>, <span class="author-name">Penghui Du</span> <span class="author-more">+ 7 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">he2025videoscore2 · Sep 26, 2025 · arXiv:2509.22799</div>
+  <h3><a href="he2025videoscore2.html">VideoScore2: Think before You Score in Generative Video Evaluation</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Xuan He</span>, <span class="author-name">Dongfu Jiang</span>, <span class="author-name">Ping Nie</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 20 more</span></p>
+</article>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-23.
+    </div>
+    <div class="footer-links">
+      <a href="https://yuxuan.world">Homepage</a>
+      <a href="https://github.com/reacher-z">GitHub</a>
+      <a href="https://x.com/ReacherZhang">X / Twitter</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../llms-full.txt">llms-full.txt</a>
+      <a href="../api/v1/papers.json">API</a>
+      <a href="../feed.xml">Atom</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  if (!btn) return;
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem('citation-theme'); } catch(e) {}
+  if (saved === 'light' || saved === 'dark') {
+    root.setAttribute('data-theme', saved);
+    btn.textContent = saved === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+  }
+  btn.addEventListener('click', function(){
+    var current = root.getAttribute('data-theme');
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = current === 'dark' ? 'light' : (current === 'light' ? 'dark' : (prefersDark ? 'light' : 'dark'));
+    root.setAttribute('data-theme', next);
+    btn.textContent = next === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+    try { localStorage.setItem('citation-theme', next); } catch(e) {}
+  });
+})();
+</script>
+<script>
+(function(){
+  
+function copyTextToClipboard(text, btn) {
+  var original = btn.getAttribute('data-label') || btn.textContent;
+  btn.setAttribute('data-label', original);
+  function markCopied() {
+    btn.textContent = 'Copied!';
+    setTimeout(function(){ btn.textContent = original; }, 1600);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(markCopied, function(){
+      fallbackCopy(text, markCopied);
+    });
+  } else {
+    fallbackCopy(text, markCopied);
+  }
+}
+function fallbackCopy(text, done) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  document.body.removeChild(ta);
+  done();
+}
+
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest('.copy-btn');
+    if (btn) {
+      var targetId = btn.getAttribute('data-copy-target');
+      var el = targetId ? document.getElementById(targetId) : null;
+      if (el) copyTextToClipboard(el.textContent, btn);
+      return;
+    }
+    var tab = ev.target.closest('[data-tab-target]');
+    if (tab) {
+      var panelId = tab.getAttribute('data-tab-target');
+      var tabs = document.querySelectorAll('[data-tab-target]');
+      tabs.forEach(function(t){
+        var isCurrent = t === tab;
+        t.setAttribute('aria-selected', isCurrent ? 'true' : 'false');
+        var p = document.getElementById(t.getAttribute('data-tab-target'));
+        if (p) p.hidden = !isCurrent;
+      });
+    }
+  });
+  // Progressive enhancement: collapse enriched tab initially only when JS is active
+  var enrichedPanel = document.getElementById('panel-bibtex-enriched');
+  if (enrichedPanel) enrichedPanel.hidden = true;
+})();
+</script>
+</body>
+</html>

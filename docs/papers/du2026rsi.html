@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement (du2026rsi) — Yuxuan Zhang</title>
+  <meta name="description" content="Recursive self-improvement (RSI) seeks to enable AI systems to participate in improving their own capabilities. A concrete pathway is autonomous model development, where agents iteratively explore post-training strategies to improve a base…">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://reacher-z.github.io/citation/papers/du2026rsi.html">
+  <link rel="alternate" type="text/markdown" title="Markdown version (du2026rsi.md)" href="du2026rsi.md">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX entry (du2026rsi.bib)" href="du2026rsi.bib">
+  <link rel="alternate" type="application/atom+xml" title="Yuxuan Zhang Publications Atom Feed" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Yuxuan Zhang Publications RSS Feed" href="../rss.xml">
+  <link rel="stylesheet" href="../style.css">
+  <!-- Google Scholar / Highwire Press Metadata -->
+  <meta name="citation_title" content="RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement">
+  <meta name="citation_author" content="Yaxin Du">
+  <meta name="citation_author" content="Xiyuan Yang">
+  <meta name="citation_author" content="Zhifan Zhou">
+  <meta name="citation_author" content="Yujie Ge">
+  <meta name="citation_author" content="Cheng Wang">
+  <meta name="citation_author" content="Jiajun Wang">
+  <meta name="citation_author" content="Sijie Chen">
+  <meta name="citation_author" content="Zehui Liu">
+  <meta name="citation_author" content="Yuxin Zhang">
+  <meta name="citation_author" content="Weicheng Gu">
+  <meta name="citation_author" content="Julian Zhang">
+  <meta name="citation_author" content="Zixing Lei">
+  <meta name="citation_author" content="Siheng Chen">
+  <meta name="citation_publication_date" content="2026/09/28">
+  <meta name="citation_online_date" content="2026/09/28">
+  <meta name="citation_arxiv_id" content="2609.35561">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2609.35561.pdf">
+  <meta name="citation_abstract_html_url" content="https://reacher-z.github.io/citation/papers/du2026rsi.html">
+  <meta name="citation_doi" content="10.48550/arxiv.2609.35561">
+  <meta name="citation_journal_title" content="arXiv preprint arXiv:2609.35561">
+  <meta name="citation_keywords" content="recursive self-improvement; autonomous post-training; Experiment OS; research DAG; anti-hacking; Self-Evolving Agents &amp; Agent Harnesses; Post-Training, Reward Modeling &amp; Reasoning; Scientific AI, Peer Review &amp; Academic Workflows; cs.AI; Artificial Intelligence">
+  <!-- Dublin Core Metadata -->
+  <meta name="DC.title" content="RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement">
+  <meta name="DC.creator" content="Yaxin Du">
+  <meta name="DC.creator" content="Xiyuan Yang">
+  <meta name="DC.creator" content="Zhifan Zhou">
+  <meta name="DC.creator" content="Yujie Ge">
+  <meta name="DC.creator" content="Cheng Wang">
+  <meta name="DC.creator" content="Jiajun Wang">
+  <meta name="DC.creator" content="Sijie Chen">
+  <meta name="DC.creator" content="Zehui Liu">
+  <meta name="DC.creator" content="Yuxin Zhang">
+  <meta name="DC.creator" content="Weicheng Gu">
+  <meta name="DC.creator" content="Julian Zhang">
+  <meta name="DC.creator" content="Zixing Lei">
+  <meta name="DC.creator" content="Siheng Chen">
+  <meta name="DC.date" content="2026-09-28">
+  <meta name="DC.identifier" content="https://reacher-z.github.io/citation/papers/du2026rsi.html">
+  <meta name="DC.identifier" content="arXiv:2609.35561">
+  <meta name="DC.identifier" content="doi:10.48550/arxiv.2609.35561">
+  <meta name="DC.description" content="Recursive self-improvement (RSI) seeks to enable AI systems to participate in improving their own capabilities. A concrete pathway is autonomous model development, where agents iteratively explore post-training strategies to improve a base model. This setting faces two challenges: agents may exploit open-ended experimental actions through hacking, and repeated experimentation may lead to strategy lock-in, where an early direction is refined rather than reconsidered. We introduce RSI-Master, which addresses the two challenges at two levels: regularize step-wise actions, avoiding hacking behaviors, and promote well-structured exploration of research directions, avoiding strategy lock-in. RSI-Master consists of an Experiment OS, which enables regularized experimental actions and maintains persistent, traceable experimental records, and Reviewer-Guided Research Orchestration, which organizes Workers and Reviewers in a dynamically growing research DAG. Workers explore diverse research directions and Reviewers compare evidence across related experiments for subsequent explorations. On PostTrainBench with Qwen3-4B-Base, it averages 54.49 versus 46.53 for the strongest agent baseline, with a 0.0% hacking rate. Scaling to 35B model, RSI-Master surpasses the human-developed Instruct model on LiveCodeBench-v6 (41.21 vs. 37.36) and SciCode, and reaches a nonzero score on HorizonMath, a benchmark of unsolved research problems on which most frontier models score near zero.">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.language" content="en">
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Yuxuan Zhang Citation Index">
+  <meta property="og:title" content="RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement">
+  <meta property="og:description" content="Recursive self-improvement (RSI) seeks to enable AI systems to participate in improving their own capabilities. A concrete pathway is autonomous model development, where agents iteratively explore post-training strategies to improve a base…">
+  <meta property="og:url" content="https://reacher-z.github.io/citation/papers/du2026rsi.html">
+  <meta property="article:published_time" content="2026-09-28">
+  <meta property="article:author" content="Yaxin Du">
+  <meta property="article:author" content="Xiyuan Yang">
+  <meta property="article:author" content="Zhifan Zhou">
+  <meta property="article:author" content="Yujie Ge">
+  <meta property="article:author" content="Cheng Wang">
+  <meta property="article:author" content="Jiajun Wang">
+  <meta property="article:author" content="Sijie Chen">
+  <meta property="article:author" content="Zehui Liu">
+  <meta property="article:author" content="Yuxin Zhang">
+  <meta property="article:author" content="Weicheng Gu">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="@ReacherZhang">
+  <meta name="twitter:title" content="RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement">
+  <meta name="twitter:description" content="Recursive self-improvement (RSI) seeks to enable AI systems to participate in improving their own capabilities. A concrete pathway is autonomous model development, where agents iteratively explore post-training strategies to improve a base…">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://reacher-z.github.io/citation/papers/du2026rsi.html#article",
+  "headline": "RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement",
+  "name": "RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yaxin Du"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiyuan Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhifan Zhou"
+    },
+    {
+      "@type": "Person",
+      "name": "Yujie Ge"
+    },
+    {
+      "@type": "Person",
+      "name": "Cheng Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiajun Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Sijie Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Zehui Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuxin Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Weicheng Gu"
+    },
+    {
+      "@type": "Person",
+      "name": "Julian Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zixing Lei"
+    },
+    {
+      "@type": "Person",
+      "name": "Siheng Chen"
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "BibTeX Citekey",
+      "value": "du2026rsi"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "arXiv",
+      "value": "arXiv:2609.35561"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arxiv.2609.35561"
+    }
+  ],
+  "url": "https://reacher-z.github.io/citation/papers/du2026rsi.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://reacher-z.github.io/citation/papers/du2026rsi.html"
+  },
+  "inLanguage": "en",
+  "keywords": [
+    "recursive self-improvement",
+    "autonomous post-training",
+    "Experiment OS",
+    "research DAG",
+    "anti-hacking",
+    "Self-Evolving Agents & Agent Harnesses",
+    "Post-Training, Reward Modeling & Reasoning",
+    "Scientific AI, Peer Review & Academic Workflows",
+    "cs.AI",
+    "Artificial Intelligence"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Yuxuan Zhang Research Publication & Citation Catalog",
+    "url": "https://reacher-z.github.io/citation/"
+  },
+  "datePublished": "2026-09-28",
+  "dateModified": "2026-09-30",
+  "abstract": "Recursive self-improvement (RSI) seeks to enable AI systems to participate in improving their own capabilities. A concrete pathway is autonomous model development, where agents iteratively explore post-training strategies to improve a base model. This setting faces two challenges: agents may exploit open-ended experimental actions through hacking, and repeated experimentation may lead to strategy lock-in, where an early direction is refined rather than reconsidered. We introduce RSI-Master, which addresses the two challenges at two levels: regularize step-wise actions, avoiding hacking behaviors, and promote well-structured exploration of research directions, avoiding strategy lock-in. RSI-Master consists of an Experiment OS, which enables regularized experimental actions and maintains persistent, traceable experimental records, and Reviewer-Guided Research Orchestration, which organizes Workers and Reviewers in a dynamically growing research DAG. Workers explore diverse research directions and Reviewers compare evidence across related experiments for subsequent explorations. On PostTrainBench with Qwen3-4B-Base, it averages 54.49 versus 46.53 for the strongest agent baseline, with a 0.0% hacking rate. Scaling to 35B model, RSI-Master surpasses the human-developed Instruct model on LiveCodeBench-v6 (41.21 vs. 37.36) and SciCode, and reaches a nonzero score on HorizonMath, a benchmark of unsolved research problems on which most frontier models score near zero.",
+  "description": "Recursive self-improvement (RSI) seeks to enable AI systems to participate in improving their own capabilities. A concrete pathway is autonomous model development, where agents iteratively explore post-training strategies to improve a base…",
+  "sameAs": [
+    "https://arxiv.org/abs/2609.35561",
+    "https://arxiv.org/html/2609.35561",
+    "https://doi.org/10.48550/arxiv.2609.35561"
+  ],
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://arxiv.org/pdf/2609.35561.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "publication": {
+    "@type": "Periodical",
+    "name": "arXiv preprint arXiv:2609.35561"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://reacher-z.github.io/citation/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Self-Evolving Agents & Agent Harnesses",
+      "item": "https://reacher-z.github.io/citation/topics/self-evolving-agents.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement",
+      "item": "https://reacher-z.github.io/citation/papers/du2026rsi.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="../index.html">
+      <span>Yuxuan Zhang</span>
+      <span class="site-brand-sub">/ citation</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html#topics">Topics</a>
+      <a href="../index.html#papers">Papers</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../api/v1/papers.json">JSON API</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../feed.xml">Atom Feed</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme: Auto</button>
+    </nav>
+  </div>
+</header>
+<main id="main-content" class="container container-narrow">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a><span class="breadcrumb-sep">/</span><a href="../topics/self-evolving-agents.html">Self-Evolving Agents &amp; Agent Harnesses</a><span class="breadcrumb-sep">/</span><span aria-current="page">du2026rsi</span>
+  </nav>
+
+  <article>
+    <header class="paper-detail-header">
+      <div class="paper-badges"><span class="badge badge-year">2026</span><span class="badge badge-key">du2026rsi</span><span class="badge badge-arxiv">arXiv:2609.35561</span><span class="badge">cs.AI</span></div>
+      <h1 class="paper-detail-title">RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement</h1>
+      <p class="paper-detail-authors"><span class="author-name">Yaxin Du</span>, <span class="author-name">Xiyuan Yang</span>, <span class="author-name">Zhifan Zhou</span>, <span class="author-name">Yujie Ge</span>, <span class="author-name">Cheng Wang</span>, <span class="author-name">Jiajun Wang</span>, <span class="author-name">Sijie Chen</span>, <span class="author-name">Zehui Liu</span>, <span class="author-name">Yuxin Zhang</span>, <span class="author-name">Weicheng Gu</span>, <span class="author-name">Julian Zhang</span>, <span class="author-name">Zixing Lei</span>, <span class="author-name">Siheng Chen</span></p>
+      <div class="meta-table">
+        <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>du2026rsi</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Sep 28, 2026</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">arXiv preprint arXiv:2609.35561</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2609.35561" rel="noopener">arXiv:2609.35561</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.48550/arxiv.2609.35561" rel="noopener">10.48550/arxiv.2609.35561</a></div></div>
+      </div>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2609.35561" rel="noopener">arXiv Abstract</a><a class="btn" href="https://arxiv.org/pdf/2609.35561.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2609.35561" rel="noopener">arXiv HTML</a><a class="btn" href="du2026rsi.md">Markdown (.md)</a><a class="btn" href="du2026rsi.bib">BibTeX (.bib)</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+      </div>
+    </header>
+
+    <section class="detail-section" aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <div class="abstract-box"><p>Recursive self-improvement (RSI) seeks to enable AI systems to participate in improving their own capabilities. A concrete pathway is autonomous model development, where agents iteratively explore post-training strategies to improve a base model. This setting faces two challenges: agents may exploit open-ended experimental actions through hacking, and repeated experimentation may lead to strategy lock-in, where an early direction is refined rather than reconsidered. We introduce RSI-Master, which addresses the two challenges at two levels: regularize step-wise actions, avoiding hacking behaviors, and promote well-structured exploration of research directions, avoiding strategy lock-in. RSI-Master consists of an Experiment OS, which enables regularized experimental actions and maintains persistent, traceable experimental records, and Reviewer-Guided Research Orchestration, which organizes Workers and Reviewers in a dynamically growing research DAG. Workers explore diverse research directions and Reviewers compare evidence across related experiments for subsequent explorations. On PostTrainBench with Qwen3-4B-Base, it averages 54.49 versus 46.53 for the strongest agent baseline, with a 0.0% hacking rate. Scaling to 35B model, RSI-Master surpasses the human-developed Instruct model on LiveCodeBench-v6 (41.21 vs. 37.36) and SciCode, and reaches a nonzero score on HorizonMath, a benchmark of unsolved research problems on which most frontier models score near zero.</p></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="topics-heading">
+      <h2 id="topics-heading">Research Topics</h2>
+      <div class="topic-pills"><a class="topic-pill" href="../topics/self-evolving-agents.html">Self-Evolving Agents &amp; Agent Harnesses</a><a class="topic-pill" href="../topics/post-training-reasoning.html">Post-Training, Reward Modeling &amp; Reasoning</a><a class="topic-pill" href="../topics/scientific-academic-ai.html">Scientific AI, Peer Review &amp; Academic Workflows</a></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="bibtex-heading">
+      <h2 id="bibtex-heading">BibTeX Citation</h2>
+      <div class="bibtex-tabs" role="tablist" aria-label="BibTeX format tabs">
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-bibtex-exact" data-tab-target="panel-bibtex-exact">Canonical BibTeX (CITEME.bib)</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-bibtex-enriched" data-tab-target="panel-bibtex-enriched">Enriched BibTeX (Full Authors &amp; URLs)</button>
+      </div>
+
+      <div id="panel-bibtex-exact" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Exact CITEME.bib entry · du2026rsi</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-exact">Copy BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-exact">@article{du2026rsi,
+  title={RSI-Master: Structuring experiments to guide autonomous model improvement},
+  author={Du, Yaxin and Yang, Xiyuan and Zhou, Zhifan and Ge, Yujie and Wang, Cheng and Wang, Jiajun and Chen, Sijie and Liu, Zehui and Zhang, Yuxin and Gu, Weicheng and others},
+  journal={arXiv preprint arXiv:2609.35561},
+  year={2026}
+}</code></pre>
+      </div>
+
+      <div id="panel-bibtex-enriched" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Enriched BibTeX (eprint, URL, full authors) · du2026rsi</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-enriched">@article{du2026rsi,
+  title={RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement},
+  author={Yaxin Du and Xiyuan Yang and Zhifan Zhou and Yujie Ge and Cheng Wang and Jiajun Wang and Sijie Chen and Zehui Liu and Yuxin Zhang and Weicheng Gu and Julian Zhang and Zixing Lei and Siheng Chen},
+  journal={arXiv preprint arXiv:2609.35561},
+  year={2026},
+  eprint={2609.35561},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  doi={10.48550/arxiv.2609.35561},
+  url={https://arxiv.org/abs/2609.35561}
+}</code></pre>
+      </div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related Papers in Same Topic</h2>
+      <div class="related-grid">
+        <article class="related-card">
+  <div class="related-meta">zheng2026emoreward · Nov 4, 2026 · arXiv:2611.06518</div>
+  <h3><a href="zheng2026emoreward.html">EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Mingzhe Zheng</span>, <span class="author-name">Yue Wu</span>, <span class="author-name">Jing Tan</span>, <span class="author-name">Chang Zou</span> <span class="author-more">+ 18 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">liang2026stoploss · Oct 18, 2026 · arXiv:2610.25525</div>
+  <h3><a href="liang2026stoploss.html">StopLoss: Teaching Agents to Predict Failure and Stop Early</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Jiarong Liang</span>, <span class="author-name">Xueguang Ma</span>, <span class="author-name">Dongfu Jiang</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 2 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">song2026dr · Aug 31, 2026 · arXiv:2609.00365</div>
+  <h3><a href="song2026dr.html">Dr. Claw: An AI Scientist Workspace for Vibe Research</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Dingjie Song</span>, <span class="author-name">Hanrong Zhang</span>, <span class="author-name">Dawei Liu</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 9 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">wang2026function · Jul 14, 2026 · arXiv:2607.12463</div>
+  <h3><a href="wang2026function.html">Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yubo Wang</span>, <span class="author-name">Jiarong Liang</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Xuye Liu</span> <span class="author-more">+ 4 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhang2026rewardharness · May 9, 2026 · arXiv:2605.08703</div>
+  <h3><a href="zhang2026rewardharness.html">RewardHarness: Self-Evolving Agentic Post-Training</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Cong Wei</span>, <span class="author-name">Penghui Du</span>, <span class="author-name">Bo Li</span> <span class="author-more">+ 10 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">yang2026iquest · Oct 22, 2026 · arXiv:2610.30949</div>
+  <h3><a href="yang2026iquest.html">IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">A. Jian Yang</span>, <span class="author-name">An Huang</span>, <span class="author-name">Bo Dan</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 173 more</span></p>
+</article>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-23.
+    </div>
+    <div class="footer-links">
+      <a href="https://yuxuan.world">Homepage</a>
+      <a href="https://github.com/reacher-z">GitHub</a>
+      <a href="https://x.com/ReacherZhang">X / Twitter</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../llms-full.txt">llms-full.txt</a>
+      <a href="../api/v1/papers.json">API</a>
+      <a href="../feed.xml">Atom</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  if (!btn) return;
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem('citation-theme'); } catch(e) {}
+  if (saved === 'light' || saved === 'dark') {
+    root.setAttribute('data-theme', saved);
+    btn.textContent = saved === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+  }
+  btn.addEventListener('click', function(){
+    var current = root.getAttribute('data-theme');
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = current === 'dark' ? 'light' : (current === 'light' ? 'dark' : (prefersDark ? 'light' : 'dark'));
+    root.setAttribute('data-theme', next);
+    btn.textContent = next === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+    try { localStorage.setItem('citation-theme', next); } catch(e) {}
+  });
+})();
+</script>
+<script>
+(function(){
+  
+function copyTextToClipboard(text, btn) {
+  var original = btn.getAttribute('data-label') || btn.textContent;
+  btn.setAttribute('data-label', original);
+  function markCopied() {
+    btn.textContent = 'Copied!';
+    setTimeout(function(){ btn.textContent = original; }, 1600);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(markCopied, function(){
+      fallbackCopy(text, markCopied);
+    });
+  } else {
+    fallbackCopy(text, markCopied);
+  }
+}
+function fallbackCopy(text, done) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  document.body.removeChild(ta);
+  done();
+}
+
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest('.copy-btn');
+    if (btn) {
+      var targetId = btn.getAttribute('data-copy-target');
+      var el = targetId ? document.getElementById(targetId) : null;
+      if (el) copyTextToClipboard(el.textContent, btn);
+      return;
+    }
+    var tab = ev.target.closest('[data-tab-target]');
+    if (tab) {
+      var panelId = tab.getAttribute('data-tab-target');
+      var tabs = document.querySelectorAll('[data-tab-target]');
+      tabs.forEach(function(t){
+        var isCurrent = t === tab;
+        t.setAttribute('aria-selected', isCurrent ? 'true' : 'false');
+        var p = document.getElementById(t.getAttribute('data-tab-target'));
+        if (p) p.hidden = !isCurrent;
+      });
+    }
+  });
+  // Progressive enhancement: collapse enriched tab initially only when JS is active
+  var enrichedPanel = document.getElementById('panel-bibtex-enriched');
+  if (enrichedPanel) enrichedPanel.hidden = true;
+})();
+</script>
+</body>
+</html>

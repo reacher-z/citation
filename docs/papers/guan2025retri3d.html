@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retri3D: 3D Neural Graphics Representation Retrieval (guan2025retri3d) — Yuxuan Zhang</title>
+  <meta name="description" content="Learnable 3D Neural Graphics Representations (3DNGR) have emerged as promising 3D representations for reconstructing 3D scenes from 2D images. Numerous works, including Neural Radiance Fields (NeRF), 3D Gaussian Splatting (3DGS), and their…">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://reacher-z.github.io/citation/papers/guan2025retri3d.html">
+  <link rel="alternate" type="text/markdown" title="Markdown version (guan2025retri3d.md)" href="guan2025retri3d.md">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX entry (guan2025retri3d.bib)" href="guan2025retri3d.bib">
+  <link rel="alternate" type="application/atom+xml" title="Yuxuan Zhang Publications Atom Feed" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Yuxuan Zhang Publications RSS Feed" href="../rss.xml">
+  <link rel="stylesheet" href="../style.css">
+  <!-- Google Scholar / Highwire Press Metadata -->
+  <meta name="citation_title" content="Retri3D: 3D Neural Graphics Representation Retrieval">
+  <meta name="citation_author" content="Yushi Guan">
+  <meta name="citation_author" content="Daniel Kwan">
+  <meta name="citation_author" content="Jean Sebastien Dandurand">
+  <meta name="citation_author" content="Xi Yan">
+  <meta name="citation_author" content="Ruofan Liang">
+  <meta name="citation_author" content="Yuxuan Zhang">
+  <meta name="citation_author" content="Nilesh Jain">
+  <meta name="citation_author" content="Nilesh Ahuja">
+  <meta name="citation_author" content="Selvakumar Panneer">
+  <meta name="citation_author" content="Nandita Vijaykumar">
+  <meta name="citation_publication_date" content="2025/05/01">
+  <meta name="citation_online_date" content="2025/05/01">
+  <meta name="citation_pdf_url" content="https://proceedings.iclr.cc/paper_files/paper/2025/file/4ec3ddc465c6d650c9c419fb91f1c00a-Paper-Conference.pdf">
+  <meta name="citation_abstract_html_url" content="https://reacher-z.github.io/citation/papers/guan2025retri3d.html">
+  <meta name="citation_conference_title" content="International Conference on Learning Representations">
+  <meta name="citation_volume" content="2025">
+  <meta name="citation_firstpage" content="31771">
+  <meta name="citation_lastpage" content="31813">
+  <meta name="citation_keywords" content="3D retrieval; neural graphics representations; NeRF; 3D Gaussian Splatting; view selection; Medical Imaging, Surgical Video, 3D Graphics &amp; Visual Representation; Retrieval, Embeddings, Agent Memory &amp; Data Curation">
+  <!-- Dublin Core Metadata -->
+  <meta name="DC.title" content="Retri3D: 3D Neural Graphics Representation Retrieval">
+  <meta name="DC.creator" content="Yushi Guan">
+  <meta name="DC.creator" content="Daniel Kwan">
+  <meta name="DC.creator" content="Jean Sebastien Dandurand">
+  <meta name="DC.creator" content="Xi Yan">
+  <meta name="DC.creator" content="Ruofan Liang">
+  <meta name="DC.creator" content="Yuxuan Zhang">
+  <meta name="DC.creator" content="Nilesh Jain">
+  <meta name="DC.creator" content="Nilesh Ahuja">
+  <meta name="DC.creator" content="Selvakumar Panneer">
+  <meta name="DC.creator" content="Nandita Vijaykumar">
+  <meta name="DC.date" content="2025-05-01">
+  <meta name="DC.identifier" content="https://reacher-z.github.io/citation/papers/guan2025retri3d.html">
+  <meta name="DC.description" content="Learnable 3D Neural Graphics Representations (3DNGR) have emerged as promising 3D representations for reconstructing 3D scenes from 2D images. Numerous works, including Neural Radiance Fields (NeRF), 3D Gaussian Splatting (3DGS), and their variants, have significantly enhanced the quality of these representations. The ease of construction from 2D images, suitability for online viewing/sharing, and applications in game/art design downstream tasks make it a vital 3D representation, with potential creation of large numbers of such 3D models. This necessitates large data stores, local or online, to save 3D visual data in these formats. However, no existing framework enables accurate retrieval of stored 3DNGRs. In this work, we propose, Retri3D, a framework that enables accurate and efficient retrieval of 3D scenes represented as NGRs from large data stores using text queries. We introduce a novel Neural Field Artifact Analysis technique, combined with a Smart Camera Movement Module, to select clean views and navigate pre-trained 3DNGRs. These techniques enable accurate retrieval by selecting the best viewing directions in the 3D scene for high-quality visual feature embeddings. We demonstrate that Retri3D is compatible with any NGR representation. On the LERF and ScanNet++ datasets, we show significant improvement in retrieval accuracy compared to existing techniques, while being orders of magnitude faster and storage efficient.">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.language" content="en">
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Yuxuan Zhang Citation Index">
+  <meta property="og:title" content="Retri3D: 3D Neural Graphics Representation Retrieval">
+  <meta property="og:description" content="Learnable 3D Neural Graphics Representations (3DNGR) have emerged as promising 3D representations for reconstructing 3D scenes from 2D images. Numerous works, including Neural Radiance Fields (NeRF), 3D Gaussian Splatting (3DGS), and their…">
+  <meta property="og:url" content="https://reacher-z.github.io/citation/papers/guan2025retri3d.html">
+  <meta property="article:published_time" content="2025-05-01">
+  <meta property="article:author" content="Yushi Guan">
+  <meta property="article:author" content="Daniel Kwan">
+  <meta property="article:author" content="Jean Sebastien Dandurand">
+  <meta property="article:author" content="Xi Yan">
+  <meta property="article:author" content="Ruofan Liang">
+  <meta property="article:author" content="Yuxuan Zhang">
+  <meta property="article:author" content="Nilesh Jain">
+  <meta property="article:author" content="Nilesh Ahuja">
+  <meta property="article:author" content="Selvakumar Panneer">
+  <meta property="article:author" content="Nandita Vijaykumar">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="@ReacherZhang">
+  <meta name="twitter:title" content="Retri3D: 3D Neural Graphics Representation Retrieval">
+  <meta name="twitter:description" content="Learnable 3D Neural Graphics Representations (3DNGR) have emerged as promising 3D representations for reconstructing 3D scenes from 2D images. Numerous works, including Neural Radiance Fields (NeRF), 3D Gaussian Splatting (3DGS), and their…">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://reacher-z.github.io/citation/papers/guan2025retri3d.html#article",
+  "headline": "Retri3D: 3D Neural Graphics Representation Retrieval",
+  "name": "Retri3D: 3D Neural Graphics Representation Retrieval",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yushi Guan"
+    },
+    {
+      "@type": "Person",
+      "name": "Daniel Kwan"
+    },
+    {
+      "@type": "Person",
+      "name": "Jean Sebastien Dandurand"
+    },
+    {
+      "@type": "Person",
+      "name": "Xi Yan"
+    },
+    {
+      "@type": "Person",
+      "name": "Ruofan Liang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuxuan Zhang",
+      "url": "https://yuxuan.world",
+      "sameAs": [
+        "https://github.com/reacher-z",
+        "https://yuxuan.world",
+        "https://x.com/ReacherZhang"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Nilesh Jain"
+    },
+    {
+      "@type": "Person",
+      "name": "Nilesh Ahuja"
+    },
+    {
+      "@type": "Person",
+      "name": "Selvakumar Panneer"
+    },
+    {
+      "@type": "Person",
+      "name": "Nandita Vijaykumar"
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "BibTeX Citekey",
+      "value": "guan2025retri3d"
+    }
+  ],
+  "url": "https://reacher-z.github.io/citation/papers/guan2025retri3d.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://reacher-z.github.io/citation/papers/guan2025retri3d.html"
+  },
+  "inLanguage": "en",
+  "keywords": [
+    "3D retrieval",
+    "neural graphics representations",
+    "NeRF",
+    "3D Gaussian Splatting",
+    "view selection",
+    "Medical Imaging, Surgical Video, 3D Graphics & Visual Representation",
+    "Retrieval, Embeddings, Agent Memory & Data Curation"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Yuxuan Zhang Research Publication & Citation Catalog",
+    "url": "https://reacher-z.github.io/citation/"
+  },
+  "datePublished": "2025-05-01",
+  "dateModified": "2025-05-01",
+  "abstract": "Learnable 3D Neural Graphics Representations (3DNGR) have emerged as promising 3D representations for reconstructing 3D scenes from 2D images. Numerous works, including Neural Radiance Fields (NeRF), 3D Gaussian Splatting (3DGS), and their variants, have significantly enhanced the quality of these representations. The ease of construction from 2D images, suitability for online viewing/sharing, and applications in game/art design downstream tasks make it a vital 3D representation, with potential creation of large numbers of such 3D models. This necessitates large data stores, local or online, to save 3D visual data in these formats. However, no existing framework enables accurate retrieval of stored 3DNGRs. In this work, we propose, Retri3D, a framework that enables accurate and efficient retrieval of 3D scenes represented as NGRs from large data stores using text queries. We introduce a novel Neural Field Artifact Analysis technique, combined with a Smart Camera Movement Module, to select clean views and navigate pre-trained 3DNGRs. These techniques enable accurate retrieval by selecting the best viewing directions in the 3D scene for high-quality visual feature embeddings. We demonstrate that Retri3D is compatible with any NGR representation. On the LERF and ScanNet++ datasets, we show significant improvement in retrieval accuracy compared to existing techniques, while being orders of magnitude faster and storage efficient.",
+  "description": "Learnable 3D Neural Graphics Representations (3DNGR) have emerged as promising 3D representations for reconstructing 3D scenes from 2D images. Numerous works, including Neural Radiance Fields (NeRF), 3D Gaussian Splatting (3DGS), and their…",
+  "sameAs": [
+    "https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html"
+  ],
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://proceedings.iclr.cc/paper_files/paper/2025/file/4ec3ddc465c6d650c9c419fb91f1c00a-Paper-Conference.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "publication": {
+    "@type": "PublicationEvent",
+    "name": "ICLR 2025 (Spotlight)"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://reacher-z.github.io/citation/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Medical Imaging, Surgical Video, 3D Graphics & Visual Representation",
+      "item": "https://reacher-z.github.io/citation/topics/vision-medical-3d.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Retri3D: 3D Neural Graphics Representation Retrieval",
+      "item": "https://reacher-z.github.io/citation/papers/guan2025retri3d.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="../index.html">
+      <span>Yuxuan Zhang</span>
+      <span class="site-brand-sub">/ citation</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html#topics">Topics</a>
+      <a href="../index.html#papers">Papers</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../api/v1/papers.json">JSON API</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../feed.xml">Atom Feed</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme: Auto</button>
+    </nav>
+  </div>
+</header>
+<main id="main-content" class="container container-narrow">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a><span class="breadcrumb-sep">/</span><a href="../topics/vision-medical-3d.html">Medical Imaging, Surgical Video, 3D Graphics &amp; Visual Representation</a><span class="breadcrumb-sep">/</span><span aria-current="page">guan2025retri3d</span>
+  </nav>
+
+  <article>
+    <header class="paper-detail-header">
+      <div class="paper-badges"><span class="badge badge-year">2025</span><span class="badge badge-key">guan2025retri3d</span><span class="badge badge-venue">ICLR 2025 (Spotlight)</span></div>
+      <h1 class="paper-detail-title">Retri3D: 3D Neural Graphics Representation Retrieval</h1>
+      <p class="paper-detail-authors"><span class="author-name">Yushi Guan</span>, <span class="author-name">Daniel Kwan</span>, <span class="author-name">Jean Sebastien Dandurand</span>, <span class="author-name">Xi Yan</span>, <span class="author-name">Ruofan Liang</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Nilesh Jain</span>, <span class="author-name">Nilesh Ahuja</span>, <span class="author-name">Selvakumar Panneer</span>, <span class="author-name">Nandita Vijaykumar</span></p>
+      <div class="meta-table">
+        <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>guan2025retri3d</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">May 1, 2025</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">ICLR 2025 (Spotlight)</div></div><div><div class="meta-item-label">Pages</div><div class="meta-item-value">31771–31813</div></div>
+      </div>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html" rel="noopener">arXiv Abstract</a><a class="btn" href="https://proceedings.iclr.cc/paper_files/paper/2025/file/4ec3ddc465c6d650c9c419fb91f1c00a-Paper-Conference.pdf" rel="noopener">Download PDF</a><a class="btn" href="guan2025retri3d.md">Markdown (.md)</a><a class="btn" href="guan2025retri3d.bib">BibTeX (.bib)</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+      </div>
+    </header>
+
+    <section class="detail-section" aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <div class="abstract-box"><p>Learnable 3D Neural Graphics Representations (3DNGR) have emerged as promising 3D representations for reconstructing 3D scenes from 2D images. Numerous works, including Neural Radiance Fields (NeRF), 3D Gaussian Splatting (3DGS), and their variants, have significantly enhanced the quality of these representations. The ease of construction from 2D images, suitability for online viewing/sharing, and applications in game/art design downstream tasks make it a vital 3D representation, with potential creation of large numbers of such 3D models. This necessitates large data stores, local or online, to save 3D visual data in these formats. However, no existing framework enables accurate retrieval of stored 3DNGRs. In this work, we propose, Retri3D, a framework that enables accurate and efficient retrieval of 3D scenes represented as NGRs from large data stores using text queries. We introduce a novel Neural Field Artifact Analysis technique, combined with a Smart Camera Movement Module, to select clean views and navigate pre-trained 3DNGRs. These techniques enable accurate retrieval by selecting the best viewing directions in the 3D scene for high-quality visual feature embeddings. We demonstrate that Retri3D is compatible with any NGR representation. On the LERF and ScanNet++ datasets, we show significant improvement in retrieval accuracy compared to existing techniques, while being orders of magnitude faster and storage efficient.</p></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="topics-heading">
+      <h2 id="topics-heading">Research Topics</h2>
+      <div class="topic-pills"><a class="topic-pill" href="../topics/vision-medical-3d.html">Medical Imaging, Surgical Video, 3D Graphics &amp; Visual Representation</a><a class="topic-pill" href="../topics/retrieval-memory-data.html">Retrieval, Embeddings, Agent Memory &amp; Data Curation</a></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="bibtex-heading">
+      <h2 id="bibtex-heading">BibTeX Citation</h2>
+      <div class="bibtex-tabs" role="tablist" aria-label="BibTeX format tabs">
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-bibtex-exact" data-tab-target="panel-bibtex-exact">Canonical BibTeX (CITEME.bib)</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-bibtex-enriched" data-tab-target="panel-bibtex-enriched">Enriched BibTeX (Full Authors &amp; URLs)</button>
+      </div>
+
+      <div id="panel-bibtex-exact" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Exact CITEME.bib entry · guan2025retri3d</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-exact">Copy BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-exact">@inproceedings{guan2025retri3d,
+  title={Retri3D: 3D Neural Graphics Representation Retrieval},
+  author={Guan, Yushi and Kwan, Daniel and Dandurand, Jean and Yan, Xi and Liang, Ruofan and Zhang, Yuxuan and Jain, Nilesh and Ahuja, Nilesh and Panneer, Selvakumar and Vijaykumar, Nandita},
+  booktitle={International Conference on Learning Representations},
+  volume={2025},
+  pages={31771--31813},
+  year={2025}
+}</code></pre>
+      </div>
+
+      <div id="panel-bibtex-enriched" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Enriched BibTeX (eprint, URL, full authors) · guan2025retri3d</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-enriched">@inproceedings{guan2025retri3d,
+  title={Retri3D: 3D Neural Graphics Representation Retrieval},
+  author={Yushi Guan and Daniel Kwan and Jean Sebastien Dandurand and Xi Yan and Ruofan Liang and Yuxuan Zhang and Nilesh Jain and Nilesh Ahuja and Selvakumar Panneer and Nandita Vijaykumar},
+  booktitle={International Conference on Learning Representations},
+  volume={2025},
+  pages={31771--31813},
+  year={2025},
+  url={https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html}
+}</code></pre>
+      </div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related Papers in Same Topic</h2>
+      <div class="related-grid">
+        <article class="related-card">
+  <div class="related-meta">he2025plaicraft · May 19, 2025 · arXiv:2505.12707</div>
+  <h3><a href="he2025plaicraft.html">PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yingchen He</span>, <span class="author-name">Christian D. Weilbach</span>, <span class="author-name">Martyna E. Wojciechowska</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 6 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">chen2021celebhair · Aug 7, 2021 · arXiv:2104.06885</div>
+  <h3><a href="chen2021celebhair.html">Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yutao Chen</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Zhongrui Huang</span>, <span class="author-name">Zhenyao Luo</span> <span class="author-more">+ 1 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">lu2026omni2vec · Dec 6, 2026 · arXiv:2612.09747</div>
+  <h3><a href="lu2026omni2vec.html">Omni2Vec: From Omni-Modal Language Models to Unified Embeddings</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Xuan Lu</span>, <span class="author-name">Haohang Huang</span>, <span class="author-name">Qiang Li</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 5 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">xiang2026evomemstate · Nov 2, 2026 · arXiv:2611.03743</div>
+  <h3><a href="xiang2026evomemstate.html">EvoMemState: Evolving Memory State for Personal Agents</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Zhishang Xiang</span>, <span class="author-name">Yunbo Tang</span>, <span class="author-name">Zhongqiao Liu</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 6 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">liang2026rege · Oct 24, 2026 · arXiv:2610.33861</div>
+  <h3><a href="liang2026rege.html">ReGE: Stronger Agents through Experience Synthesis</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Jiarong Liang</span>, <span class="author-name">Yubo Wang</span>, <span class="author-name">Zijie Liu</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 2 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhang2026self · Sep 28, 2026 · arXiv:2609.34151</div>
+  <h3><a href="zhang2026self.html">Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Xuanqi Zhang</span>, <span class="author-name">Ruinan Jin</span>, <span class="author-name">Running Yang</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 3 more</span></p>
+</article>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-23.
+    </div>
+    <div class="footer-links">
+      <a href="https://yuxuan.world">Homepage</a>
+      <a href="https://github.com/reacher-z">GitHub</a>
+      <a href="https://x.com/ReacherZhang">X / Twitter</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../llms-full.txt">llms-full.txt</a>
+      <a href="../api/v1/papers.json">API</a>
+      <a href="../feed.xml">Atom</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  if (!btn) return;
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem('citation-theme'); } catch(e) {}
+  if (saved === 'light' || saved === 'dark') {
+    root.setAttribute('data-theme', saved);
+    btn.textContent = saved === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+  }
+  btn.addEventListener('click', function(){
+    var current = root.getAttribute('data-theme');
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = current === 'dark' ? 'light' : (current === 'light' ? 'dark' : (prefersDark ? 'light' : 'dark'));
+    root.setAttribute('data-theme', next);
+    btn.textContent = next === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+    try { localStorage.setItem('citation-theme', next); } catch(e) {}
+  });
+})();
+</script>
+<script>
+(function(){
+  
+function copyTextToClipboard(text, btn) {
+  var original = btn.getAttribute('data-label') || btn.textContent;
+  btn.setAttribute('data-label', original);
+  function markCopied() {
+    btn.textContent = 'Copied!';
+    setTimeout(function(){ btn.textContent = original; }, 1600);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(markCopied, function(){
+      fallbackCopy(text, markCopied);
+    });
+  } else {
+    fallbackCopy(text, markCopied);
+  }
+}
+function fallbackCopy(text, done) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  document.body.removeChild(ta);
+  done();
+}
+
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest('.copy-btn');
+    if (btn) {
+      var targetId = btn.getAttribute('data-copy-target');
+      var el = targetId ? document.getElementById(targetId) : null;
+      if (el) copyTextToClipboard(el.textContent, btn);
+      return;
+    }
+    var tab = ev.target.closest('[data-tab-target]');
+    if (tab) {
+      var panelId = tab.getAttribute('data-tab-target');
+      var tabs = document.querySelectorAll('[data-tab-target]');
+      tabs.forEach(function(t){
+        var isCurrent = t === tab;
+        t.setAttribute('aria-selected', isCurrent ? 'true' : 'false');
+        var p = document.getElementById(t.getAttribute('data-tab-target'));
+        if (p) p.hidden = !isCurrent;
+      });
+    }
+  });
+  // Progressive enhancement: collapse enriched tab initially only when JS is active
+  var enrichedPanel = document.getElementById('panel-bibtex-enriched');
+  if (enrichedPanel) enrichedPanel.hidden = true;
+})();
+</script>
+</body>
+</html>

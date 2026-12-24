@@ -1,0 +1,48 @@
+{
+  "title": "Yuxuan Zhang Research Bibliography & Agent-Ready Citation Catalog (CITEME.bib)",
+  "description": "An open, machine-readable bibliography, verified metadata corpus, llms.txt index, static scholarly web portal, and zero-dependency MCP citation hub covering 50 publications (2021-2026) curated by Yuxuan Zhang (University of British Columbia / Tiger Lab) across agentic AI, LLM & GUI benchmarks, self-evolving agents, agent harnesses, multimodal post-training & evaluation, retrieval/memory systems, and scientific AI.",
+  "upload_type": "dataset",
+  "license": "cc-zero",
+  "creators": [
+    {
+      "name": "Zhang, Yuxuan",
+      "affiliation": "University of British Columbia (UBC); Natural and Artificial Intelligence Lab; Tiger Lab @ Waterloo"
+    }
+  ],
+  "keywords": [
+    "agentic AI",
+    "AI agents",
+    "LLM benchmarks",
+    "self-evolving agents",
+    "agent harness",
+    "computer-use agents",
+    "GUI agents",
+    "multimodal evaluation",
+    "post-training",
+    "BibTeX",
+    "citation dataset",
+    "bibliography",
+    "llms.txt",
+    "Model Context Protocol",
+    "open science"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://reacher-z.github.io/citation/",
+      "relation": "isSupplementedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://github.com/reacher-z/citation",
+      "relation": "isDerivedFrom",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://yuxuan.world",
+      "relation": "isReferencedBy",
+      "resource_type": "other"
+    }
+  ],
+  "language": "eng",
+  "access_right": "open"
+}

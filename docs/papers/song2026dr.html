@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dr. Claw: An AI Scientist Workspace for Vibe Research (song2026dr) — Yuxuan Zhang</title>
+  <meta name="description" content="Command-line coding agents (e.g., Claude Code, Gemini CLI) can already read and write files and sustain long sessions, yet end-to-end research still fragments across chat tools, IDEs, terminals, and writing environments, and the decisions…">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://reacher-z.github.io/citation/papers/song2026dr.html">
+  <link rel="alternate" type="text/markdown" title="Markdown version (song2026dr.md)" href="song2026dr.md">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX entry (song2026dr.bib)" href="song2026dr.bib">
+  <link rel="alternate" type="application/atom+xml" title="Yuxuan Zhang Publications Atom Feed" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Yuxuan Zhang Publications RSS Feed" href="../rss.xml">
+  <link rel="stylesheet" href="../style.css">
+  <!-- Google Scholar / Highwire Press Metadata -->
+  <meta name="citation_title" content="Dr. Claw: An AI Scientist Workspace for Vibe Research">
+  <meta name="citation_author" content="Dingjie Song">
+  <meta name="citation_author" content="Hanrong Zhang">
+  <meta name="citation_author" content="Dawei Liu">
+  <meta name="citation_author" content="Yixin Liu">
+  <meta name="citation_author" content="Zongxia Li">
+  <meta name="citation_author" content="Zhengqing Yuan">
+  <meta name="citation_author" content="Siqi Zhang">
+  <meta name="citation_author" content="Henry Peng Zou">
+  <meta name="citation_author" content="Zhiling Yan">
+  <meta name="citation_author" content="Yuxuan Zhang">
+  <meta name="citation_author" content="Yanfang Ye">
+  <meta name="citation_author" content="Philip S. Yu">
+  <meta name="citation_author" content="Lichao Sun">
+  <meta name="citation_publication_date" content="2026/08/31">
+  <meta name="citation_online_date" content="2026/08/31">
+  <meta name="citation_arxiv_id" content="2609.00365">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2609.00365.pdf">
+  <meta name="citation_abstract_html_url" content="https://reacher-z.github.io/citation/papers/song2026dr.html">
+  <meta name="citation_doi" content="10.18653/2026.emnlp-demos.82">
+  <meta name="citation_journal_title" content="arXiv preprint arXiv:2609.00365">
+  <meta name="citation_keywords" content="AI scientist workspace; human-in-the-loop research; auditable workflows; skill library; coding-agent orchestration; Scientific AI, Peer Review &amp; Academic Workflows; Self-Evolving Agents &amp; Agent Harnesses; cs.AI; Artificial Intelligence; cs.CL; Computation and Language; cs.CV; Computer Vision; cs.LG; Machine Learning">
+  <!-- Dublin Core Metadata -->
+  <meta name="DC.title" content="Dr. Claw: An AI Scientist Workspace for Vibe Research">
+  <meta name="DC.creator" content="Dingjie Song">
+  <meta name="DC.creator" content="Hanrong Zhang">
+  <meta name="DC.creator" content="Dawei Liu">
+  <meta name="DC.creator" content="Yixin Liu">
+  <meta name="DC.creator" content="Zongxia Li">
+  <meta name="DC.creator" content="Zhengqing Yuan">
+  <meta name="DC.creator" content="Siqi Zhang">
+  <meta name="DC.creator" content="Henry Peng Zou">
+  <meta name="DC.creator" content="Zhiling Yan">
+  <meta name="DC.creator" content="Yuxuan Zhang">
+  <meta name="DC.creator" content="Yanfang Ye">
+  <meta name="DC.creator" content="Philip S. Yu">
+  <meta name="DC.creator" content="Lichao Sun">
+  <meta name="DC.date" content="2026-08-31">
+  <meta name="DC.identifier" content="https://reacher-z.github.io/citation/papers/song2026dr.html">
+  <meta name="DC.identifier" content="arXiv:2609.00365">
+  <meta name="DC.identifier" content="doi:10.18653/2026.emnlp-demos.82">
+  <meta name="DC.description" content="Command-line coding agents (e.g., Claude Code, Gemini CLI) can already read and write files and sustain long sessions, yet end-to-end research still fragments across chat tools, IDEs, terminals, and writing environments, and the decisions that make it auditable are rarely preserved. We present Dr. Claw, an open-source workspace that wraps existing coding-agent executors in a controllable and auditable human-in-the-loop workflow rather than introducing another autonomous agent. Persistent state objects, a reusable skill library, and multi-executor coordination link human decisions to AI execution, turning planning, execution, and writing into one traceable, recoverable loop. We demonstrate Dr. Claw through an interactive three-view scenario and a failure-recovery walkthrough, and evaluate it against a bare command-line agent sharing the same backend executor, so the comparison contrasts the whole orchestration layer (task graph, state objects, and skill library) with the agent it wraps. Holding the executor fixed, Dr. Claw scores higher on research completeness while persisting an auditable, recoverable process trail. Demo access: repository https://github.com/OpenLAIR/dr-claw, released under AGPL-3.0 with GPL-3.0 upstream components.">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.language" content="en">
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Yuxuan Zhang Citation Index">
+  <meta property="og:title" content="Dr. Claw: An AI Scientist Workspace for Vibe Research">
+  <meta property="og:description" content="Command-line coding agents (e.g., Claude Code, Gemini CLI) can already read and write files and sustain long sessions, yet end-to-end research still fragments across chat tools, IDEs, terminals, and writing environments, and the decisions…">
+  <meta property="og:url" content="https://reacher-z.github.io/citation/papers/song2026dr.html">
+  <meta property="article:published_time" content="2026-08-31">
+  <meta property="article:author" content="Dingjie Song">
+  <meta property="article:author" content="Hanrong Zhang">
+  <meta property="article:author" content="Dawei Liu">
+  <meta property="article:author" content="Yixin Liu">
+  <meta property="article:author" content="Zongxia Li">
+  <meta property="article:author" content="Zhengqing Yuan">
+  <meta property="article:author" content="Siqi Zhang">
+  <meta property="article:author" content="Henry Peng Zou">
+  <meta property="article:author" content="Zhiling Yan">
+  <meta property="article:author" content="Yuxuan Zhang">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="@ReacherZhang">
+  <meta name="twitter:title" content="Dr. Claw: An AI Scientist Workspace for Vibe Research">
+  <meta name="twitter:description" content="Command-line coding agents (e.g., Claude Code, Gemini CLI) can already read and write files and sustain long sessions, yet end-to-end research still fragments across chat tools, IDEs, terminals, and writing environments, and the decisions…">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://reacher-z.github.io/citation/papers/song2026dr.html#article",
+  "headline": "Dr. Claw: An AI Scientist Workspace for Vibe Research",
+  "name": "Dr. Claw: An AI Scientist Workspace for Vibe Research",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Dingjie Song"
+    },
+    {
+      "@type": "Person",
+      "name": "Hanrong Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Dawei Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Yixin Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Zongxia Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhengqing Yuan"
+    },
+    {
+      "@type": "Person",
+      "name": "Siqi Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Henry Peng Zou"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhiling Yan"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuxuan Zhang",
+      "url": "https://yuxuan.world",
+      "sameAs": [
+        "https://github.com/reacher-z",
+        "https://yuxuan.world",
+        "https://x.com/ReacherZhang"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Yanfang Ye"
+    },
+    {
+      "@type": "Person",
+      "name": "Philip S. Yu"
+    },
+    {
+      "@type": "Person",
+      "name": "Lichao Sun"
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "BibTeX Citekey",
+      "value": "song2026dr"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "arXiv",
+      "value": "arXiv:2609.00365"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.18653/2026.emnlp-demos.82"
+    }
+  ],
+  "url": "https://reacher-z.github.io/citation/papers/song2026dr.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://reacher-z.github.io/citation/papers/song2026dr.html"
+  },
+  "inLanguage": "en",
+  "keywords": [
+    "AI scientist workspace",
+    "human-in-the-loop research",
+    "auditable workflows",
+    "skill library",
+    "coding-agent orchestration",
+    "Scientific AI, Peer Review & Academic Workflows",
+    "Self-Evolving Agents & Agent Harnesses",
+    "cs.AI",
+    "Artificial Intelligence",
+    "cs.CL",
+    "Computation and Language",
+    "cs.CV",
+    "Computer Vision",
+    "cs.LG",
+    "Machine Learning"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Yuxuan Zhang Research Publication & Citation Catalog",
+    "url": "https://reacher-z.github.io/citation/"
+  },
+  "datePublished": "2026-08-31",
+  "dateModified": "2026-08-31",
+  "abstract": "Command-line coding agents (e.g., Claude Code, Gemini CLI) can already read and write files and sustain long sessions, yet end-to-end research still fragments across chat tools, IDEs, terminals, and writing environments, and the decisions that make it auditable are rarely preserved. We present Dr. Claw, an open-source workspace that wraps existing coding-agent executors in a controllable and auditable human-in-the-loop workflow rather than introducing another autonomous agent. Persistent state objects, a reusable skill library, and multi-executor coordination link human decisions to AI execution, turning planning, execution, and writing into one traceable, recoverable loop. We demonstrate Dr. Claw through an interactive three-view scenario and a failure-recovery walkthrough, and evaluate it against a bare command-line agent sharing the same backend executor, so the comparison contrasts the whole orchestration layer (task graph, state objects, and skill library) with the agent it wraps. Holding the executor fixed, Dr. Claw scores higher on research completeness while persisting an auditable, recoverable process trail. Demo access: repository https://github.com/OpenLAIR/dr-claw, released under AGPL-3.0 with GPL-3.0 upstream components.",
+  "description": "Command-line coding agents (e.g., Claude Code, Gemini CLI) can already read and write files and sustain long sessions, yet end-to-end research still fragments across chat tools, IDEs, terminals, and writing environments, and the decisions…",
+  "sameAs": [
+    "https://arxiv.org/abs/2609.00365",
+    "https://arxiv.org/html/2609.00365",
+    "https://github.com/OpenLAIR/dr-claw",
+    "https://doi.org/10.18653/2026.emnlp-demos.82"
+  ],
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://arxiv.org/pdf/2609.00365.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "publication": {
+    "@type": "Periodical",
+    "name": "EMNLP 2026 (System Demonstrations)"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://reacher-z.github.io/citation/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Scientific AI, Peer Review & Academic Workflows",
+      "item": "https://reacher-z.github.io/citation/topics/scientific-academic-ai.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Dr. Claw: An AI Scientist Workspace for Vibe Research",
+      "item": "https://reacher-z.github.io/citation/papers/song2026dr.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="../index.html">
+      <span>Yuxuan Zhang</span>
+      <span class="site-brand-sub">/ citation</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html#topics">Topics</a>
+      <a href="../index.html#papers">Papers</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../api/v1/papers.json">JSON API</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../feed.xml">Atom Feed</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme: Auto</button>
+    </nav>
+  </div>
+</header>
+<main id="main-content" class="container container-narrow">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a><span class="breadcrumb-sep">/</span><a href="../topics/scientific-academic-ai.html">Scientific AI, Peer Review &amp; Academic Workflows</a><span class="breadcrumb-sep">/</span><span aria-current="page">song2026dr</span>
+  </nav>
+
+  <article>
+    <header class="paper-detail-header">
+      <div class="paper-badges"><span class="badge badge-year">2026</span><span class="badge badge-key">song2026dr</span><span class="badge badge-venue">EMNLP 2026 System Demonstrations</span><span class="badge badge-arxiv">arXiv:2609.00365</span><span class="badge">cs.AI</span><span class="badge">cs.CL</span><span class="badge">cs.CV</span><span class="badge">cs.LG</span></div>
+      <h1 class="paper-detail-title">Dr. Claw: An AI Scientist Workspace for Vibe Research</h1>
+      <p class="paper-detail-authors"><span class="author-name">Dingjie Song</span>, <span class="author-name">Hanrong Zhang</span>, <span class="author-name">Dawei Liu</span>, <span class="author-name">Yixin Liu</span>, <span class="author-name">Zongxia Li</span>, <span class="author-name">Zhengqing Yuan</span>, <span class="author-name">Siqi Zhang</span>, <span class="author-name">Henry Peng Zou</span>, <span class="author-name">Zhiling Yan</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Yanfang Ye</span>, <span class="author-name">Philip S. Yu</span>, <span class="author-name">Lichao Sun</span></p>
+      <div class="meta-table">
+        <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>song2026dr</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Aug 31, 2026</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">EMNLP 2026 (System Demonstrations)</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2609.00365" rel="noopener">arXiv:2609.00365</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.18653/2026.emnlp-demos.82" rel="noopener">10.18653/2026.emnlp-demos.82</a></div></div><div><div class="meta-item-label">Notes</div><div class="meta-item-value">Accepted to EMNLP 2026 System Demonstrations. Code: https://github.com/OpenLAIR/dr-claw</div></div>
+      </div>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2609.00365" rel="noopener">arXiv Abstract</a><a class="btn" href="https://arxiv.org/pdf/2609.00365.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2609.00365" rel="noopener">arXiv HTML</a><a class="btn" href="https://github.com/OpenLAIR/dr-claw" rel="noopener">Source Code</a><a class="btn" href="song2026dr.md">Markdown (.md)</a><a class="btn" href="song2026dr.bib">BibTeX (.bib)</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+      </div>
+    </header>
+
+    <section class="detail-section" aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <div class="abstract-box"><p>Command-line coding agents (e.g., Claude Code, Gemini CLI) can already read and write files and sustain long sessions, yet end-to-end research still fragments across chat tools, IDEs, terminals, and writing environments, and the decisions that make it auditable are rarely preserved. We present Dr. Claw, an open-source workspace that wraps existing coding-agent executors in a controllable and auditable human-in-the-loop workflow rather than introducing another autonomous agent. Persistent state objects, a reusable skill library, and multi-executor coordination link human decisions to AI execution, turning planning, execution, and writing into one traceable, recoverable loop. We demonstrate Dr. Claw through an interactive three-view scenario and a failure-recovery walkthrough, and evaluate it against a bare command-line agent sharing the same backend executor, so the comparison contrasts the whole orchestration layer (task graph, state objects, and skill library) with the agent it wraps. Holding the executor fixed, Dr. Claw scores higher on research completeness while persisting an auditable, recoverable process trail. Demo access: repository https://github.com/OpenLAIR/dr-claw, released under AGPL-3.0 with GPL-3.0 upstream components.</p></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="topics-heading">
+      <h2 id="topics-heading">Research Topics</h2>
+      <div class="topic-pills"><a class="topic-pill" href="../topics/scientific-academic-ai.html">Scientific AI, Peer Review &amp; Academic Workflows</a><a class="topic-pill" href="../topics/self-evolving-agents.html">Self-Evolving Agents &amp; Agent Harnesses</a></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="bibtex-heading">
+      <h2 id="bibtex-heading">BibTeX Citation</h2>
+      <div class="bibtex-tabs" role="tablist" aria-label="BibTeX format tabs">
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-bibtex-exact" data-tab-target="panel-bibtex-exact">Canonical BibTeX (CITEME.bib)</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-bibtex-enriched" data-tab-target="panel-bibtex-enriched">Enriched BibTeX (Full Authors &amp; URLs)</button>
+      </div>
+
+      <div id="panel-bibtex-exact" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Exact CITEME.bib entry · song2026dr</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-exact">Copy BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-exact">@article{song2026dr,
+  title={Dr. Claw: An AI Scientist Workspace for Vibe Research},
+  author={Song, Dingjie and Zhang, Hanrong and Liu, Dawei and Liu, Yixin and Li, Zongxia and Yuan, Zhengqing and Zhang, Siqi and Zou, Henry Peng and Yan, Zhiling and Zhang, Yuxuan and others},
+  journal={arXiv preprint arXiv:2609.00365},
+  year={2026}
+}</code></pre>
+      </div>
+
+      <div id="panel-bibtex-enriched" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Enriched BibTeX (eprint, URL, full authors) · song2026dr</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-enriched">@article{song2026dr,
+  title={Dr. Claw: An AI Scientist Workspace for Vibe Research},
+  author={Dingjie Song and Hanrong Zhang and Dawei Liu and Yixin Liu and Zongxia Li and Zhengqing Yuan and Siqi Zhang and Henry Peng Zou and Zhiling Yan and Yuxuan Zhang and Yanfang Ye and Philip S. Yu and Lichao Sun},
+  journal={arXiv preprint arXiv:2609.00365},
+  year={2026},
+  eprint={2609.00365},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  doi={10.18653/2026.emnlp-demos.82},
+  url={https://arxiv.org/abs/2609.00365}
+}</code></pre>
+      </div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related Papers in Same Topic</h2>
+      <div class="related-grid">
+        <article class="related-card">
+  <div class="related-meta">du2026rsi · Sep 28, 2026 · arXiv:2609.35561</div>
+  <h3><a href="du2026rsi.html">RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yaxin Du</span>, <span class="author-name">Xiyuan Yang</span>, <span class="author-name">Zhifan Zhou</span>, <span class="author-name">Yujie Ge</span> <span class="author-more">+ 9 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhang2026rewardharness · May 9, 2026 · arXiv:2605.08703</div>
+  <h3><a href="zhang2026rewardharness.html">RewardHarness: Self-Evolving Agentic Post-Training</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Cong Wei</span>, <span class="author-name">Penghui Du</span>, <span class="author-name">Bo Li</span> <span class="author-more">+ 10 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">song2026premisecheck · Oct 15, 2026 · arXiv:2610.21046</div>
+  <h3><a href="song2026premisecheck.html">PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Dingjie Song</span>, <span class="author-name">Zhiling Yan</span>, <span class="author-name">Ziqian Zhang</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 1 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">yan2026openskill · Jun 4, 2026 · arXiv:2606.06741</div>
+  <h3><a href="yan2026openskill.html">OpenSkill: Open-World Self-Evolution for LLM Agents</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Zhiling Yan</span>, <span class="author-name">Dingjie Song</span>, <span class="author-name">Hanrong Zhang</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 7 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zheng2026emoreward · Nov 4, 2026 · arXiv:2611.06518</div>
+  <h3><a href="zheng2026emoreward.html">EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Mingzhe Zheng</span>, <span class="author-name">Yue Wu</span>, <span class="author-name">Jing Tan</span>, <span class="author-name">Chang Zou</span> <span class="author-more">+ 18 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">fan2026medclaw · Aug 14, 2026 · arXiv:2608.14015</div>
+  <h3><a href="fan2026medclaw.html">MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yingying Fan</span>, <span class="author-name">Penghui Du</span>, <span class="author-name">Leyan Zhu</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 9 more</span></p>
+</article>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-23.
+    </div>
+    <div class="footer-links">
+      <a href="https://yuxuan.world">Homepage</a>
+      <a href="https://github.com/reacher-z">GitHub</a>
+      <a href="https://x.com/ReacherZhang">X / Twitter</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../llms-full.txt">llms-full.txt</a>
+      <a href="../api/v1/papers.json">API</a>
+      <a href="../feed.xml">Atom</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  if (!btn) return;
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem('citation-theme'); } catch(e) {}
+  if (saved === 'light' || saved === 'dark') {
+    root.setAttribute('data-theme', saved);
+    btn.textContent = saved === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+  }
+  btn.addEventListener('click', function(){
+    var current = root.getAttribute('data-theme');
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = current === 'dark' ? 'light' : (current === 'light' ? 'dark' : (prefersDark ? 'light' : 'dark'));
+    root.setAttribute('data-theme', next);
+    btn.textContent = next === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+    try { localStorage.setItem('citation-theme', next); } catch(e) {}
+  });
+})();
+</script>
+<script>
+(function(){
+  
+function copyTextToClipboard(text, btn) {
+  var original = btn.getAttribute('data-label') || btn.textContent;
+  btn.setAttribute('data-label', original);
+  function markCopied() {
+    btn.textContent = 'Copied!';
+    setTimeout(function(){ btn.textContent = original; }, 1600);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(markCopied, function(){
+      fallbackCopy(text, markCopied);
+    });
+  } else {
+    fallbackCopy(text, markCopied);
+  }
+}
+function fallbackCopy(text, done) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  document.body.removeChild(ta);
+  done();
+}
+
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest('.copy-btn');
+    if (btn) {
+      var targetId = btn.getAttribute('data-copy-target');
+      var el = targetId ? document.getElementById(targetId) : null;
+      if (el) copyTextToClipboard(el.textContent, btn);
+      return;
+    }
+    var tab = ev.target.closest('[data-tab-target]');
+    if (tab) {
+      var panelId = tab.getAttribute('data-tab-target');
+      var tabs = document.querySelectorAll('[data-tab-target]');
+      tabs.forEach(function(t){
+        var isCurrent = t === tab;
+        t.setAttribute('aria-selected', isCurrent ? 'true' : 'false');
+        var p = document.getElementById(t.getAttribute('data-tab-target'));
+        if (p) p.hidden = !isCurrent;
+      });
+    }
+  });
+  // Progressive enhancement: collapse enriched tab initially only when JS is active
+  var enrichedPanel = document.getElementById('panel-bibtex-enriched');
+  if (enrichedPanel) enrichedPanel.hidden = true;
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+# Yuxuan Zhang — Research Publications & Citation Index
+# All search engines, scholarly indexers, and AI crawlers are explicitly welcomed.
+# LLM-friendly index: https://reacher-z.github.io/citation/llms.txt
+# Full LLM corpus:    https://reacher-z.github.io/citation/llms-full.txt
+# Structured JSON:    https://reacher-z.github.io/citation/api/v1/papers.json
+# Canonical BibTeX:   https://reacher-z.github.io/citation/CITEME.bib
+
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Cohere-ai
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+Sitemap: https://reacher-z.github.io/citation/sitemap.xml

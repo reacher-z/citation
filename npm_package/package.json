@@ -1,0 +1,55 @@
+{
+  "name": "yuxuan-citation-hub",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server, CLI, and machine-readable BibTeX/JSON corpus (CITEME.bib, 50 verified papers 2021-2026) on Agentic AI, Self-Evolving Harnesses, GUI/Web Benchmarks, and Multimodal Evaluation.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": {
+    ".": "./index.mjs",
+    "./papers.json": "./data/papers.json",
+    "./CITEME.bib": "./data/CITEME.bib",
+    "./llms-full.txt": "./data/llms-full.txt"
+  },
+  "bin": {
+    "yuxuan-citation-mcp": "./mcp.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "mcp.mjs",
+    "README.md",
+    "data/CITEME.bib",
+    "data/papers.json",
+    "data/llms-full.txt"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bibtex",
+    "citation",
+    "bibliography",
+    "ai-agents",
+    "agentic-ai",
+    "benchmarks",
+    "self-evolving-agents",
+    "gui-agents",
+    "llms-txt",
+    "academic-papers"
+  ],
+  "author": {
+    "name": "Yuxuan Zhang",
+    "url": "https://yuxuan.world"
+  },
+  "homepage": "https://reacher-z.github.io/citation/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reacher-z/citation.git",
+    "directory": "npm_package"
+  },
+  "bugs": {
+    "url": "https://github.com/reacher-z/citation/issues"
+  }
+}

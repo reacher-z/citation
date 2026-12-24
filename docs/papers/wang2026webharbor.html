@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WebHarbor: Docking Real Websites for Evolving GUI Agent Environments (wang2026webharbor) — Yuxuan Zhang</title>
+  <meta name="description" content="GUI web agents require realistic and interactive environments that remain stable during both evaluation and training. Live website evaluation suffers from changing content, access restrictions, and limited coverage of authenticated…">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://reacher-z.github.io/citation/papers/wang2026webharbor.html">
+  <link rel="alternate" type="text/markdown" title="Markdown version (wang2026webharbor.md)" href="wang2026webharbor.md">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX entry (wang2026webharbor.bib)" href="wang2026webharbor.bib">
+  <link rel="alternate" type="application/atom+xml" title="Yuxuan Zhang Publications Atom Feed" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Yuxuan Zhang Publications RSS Feed" href="../rss.xml">
+  <link rel="stylesheet" href="../style.css">
+  <!-- Google Scholar / Highwire Press Metadata -->
+  <meta name="citation_title" content="WebHarbor: Docking Real Websites for Evolving GUI Agent Environments">
+  <meta name="citation_author" content="Zhaoyang Wang">
+  <meta name="citation_author" content="Qianhui Wu">
+  <meta name="citation_author" content="Boyu Gou">
+  <meta name="citation_author" content="Demi Wang">
+  <meta name="citation_author" content="Jiacheng Zhang">
+  <meta name="citation_author" content="Peichun Hua">
+  <meta name="citation_author" content="Qize Li">
+  <meta name="citation_author" content="Shi Qiu">
+  <meta name="citation_author" content="Yifan Jiang">
+  <meta name="citation_author" content="Yifan Zhang">
+  <meta name="citation_author" content="Zexu Jin">
+  <meta name="citation_author" content="Baolin Peng">
+  <meta name="citation_author" content="Bolin Shen">
+  <meta name="citation_author" content="Chetan Bansal">
+  <meta name="citation_author" content="Dehan Kong">
+  <meta name="citation_author" content="Deren Lei">
+  <meta name="citation_author" content="Dongshen Peng">
+  <meta name="citation_author" content="Fengqing Jiang">
+  <meta name="citation_author" content="Hao Cheng">
+  <meta name="citation_author" content="Haoqing Wang">
+  <meta name="citation_author" content="Jiaming Shan">
+  <meta name="citation_author" content="Jicheng Wang">
+  <meta name="citation_author" content="Jingguang Zhou">
+  <meta name="citation_author" content="Jixuan He">
+  <meta name="citation_author" content="Kaide Zeng">
+  <meta name="citation_author" content="Kangyu Zhu">
+  <meta name="citation_author" content="Lama Moukheiber">
+  <meta name="citation_author" content="Mufan Qiu">
+  <meta name="citation_author" content="Peng Xia">
+  <meta name="citation_author" content="Qihan Sun">
+  <meta name="citation_author" content="Qingwei Lin">
+  <meta name="citation_author" content="Qiushi Sun">
+  <meta name="citation_author" content="Ruichen Zhang">
+  <meta name="citation_author" content="Shuqing Luo">
+  <meta name="citation_author" content="Si Qin">
+  <meta name="citation_author" content="Sicheng Fan">
+  <meta name="citation_author" content="Tao Xiong">
+  <meta name="citation_author" content="Wenlin Yao">
+  <meta name="citation_author" content="Xinyu Zhang">
+  <meta name="citation_author" content="Xinyue Zeng">
+  <meta name="citation_author" content="Xuanrui Li">
+  <meta name="citation_author" content="Xuchao Zhang">
+  <meta name="citation_author" content="Yian Wang">
+  <meta name="citation_author" content="Yichao Liu">
+  <meta name="citation_author" content="Yiming Liang">
+  <meta name="citation_author" content="Yiyang Zhou">
+  <meta name="citation_author" content="Yizhu Jiao">
+  <meta name="citation_author" content="Yuetai Li">
+  <meta name="citation_author" content="Yurun Chen">
+  <meta name="citation_author" content="Yuxuan Zhang">
+  <meta name="citation_author" content="Zheyuan Yang">
+  <meta name="citation_author" content="Zhiyuan Yao">
+  <meta name="citation_author" content="Zhongyang Li">
+  <meta name="citation_author" content="Zihao Li">
+  <meta name="citation_author" content="Zili Wang">
+  <meta name="citation_author" content="Jianfeng Gao">
+  <meta name="citation_author" content="Huaxiu Yao">
+  <meta name="citation_publication_date" content="2026/11/02">
+  <meta name="citation_online_date" content="2026/11/02">
+  <meta name="citation_arxiv_id" content="2611.03634">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2611.03634.pdf">
+  <meta name="citation_abstract_html_url" content="https://reacher-z.github.io/citation/papers/wang2026webharbor.html">
+  <meta name="citation_doi" content="10.48550/arxiv.2611.03634">
+  <meta name="citation_journal_title" content="arXiv preprint arXiv:2611.03634">
+  <meta name="citation_keywords" content="GUI web agents; dockerized web environments; post-authentication workflows; reinforcement learning; interactive benchmarks; GUI, Browser &amp; Web Agent Environments; Agent Benchmarks &amp; Real-World Evaluation; cs.AI; Artificial Intelligence; cs.CL; Computation and Language; cs.LG; Machine Learning">
+  <!-- Dublin Core Metadata -->
+  <meta name="DC.title" content="WebHarbor: Docking Real Websites for Evolving GUI Agent Environments">
+  <meta name="DC.creator" content="Zhaoyang Wang">
+  <meta name="DC.creator" content="Qianhui Wu">
+  <meta name="DC.creator" content="Boyu Gou">
+  <meta name="DC.creator" content="Demi Wang">
+  <meta name="DC.creator" content="Jiacheng Zhang">
+  <meta name="DC.creator" content="Peichun Hua">
+  <meta name="DC.creator" content="Qize Li">
+  <meta name="DC.creator" content="Shi Qiu">
+  <meta name="DC.creator" content="Yifan Jiang">
+  <meta name="DC.creator" content="Yifan Zhang">
+  <meta name="DC.creator" content="Zexu Jin">
+  <meta name="DC.creator" content="Baolin Peng">
+  <meta name="DC.creator" content="Bolin Shen">
+  <meta name="DC.creator" content="Chetan Bansal">
+  <meta name="DC.creator" content="Dehan Kong">
+  <meta name="DC.creator" content="Deren Lei">
+  <meta name="DC.creator" content="Dongshen Peng">
+  <meta name="DC.creator" content="Fengqing Jiang">
+  <meta name="DC.creator" content="Hao Cheng">
+  <meta name="DC.creator" content="Haoqing Wang">
+  <meta name="DC.creator" content="Jiaming Shan">
+  <meta name="DC.creator" content="Jicheng Wang">
+  <meta name="DC.creator" content="Jingguang Zhou">
+  <meta name="DC.creator" content="Jixuan He">
+  <meta name="DC.creator" content="Kaide Zeng">
+  <meta name="DC.creator" content="Kangyu Zhu">
+  <meta name="DC.creator" content="Lama Moukheiber">
+  <meta name="DC.creator" content="Mufan Qiu">
+  <meta name="DC.creator" content="Peng Xia">
+  <meta name="DC.creator" content="Qihan Sun">
+  <meta name="DC.creator" content="Qingwei Lin">
+  <meta name="DC.creator" content="Qiushi Sun">
+  <meta name="DC.creator" content="Ruichen Zhang">
+  <meta name="DC.creator" content="Shuqing Luo">
+  <meta name="DC.creator" content="Si Qin">
+  <meta name="DC.creator" content="Sicheng Fan">
+  <meta name="DC.creator" content="Tao Xiong">
+  <meta name="DC.creator" content="Wenlin Yao">
+  <meta name="DC.creator" content="Xinyu Zhang">
+  <meta name="DC.creator" content="Xinyue Zeng">
+  <meta name="DC.creator" content="Xuanrui Li">
+  <meta name="DC.creator" content="Xuchao Zhang">
+  <meta name="DC.creator" content="Yian Wang">
+  <meta name="DC.creator" content="Yichao Liu">
+  <meta name="DC.creator" content="Yiming Liang">
+  <meta name="DC.creator" content="Yiyang Zhou">
+  <meta name="DC.creator" content="Yizhu Jiao">
+  <meta name="DC.creator" content="Yuetai Li">
+  <meta name="DC.creator" content="Yurun Chen">
+  <meta name="DC.creator" content="Yuxuan Zhang">
+  <meta name="DC.creator" content="Zheyuan Yang">
+  <meta name="DC.creator" content="Zhiyuan Yao">
+  <meta name="DC.creator" content="Zhongyang Li">
+  <meta name="DC.creator" content="Zihao Li">
+  <meta name="DC.creator" content="Zili Wang">
+  <meta name="DC.creator" content="Jianfeng Gao">
+  <meta name="DC.creator" content="Huaxiu Yao">
+  <meta name="DC.date" content="2026-11-02">
+  <meta name="DC.identifier" content="https://reacher-z.github.io/citation/papers/wang2026webharbor.html">
+  <meta name="DC.identifier" content="arXiv:2611.03634">
+  <meta name="DC.identifier" content="doi:10.48550/arxiv.2611.03634">
+  <meta name="DC.description" content="GUI web agents require realistic and interactive environments that remain stable during both evaluation and training. Live website evaluation suffers from changing content, access restrictions, and limited coverage of authenticated workflows, while existing synthetic environments for training often lack functional depth and visual fidelity. We propose WebHarbor, a suite of 153 executable and dockerized website environments that faithfully reconstruct the visual interfaces, content, and functional workflows of real-world web services under deterministic control. We build WebHarbor through task-driven human-agent collaboration, where environments evolve as new tasks expand their functional scope, coding agents implement the required changes, and human contributors audit visual fidelity, functional correctness, and task validity. The resulting suite comprises 3,518 tasks spanning multi-step and post-authentication workflows, where existing works often fail to cover. Beyond reliable evaluation, WebHarbor provides high-fidelity synthetic web environments for cost-efficient reinforcement learning (RL). We demonstrate that a Qwen 4B-level GUI agent trained with RL in WebHarbor generalizes to unseen tasks and performs competitively with leading open-source GUI web agents across four benchmarks. The code and data are publicly available at https://github.com/aiming-lab/WebHarbor.">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.language" content="en">
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Yuxuan Zhang Citation Index">
+  <meta property="og:title" content="WebHarbor: Docking Real Websites for Evolving GUI Agent Environments">
+  <meta property="og:description" content="GUI web agents require realistic and interactive environments that remain stable during both evaluation and training. Live website evaluation suffers from changing content, access restrictions, and limited coverage of authenticated…">
+  <meta property="og:url" content="https://reacher-z.github.io/citation/papers/wang2026webharbor.html">
+  <meta property="article:published_time" content="2026-11-02">
+  <meta property="article:author" content="Zhaoyang Wang">
+  <meta property="article:author" content="Qianhui Wu">
+  <meta property="article:author" content="Boyu Gou">
+  <meta property="article:author" content="Demi Wang">
+  <meta property="article:author" content="Jiacheng Zhang">
+  <meta property="article:author" content="Peichun Hua">
+  <meta property="article:author" content="Qize Li">
+  <meta property="article:author" content="Shi Qiu">
+  <meta property="article:author" content="Yifan Jiang">
+  <meta property="article:author" content="Yifan Zhang">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="@ReacherZhang">
+  <meta name="twitter:title" content="WebHarbor: Docking Real Websites for Evolving GUI Agent Environments">
+  <meta name="twitter:description" content="GUI web agents require realistic and interactive environments that remain stable during both evaluation and training. Live website evaluation suffers from changing content, access restrictions, and limited coverage of authenticated…">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://reacher-z.github.io/citation/papers/wang2026webharbor.html#article",
+  "headline": "WebHarbor: Docking Real Websites for Evolving GUI Agent Environments",
+  "name": "WebHarbor: Docking Real Websites for Evolving GUI Agent Environments",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Zhaoyang Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Qianhui Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Boyu Gou"
+    },
+    {
+      "@type": "Person",
+      "name": "Demi Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiacheng Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Peichun Hua"
+    },
+    {
+      "@type": "Person",
+      "name": "Qize Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Shi Qiu"
+    },
+    {
+      "@type": "Person",
+      "name": "Yifan Jiang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yifan Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zexu Jin"
+    },
+    {
+      "@type": "Person",
+      "name": "Baolin Peng"
+    },
+    {
+      "@type": "Person",
+      "name": "Bolin Shen"
+    },
+    {
+      "@type": "Person",
+      "name": "Chetan Bansal"
+    },
+    {
+      "@type": "Person",
+      "name": "Dehan Kong"
+    },
+    {
+      "@type": "Person",
+      "name": "Deren Lei"
+    },
+    {
+      "@type": "Person",
+      "name": "Dongshen Peng"
+    },
+    {
+      "@type": "Person",
+      "name": "Fengqing Jiang"
+    },
+    {
+      "@type": "Person",
+      "name": "Hao Cheng"
+    },
+    {
+      "@type": "Person",
+      "name": "Haoqing Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiaming Shan"
+    },
+    {
+      "@type": "Person",
+      "name": "Jicheng Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jingguang Zhou"
+    },
+    {
+      "@type": "Person",
+      "name": "Jixuan He"
+    },
+    {
+      "@type": "Person",
+      "name": "Kaide Zeng"
+    },
+    {
+      "@type": "Person",
+      "name": "Kangyu Zhu"
+    },
+    {
+      "@type": "Person",
+      "name": "Lama Moukheiber"
+    },
+    {
+      "@type": "Person",
+      "name": "Mufan Qiu"
+    },
+    {
+      "@type": "Person",
+      "name": "Peng Xia"
+    },
+    {
+      "@type": "Person",
+      "name": "Qihan Sun"
+    },
+    {
+      "@type": "Person",
+      "name": "Qingwei Lin"
+    },
+    {
+      "@type": "Person",
+      "name": "Qiushi Sun"
+    },
+    {
+      "@type": "Person",
+      "name": "Ruichen Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Shuqing Luo"
+    },
+    {
+      "@type": "Person",
+      "name": "Si Qin"
+    },
+    {
+      "@type": "Person",
+      "name": "Sicheng Fan"
+    },
+    {
+      "@type": "Person",
+      "name": "Tao Xiong"
+    },
+    {
+      "@type": "Person",
+      "name": "Wenlin Yao"
+    },
+    {
+      "@type": "Person",
+      "name": "Xinyu Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Xinyue Zeng"
+    },
+    {
+      "@type": "Person",
+      "name": "Xuanrui Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Xuchao Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yian Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yichao Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Yiming Liang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yiyang Zhou"
+    },
+    {
+      "@type": "Person",
+      "name": "Yizhu Jiao"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuetai Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Yurun Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuxuan Zhang",
+      "url": "https://yuxuan.world",
+      "sameAs": [
+        "https://github.com/reacher-z",
+        "https://yuxuan.world",
+        "https://x.com/ReacherZhang"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Zheyuan Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhiyuan Yao"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhongyang Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Zihao Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Zili Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jianfeng Gao"
+    },
+    {
+      "@type": "Person",
+      "name": "Huaxiu Yao"
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "BibTeX Citekey",
+      "value": "wang2026webharbor"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "arXiv",
+      "value": "arXiv:2611.03634"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arxiv.2611.03634"
+    }
+  ],
+  "url": "https://reacher-z.github.io/citation/papers/wang2026webharbor.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://reacher-z.github.io/citation/papers/wang2026webharbor.html"
+  },
+  "inLanguage": "en",
+  "keywords": [
+    "GUI web agents",
+    "dockerized web environments",
+    "post-authentication workflows",
+    "reinforcement learning",
+    "interactive benchmarks",
+    "GUI, Browser & Web Agent Environments",
+    "Agent Benchmarks & Real-World Evaluation",
+    "cs.AI",
+    "Artificial Intelligence",
+    "cs.CL",
+    "Computation and Language",
+    "cs.LG",
+    "Machine Learning"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Yuxuan Zhang Research Publication & Citation Catalog",
+    "url": "https://reacher-z.github.io/citation/"
+  },
+  "datePublished": "2026-11-02",
+  "dateModified": "2026-11-02",
+  "abstract": "GUI web agents require realistic and interactive environments that remain stable during both evaluation and training. Live website evaluation suffers from changing content, access restrictions, and limited coverage of authenticated workflows, while existing synthetic environments for training often lack functional depth and visual fidelity. We propose WebHarbor, a suite of 153 executable and dockerized website environments that faithfully reconstruct the visual interfaces, content, and functional workflows of real-world web services under deterministic control. We build WebHarbor through task-driven human-agent collaboration, where environments evolve as new tasks expand their functional scope, coding agents implement the required changes, and human contributors audit visual fidelity, functional correctness, and task validity. The resulting suite comprises 3,518 tasks spanning multi-step and post-authentication workflows, where existing works often fail to cover. Beyond reliable evaluation, WebHarbor provides high-fidelity synthetic web environments for cost-efficient reinforcement learning (RL). We demonstrate that a Qwen 4B-level GUI agent trained with RL in WebHarbor generalizes to unseen tasks and performs competitively with leading open-source GUI web agents across four benchmarks. The code and data are publicly available at https://github.com/aiming-lab/WebHarbor.",
+  "description": "GUI web agents require realistic and interactive environments that remain stable during both evaluation and training. Live website evaluation suffers from changing content, access restrictions, and limited coverage of authenticated…",
+  "sameAs": [
+    "https://arxiv.org/abs/2611.03634",
+    "https://arxiv.org/html/2611.03634",
+    "https://github.com/aiming-lab/WebHarbor",
+    "https://doi.org/10.48550/arxiv.2611.03634"
+  ],
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://arxiv.org/pdf/2611.03634.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "publication": {
+    "@type": "Periodical",
+    "name": "arXiv preprint arXiv:2611.03634"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://reacher-z.github.io/citation/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "GUI, Browser & Web Agent Environments",
+      "item": "https://reacher-z.github.io/citation/topics/gui-web-agents.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "WebHarbor: Docking Real Websites for Evolving GUI Agent Environments",
+      "item": "https://reacher-z.github.io/citation/papers/wang2026webharbor.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="../index.html">
+      <span>Yuxuan Zhang</span>
+      <span class="site-brand-sub">/ citation</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html#topics">Topics</a>
+      <a href="../index.html#papers">Papers</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../api/v1/papers.json">JSON API</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../feed.xml">Atom Feed</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme: Auto</button>
+    </nav>
+  </div>
+</header>
+<main id="main-content" class="container container-narrow">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a><span class="breadcrumb-sep">/</span><a href="../topics/gui-web-agents.html">GUI, Browser &amp; Web Agent Environments</a><span class="breadcrumb-sep">/</span><span aria-current="page">wang2026webharbor</span>
+  </nav>
+
+  <article>
+    <header class="paper-detail-header">
+      <div class="paper-badges"><span class="badge badge-year">2026</span><span class="badge badge-key">wang2026webharbor</span><span class="badge badge-arxiv">arXiv:2611.03634</span><span class="badge">cs.AI</span><span class="badge">cs.CL</span><span class="badge">cs.LG</span></div>
+      <h1 class="paper-detail-title">WebHarbor: Docking Real Websites for Evolving GUI Agent Environments</h1>
+      <p class="paper-detail-authors"><span class="author-name">Zhaoyang Wang</span>, <span class="author-name">Qianhui Wu</span>, <span class="author-name">Boyu Gou</span>, <span class="author-name">Demi Wang</span>, <span class="author-name">Jiacheng Zhang</span>, <span class="author-name">Peichun Hua</span>, <span class="author-name">Qize Li</span>, <span class="author-name">Shi Qiu</span>, <span class="author-name">Yifan Jiang</span>, <span class="author-name">Yifan Zhang</span>, <span class="author-name">Zexu Jin</span>, <span class="author-name">Baolin Peng</span>, <span class="author-name">Bolin Shen</span>, <span class="author-name">Chetan Bansal</span>, <span class="author-name">Dehan Kong</span>, <span class="author-name">Deren Lei</span>, <span class="author-name">Dongshen Peng</span>, <span class="author-name">Fengqing Jiang</span>, <span class="author-name">Hao Cheng</span>, <span class="author-name">Haoqing Wang</span>, <span class="author-name">Jiaming Shan</span>, <span class="author-name">Jicheng Wang</span>, <span class="author-name">Jingguang Zhou</span>, <span class="author-name">Jixuan He</span>, <span class="author-name">Kaide Zeng</span>, <span class="author-name">Kangyu Zhu</span>, <span class="author-name">Lama Moukheiber</span>, <span class="author-name">Mufan Qiu</span>, <span class="author-name">Peng Xia</span>, <span class="author-name">Qihan Sun</span>, <span class="author-name">Qingwei Lin</span>, <span class="author-name">Qiushi Sun</span>, <span class="author-name">Ruichen Zhang</span>, <span class="author-name">Shuqing Luo</span>, <span class="author-name">Si Qin</span>, <span class="author-name">Sicheng Fan</span>, <span class="author-name">Tao Xiong</span>, <span class="author-name">Wenlin Yao</span>, <span class="author-name">Xinyu Zhang</span>, <span class="author-name">Xinyue Zeng</span>, <span class="author-name">Xuanrui Li</span>, <span class="author-name">Xuchao Zhang</span>, <span class="author-name">Yian Wang</span>, <span class="author-name">Yichao Liu</span>, <span class="author-name">Yiming Liang</span>, <span class="author-name">Yiyang Zhou</span>, <span class="author-name">Yizhu Jiao</span>, <span class="author-name">Yuetai Li</span>, <span class="author-name">Yurun Chen</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Zheyuan Yang</span>, <span class="author-name">Zhiyuan Yao</span>, <span class="author-name">Zhongyang Li</span>, <span class="author-name">Zihao Li</span>, <span class="author-name">Zili Wang</span>, <span class="author-name">Jianfeng Gao</span>, <span class="author-name">Huaxiu Yao</span></p>
+      <div class="meta-table">
+        <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>wang2026webharbor</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Nov 2, 2026</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">arXiv preprint arXiv:2611.03634</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2611.03634" rel="noopener">arXiv:2611.03634</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.48550/arxiv.2611.03634" rel="noopener">10.48550/arxiv.2611.03634</a></div></div><div><div class="meta-item-label">Notes</div><div class="meta-item-value">31 pages</div></div>
+      </div>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2611.03634" rel="noopener">arXiv Abstract</a><a class="btn" href="https://arxiv.org/pdf/2611.03634.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2611.03634" rel="noopener">arXiv HTML</a><a class="btn" href="https://github.com/aiming-lab/WebHarbor" rel="noopener">Source Code</a><a class="btn" href="wang2026webharbor.md">Markdown (.md)</a><a class="btn" href="wang2026webharbor.bib">BibTeX (.bib)</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+      </div>
+    </header>
+
+    <section class="detail-section" aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <div class="abstract-box"><p>GUI web agents require realistic and interactive environments that remain stable during both evaluation and training. Live website evaluation suffers from changing content, access restrictions, and limited coverage of authenticated workflows, while existing synthetic environments for training often lack functional depth and visual fidelity. We propose WebHarbor, a suite of 153 executable and dockerized website environments that faithfully reconstruct the visual interfaces, content, and functional workflows of real-world web services under deterministic control. We build WebHarbor through task-driven human-agent collaboration, where environments evolve as new tasks expand their functional scope, coding agents implement the required changes, and human contributors audit visual fidelity, functional correctness, and task validity. The resulting suite comprises 3,518 tasks spanning multi-step and post-authentication workflows, where existing works often fail to cover. Beyond reliable evaluation, WebHarbor provides high-fidelity synthetic web environments for cost-efficient reinforcement learning (RL). We demonstrate that a Qwen 4B-level GUI agent trained with RL in WebHarbor generalizes to unseen tasks and performs competitively with leading open-source GUI web agents across four benchmarks. The code and data are publicly available at https://github.com/aiming-lab/WebHarbor.</p></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="topics-heading">
+      <h2 id="topics-heading">Research Topics</h2>
+      <div class="topic-pills"><a class="topic-pill" href="../topics/gui-web-agents.html">GUI, Browser &amp; Web Agent Environments</a><a class="topic-pill" href="../topics/agent-benchmarks.html">Agent Benchmarks &amp; Real-World Evaluation</a></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="bibtex-heading">
+      <h2 id="bibtex-heading">BibTeX Citation</h2>
+      <div class="bibtex-tabs" role="tablist" aria-label="BibTeX format tabs">
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-bibtex-exact" data-tab-target="panel-bibtex-exact">Canonical BibTeX (CITEME.bib)</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-bibtex-enriched" data-tab-target="panel-bibtex-enriched">Enriched BibTeX (Full Authors &amp; URLs)</button>
+      </div>
+
+      <div id="panel-bibtex-exact" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Exact CITEME.bib entry · wang2026webharbor</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-exact">Copy BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-exact">@article{wang2026webharbor,
+  title={WebHarbor: Docking real websites for evolving GUI agent environments},
+  author={Wang, Zhaoyang and Wu, Qianhui and Gou, Boyu and Wang, Demi and Zhang, Jiacheng and Hua, Peichun and Li, Qize and Qiu, Shi and Jiang, Yifan and Zhang, Yifan and others},
+  journal={arXiv preprint arXiv:2611.03634},
+  year={2026}
+}</code></pre>
+      </div>
+
+      <div id="panel-bibtex-enriched" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Enriched BibTeX (eprint, URL, full authors) · wang2026webharbor</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-enriched">@article{wang2026webharbor,
+  title={WebHarbor: Docking Real Websites for Evolving GUI Agent Environments},
+  author={Zhaoyang Wang and Qianhui Wu and Boyu Gou and Demi Wang and Jiacheng Zhang and Peichun Hua and Qize Li and Shi Qiu and Yifan Jiang and Yifan Zhang and Zexu Jin and Baolin Peng and Bolin Shen and Chetan Bansal and Dehan Kong and Deren Lei and Dongshen Peng and Fengqing Jiang and Hao Cheng and Haoqing Wang and Jiaming Shan and Jicheng Wang and Jingguang Zhou and Jixuan He and Kaide Zeng and Kangyu Zhu and Lama Moukheiber and Mufan Qiu and Peng Xia and Qihan Sun and Qingwei Lin and Qiushi Sun and Ruichen Zhang and Shuqing Luo and Si Qin and Sicheng Fan and Tao Xiong and Wenlin Yao and Xinyu Zhang and Xinyue Zeng and Xuanrui Li and Xuchao Zhang and Yian Wang and Yichao Liu and Yiming Liang and Yiyang Zhou and Yizhu Jiao and Yuetai Li and Yurun Chen and Yuxuan Zhang and Zheyuan Yang and Zhiyuan Yao and Zhongyang Li and Zihao Li and Zili Wang and Jianfeng Gao and Huaxiu Yao},
+  journal={arXiv preprint arXiv:2611.03634},
+  year={2026},
+  eprint={2611.03634},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  doi={10.48550/arxiv.2611.03634},
+  url={https://arxiv.org/abs/2611.03634}
+}</code></pre>
+      </div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related Papers in Same Topic</h2>
+      <div class="related-grid">
+        <article class="related-card">
+  <div class="related-meta">zhang2026clawbench · Apr 9, 2026 · arXiv:2604.08523</div>
+  <h3><a href="zhang2026clawbench.html">ClawBench: Can AI Agents Complete Everyday Online Tasks?</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Yubo Wang</span>, <span class="author-name">Yipeng Zhu</span>, <span class="author-name">Penghui Du</span> <span class="author-more">+ 24 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhang2026websitebench · Dec 23, 2026 · arXiv:2612.39766</div>
+  <h3><a href="zhang2026websitebench.html">WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Yiwen Xie</span>, <span class="author-name">Haoxiang Cao</span>, <span class="author-name">Shaoyong Li</span> <span class="author-more">+ 51 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhu2026workflow · Jun 9, 2026 · arXiv:2606.11042</div>
+  <h3><a href="zhu2026workflow.html">Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Liya Zhu</span>, <span class="author-name">Jingzhe Ding</span>, <span class="author-name">Jian Zhang</span>, <span class="author-name">Jianbo Xue</span> <span class="author-more">+ 62 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">song2026premisecheck · Oct 15, 2026 · arXiv:2610.21046</div>
+  <h3><a href="song2026premisecheck.html">PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Dingjie Song</span>, <span class="author-name">Zhiling Yan</span>, <span class="author-name">Ziqian Zhang</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 1 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">yao2025dr · Oct 2, 2025 · arXiv:2510.02190</div>
+  <h3><a href="yao2025dr.html">Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yang Yao</span>, <span class="author-name">Yixu Wang</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Yi Lu</span> <span class="author-more">+ 8 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">yang2025structeval · May 26, 2025 · arXiv:2505.20139</div>
+  <h3><a href="yang2025structeval.html">StructEval: Benchmarking LLMs&#x27; Capabilities to Generate Structural Outputs</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Jialin Yang</span>, <span class="author-name">Dongfu Jiang</span>, <span class="author-name">Lipeng He</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 16 more</span></p>
+</article>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-23.
+    </div>
+    <div class="footer-links">
+      <a href="https://yuxuan.world">Homepage</a>
+      <a href="https://github.com/reacher-z">GitHub</a>
+      <a href="https://x.com/ReacherZhang">X / Twitter</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../llms-full.txt">llms-full.txt</a>
+      <a href="../api/v1/papers.json">API</a>
+      <a href="../feed.xml">Atom</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  if (!btn) return;
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem('citation-theme'); } catch(e) {}
+  if (saved === 'light' || saved === 'dark') {
+    root.setAttribute('data-theme', saved);
+    btn.textContent = saved === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+  }
+  btn.addEventListener('click', function(){
+    var current = root.getAttribute('data-theme');
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = current === 'dark' ? 'light' : (current === 'light' ? 'dark' : (prefersDark ? 'light' : 'dark'));
+    root.setAttribute('data-theme', next);
+    btn.textContent = next === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+    try { localStorage.setItem('citation-theme', next); } catch(e) {}
+  });
+})();
+</script>
+<script>
+(function(){
+  
+function copyTextToClipboard(text, btn) {
+  var original = btn.getAttribute('data-label') || btn.textContent;
+  btn.setAttribute('data-label', original);
+  function markCopied() {
+    btn.textContent = 'Copied!';
+    setTimeout(function(){ btn.textContent = original; }, 1600);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(markCopied, function(){
+      fallbackCopy(text, markCopied);
+    });
+  } else {
+    fallbackCopy(text, markCopied);
+  }
+}
+function fallbackCopy(text, done) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  document.body.removeChild(ta);
+  done();
+}
+
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest('.copy-btn');
+    if (btn) {
+      var targetId = btn.getAttribute('data-copy-target');
+      var el = targetId ? document.getElementById(targetId) : null;
+      if (el) copyTextToClipboard(el.textContent, btn);
+      return;
+    }
+    var tab = ev.target.closest('[data-tab-target]');
+    if (tab) {
+      var panelId = tab.getAttribute('data-tab-target');
+      var tabs = document.querySelectorAll('[data-tab-target]');
+      tabs.forEach(function(t){
+        var isCurrent = t === tab;
+        t.setAttribute('aria-selected', isCurrent ? 'true' : 'false');
+        var p = document.getElementById(t.getAttribute('data-tab-target'));
+        if (p) p.hidden = !isCurrent;
+      });
+    }
+  });
+  // Progressive enhancement: collapse enriched tab initially only when JS is active
+  var enrichedPanel = document.getElementById('panel-bibtex-enriched');
+  if (enrichedPanel) enrichedPanel.hidden = true;
+})();
+</script>
+</body>
+</html>

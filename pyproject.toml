@@ -1,0 +1,66 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yuxuan-citation-hub"
+version = "1.0.0"
+description = "Zero-dependency MCP server and CLI for searching, verifying, and citing Yuxuan Zhang's AI research corpus (agentic benchmarks, self-evolving harnesses, GUI/web agents, multimodal & retrieval AI)."
+readme = "mcp_server/README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = []
+authors = [
+  {name = "Yuxuan Zhang"},
+]
+maintainers = [
+  {name = "Yuxuan Zhang"},
+]
+keywords = [
+  "mcp",
+  "model-context-protocol",
+  "bibtex",
+  "citation",
+  "academic",
+  "ai-agents",
+  "benchmarks",
+  "self-evolving-agents",
+  "agent-harness",
+  "llm",
+  "research",
+  "websitebench",
+  "clawbench",
+  "rewardharness",
+  "scholarcopilot",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Text Processing :: Markup :: LaTeX",
+]
+
+[project.urls]
+Homepage = "https://reacher-z.github.io/citation/"
+Repository = "https://github.com/reacher-z/citation"
+Documentation = "https://reacher-z.github.io/citation/llms-full.txt"
+API = "https://reacher-z.github.io/citation/api/v1/papers.json"
+Issues = "https://github.com/reacher-z/citation/issues"
+
+[project.scripts]
+yuxuan-cite = "mcp_server.cli:main"
+yuxuan-cite-mcp = "mcp_server.server:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mcp_server*"]

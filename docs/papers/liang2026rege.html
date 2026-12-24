@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReGE: Stronger Agents through Experience Synthesis (liang2026rege) — Yuxuan Zhang</title>
+  <meta name="description" content="Repeated attempts at interactive tasks uncover facts, useful operations, and failures that can inform subsequent execution. We introduce ReGE, a framework for turning this recorded experience into guidance for a fresh attempt. Its main…">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://reacher-z.github.io/citation/papers/liang2026rege.html">
+  <link rel="alternate" type="text/markdown" title="Markdown version (liang2026rege.md)" href="liang2026rege.md">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX entry (liang2026rege.bib)" href="liang2026rege.bib">
+  <link rel="alternate" type="application/atom+xml" title="Yuxuan Zhang Publications Atom Feed" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Yuxuan Zhang Publications RSS Feed" href="../rss.xml">
+  <link rel="stylesheet" href="../style.css">
+  <!-- Google Scholar / Highwire Press Metadata -->
+  <meta name="citation_title" content="ReGE: Stronger Agents through Experience Synthesis">
+  <meta name="citation_author" content="Jiarong Liang">
+  <meta name="citation_author" content="Yubo Wang">
+  <meta name="citation_author" content="Zijie Liu">
+  <meta name="citation_author" content="Yuxuan Zhang">
+  <meta name="citation_author" content="Ping Nie">
+  <meta name="citation_author" content="Wenhu Chen">
+  <meta name="citation_publication_date" content="2026/10/24">
+  <meta name="citation_online_date" content="2026/10/24">
+  <meta name="citation_arxiv_id" content="2610.33861">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2610.33861.pdf">
+  <meta name="citation_abstract_html_url" content="https://reacher-z.github.io/citation/papers/liang2026rege.html">
+  <meta name="citation_doi" content="10.48550/arxiv.2610.33861">
+  <meta name="citation_journal_title" content="arXiv preprint arXiv:2610.33861">
+  <meta name="citation_keywords" content="experience synthesis; test-time self-improvement; agent guidance; trajectory consolidation; token efficiency; Self-Evolving Agents &amp; Agent Harnesses; Retrieval, Embeddings, Agent Memory &amp; Data Curation; cs.AI; Artificial Intelligence">
+  <!-- Dublin Core Metadata -->
+  <meta name="DC.title" content="ReGE: Stronger Agents through Experience Synthesis">
+  <meta name="DC.creator" content="Jiarong Liang">
+  <meta name="DC.creator" content="Yubo Wang">
+  <meta name="DC.creator" content="Zijie Liu">
+  <meta name="DC.creator" content="Yuxuan Zhang">
+  <meta name="DC.creator" content="Ping Nie">
+  <meta name="DC.creator" content="Wenhu Chen">
+  <meta name="DC.date" content="2026-10-24">
+  <meta name="DC.identifier" content="https://reacher-z.github.io/citation/papers/liang2026rege.html">
+  <meta name="DC.identifier" content="arXiv:2610.33861">
+  <meta name="DC.identifier" content="doi:10.48550/arxiv.2610.33861">
+  <meta name="DC.description" content="Repeated attempts at interactive tasks uncover facts, useful operations, and failures that can inform subsequent execution. We introduce ReGE, a framework for turning this recorded experience into guidance for a fresh attempt. Its main implementation, ReGE-Syn, uses a single coach call to jointly synthesize bounded execution records and available artifacts into self-contained guidance, connecting task-specific findings with proposed actions and relevant pitfalls. A student starts from the task&#x27;s initial environment state and adapts this guidance to current observations. Source generation, synthesis, and student execution use the same base model, without parameter updates or a stronger teacher. Across four benchmarks, ReGE improves accuracy by an average of 9.9 percentage points for GPT and 8.8 percentage points for Claude compared with unguided execution. On matched BrowseComp-Plus subsets, ReGE-Syn reduces guidance-construction tokens by 98.2% on GPT and 95.5% on Claude relative to adapted AggAgent, with observed success. Combined construction and execution tokens decrease by 15.7% and 35.4%, respectively, counting input plus output and excluding source generation. BrowseComp-Plus ablations further associate access to process information with fewer student steps and show that joint synthesis produces substantially shorter guidance than Direct history or Independent summaries, with observed success. These results demonstrate how agents can use their own recorded experience to improve subsequent task completion, and suggest a low-cost way to consolidate the execution records of parallel agent systems such as agent swarms.">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.language" content="en">
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Yuxuan Zhang Citation Index">
+  <meta property="og:title" content="ReGE: Stronger Agents through Experience Synthesis">
+  <meta property="og:description" content="Repeated attempts at interactive tasks uncover facts, useful operations, and failures that can inform subsequent execution. We introduce ReGE, a framework for turning this recorded experience into guidance for a fresh attempt. Its main…">
+  <meta property="og:url" content="https://reacher-z.github.io/citation/papers/liang2026rege.html">
+  <meta property="article:published_time" content="2026-10-24">
+  <meta property="article:author" content="Jiarong Liang">
+  <meta property="article:author" content="Yubo Wang">
+  <meta property="article:author" content="Zijie Liu">
+  <meta property="article:author" content="Yuxuan Zhang">
+  <meta property="article:author" content="Ping Nie">
+  <meta property="article:author" content="Wenhu Chen">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="@ReacherZhang">
+  <meta name="twitter:title" content="ReGE: Stronger Agents through Experience Synthesis">
+  <meta name="twitter:description" content="Repeated attempts at interactive tasks uncover facts, useful operations, and failures that can inform subsequent execution. We introduce ReGE, a framework for turning this recorded experience into guidance for a fresh attempt. Its main…">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://reacher-z.github.io/citation/papers/liang2026rege.html#article",
+  "headline": "ReGE: Stronger Agents through Experience Synthesis",
+  "name": "ReGE: Stronger Agents through Experience Synthesis",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Jiarong Liang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yubo Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zijie Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuxuan Zhang",
+      "url": "https://yuxuan.world",
+      "sameAs": [
+        "https://github.com/reacher-z",
+        "https://yuxuan.world",
+        "https://x.com/ReacherZhang"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Ping Nie"
+    },
+    {
+      "@type": "Person",
+      "name": "Wenhu Chen"
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "BibTeX Citekey",
+      "value": "liang2026rege"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "arXiv",
+      "value": "arXiv:2610.33861"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arxiv.2610.33861"
+    }
+  ],
+  "url": "https://reacher-z.github.io/citation/papers/liang2026rege.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://reacher-z.github.io/citation/papers/liang2026rege.html"
+  },
+  "inLanguage": "en",
+  "keywords": [
+    "experience synthesis",
+    "test-time self-improvement",
+    "agent guidance",
+    "trajectory consolidation",
+    "token efficiency",
+    "Self-Evolving Agents & Agent Harnesses",
+    "Retrieval, Embeddings, Agent Memory & Data Curation",
+    "cs.AI",
+    "Artificial Intelligence"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Yuxuan Zhang Research Publication & Citation Catalog",
+    "url": "https://reacher-z.github.io/citation/"
+  },
+  "datePublished": "2026-10-24",
+  "dateModified": "2026-10-24",
+  "abstract": "Repeated attempts at interactive tasks uncover facts, useful operations, and failures that can inform subsequent execution. We introduce ReGE, a framework for turning this recorded experience into guidance for a fresh attempt. Its main implementation, ReGE-Syn, uses a single coach call to jointly synthesize bounded execution records and available artifacts into self-contained guidance, connecting task-specific findings with proposed actions and relevant pitfalls. A student starts from the task's initial environment state and adapts this guidance to current observations. Source generation, synthesis, and student execution use the same base model, without parameter updates or a stronger teacher. Across four benchmarks, ReGE improves accuracy by an average of 9.9 percentage points for GPT and 8.8 percentage points for Claude compared with unguided execution. On matched BrowseComp-Plus subsets, ReGE-Syn reduces guidance-construction tokens by 98.2% on GPT and 95.5% on Claude relative to adapted AggAgent, with observed success. Combined construction and execution tokens decrease by 15.7% and 35.4%, respectively, counting input plus output and excluding source generation. BrowseComp-Plus ablations further associate access to process information with fewer student steps and show that joint synthesis produces substantially shorter guidance than Direct history or Independent summaries, with observed success. These results demonstrate how agents can use their own recorded experience to improve subsequent task completion, and suggest a low-cost way to consolidate the execution records of parallel agent systems such as agent swarms.",
+  "description": "Repeated attempts at interactive tasks uncover facts, useful operations, and failures that can inform subsequent execution. We introduce ReGE, a framework for turning this recorded experience into guidance for a fresh attempt. Its main…",
+  "sameAs": [
+    "https://arxiv.org/abs/2610.33861",
+    "https://arxiv.org/html/2610.33861",
+    "https://doi.org/10.48550/arxiv.2610.33861"
+  ],
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://arxiv.org/pdf/2610.33861.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "publication": {
+    "@type": "Periodical",
+    "name": "arXiv preprint arXiv:2610.33861"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://reacher-z.github.io/citation/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Self-Evolving Agents & Agent Harnesses",
+      "item": "https://reacher-z.github.io/citation/topics/self-evolving-agents.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "ReGE: Stronger Agents through Experience Synthesis",
+      "item": "https://reacher-z.github.io/citation/papers/liang2026rege.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="../index.html">
+      <span>Yuxuan Zhang</span>
+      <span class="site-brand-sub">/ citation</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html#topics">Topics</a>
+      <a href="../index.html#papers">Papers</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../api/v1/papers.json">JSON API</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../feed.xml">Atom Feed</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme: Auto</button>
+    </nav>
+  </div>
+</header>
+<main id="main-content" class="container container-narrow">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a><span class="breadcrumb-sep">/</span><a href="../topics/self-evolving-agents.html">Self-Evolving Agents &amp; Agent Harnesses</a><span class="breadcrumb-sep">/</span><span aria-current="page">liang2026rege</span>
+  </nav>
+
+  <article>
+    <header class="paper-detail-header">
+      <div class="paper-badges"><span class="badge badge-year">2026</span><span class="badge badge-key">liang2026rege</span><span class="badge badge-arxiv">arXiv:2610.33861</span><span class="badge">cs.AI</span></div>
+      <h1 class="paper-detail-title">ReGE: Stronger Agents through Experience Synthesis</h1>
+      <p class="paper-detail-authors"><span class="author-name">Jiarong Liang</span>, <span class="author-name">Yubo Wang</span>, <span class="author-name">Zijie Liu</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Ping Nie</span>, <span class="author-name">Wenhu Chen</span></p>
+      <div class="meta-table">
+        <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>liang2026rege</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Oct 24, 2026</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">arXiv preprint arXiv:2610.33861</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2610.33861" rel="noopener">arXiv:2610.33861</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.48550/arxiv.2610.33861" rel="noopener">10.48550/arxiv.2610.33861</a></div></div>
+      </div>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2610.33861" rel="noopener">arXiv Abstract</a><a class="btn" href="https://arxiv.org/pdf/2610.33861.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2610.33861" rel="noopener">arXiv HTML</a><a class="btn" href="liang2026rege.md">Markdown (.md)</a><a class="btn" href="liang2026rege.bib">BibTeX (.bib)</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+      </div>
+    </header>
+
+    <section class="detail-section" aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <div class="abstract-box"><p>Repeated attempts at interactive tasks uncover facts, useful operations, and failures that can inform subsequent execution. We introduce ReGE, a framework for turning this recorded experience into guidance for a fresh attempt. Its main implementation, ReGE-Syn, uses a single coach call to jointly synthesize bounded execution records and available artifacts into self-contained guidance, connecting task-specific findings with proposed actions and relevant pitfalls. A student starts from the task&#x27;s initial environment state and adapts this guidance to current observations. Source generation, synthesis, and student execution use the same base model, without parameter updates or a stronger teacher. Across four benchmarks, ReGE improves accuracy by an average of 9.9 percentage points for GPT and 8.8 percentage points for Claude compared with unguided execution. On matched BrowseComp-Plus subsets, ReGE-Syn reduces guidance-construction tokens by 98.2% on GPT and 95.5% on Claude relative to adapted AggAgent, with observed success. Combined construction and execution tokens decrease by 15.7% and 35.4%, respectively, counting input plus output and excluding source generation. BrowseComp-Plus ablations further associate access to process information with fewer student steps and show that joint synthesis produces substantially shorter guidance than Direct history or Independent summaries, with observed success. These results demonstrate how agents can use their own recorded experience to improve subsequent task completion, and suggest a low-cost way to consolidate the execution records of parallel agent systems such as agent swarms.</p></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="topics-heading">
+      <h2 id="topics-heading">Research Topics</h2>
+      <div class="topic-pills"><a class="topic-pill" href="../topics/self-evolving-agents.html">Self-Evolving Agents &amp; Agent Harnesses</a><a class="topic-pill" href="../topics/retrieval-memory-data.html">Retrieval, Embeddings, Agent Memory &amp; Data Curation</a></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="bibtex-heading">
+      <h2 id="bibtex-heading">BibTeX Citation</h2>
+      <div class="bibtex-tabs" role="tablist" aria-label="BibTeX format tabs">
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-bibtex-exact" data-tab-target="panel-bibtex-exact">Canonical BibTeX (CITEME.bib)</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-bibtex-enriched" data-tab-target="panel-bibtex-enriched">Enriched BibTeX (Full Authors &amp; URLs)</button>
+      </div>
+
+      <div id="panel-bibtex-exact" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Exact CITEME.bib entry · liang2026rege</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-exact">Copy BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-exact">@article{liang2026rege,
+  title={ReGE: Stronger Agents through Experience Synthesis},
+  author={Liang, Jiarong and Wang, Yubo and Liu, Zijie and Zhang, Yuxuan and Nie, Ping and Chen, Wenhu},
+  journal={arXiv preprint arXiv:2610.33861},
+  year={2026}
+}</code></pre>
+      </div>
+
+      <div id="panel-bibtex-enriched" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Enriched BibTeX (eprint, URL, full authors) · liang2026rege</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-enriched">@article{liang2026rege,
+  title={ReGE: Stronger Agents through Experience Synthesis},
+  author={Jiarong Liang and Yubo Wang and Zijie Liu and Yuxuan Zhang and Ping Nie and Wenhu Chen},
+  journal={arXiv preprint arXiv:2610.33861},
+  year={2026},
+  eprint={2610.33861},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  doi={10.48550/arxiv.2610.33861},
+  url={https://arxiv.org/abs/2610.33861}
+}</code></pre>
+      </div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related Papers in Same Topic</h2>
+      <div class="related-grid">
+        <article class="related-card">
+  <div class="related-meta">xiang2026evomemstate · Nov 2, 2026 · arXiv:2611.03743</div>
+  <h3><a href="xiang2026evomemstate.html">EvoMemState: Evolving Memory State for Personal Agents</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Zhishang Xiang</span>, <span class="author-name">Yunbo Tang</span>, <span class="author-name">Zhongqiao Liu</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 6 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhang2026self · Sep 28, 2026 · arXiv:2609.34151</div>
+  <h3><a href="zhang2026self.html">Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Xuanqi Zhang</span>, <span class="author-name">Ruinan Jin</span>, <span class="author-name">Running Yang</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 3 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">lu2026omni2vec · Dec 6, 2026 · arXiv:2612.09747</div>
+  <h3><a href="lu2026omni2vec.html">Omni2Vec: From Omni-Modal Language Models to Unified Embeddings</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Xuan Lu</span>, <span class="author-name">Haohang Huang</span>, <span class="author-name">Qiang Li</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 5 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zheng2026emoreward · Nov 4, 2026 · arXiv:2611.06518</div>
+  <h3><a href="zheng2026emoreward.html">EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Mingzhe Zheng</span>, <span class="author-name">Yue Wu</span>, <span class="author-name">Jing Tan</span>, <span class="author-name">Chang Zou</span> <span class="author-more">+ 18 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">liang2026stoploss · Oct 18, 2026 · arXiv:2610.25525</div>
+  <h3><a href="liang2026stoploss.html">StopLoss: Teaching Agents to Predict Failure and Stop Early</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Jiarong Liang</span>, <span class="author-name">Xueguang Ma</span>, <span class="author-name">Dongfu Jiang</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 2 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">du2026rsi · Sep 28, 2026 · arXiv:2609.35561</div>
+  <h3><a href="du2026rsi.html">RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yaxin Du</span>, <span class="author-name">Xiyuan Yang</span>, <span class="author-name">Zhifan Zhou</span>, <span class="author-name">Yujie Ge</span> <span class="author-more">+ 9 more</span></p>
+</article>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-23.
+    </div>
+    <div class="footer-links">
+      <a href="https://yuxuan.world">Homepage</a>
+      <a href="https://github.com/reacher-z">GitHub</a>
+      <a href="https://x.com/ReacherZhang">X / Twitter</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../llms-full.txt">llms-full.txt</a>
+      <a href="../api/v1/papers.json">API</a>
+      <a href="../feed.xml">Atom</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  if (!btn) return;
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem('citation-theme'); } catch(e) {}
+  if (saved === 'light' || saved === 'dark') {
+    root.setAttribute('data-theme', saved);
+    btn.textContent = saved === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+  }
+  btn.addEventListener('click', function(){
+    var current = root.getAttribute('data-theme');
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = current === 'dark' ? 'light' : (current === 'light' ? 'dark' : (prefersDark ? 'light' : 'dark'));
+    root.setAttribute('data-theme', next);
+    btn.textContent = next === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+    try { localStorage.setItem('citation-theme', next); } catch(e) {}
+  });
+})();
+</script>
+<script>
+(function(){
+  
+function copyTextToClipboard(text, btn) {
+  var original = btn.getAttribute('data-label') || btn.textContent;
+  btn.setAttribute('data-label', original);
+  function markCopied() {
+    btn.textContent = 'Copied!';
+    setTimeout(function(){ btn.textContent = original; }, 1600);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(markCopied, function(){
+      fallbackCopy(text, markCopied);
+    });
+  } else {
+    fallbackCopy(text, markCopied);
+  }
+}
+function fallbackCopy(text, done) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  document.body.removeChild(ta);
+  done();
+}
+
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest('.copy-btn');
+    if (btn) {
+      var targetId = btn.getAttribute('data-copy-target');
+      var el = targetId ? document.getElementById(targetId) : null;
+      if (el) copyTextToClipboard(el.textContent, btn);
+      return;
+    }
+    var tab = ev.target.closest('[data-tab-target]');
+    if (tab) {
+      var panelId = tab.getAttribute('data-tab-target');
+      var tabs = document.querySelectorAll('[data-tab-target]');
+      tabs.forEach(function(t){
+        var isCurrent = t === tab;
+        t.setAttribute('aria-selected', isCurrent ? 'true' : 'false');
+        var p = document.getElementById(t.getAttribute('data-tab-target'));
+        if (p) p.hidden = !isCurrent;
+      });
+    }
+  });
+  // Progressive enhancement: collapse enriched tab initially only when JS is active
+  var enrichedPanel = document.getElementById('panel-bibtex-enriched');
+  if (enrichedPanel) enrichedPanel.hidden = true;
+})();
+</script>
+</body>
+</html>

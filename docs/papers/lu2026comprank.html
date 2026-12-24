@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring (lu2026comprank) — Yuxuan Zhang</title>
+  <meta name="description" content="Large language model (LLM) rerankers have become an important component of modern retrieval and retrieval-augmented generation pipelines, but their high computational cost limits their applicability to long candidate lists. In this paper…">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://reacher-z.github.io/citation/papers/lu2026comprank.html">
+  <link rel="alternate" type="text/markdown" title="Markdown version (lu2026comprank.md)" href="lu2026comprank.md">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX entry (lu2026comprank.bib)" href="lu2026comprank.bib">
+  <link rel="alternate" type="application/atom+xml" title="Yuxuan Zhang Publications Atom Feed" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Yuxuan Zhang Publications RSS Feed" href="../rss.xml">
+  <link rel="stylesheet" href="../style.css">
+  <!-- Google Scholar / Highwire Press Metadata -->
+  <meta name="citation_title" content="CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring">
+  <meta name="citation_author" content="Xuan Lu">
+  <meta name="citation_author" content="Haohang Huang">
+  <meta name="citation_author" content="Yingqi Fan">
+  <meta name="citation_author" content="Junlong Tong">
+  <meta name="citation_author" content="Yuxuan Zhang">
+  <meta name="citation_author" content="Ping Nie">
+  <meta name="citation_author" content="Rui Meng">
+  <meta name="citation_author" content="Xiaoyu Shen">
+  <meta name="citation_publication_date" content="2026/06/10">
+  <meta name="citation_online_date" content="2026/06/10">
+  <meta name="citation_arxiv_id" content="2606.11700">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2606.11700.pdf">
+  <meta name="citation_abstract_html_url" content="https://reacher-z.github.io/citation/papers/lu2026comprank.html">
+  <meta name="citation_doi" content="10.48550/arxiv.2606.11700">
+  <meta name="citation_journal_title" content="arXiv preprint arXiv:2606.11700">
+  <meta name="citation_keywords" content="LLM reranking; token compression; decoding-free scoring; retrieval-augmented generation; BEIR; Retrieval, Embeddings, Agent Memory &amp; Data Curation; cs.IR; Information Retrieval">
+  <!-- Dublin Core Metadata -->
+  <meta name="DC.title" content="CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring">
+  <meta name="DC.creator" content="Xuan Lu">
+  <meta name="DC.creator" content="Haohang Huang">
+  <meta name="DC.creator" content="Yingqi Fan">
+  <meta name="DC.creator" content="Junlong Tong">
+  <meta name="DC.creator" content="Yuxuan Zhang">
+  <meta name="DC.creator" content="Ping Nie">
+  <meta name="DC.creator" content="Rui Meng">
+  <meta name="DC.creator" content="Xiaoyu Shen">
+  <meta name="DC.date" content="2026-06-10">
+  <meta name="DC.identifier" content="https://reacher-z.github.io/citation/papers/lu2026comprank.html">
+  <meta name="DC.identifier" content="arXiv:2606.11700">
+  <meta name="DC.identifier" content="doi:10.48550/arxiv.2606.11700">
+  <meta name="DC.description" content="Large language model (LLM) rerankers have become an important component of modern retrieval and retrieval-augmented generation pipelines, but their high computational cost limits their applicability to long candidate lists. In this paper, we propose CompRank, a token-efficient reranking framework that reduces redundant computation by aligning reranker design with the sparsity of ranking signals. CompRank decouples document representations from candidate order and query context, enabling reusable document-side states; applies segment-wise token compression to reduce query–document interaction cost; and introduces a CopyNet-style objective that directly aligns attention-based document scoring with training supervision. Experiments on seven BEIR datasets show that CompRank achieves strong reranking performance while retaining only 10.2% of document tokens, reaching an average NDCG@10 of 39.2 compared with 39.7 under full-token attention. Further scaling experiments on TREC-COVID show that CompRank remains stable when evaluated on candidate lists of up to 500 documents after training on 30-document lists, while achieving 4.9×–9.5× end-to-end speedup over generation-based listwise reranking and approximately 1.3× speedup over the full-token CompRank variant. These results suggest that token-level compression and decoding-free attention scoring provide an effective path toward scalable LLM-based reranking.">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.language" content="en">
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Yuxuan Zhang Citation Index">
+  <meta property="og:title" content="CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring">
+  <meta property="og:description" content="Large language model (LLM) rerankers have become an important component of modern retrieval and retrieval-augmented generation pipelines, but their high computational cost limits their applicability to long candidate lists. In this paper…">
+  <meta property="og:url" content="https://reacher-z.github.io/citation/papers/lu2026comprank.html">
+  <meta property="article:published_time" content="2026-06-10">
+  <meta property="article:author" content="Xuan Lu">
+  <meta property="article:author" content="Haohang Huang">
+  <meta property="article:author" content="Yingqi Fan">
+  <meta property="article:author" content="Junlong Tong">
+  <meta property="article:author" content="Yuxuan Zhang">
+  <meta property="article:author" content="Ping Nie">
+  <meta property="article:author" content="Rui Meng">
+  <meta property="article:author" content="Xiaoyu Shen">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="@ReacherZhang">
+  <meta name="twitter:title" content="CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring">
+  <meta name="twitter:description" content="Large language model (LLM) rerankers have become an important component of modern retrieval and retrieval-augmented generation pipelines, but their high computational cost limits their applicability to long candidate lists. In this paper…">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://reacher-z.github.io/citation/papers/lu2026comprank.html#article",
+  "headline": "CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring",
+  "name": "CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Xuan Lu"
+    },
+    {
+      "@type": "Person",
+      "name": "Haohang Huang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yingqi Fan"
+    },
+    {
+      "@type": "Person",
+      "name": "Junlong Tong"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuxuan Zhang",
+      "url": "https://yuxuan.world",
+      "sameAs": [
+        "https://github.com/reacher-z",
+        "https://yuxuan.world",
+        "https://x.com/ReacherZhang"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Ping Nie"
+    },
+    {
+      "@type": "Person",
+      "name": "Rui Meng"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaoyu Shen"
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "BibTeX Citekey",
+      "value": "lu2026comprank"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "arXiv",
+      "value": "arXiv:2606.11700"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arxiv.2606.11700"
+    }
+  ],
+  "url": "https://reacher-z.github.io/citation/papers/lu2026comprank.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://reacher-z.github.io/citation/papers/lu2026comprank.html"
+  },
+  "inLanguage": "en",
+  "keywords": [
+    "LLM reranking",
+    "token compression",
+    "decoding-free scoring",
+    "retrieval-augmented generation",
+    "BEIR",
+    "Retrieval, Embeddings, Agent Memory & Data Curation",
+    "cs.IR",
+    "Information Retrieval"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Yuxuan Zhang Research Publication & Citation Catalog",
+    "url": "https://reacher-z.github.io/citation/"
+  },
+  "datePublished": "2026-06-10",
+  "dateModified": "2026-06-10",
+  "abstract": "Large language model (LLM) rerankers have become an important component of modern retrieval and retrieval-augmented generation pipelines, but their high computational cost limits their applicability to long candidate lists. In this paper, we propose CompRank, a token-efficient reranking framework that reduces redundant computation by aligning reranker design with the sparsity of ranking signals. CompRank decouples document representations from candidate order and query context, enabling reusable document-side states; applies segment-wise token compression to reduce query–document interaction cost; and introduces a CopyNet-style objective that directly aligns attention-based document scoring with training supervision. Experiments on seven BEIR datasets show that CompRank achieves strong reranking performance while retaining only 10.2% of document tokens, reaching an average NDCG@10 of 39.2 compared with 39.7 under full-token attention. Further scaling experiments on TREC-COVID show that CompRank remains stable when evaluated on candidate lists of up to 500 documents after training on 30-document lists, while achieving 4.9×–9.5× end-to-end speedup over generation-based listwise reranking and approximately 1.3× speedup over the full-token CompRank variant. These results suggest that token-level compression and decoding-free attention scoring provide an effective path toward scalable LLM-based reranking.",
+  "description": "Large language model (LLM) rerankers have become an important component of modern retrieval and retrieval-augmented generation pipelines, but their high computational cost limits their applicability to long candidate lists. In this paper…",
+  "sameAs": [
+    "https://arxiv.org/abs/2606.11700",
+    "https://arxiv.org/html/2606.11700",
+    "https://doi.org/10.48550/arxiv.2606.11700"
+  ],
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://arxiv.org/pdf/2606.11700.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "publication": {
+    "@type": "Periodical",
+    "name": "arXiv preprint arXiv:2606.11700"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://reacher-z.github.io/citation/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Retrieval, Embeddings, Agent Memory & Data Curation",
+      "item": "https://reacher-z.github.io/citation/topics/retrieval-memory-data.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring",
+      "item": "https://reacher-z.github.io/citation/papers/lu2026comprank.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="../index.html">
+      <span>Yuxuan Zhang</span>
+      <span class="site-brand-sub">/ citation</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html#topics">Topics</a>
+      <a href="../index.html#papers">Papers</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../api/v1/papers.json">JSON API</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../feed.xml">Atom Feed</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme: Auto</button>
+    </nav>
+  </div>
+</header>
+<main id="main-content" class="container container-narrow">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a><span class="breadcrumb-sep">/</span><a href="../topics/retrieval-memory-data.html">Retrieval, Embeddings, Agent Memory &amp; Data Curation</a><span class="breadcrumb-sep">/</span><span aria-current="page">lu2026comprank</span>
+  </nav>
+
+  <article>
+    <header class="paper-detail-header">
+      <div class="paper-badges"><span class="badge badge-year">2026</span><span class="badge badge-key">lu2026comprank</span><span class="badge badge-arxiv">arXiv:2606.11700</span><span class="badge">cs.IR</span></div>
+      <h1 class="paper-detail-title">CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring</h1>
+      <p class="paper-detail-authors"><span class="author-name">Xuan Lu</span>, <span class="author-name">Haohang Huang</span>, <span class="author-name">Yingqi Fan</span>, <span class="author-name">Junlong Tong</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Ping Nie</span>, <span class="author-name">Rui Meng</span>, <span class="author-name">Xiaoyu Shen</span></p>
+      <div class="meta-table">
+        <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>lu2026comprank</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Jun 10, 2026</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">arXiv preprint arXiv:2606.11700</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2606.11700" rel="noopener">arXiv:2606.11700</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.48550/arxiv.2606.11700" rel="noopener">10.48550/arxiv.2606.11700</a></div></div>
+      </div>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2606.11700" rel="noopener">arXiv Abstract</a><a class="btn" href="https://arxiv.org/pdf/2606.11700.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2606.11700" rel="noopener">arXiv HTML</a><a class="btn" href="lu2026comprank.md">Markdown (.md)</a><a class="btn" href="lu2026comprank.bib">BibTeX (.bib)</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+      </div>
+    </header>
+
+    <section class="detail-section" aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <div class="abstract-box"><p>Large language model (LLM) rerankers have become an important component of modern retrieval and retrieval-augmented generation pipelines, but their high computational cost limits their applicability to long candidate lists. In this paper, we propose CompRank, a token-efficient reranking framework that reduces redundant computation by aligning reranker design with the sparsity of ranking signals. CompRank decouples document representations from candidate order and query context, enabling reusable document-side states; applies segment-wise token compression to reduce query–document interaction cost; and introduces a CopyNet-style objective that directly aligns attention-based document scoring with training supervision. Experiments on seven BEIR datasets show that CompRank achieves strong reranking performance while retaining only 10.2% of document tokens, reaching an average NDCG@10 of 39.2 compared with 39.7 under full-token attention. Further scaling experiments on TREC-COVID show that CompRank remains stable when evaluated on candidate lists of up to 500 documents after training on 30-document lists, while achieving 4.9×–9.5× end-to-end speedup over generation-based listwise reranking and approximately 1.3× speedup over the full-token CompRank variant. These results suggest that token-level compression and decoding-free attention scoring provide an effective path toward scalable LLM-based reranking.</p></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="topics-heading">
+      <h2 id="topics-heading">Research Topics</h2>
+      <div class="topic-pills"><a class="topic-pill" href="../topics/retrieval-memory-data.html">Retrieval, Embeddings, Agent Memory &amp; Data Curation</a></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="bibtex-heading">
+      <h2 id="bibtex-heading">BibTeX Citation</h2>
+      <div class="bibtex-tabs" role="tablist" aria-label="BibTeX format tabs">
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-bibtex-exact" data-tab-target="panel-bibtex-exact">Canonical BibTeX (CITEME.bib)</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-bibtex-enriched" data-tab-target="panel-bibtex-enriched">Enriched BibTeX (Full Authors &amp; URLs)</button>
+      </div>
+
+      <div id="panel-bibtex-exact" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Exact CITEME.bib entry · lu2026comprank</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-exact">Copy BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-exact">@article{lu2026comprank,
+  title={CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring},
+  author={Lu, Xuan and Huang, Haohang and Fan, Yingqi and Tong, Junlong and Zhang, Yuxuan and Nie, Ping and Meng, Rui and Shen, Xiaoyu},
+  journal={arXiv preprint arXiv:2606.11700},
+  year={2026}
+}</code></pre>
+      </div>
+
+      <div id="panel-bibtex-enriched" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Enriched BibTeX (eprint, URL, full authors) · lu2026comprank</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-enriched">@article{lu2026comprank,
+  title={CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring},
+  author={Xuan Lu and Haohang Huang and Yingqi Fan and Junlong Tong and Yuxuan Zhang and Ping Nie and Rui Meng and Xiaoyu Shen},
+  journal={arXiv preprint arXiv:2606.11700},
+  year={2026},
+  eprint={2606.11700},
+  archivePrefix={arXiv},
+  primaryClass={cs.IR},
+  doi={10.48550/arxiv.2606.11700},
+  url={https://arxiv.org/abs/2606.11700}
+}</code></pre>
+      </div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related Papers in Same Topic</h2>
+      <div class="related-grid">
+        <article class="related-card">
+  <div class="related-meta">lu2026omni2vec · Dec 6, 2026 · arXiv:2612.09747</div>
+  <h3><a href="lu2026omni2vec.html">Omni2Vec: From Omni-Modal Language Models to Unified Embeddings</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Xuan Lu</span>, <span class="author-name">Haohang Huang</span>, <span class="author-name">Qiang Li</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 5 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">xiang2026evomemstate · Nov 2, 2026 · arXiv:2611.03743</div>
+  <h3><a href="xiang2026evomemstate.html">EvoMemState: Evolving Memory State for Personal Agents</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Zhishang Xiang</span>, <span class="author-name">Yunbo Tang</span>, <span class="author-name">Zhongqiao Liu</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 6 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">liang2026rege · Oct 24, 2026 · arXiv:2610.33861</div>
+  <h3><a href="liang2026rege.html">ReGE: Stronger Agents through Experience Synthesis</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Jiarong Liang</span>, <span class="author-name">Yubo Wang</span>, <span class="author-name">Zijie Liu</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 2 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhang2026self · Sep 28, 2026 · arXiv:2609.34151</div>
+  <h3><a href="zhang2026self.html">Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Xuanqi Zhang</span>, <span class="author-name">Ruinan Jin</span>, <span class="author-name">Running Yang</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 3 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">wang2026mira · May 28, 2026 · arXiv:2605.30288</div>
+  <h3><a href="wang2026mira.html">MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Haowen Wang</span>, <span class="author-name">Yaxin Du</span>, <span class="author-name">Jian Yang</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 8 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhang2026watch · Apr 6, 2026 · arXiv:2604.05117</div>
+  <h3><a href="zhang2026watch.html">Watch Before You Answer: Learning from Visually Grounded Post-Training</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">EunJeong Hwang</span>, <span class="author-name">Huaisong Zhang</span>, <span class="author-name">Penghui Du</span> <span class="author-more">+ 7 more</span></p>
+</article>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-23.
+    </div>
+    <div class="footer-links">
+      <a href="https://yuxuan.world">Homepage</a>
+      <a href="https://github.com/reacher-z">GitHub</a>
+      <a href="https://x.com/ReacherZhang">X / Twitter</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../llms-full.txt">llms-full.txt</a>
+      <a href="../api/v1/papers.json">API</a>
+      <a href="../feed.xml">Atom</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  if (!btn) return;
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem('citation-theme'); } catch(e) {}
+  if (saved === 'light' || saved === 'dark') {
+    root.setAttribute('data-theme', saved);
+    btn.textContent = saved === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+  }
+  btn.addEventListener('click', function(){
+    var current = root.getAttribute('data-theme');
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = current === 'dark' ? 'light' : (current === 'light' ? 'dark' : (prefersDark ? 'light' : 'dark'));
+    root.setAttribute('data-theme', next);
+    btn.textContent = next === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+    try { localStorage.setItem('citation-theme', next); } catch(e) {}
+  });
+})();
+</script>
+<script>
+(function(){
+  
+function copyTextToClipboard(text, btn) {
+  var original = btn.getAttribute('data-label') || btn.textContent;
+  btn.setAttribute('data-label', original);
+  function markCopied() {
+    btn.textContent = 'Copied!';
+    setTimeout(function(){ btn.textContent = original; }, 1600);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(markCopied, function(){
+      fallbackCopy(text, markCopied);
+    });
+  } else {
+    fallbackCopy(text, markCopied);
+  }
+}
+function fallbackCopy(text, done) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  document.body.removeChild(ta);
+  done();
+}
+
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest('.copy-btn');
+    if (btn) {
+      var targetId = btn.getAttribute('data-copy-target');
+      var el = targetId ? document.getElementById(targetId) : null;
+      if (el) copyTextToClipboard(el.textContent, btn);
+      return;
+    }
+    var tab = ev.target.closest('[data-tab-target]');
+    if (tab) {
+      var panelId = tab.getAttribute('data-tab-target');
+      var tabs = document.querySelectorAll('[data-tab-target]');
+      tabs.forEach(function(t){
+        var isCurrent = t === tab;
+        t.setAttribute('aria-selected', isCurrent ? 'true' : 'false');
+        var p = document.getElementById(t.getAttribute('data-tab-target'));
+        if (p) p.hidden = !isCurrent;
+      });
+    }
+  });
+  // Progressive enhancement: collapse enriched tab initially only when JS is active
+  var enrichedPanel = document.getElementById('panel-bibtex-enriched');
+  if (enrichedPanel) enrichedPanel.hidden = true;
+})();
+</script>
+</body>
+</html>

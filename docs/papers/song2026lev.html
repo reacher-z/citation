@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LEV: Thinking Fast and Deep with Looped Decision Models (song2026lev) — Yuxuan Zhang</title>
+  <meta name="description" content="Decision models answer typed questions about an input with one probability per option, computed in a single forward pass without generating text. Like the fast System 1 of dual-process theory, they answer at once, but their depth is fixed…">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://reacher-z.github.io/citation/papers/song2026lev.html">
+  <link rel="alternate" type="text/markdown" title="Markdown version (song2026lev.md)" href="song2026lev.md">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX entry (song2026lev.bib)" href="song2026lev.bib">
+  <link rel="alternate" type="application/atom+xml" title="Yuxuan Zhang Publications Atom Feed" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Yuxuan Zhang Publications RSS Feed" href="../rss.xml">
+  <link rel="stylesheet" href="../style.css">
+  <!-- Google Scholar / Highwire Press Metadata -->
+  <meta name="citation_title" content="LEV: Thinking Fast and Deep with Looped Decision Models">
+  <meta name="citation_author" content="Dingjie Song">
+  <meta name="citation_author" content="Zhiling Yan">
+  <meta name="citation_author" content="Yuxuan Zhang">
+  <meta name="citation_author" content="Lichao Sun">
+  <meta name="citation_publication_date" content="2026/10/14">
+  <meta name="citation_online_date" content="2026/10/14">
+  <meta name="citation_arxiv_id" content="2610.20951">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2610.20951.pdf">
+  <meta name="citation_abstract_html_url" content="https://reacher-z.github.io/citation/papers/song2026lev.html">
+  <meta name="citation_doi" content="10.48550/arxiv.2610.20951">
+  <meta name="citation_journal_title" content="arXiv preprint arXiv:2610.20951">
+  <meta name="citation_keywords" content="looped language models; decision models; adaptive depth; test-time compute; low-latency reasoning; Post-Training, Reward Modeling &amp; Reasoning; cs.AI; Artificial Intelligence; cs.CL; Computation and Language; cs.LG; Machine Learning">
+  <!-- Dublin Core Metadata -->
+  <meta name="DC.title" content="LEV: Thinking Fast and Deep with Looped Decision Models">
+  <meta name="DC.creator" content="Dingjie Song">
+  <meta name="DC.creator" content="Zhiling Yan">
+  <meta name="DC.creator" content="Yuxuan Zhang">
+  <meta name="DC.creator" content="Lichao Sun">
+  <meta name="DC.date" content="2026-10-14">
+  <meta name="DC.identifier" content="https://reacher-z.github.io/citation/papers/song2026lev.html">
+  <meta name="DC.identifier" content="arXiv:2610.20951">
+  <meta name="DC.identifier" content="doi:10.48550/arxiv.2610.20951">
+  <meta name="DC.description" content="Decision models answer typed questions about an input with one probability per option, computed in a single forward pass without generating text. Like the fast System 1 of dual-process theory, they answer at once, but their depth is fixed at training time, so they spend the same computation on easy and hard questions. Models that reason in generated text can think longer, but they pay for every extra step in decoded tokens. We present LEV, a decision model that thinks deeper by rerunning its layers in a loop instead of generating tokens. LEV builds on a language model pretrained as a loop, reads the options after every loop step and trains all steps jointly, so one checkpoint can answer at any depth. On three looped backbones, accuracy rises with depth on the same weights, mostly on hard questions, and a 2.6B LEV goes from 63.2% at depth one to 76.2% at depth four on JevBench. On-demand depth, set per question by a small stopper with a threshold fitted on unlabelled requests, saves 15% to 24% of the computation at a cost of under one accuracy point, level with or slightly above a fixed mix of depths. On a locked test set, the 1.4B and 3B models are 5.4 to 8.8 points more accurate than dense (non-looped) models and cascades of the same latency below 50 ms.">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.language" content="en">
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Yuxuan Zhang Citation Index">
+  <meta property="og:title" content="LEV: Thinking Fast and Deep with Looped Decision Models">
+  <meta property="og:description" content="Decision models answer typed questions about an input with one probability per option, computed in a single forward pass without generating text. Like the fast System 1 of dual-process theory, they answer at once, but their depth is fixed…">
+  <meta property="og:url" content="https://reacher-z.github.io/citation/papers/song2026lev.html">
+  <meta property="article:published_time" content="2026-10-14">
+  <meta property="article:author" content="Dingjie Song">
+  <meta property="article:author" content="Zhiling Yan">
+  <meta property="article:author" content="Yuxuan Zhang">
+  <meta property="article:author" content="Lichao Sun">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="@ReacherZhang">
+  <meta name="twitter:title" content="LEV: Thinking Fast and Deep with Looped Decision Models">
+  <meta name="twitter:description" content="Decision models answer typed questions about an input with one probability per option, computed in a single forward pass without generating text. Like the fast System 1 of dual-process theory, they answer at once, but their depth is fixed…">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://reacher-z.github.io/citation/papers/song2026lev.html#article",
+  "headline": "LEV: Thinking Fast and Deep with Looped Decision Models",
+  "name": "LEV: Thinking Fast and Deep with Looped Decision Models",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Dingjie Song"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhiling Yan"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuxuan Zhang",
+      "url": "https://yuxuan.world",
+      "sameAs": [
+        "https://github.com/reacher-z",
+        "https://yuxuan.world",
+        "https://x.com/ReacherZhang"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Lichao Sun"
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "BibTeX Citekey",
+      "value": "song2026lev"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "arXiv",
+      "value": "arXiv:2610.20951"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arxiv.2610.20951"
+    }
+  ],
+  "url": "https://reacher-z.github.io/citation/papers/song2026lev.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://reacher-z.github.io/citation/papers/song2026lev.html"
+  },
+  "inLanguage": "en",
+  "keywords": [
+    "looped language models",
+    "decision models",
+    "adaptive depth",
+    "test-time compute",
+    "low-latency reasoning",
+    "Post-Training, Reward Modeling & Reasoning",
+    "cs.AI",
+    "Artificial Intelligence",
+    "cs.CL",
+    "Computation and Language",
+    "cs.LG",
+    "Machine Learning"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Yuxuan Zhang Research Publication & Citation Catalog",
+    "url": "https://reacher-z.github.io/citation/"
+  },
+  "datePublished": "2026-10-14",
+  "dateModified": "2026-10-14",
+  "abstract": "Decision models answer typed questions about an input with one probability per option, computed in a single forward pass without generating text. Like the fast System 1 of dual-process theory, they answer at once, but their depth is fixed at training time, so they spend the same computation on easy and hard questions. Models that reason in generated text can think longer, but they pay for every extra step in decoded tokens. We present LEV, a decision model that thinks deeper by rerunning its layers in a loop instead of generating tokens. LEV builds on a language model pretrained as a loop, reads the options after every loop step and trains all steps jointly, so one checkpoint can answer at any depth. On three looped backbones, accuracy rises with depth on the same weights, mostly on hard questions, and a 2.6B LEV goes from 63.2% at depth one to 76.2% at depth four on JevBench. On-demand depth, set per question by a small stopper with a threshold fitted on unlabelled requests, saves 15% to 24% of the computation at a cost of under one accuracy point, level with or slightly above a fixed mix of depths. On a locked test set, the 1.4B and 3B models are 5.4 to 8.8 points more accurate than dense (non-looped) models and cascades of the same latency below 50 ms.",
+  "description": "Decision models answer typed questions about an input with one probability per option, computed in a single forward pass without generating text. Like the fast System 1 of dual-process theory, they answer at once, but their depth is fixed…",
+  "sameAs": [
+    "https://arxiv.org/abs/2610.20951",
+    "https://arxiv.org/html/2610.20951",
+    "https://github.com/OpenLAIR/lev",
+    "https://doi.org/10.48550/arxiv.2610.20951"
+  ],
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://arxiv.org/pdf/2610.20951.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "publication": {
+    "@type": "Periodical",
+    "name": "arXiv preprint arXiv:2610.20951"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://reacher-z.github.io/citation/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Post-Training, Reward Modeling & Reasoning",
+      "item": "https://reacher-z.github.io/citation/topics/post-training-reasoning.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "LEV: Thinking Fast and Deep with Looped Decision Models",
+      "item": "https://reacher-z.github.io/citation/papers/song2026lev.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="../index.html">
+      <span>Yuxuan Zhang</span>
+      <span class="site-brand-sub">/ citation</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html#topics">Topics</a>
+      <a href="../index.html#papers">Papers</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../api/v1/papers.json">JSON API</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../feed.xml">Atom Feed</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme: Auto</button>
+    </nav>
+  </div>
+</header>
+<main id="main-content" class="container container-narrow">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a><span class="breadcrumb-sep">/</span><a href="../topics/post-training-reasoning.html">Post-Training, Reward Modeling &amp; Reasoning</a><span class="breadcrumb-sep">/</span><span aria-current="page">song2026lev</span>
+  </nav>
+
+  <article>
+    <header class="paper-detail-header">
+      <div class="paper-badges"><span class="badge badge-year">2026</span><span class="badge badge-key">song2026lev</span><span class="badge badge-arxiv">arXiv:2610.20951</span><span class="badge">cs.AI</span><span class="badge">cs.CL</span><span class="badge">cs.LG</span></div>
+      <h1 class="paper-detail-title">LEV: Thinking Fast and Deep with Looped Decision Models</h1>
+      <p class="paper-detail-authors"><span class="author-name">Dingjie Song</span>, <span class="author-name">Zhiling Yan</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Lichao Sun</span></p>
+      <div class="meta-table">
+        <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>song2026lev</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Oct 14, 2026</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">arXiv preprint arXiv:2610.20951</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2610.20951" rel="noopener">arXiv:2610.20951</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.48550/arxiv.2610.20951" rel="noopener">10.48550/arxiv.2610.20951</a></div></div><div><div class="meta-item-label">Notes</div><div class="meta-item-value">28 pages. Code: https://github.com/OpenLAIR/lev</div></div>
+      </div>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2610.20951" rel="noopener">arXiv Abstract</a><a class="btn" href="https://arxiv.org/pdf/2610.20951.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2610.20951" rel="noopener">arXiv HTML</a><a class="btn" href="https://github.com/OpenLAIR/lev" rel="noopener">Source Code</a><a class="btn" href="song2026lev.md">Markdown (.md)</a><a class="btn" href="song2026lev.bib">BibTeX (.bib)</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+      </div>
+    </header>
+
+    <section class="detail-section" aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <div class="abstract-box"><p>Decision models answer typed questions about an input with one probability per option, computed in a single forward pass without generating text. Like the fast System 1 of dual-process theory, they answer at once, but their depth is fixed at training time, so they spend the same computation on easy and hard questions. Models that reason in generated text can think longer, but they pay for every extra step in decoded tokens. We present LEV, a decision model that thinks deeper by rerunning its layers in a loop instead of generating tokens. LEV builds on a language model pretrained as a loop, reads the options after every loop step and trains all steps jointly, so one checkpoint can answer at any depth. On three looped backbones, accuracy rises with depth on the same weights, mostly on hard questions, and a 2.6B LEV goes from 63.2% at depth one to 76.2% at depth four on JevBench. On-demand depth, set per question by a small stopper with a threshold fitted on unlabelled requests, saves 15% to 24% of the computation at a cost of under one accuracy point, level with or slightly above a fixed mix of depths. On a locked test set, the 1.4B and 3B models are 5.4 to 8.8 points more accurate than dense (non-looped) models and cascades of the same latency below 50 ms.</p></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="topics-heading">
+      <h2 id="topics-heading">Research Topics</h2>
+      <div class="topic-pills"><a class="topic-pill" href="../topics/post-training-reasoning.html">Post-Training, Reward Modeling &amp; Reasoning</a></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="bibtex-heading">
+      <h2 id="bibtex-heading">BibTeX Citation</h2>
+      <div class="bibtex-tabs" role="tablist" aria-label="BibTeX format tabs">
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-bibtex-exact" data-tab-target="panel-bibtex-exact">Canonical BibTeX (CITEME.bib)</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-bibtex-enriched" data-tab-target="panel-bibtex-enriched">Enriched BibTeX (Full Authors &amp; URLs)</button>
+      </div>
+
+      <div id="panel-bibtex-exact" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Exact CITEME.bib entry · song2026lev</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-exact">Copy BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-exact">@article{song2026lev,
+  title={LEV: Thinking Fast and Deep with Looped Decision Models},
+  author={Song, Dingjie and Yan, Zhiling and Zhang, Yuxuan and Sun, Lichao},
+  journal={arXiv preprint arXiv:2610.20951},
+  year={2026}
+}</code></pre>
+      </div>
+
+      <div id="panel-bibtex-enriched" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Enriched BibTeX (eprint, URL, full authors) · song2026lev</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-enriched">@article{song2026lev,
+  title={LEV: Thinking Fast and Deep with Looped Decision Models},
+  author={Dingjie Song and Zhiling Yan and Yuxuan Zhang and Lichao Sun},
+  journal={arXiv preprint arXiv:2610.20951},
+  year={2026},
+  eprint={2610.20951},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  doi={10.48550/arxiv.2610.20951},
+  url={https://arxiv.org/abs/2610.20951}
+}</code></pre>
+      </div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related Papers in Same Topic</h2>
+      <div class="related-grid">
+        <article class="related-card">
+  <div class="related-meta">zhang2026rewardharness · May 9, 2026 · arXiv:2605.08703</div>
+  <h3><a href="zhang2026rewardharness.html">RewardHarness: Self-Evolving Agentic Post-Training</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Cong Wei</span>, <span class="author-name">Penghui Du</span>, <span class="author-name">Bo Li</span> <span class="author-more">+ 10 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">wang2026function · Jul 14, 2026 · arXiv:2607.12463</div>
+  <h3><a href="wang2026function.html">Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yubo Wang</span>, <span class="author-name">Jiarong Liang</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Xuye Liu</span> <span class="author-more">+ 4 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">wang2026lp · Jul 6, 2026 · arXiv:2607.04733</div>
+  <h3><a href="wang2026lp.html">LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yueyang Wang</span>, <span class="author-name">Baolong Bi</span>, <span class="author-name">Shuo Lu</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 2 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhang2026watch · Apr 6, 2026 · arXiv:2604.05117</div>
+  <h3><a href="zhang2026watch.html">Watch Before You Answer: Learning from Visually Grounded Post-Training</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">EunJeong Hwang</span>, <span class="author-name">Huaisong Zhang</span>, <span class="author-name">Penghui Du</span> <span class="author-more">+ 7 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">he2025videoscore2 · Sep 26, 2025 · arXiv:2509.22799</div>
+  <h3><a href="he2025videoscore2.html">VideoScore2: Think before You Score in Generative Video Evaluation</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Xuan He</span>, <span class="author-name">Dongfu Jiang</span>, <span class="author-name">Ping Nie</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 20 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zheng2026emoreward · Nov 4, 2026 · arXiv:2611.06518</div>
+  <h3><a href="zheng2026emoreward.html">EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Mingzhe Zheng</span>, <span class="author-name">Yue Wu</span>, <span class="author-name">Jing Tan</span>, <span class="author-name">Chang Zou</span> <span class="author-more">+ 18 more</span></p>
+</article>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-23.
+    </div>
+    <div class="footer-links">
+      <a href="https://yuxuan.world">Homepage</a>
+      <a href="https://github.com/reacher-z">GitHub</a>
+      <a href="https://x.com/ReacherZhang">X / Twitter</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../llms-full.txt">llms-full.txt</a>
+      <a href="../api/v1/papers.json">API</a>
+      <a href="../feed.xml">Atom</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  if (!btn) return;
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem('citation-theme'); } catch(e) {}
+  if (saved === 'light' || saved === 'dark') {
+    root.setAttribute('data-theme', saved);
+    btn.textContent = saved === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+  }
+  btn.addEventListener('click', function(){
+    var current = root.getAttribute('data-theme');
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = current === 'dark' ? 'light' : (current === 'light' ? 'dark' : (prefersDark ? 'light' : 'dark'));
+    root.setAttribute('data-theme', next);
+    btn.textContent = next === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+    try { localStorage.setItem('citation-theme', next); } catch(e) {}
+  });
+})();
+</script>
+<script>
+(function(){
+  
+function copyTextToClipboard(text, btn) {
+  var original = btn.getAttribute('data-label') || btn.textContent;
+  btn.setAttribute('data-label', original);
+  function markCopied() {
+    btn.textContent = 'Copied!';
+    setTimeout(function(){ btn.textContent = original; }, 1600);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(markCopied, function(){
+      fallbackCopy(text, markCopied);
+    });
+  } else {
+    fallbackCopy(text, markCopied);
+  }
+}
+function fallbackCopy(text, done) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  document.body.removeChild(ta);
+  done();
+}
+
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest('.copy-btn');
+    if (btn) {
+      var targetId = btn.getAttribute('data-copy-target');
+      var el = targetId ? document.getElementById(targetId) : null;
+      if (el) copyTextToClipboard(el.textContent, btn);
+      return;
+    }
+    var tab = ev.target.closest('[data-tab-target]');
+    if (tab) {
+      var panelId = tab.getAttribute('data-tab-target');
+      var tabs = document.querySelectorAll('[data-tab-target]');
+      tabs.forEach(function(t){
+        var isCurrent = t === tab;
+        t.setAttribute('aria-selected', isCurrent ? 'true' : 'false');
+        var p = document.getElementById(t.getAttribute('data-tab-target'));
+        if (p) p.hidden = !isCurrent;
+      });
+    }
+  });
+  // Progressive enhancement: collapse enriched tab initially only when JS is active
+  var enrichedPanel = document.getElementById('panel-bibtex-enriched');
+  if (enrichedPanel) enrichedPanel.hidden = true;
+})();
+</script>
+</body>
+</html>

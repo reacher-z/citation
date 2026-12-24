@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems (peng2026xdailybench) — Yuxuan Zhang</title>
+  <meta name="description" content="Large language models (LLMs) are increasingly used for everyday assistance, yet existing benchmarks only partially reflect the requests users naturally make in practice. Real-world requests are often open-ended, casually specified, and…">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://reacher-z.github.io/citation/papers/peng2026xdailybench.html">
+  <link rel="alternate" type="text/markdown" title="Markdown version (peng2026xdailybench.md)" href="peng2026xdailybench.md">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX entry (peng2026xdailybench.bib)" href="peng2026xdailybench.bib">
+  <link rel="alternate" type="application/atom+xml" title="Yuxuan Zhang Publications Atom Feed" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Yuxuan Zhang Publications RSS Feed" href="../rss.xml">
+  <link rel="stylesheet" href="../style.css">
+  <!-- Google Scholar / Highwire Press Metadata -->
+  <meta name="citation_title" content="xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems">
+  <meta name="citation_author" content="Yongchang Peng">
+  <meta name="citation_author" content="Qingshui Gu">
+  <meta name="citation_author" content="Liya Zhu">
+  <meta name="citation_author" content="Ge Zhang">
+  <meta name="citation_author" content="Duo Wang">
+  <meta name="citation_author" content="Haodong Wang">
+  <meta name="citation_author" content="Jingzhe Ding">
+  <meta name="citation_author" content="Tianhao Yu">
+  <meta name="citation_author" content="Letian Gao">
+  <meta name="citation_author" content="Yongjie Zhong">
+  <meta name="citation_author" content="Chaoxin Li">
+  <meta name="citation_author" content="Zixin Su">
+  <meta name="citation_author" content="Jinchao Tao">
+  <meta name="citation_author" content="Xingyu Ma">
+  <meta name="citation_author" content="Xin&#x27;ao Guo">
+  <meta name="citation_author" content="Feng Tian">
+  <meta name="citation_author" content="Shiyuan Dong">
+  <meta name="citation_author" content="Xiaoyan He">
+  <meta name="citation_author" content="Sen Liu">
+  <meta name="citation_author" content="Xin Chen">
+  <meta name="citation_author" content="Jiajun Li">
+  <meta name="citation_author" content="Zejia Zhang">
+  <meta name="citation_author" content="Xi Lin">
+  <meta name="citation_author" content="Wen Zhang">
+  <meta name="citation_author" content="Yi Zhu">
+  <meta name="citation_author" content="Duju Zeng">
+  <meta name="citation_author" content="Xiang Gao">
+  <meta name="citation_author" content="Yunyang Wang">
+  <meta name="citation_author" content="Jiahao Wang">
+  <meta name="citation_author" content="Yujia Qin">
+  <meta name="citation_author" content="Jiaheng Liu">
+  <meta name="citation_author" content="Shen Yan">
+  <meta name="citation_author" content="Xiaolong Chang">
+  <meta name="citation_author" content="Wenhao Huang">
+  <meta name="citation_publication_date" content="2026/09/07">
+  <meta name="citation_online_date" content="2026/09/07">
+  <meta name="citation_arxiv_id" content="2609.07784">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2609.07784.pdf">
+  <meta name="citation_abstract_html_url" content="https://reacher-z.github.io/citation/papers/peng2026xdailybench.html">
+  <meta name="citation_doi" content="10.48550/arxiv.2609.07784">
+  <meta name="citation_journal_title" content="arXiv preprint arXiv:2609.07784">
+  <meta name="citation_keywords" content="everyday assistance; professional consultation; implicit requirements; rubric evaluation; LLM benchmark; Agent Benchmarks &amp; Real-World Evaluation; cs.AI; Artificial Intelligence">
+  <!-- Dublin Core Metadata -->
+  <meta name="DC.title" content="xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems">
+  <meta name="DC.creator" content="Yongchang Peng">
+  <meta name="DC.creator" content="Qingshui Gu">
+  <meta name="DC.creator" content="Liya Zhu">
+  <meta name="DC.creator" content="Ge Zhang">
+  <meta name="DC.creator" content="Duo Wang">
+  <meta name="DC.creator" content="Haodong Wang">
+  <meta name="DC.creator" content="Jingzhe Ding">
+  <meta name="DC.creator" content="Tianhao Yu">
+  <meta name="DC.creator" content="Letian Gao">
+  <meta name="DC.creator" content="Yongjie Zhong">
+  <meta name="DC.creator" content="Chaoxin Li">
+  <meta name="DC.creator" content="Zixin Su">
+  <meta name="DC.creator" content="Jinchao Tao">
+  <meta name="DC.creator" content="Xingyu Ma">
+  <meta name="DC.creator" content="Xin&#x27;ao Guo">
+  <meta name="DC.creator" content="Feng Tian">
+  <meta name="DC.creator" content="Shiyuan Dong">
+  <meta name="DC.creator" content="Xiaoyan He">
+  <meta name="DC.creator" content="Sen Liu">
+  <meta name="DC.creator" content="Xin Chen">
+  <meta name="DC.creator" content="Jiajun Li">
+  <meta name="DC.creator" content="Zejia Zhang">
+  <meta name="DC.creator" content="Xi Lin">
+  <meta name="DC.creator" content="Wen Zhang">
+  <meta name="DC.creator" content="Yi Zhu">
+  <meta name="DC.creator" content="Duju Zeng">
+  <meta name="DC.creator" content="Xiang Gao">
+  <meta name="DC.creator" content="Yunyang Wang">
+  <meta name="DC.creator" content="Jiahao Wang">
+  <meta name="DC.creator" content="Yujia Qin">
+  <meta name="DC.creator" content="Jiaheng Liu">
+  <meta name="DC.creator" content="Shen Yan">
+  <meta name="DC.creator" content="Xiaolong Chang">
+  <meta name="DC.creator" content="Wenhao Huang">
+  <meta name="DC.date" content="2026-09-07">
+  <meta name="DC.identifier" content="https://reacher-z.github.io/citation/papers/peng2026xdailybench.html">
+  <meta name="DC.identifier" content="arXiv:2609.07784">
+  <meta name="DC.identifier" content="doi:10.48550/arxiv.2609.07784">
+  <meta name="DC.description" content="Large language models (LLMs) are increasingly used for everyday assistance, yet existing benchmarks only partially reflect the requests users naturally make in practice. Real-world requests are often open-ended, casually specified, and context-dependent, requiring models not only to follow explicit instructions but also to infer unstated needs from user background and situational context. We introduce xDailyBench, a benchmark of 248 carefully curated tasks spanning 51 scenarios across personal life, white-collar work, learning and research, and cross-domain activities. The tasks are grounded in requests that users have actually completed or genuinely intended to accomplish with AI, and are evaluated with fine-grained binary rubrics covering both explicit and implicit requirements. We evaluate 11 frontier models under standardized agentic settings. The best models achieve a task-level score of 75.6%, while all models perform substantially worse on implicit than explicit requirements, with gaps no less than 9 percentage points. These results reveal implicit requirement inference as a persistent bottleneck for reliably satisfying real-world everyday user needs.">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.language" content="en">
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Yuxuan Zhang Citation Index">
+  <meta property="og:title" content="xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems">
+  <meta property="og:description" content="Large language models (LLMs) are increasingly used for everyday assistance, yet existing benchmarks only partially reflect the requests users naturally make in practice. Real-world requests are often open-ended, casually specified, and…">
+  <meta property="og:url" content="https://reacher-z.github.io/citation/papers/peng2026xdailybench.html">
+  <meta property="article:published_time" content="2026-09-07">
+  <meta property="article:author" content="Yongchang Peng">
+  <meta property="article:author" content="Qingshui Gu">
+  <meta property="article:author" content="Liya Zhu">
+  <meta property="article:author" content="Ge Zhang">
+  <meta property="article:author" content="Duo Wang">
+  <meta property="article:author" content="Haodong Wang">
+  <meta property="article:author" content="Jingzhe Ding">
+  <meta property="article:author" content="Tianhao Yu">
+  <meta property="article:author" content="Letian Gao">
+  <meta property="article:author" content="Yongjie Zhong">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="@ReacherZhang">
+  <meta name="twitter:title" content="xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems">
+  <meta name="twitter:description" content="Large language models (LLMs) are increasingly used for everyday assistance, yet existing benchmarks only partially reflect the requests users naturally make in practice. Real-world requests are often open-ended, casually specified, and…">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://reacher-z.github.io/citation/papers/peng2026xdailybench.html#article",
+  "headline": "xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems",
+  "name": "xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yongchang Peng"
+    },
+    {
+      "@type": "Person",
+      "name": "Qingshui Gu"
+    },
+    {
+      "@type": "Person",
+      "name": "Liya Zhu"
+    },
+    {
+      "@type": "Person",
+      "name": "Ge Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Duo Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Haodong Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jingzhe Ding"
+    },
+    {
+      "@type": "Person",
+      "name": "Tianhao Yu"
+    },
+    {
+      "@type": "Person",
+      "name": "Letian Gao"
+    },
+    {
+      "@type": "Person",
+      "name": "Yongjie Zhong"
+    },
+    {
+      "@type": "Person",
+      "name": "Chaoxin Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Zixin Su"
+    },
+    {
+      "@type": "Person",
+      "name": "Jinchao Tao"
+    },
+    {
+      "@type": "Person",
+      "name": "Xingyu Ma"
+    },
+    {
+      "@type": "Person",
+      "name": "Xin'ao Guo"
+    },
+    {
+      "@type": "Person",
+      "name": "Feng Tian"
+    },
+    {
+      "@type": "Person",
+      "name": "Shiyuan Dong"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaoyan He"
+    },
+    {
+      "@type": "Person",
+      "name": "Sen Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Xin Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiajun Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Zejia Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Xi Lin"
+    },
+    {
+      "@type": "Person",
+      "name": "Wen Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yi Zhu"
+    },
+    {
+      "@type": "Person",
+      "name": "Duju Zeng"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiang Gao"
+    },
+    {
+      "@type": "Person",
+      "name": "Yunyang Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiahao Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yujia Qin"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiaheng Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Shen Yan"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaolong Chang"
+    },
+    {
+      "@type": "Person",
+      "name": "Wenhao Huang"
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "BibTeX Citekey",
+      "value": "peng2026xdailybench"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "arXiv",
+      "value": "arXiv:2609.07784"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arxiv.2609.07784"
+    }
+  ],
+  "url": "https://reacher-z.github.io/citation/papers/peng2026xdailybench.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://reacher-z.github.io/citation/papers/peng2026xdailybench.html"
+  },
+  "inLanguage": "en",
+  "keywords": [
+    "everyday assistance",
+    "professional consultation",
+    "implicit requirements",
+    "rubric evaluation",
+    "LLM benchmark",
+    "Agent Benchmarks & Real-World Evaluation",
+    "cs.AI",
+    "Artificial Intelligence"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Yuxuan Zhang Research Publication & Citation Catalog",
+    "url": "https://reacher-z.github.io/citation/"
+  },
+  "datePublished": "2026-09-07",
+  "dateModified": "2026-09-07",
+  "abstract": "Large language models (LLMs) are increasingly used for everyday assistance, yet existing benchmarks only partially reflect the requests users naturally make in practice. Real-world requests are often open-ended, casually specified, and context-dependent, requiring models not only to follow explicit instructions but also to infer unstated needs from user background and situational context. We introduce xDailyBench, a benchmark of 248 carefully curated tasks spanning 51 scenarios across personal life, white-collar work, learning and research, and cross-domain activities. The tasks are grounded in requests that users have actually completed or genuinely intended to accomplish with AI, and are evaluated with fine-grained binary rubrics covering both explicit and implicit requirements. We evaluate 11 frontier models under standardized agentic settings. The best models achieve a task-level score of 75.6%, while all models perform substantially worse on implicit than explicit requirements, with gaps no less than 9 percentage points. These results reveal implicit requirement inference as a persistent bottleneck for reliably satisfying real-world everyday user needs.",
+  "description": "Large language models (LLMs) are increasingly used for everyday assistance, yet existing benchmarks only partially reflect the requests users naturally make in practice. Real-world requests are often open-ended, casually specified, and…",
+  "sameAs": [
+    "https://arxiv.org/abs/2609.07784",
+    "https://arxiv.org/html/2609.07784",
+    "https://doi.org/10.48550/arxiv.2609.07784"
+  ],
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://arxiv.org/pdf/2609.07784.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "publication": {
+    "@type": "Periodical",
+    "name": "arXiv preprint arXiv:2609.07784"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://reacher-z.github.io/citation/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Agent Benchmarks & Real-World Evaluation",
+      "item": "https://reacher-z.github.io/citation/topics/agent-benchmarks.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems",
+      "item": "https://reacher-z.github.io/citation/papers/peng2026xdailybench.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="../index.html">
+      <span>Yuxuan Zhang</span>
+      <span class="site-brand-sub">/ citation</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html#topics">Topics</a>
+      <a href="../index.html#papers">Papers</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../api/v1/papers.json">JSON API</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../feed.xml">Atom Feed</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme: Auto</button>
+    </nav>
+  </div>
+</header>
+<main id="main-content" class="container container-narrow">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a><span class="breadcrumb-sep">/</span><a href="../topics/agent-benchmarks.html">Agent Benchmarks &amp; Real-World Evaluation</a><span class="breadcrumb-sep">/</span><span aria-current="page">peng2026xdailybench</span>
+  </nav>
+
+  <article>
+    <header class="paper-detail-header">
+      <div class="paper-badges"><span class="badge badge-year">2026</span><span class="badge badge-key">peng2026xdailybench</span><span class="badge badge-arxiv">arXiv:2609.07784</span><span class="badge">cs.AI</span></div>
+      <h1 class="paper-detail-title">xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems</h1>
+      <p class="paper-detail-authors"><span class="author-name">Yongchang Peng</span>, <span class="author-name">Qingshui Gu</span>, <span class="author-name">Liya Zhu</span>, <span class="author-name">Ge Zhang</span>, <span class="author-name">Duo Wang</span>, <span class="author-name">Haodong Wang</span>, <span class="author-name">Jingzhe Ding</span>, <span class="author-name">Tianhao Yu</span>, <span class="author-name">Letian Gao</span>, <span class="author-name">Yongjie Zhong</span>, <span class="author-name">Chaoxin Li</span>, <span class="author-name">Zixin Su</span>, <span class="author-name">Jinchao Tao</span>, <span class="author-name">Xingyu Ma</span>, <span class="author-name">Xin&#x27;ao Guo</span>, <span class="author-name">Feng Tian</span>, <span class="author-name">Shiyuan Dong</span>, <span class="author-name">Xiaoyan He</span>, <span class="author-name">Sen Liu</span>, <span class="author-name">Xin Chen</span>, <span class="author-name">Jiajun Li</span>, <span class="author-name">Zejia Zhang</span>, <span class="author-name">Xi Lin</span>, <span class="author-name">Wen Zhang</span>, <span class="author-name">Yi Zhu</span>, <span class="author-name">Duju Zeng</span>, <span class="author-name">Xiang Gao</span>, <span class="author-name">Yunyang Wang</span>, <span class="author-name">Jiahao Wang</span>, <span class="author-name">Yujia Qin</span>, <span class="author-name">Jiaheng Liu</span>, <span class="author-name">Shen Yan</span>, <span class="author-name">Xiaolong Chang</span>, <span class="author-name">Wenhao Huang</span></p>
+      <div class="meta-table">
+        <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>peng2026xdailybench</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Sep 7, 2026</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">arXiv preprint arXiv:2609.07784</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2609.07784" rel="noopener">arXiv:2609.07784</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.48550/arxiv.2609.07784" rel="noopener">10.48550/arxiv.2609.07784</a></div></div>
+      </div>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2609.07784" rel="noopener">arXiv Abstract</a><a class="btn" href="https://arxiv.org/pdf/2609.07784.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2609.07784" rel="noopener">arXiv HTML</a><a class="btn" href="peng2026xdailybench.md">Markdown (.md)</a><a class="btn" href="peng2026xdailybench.bib">BibTeX (.bib)</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+      </div>
+    </header>
+
+    <section class="detail-section" aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <div class="abstract-box"><p>Large language models (LLMs) are increasingly used for everyday assistance, yet existing benchmarks only partially reflect the requests users naturally make in practice. Real-world requests are often open-ended, casually specified, and context-dependent, requiring models not only to follow explicit instructions but also to infer unstated needs from user background and situational context. We introduce xDailyBench, a benchmark of 248 carefully curated tasks spanning 51 scenarios across personal life, white-collar work, learning and research, and cross-domain activities. The tasks are grounded in requests that users have actually completed or genuinely intended to accomplish with AI, and are evaluated with fine-grained binary rubrics covering both explicit and implicit requirements. We evaluate 11 frontier models under standardized agentic settings. The best models achieve a task-level score of 75.6%, while all models perform substantially worse on implicit than explicit requirements, with gaps no less than 9 percentage points. These results reveal implicit requirement inference as a persistent bottleneck for reliably satisfying real-world everyday user needs.</p></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="topics-heading">
+      <h2 id="topics-heading">Research Topics</h2>
+      <div class="topic-pills"><a class="topic-pill" href="../topics/agent-benchmarks.html">Agent Benchmarks &amp; Real-World Evaluation</a></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="bibtex-heading">
+      <h2 id="bibtex-heading">BibTeX Citation</h2>
+      <div class="bibtex-tabs" role="tablist" aria-label="BibTeX format tabs">
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-bibtex-exact" data-tab-target="panel-bibtex-exact">Canonical BibTeX (CITEME.bib)</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-bibtex-enriched" data-tab-target="panel-bibtex-enriched">Enriched BibTeX (Full Authors &amp; URLs)</button>
+      </div>
+
+      <div id="panel-bibtex-exact" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Exact CITEME.bib entry · peng2026xdailybench</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-exact">Copy BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-exact">@article{peng2026xdailybench,
+  title={xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems},
+  author={Peng, Yongchang and Gu, Qingshui and Zhu, Liya and Zhang, Ge and Wang, Duo and Wang, Haodong and Ding, Jingzhe and Yu, Tianhao and Gao, Letian and Zhong, Yongjie and others},
+  journal={arXiv preprint arXiv:2609.07784},
+  year={2026}
+}</code></pre>
+      </div>
+
+      <div id="panel-bibtex-enriched" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Enriched BibTeX (eprint, URL, full authors) · peng2026xdailybench</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-enriched">@article{peng2026xdailybench,
+  title={xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems},
+  author={Yongchang Peng and Qingshui Gu and Liya Zhu and Ge Zhang and Duo Wang and Haodong Wang and Jingzhe Ding and Tianhao Yu and Letian Gao and Yongjie Zhong and Chaoxin Li and Zixin Su and Jinchao Tao and Xingyu Ma and Xin&#x27;ao Guo and Feng Tian and Shiyuan Dong and Xiaoyan He and Sen Liu and Xin Chen and Jiajun Li and Zejia Zhang and Xi Lin and Wen Zhang and Yi Zhu and Duju Zeng and Xiang Gao and Yunyang Wang and Jiahao Wang and Yujia Qin and Jiaheng Liu and Shen Yan and Xiaolong Chang and Wenhao Huang},
+  journal={arXiv preprint arXiv:2609.07784},
+  year={2026},
+  eprint={2609.07784},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  doi={10.48550/arxiv.2609.07784},
+  url={https://arxiv.org/abs/2609.07784}
+}</code></pre>
+      </div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related Papers in Same Topic</h2>
+      <div class="related-grid">
+        <article class="related-card">
+  <div class="related-meta">wang2026webharbor · Nov 2, 2026 · arXiv:2611.03634</div>
+  <h3><a href="wang2026webharbor.html">WebHarbor: Docking Real Websites for Evolving GUI Agent Environments</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Zhaoyang Wang</span>, <span class="author-name">Qianhui Wu</span>, <span class="author-name">Boyu Gou</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 53 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">song2026premisecheck · Oct 15, 2026 · arXiv:2610.21046</div>
+  <h3><a href="song2026premisecheck.html">PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Dingjie Song</span>, <span class="author-name">Zhiling Yan</span>, <span class="author-name">Ziqian Zhang</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 1 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">he2026vgi · Aug 20, 2026 · arXiv:2608.19583</div>
+  <h3><a href="he2026vgi.html">VGI-Bench: Probing Visual Intelligence in Video Generation Models</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Xuan He</span>, <span class="author-name">Cong Wei</span>, <span class="author-name">Yuhao Cheng</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 19 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhu2026startupbench · Aug 18, 2026 · arXiv:2608.17800</div>
+  <h3><a href="zhu2026startupbench.html">StartupBench: Benchmarking General-Purpose Agents on Market-Validated End-to-End Workflows</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Liya Zhu</span>, <span class="author-name">Xin Ma</span>, <span class="author-name">Tao Liu</span>, <span class="author-name">Haodong Wang</span> <span class="author-more">+ 34 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhu2026workflow · Jun 9, 2026 · arXiv:2606.11042</div>
+  <h3><a href="zhu2026workflow.html">Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Liya Zhu</span>, <span class="author-name">Jingzhe Ding</span>, <span class="author-name">Jian Zhang</span>, <span class="author-name">Jianbo Xue</span> <span class="author-more">+ 62 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhang2026clawbench · Apr 9, 2026 · arXiv:2604.08523</div>
+  <h3><a href="zhang2026clawbench.html">ClawBench: Can AI Agents Complete Everyday Online Tasks?</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Yubo Wang</span>, <span class="author-name">Yipeng Zhu</span>, <span class="author-name">Penghui Du</span> <span class="author-more">+ 24 more</span></p>
+</article>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-23.
+    </div>
+    <div class="footer-links">
+      <a href="https://yuxuan.world">Homepage</a>
+      <a href="https://github.com/reacher-z">GitHub</a>
+      <a href="https://x.com/ReacherZhang">X / Twitter</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../llms-full.txt">llms-full.txt</a>
+      <a href="../api/v1/papers.json">API</a>
+      <a href="../feed.xml">Atom</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  if (!btn) return;
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem('citation-theme'); } catch(e) {}
+  if (saved === 'light' || saved === 'dark') {
+    root.setAttribute('data-theme', saved);
+    btn.textContent = saved === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+  }
+  btn.addEventListener('click', function(){
+    var current = root.getAttribute('data-theme');
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = current === 'dark' ? 'light' : (current === 'light' ? 'dark' : (prefersDark ? 'light' : 'dark'));
+    root.setAttribute('data-theme', next);
+    btn.textContent = next === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+    try { localStorage.setItem('citation-theme', next); } catch(e) {}
+  });
+})();
+</script>
+<script>
+(function(){
+  
+function copyTextToClipboard(text, btn) {
+  var original = btn.getAttribute('data-label') || btn.textContent;
+  btn.setAttribute('data-label', original);
+  function markCopied() {
+    btn.textContent = 'Copied!';
+    setTimeout(function(){ btn.textContent = original; }, 1600);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(markCopied, function(){
+      fallbackCopy(text, markCopied);
+    });
+  } else {
+    fallbackCopy(text, markCopied);
+  }
+}
+function fallbackCopy(text, done) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  document.body.removeChild(ta);
+  done();
+}
+
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest('.copy-btn');
+    if (btn) {
+      var targetId = btn.getAttribute('data-copy-target');
+      var el = targetId ? document.getElementById(targetId) : null;
+      if (el) copyTextToClipboard(el.textContent, btn);
+      return;
+    }
+    var tab = ev.target.closest('[data-tab-target]');
+    if (tab) {
+      var panelId = tab.getAttribute('data-tab-target');
+      var tabs = document.querySelectorAll('[data-tab-target]');
+      tabs.forEach(function(t){
+        var isCurrent = t === tab;
+        t.setAttribute('aria-selected', isCurrent ? 'true' : 'false');
+        var p = document.getElementById(t.getAttribute('data-tab-target'));
+        if (p) p.hidden = !isCurrent;
+      });
+    }
+  });
+  // Progressive enhancement: collapse enriched tab initially only when JS is active
+  var enrichedPanel = document.getElementById('panel-bibtex-enriched');
+  if (enrichedPanel) enrichedPanel.hidden = true;
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you cite papers from this bibliography or use its structured datasets, llms.txt catalog, or MCP citation tools, please cite the individual papers in CITEME.bib and optionally cite this catalog using the metadata below."
+type: dataset
+title: "Yuxuan Zhang Research Bibliography & Agent-Ready Citation Catalog"
+version: "1.0.0"
+date-released: "2026-12-24"
+abstract: >-
+  An open, machine-readable bibliography and structured citation dataset of
+  research papers authored and co-authored by Yuxuan Zhang (University of
+  British Columbia; Natural and Artificial Intelligence Lab; Tiger Lab @
+  Waterloo). Covering 50 publications (2021-2026) across agentic AI, LLM
+  benchmarks, self-evolving agents, agent harnesses, GUI and computer-use
+  agents, multimodal post-training and evaluation, and academic citation
+  systems, the catalog is distributed in BibTeX (CITEME.bib), JSONL, SQLite,
+  llms.txt / llms-full.txt, a static JSON API on GitHub Pages, and a
+  zero-dependency Model Context Protocol (MCP) server for verified,
+  hallucination-free citation retrieval by humans and AI agents.
+authors:
+  - family-names: "Zhang"
+    given-names: "Yuxuan"
+    alias: "reacher-z"
+    affiliation: "University of British Columbia (UBC)"
+    website: "https://yuxuan.world"
+repository-code: "https://github.com/reacher-z/citation"
+url: "https://reacher-z.github.io/citation/"
+license: MIT
+keywords:
+  - "agentic AI"
+  - "AI agents"
+  - "benchmarks"
+  - "LLM benchmarks"
+  - "self-evolving agents"
+  - "agent harness"
+  - "GUI agents"
+  - "computer-use agents"
+  - "multimodal evaluation"
+  - "post-training"
+  - "citation dataset"
+  - "bibliography"
+  - "BibTeX"
+  - "llms.txt"
+  - "MCP"
+  - "open science"

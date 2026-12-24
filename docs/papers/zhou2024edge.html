@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edge-enhanced dilated residual attention network for multimodal medical image fusion (zhou2024edge) — Yuxuan Zhang</title>
+  <meta name="description" content="Multimodal medical image fusion is a crucial task that combines complementary information from different imaging modalities into a unified representation, thereby enhancing diagnostic accuracy and treatment planning. While deep learning…">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://reacher-z.github.io/citation/papers/zhou2024edge.html">
+  <link rel="alternate" type="text/markdown" title="Markdown version (zhou2024edge.md)" href="zhou2024edge.md">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX entry (zhou2024edge.bib)" href="zhou2024edge.bib">
+  <link rel="alternate" type="application/atom+xml" title="Yuxuan Zhang Publications Atom Feed" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Yuxuan Zhang Publications RSS Feed" href="../rss.xml">
+  <link rel="stylesheet" href="../style.css">
+  <!-- Google Scholar / Highwire Press Metadata -->
+  <meta name="citation_title" content="Edge-enhanced dilated residual attention network for multimodal medical image fusion">
+  <meta name="citation_author" content="Meng Zhou">
+  <meta name="citation_author" content="Yuxuan Zhang">
+  <meta name="citation_author" content="Xiaolan Xu">
+  <meta name="citation_author" content="Jiayi Wang">
+  <meta name="citation_author" content="Farzad Khalvati">
+  <meta name="citation_publication_date" content="2024/12/03">
+  <meta name="citation_online_date" content="2024/12/03">
+  <meta name="citation_arxiv_id" content="2411.11799">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2411.11799.pdf">
+  <meta name="citation_abstract_html_url" content="https://reacher-z.github.io/citation/papers/zhou2024edge.html">
+  <meta name="citation_doi" content="10.1109/bibm62325.2024.10821967">
+  <meta name="citation_conference_title" content="2024 IEEE international conference on bioinformatics and biomedicine (BIBM)">
+  <meta name="citation_firstpage" content="4108">
+  <meta name="citation_lastpage" content="4111">
+  <meta name="citation_publisher" content="IEEE">
+  <meta name="citation_keywords" content="medical image fusion; dilated residual attention; edge enhancement; weighted nuclear norm; brain tumor classification; Medical Imaging, Surgical Video, 3D Graphics &amp; Visual Representation">
+  <!-- Dublin Core Metadata -->
+  <meta name="DC.title" content="Edge-enhanced dilated residual attention network for multimodal medical image fusion">
+  <meta name="DC.creator" content="Meng Zhou">
+  <meta name="DC.creator" content="Yuxuan Zhang">
+  <meta name="DC.creator" content="Xiaolan Xu">
+  <meta name="DC.creator" content="Jiayi Wang">
+  <meta name="DC.creator" content="Farzad Khalvati">
+  <meta name="DC.date" content="2024-12-03">
+  <meta name="DC.identifier" content="https://reacher-z.github.io/citation/papers/zhou2024edge.html">
+  <meta name="DC.identifier" content="arXiv:2411.11799">
+  <meta name="DC.identifier" content="doi:10.1109/bibm62325.2024.10821967">
+  <meta name="DC.description" content="Multimodal medical image fusion is a crucial task that combines complementary information from different imaging modalities into a unified representation, thereby enhancing diagnostic accuracy and treatment planning. While deep learning methods, particularly Convolutional Neural Networks (CNNs) and Transformers, have significantly advanced fusion performance, some of the existing CNN-based methods fall short in capturing fine-grained multiscale and edge features, leading to suboptimal feature integration. Transformer-based models, on the other hand, are computationally intensive in both the training and fusion stages, making them impractical for real-time clinical use. Moreover, the clinical application of fused images remains unexplored. In this paper, we propose a novel CNN-based architecture that addresses these limitations by introducing a Dilated Residual Attention Network Module for effective multiscale feature extraction, coupled with a gradient operator to enhance edge detail learning. To ensure fast and efficient fusion, we present a parameter-free fusion strategy based on the weighted nuclear norm of softmax, which requires no additional computations during training or inference. Extensive experiments, including a downstream brain tumor classification task, demonstrate that our approach outperforms various baseline methods in terms of visual quality, texture preservation, and fusion speed, making it a possible practical solution for real-world clinical applications. The code will be released at https://github.com/simonZhou86/en_dran.">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.language" content="en">
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Yuxuan Zhang Citation Index">
+  <meta property="og:title" content="Edge-enhanced dilated residual attention network for multimodal medical image fusion">
+  <meta property="og:description" content="Multimodal medical image fusion is a crucial task that combines complementary information from different imaging modalities into a unified representation, thereby enhancing diagnostic accuracy and treatment planning. While deep learning…">
+  <meta property="og:url" content="https://reacher-z.github.io/citation/papers/zhou2024edge.html">
+  <meta property="article:published_time" content="2024-12-03">
+  <meta property="article:author" content="Meng Zhou">
+  <meta property="article:author" content="Yuxuan Zhang">
+  <meta property="article:author" content="Xiaolan Xu">
+  <meta property="article:author" content="Jiayi Wang">
+  <meta property="article:author" content="Farzad Khalvati">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="@ReacherZhang">
+  <meta name="twitter:title" content="Edge-enhanced dilated residual attention network for multimodal medical image fusion">
+  <meta name="twitter:description" content="Multimodal medical image fusion is a crucial task that combines complementary information from different imaging modalities into a unified representation, thereby enhancing diagnostic accuracy and treatment planning. While deep learning…">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://reacher-z.github.io/citation/papers/zhou2024edge.html#article",
+  "headline": "Edge-enhanced dilated residual attention network for multimodal medical image fusion",
+  "name": "Edge-enhanced dilated residual attention network for multimodal medical image fusion",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Meng Zhou"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuxuan Zhang",
+      "url": "https://yuxuan.world",
+      "sameAs": [
+        "https://github.com/reacher-z",
+        "https://yuxuan.world",
+        "https://x.com/ReacherZhang"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaolan Xu"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiayi Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Farzad Khalvati"
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "BibTeX Citekey",
+      "value": "zhou2024edge"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "arXiv",
+      "value": "arXiv:2411.11799"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.1109/bibm62325.2024.10821967"
+    }
+  ],
+  "url": "https://reacher-z.github.io/citation/papers/zhou2024edge.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://reacher-z.github.io/citation/papers/zhou2024edge.html"
+  },
+  "inLanguage": "en",
+  "keywords": [
+    "medical image fusion",
+    "dilated residual attention",
+    "edge enhancement",
+    "weighted nuclear norm",
+    "brain tumor classification",
+    "Medical Imaging, Surgical Video, 3D Graphics & Visual Representation"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Yuxuan Zhang Research Publication & Citation Catalog",
+    "url": "https://reacher-z.github.io/citation/"
+  },
+  "datePublished": "2024-12-03",
+  "dateModified": "2024-12-03",
+  "abstract": "Multimodal medical image fusion is a crucial task that combines complementary information from different imaging modalities into a unified representation, thereby enhancing diagnostic accuracy and treatment planning. While deep learning methods, particularly Convolutional Neural Networks (CNNs) and Transformers, have significantly advanced fusion performance, some of the existing CNN-based methods fall short in capturing fine-grained multiscale and edge features, leading to suboptimal feature integration. Transformer-based models, on the other hand, are computationally intensive in both the training and fusion stages, making them impractical for real-time clinical use. Moreover, the clinical application of fused images remains unexplored. In this paper, we propose a novel CNN-based architecture that addresses these limitations by introducing a Dilated Residual Attention Network Module for effective multiscale feature extraction, coupled with a gradient operator to enhance edge detail learning. To ensure fast and efficient fusion, we present a parameter-free fusion strategy based on the weighted nuclear norm of softmax, which requires no additional computations during training or inference. Extensive experiments, including a downstream brain tumor classification task, demonstrate that our approach outperforms various baseline methods in terms of visual quality, texture preservation, and fusion speed, making it a possible practical solution for real-world clinical applications. The code will be released at https://github.com/simonZhou86/en_dran.",
+  "description": "Multimodal medical image fusion is a crucial task that combines complementary information from different imaging modalities into a unified representation, thereby enhancing diagnostic accuracy and treatment planning. While deep learning…",
+  "sameAs": [
+    "https://arxiv.org/abs/2411.11799",
+    "https://arxiv.org/html/2411.11799",
+    "https://github.com/simonZhou86/en_dran",
+    "https://doi.org/10.1109/bibm62325.2024.10821967"
+  ],
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://arxiv.org/pdf/2411.11799.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "publication": {
+    "@type": "PublicationEvent",
+    "name": "IEEE BIBM 2024"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://reacher-z.github.io/citation/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Medical Imaging, Surgical Video, 3D Graphics & Visual Representation",
+      "item": "https://reacher-z.github.io/citation/topics/vision-medical-3d.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Edge-enhanced dilated residual attention network for multimodal medical image fusion",
+      "item": "https://reacher-z.github.io/citation/papers/zhou2024edge.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="../index.html">
+      <span>Yuxuan Zhang</span>
+      <span class="site-brand-sub">/ citation</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html#topics">Topics</a>
+      <a href="../index.html#papers">Papers</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../api/v1/papers.json">JSON API</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../feed.xml">Atom Feed</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme: Auto</button>
+    </nav>
+  </div>
+</header>
+<main id="main-content" class="container container-narrow">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a><span class="breadcrumb-sep">/</span><a href="../topics/vision-medical-3d.html">Medical Imaging, Surgical Video, 3D Graphics &amp; Visual Representation</a><span class="breadcrumb-sep">/</span><span aria-current="page">zhou2024edge</span>
+  </nav>
+
+  <article>
+    <header class="paper-detail-header">
+      <div class="paper-badges"><span class="badge badge-year">2024</span><span class="badge badge-key">zhou2024edge</span><span class="badge badge-venue">IEEE BIBM 2024</span><span class="badge badge-arxiv">arXiv:2411.11799</span></div>
+      <h1 class="paper-detail-title">Edge-enhanced dilated residual attention network for multimodal medical image fusion</h1>
+      <p class="paper-detail-authors"><span class="author-name">Meng Zhou</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Xiaolan Xu</span>, <span class="author-name">Jiayi Wang</span>, <span class="author-name">Farzad Khalvati</span></p>
+      <div class="meta-table">
+        <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>zhou2024edge</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Dec 3, 2024</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">IEEE BIBM 2024</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2411.11799" rel="noopener">arXiv:2411.11799</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.1109/bibm62325.2024.10821967" rel="noopener">10.1109/bibm62325.2024.10821967</a></div></div><div><div class="meta-item-label">Pages</div><div class="meta-item-value">4108–4111</div></div><div><div class="meta-item-label">Publisher</div><div class="meta-item-value">IEEE</div></div>
+      </div>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2411.11799" rel="noopener">arXiv Abstract</a><a class="btn" href="https://arxiv.org/pdf/2411.11799.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2411.11799" rel="noopener">arXiv HTML</a><a class="btn" href="https://github.com/simonZhou86/en_dran" rel="noopener">Source Code</a><a class="btn" href="zhou2024edge.md">Markdown (.md)</a><a class="btn" href="zhou2024edge.bib">BibTeX (.bib)</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+      </div>
+    </header>
+
+    <section class="detail-section" aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <div class="abstract-box"><p>Multimodal medical image fusion is a crucial task that combines complementary information from different imaging modalities into a unified representation, thereby enhancing diagnostic accuracy and treatment planning. While deep learning methods, particularly Convolutional Neural Networks (CNNs) and Transformers, have significantly advanced fusion performance, some of the existing CNN-based methods fall short in capturing fine-grained multiscale and edge features, leading to suboptimal feature integration. Transformer-based models, on the other hand, are computationally intensive in both the training and fusion stages, making them impractical for real-time clinical use. Moreover, the clinical application of fused images remains unexplored. In this paper, we propose a novel CNN-based architecture that addresses these limitations by introducing a Dilated Residual Attention Network Module for effective multiscale feature extraction, coupled with a gradient operator to enhance edge detail learning. To ensure fast and efficient fusion, we present a parameter-free fusion strategy based on the weighted nuclear norm of softmax, which requires no additional computations during training or inference. Extensive experiments, including a downstream brain tumor classification task, demonstrate that our approach outperforms various baseline methods in terms of visual quality, texture preservation, and fusion speed, making it a possible practical solution for real-world clinical applications. The code will be released at https://github.com/simonZhou86/en_dran.</p></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="topics-heading">
+      <h2 id="topics-heading">Research Topics</h2>
+      <div class="topic-pills"><a class="topic-pill" href="../topics/vision-medical-3d.html">Medical Imaging, Surgical Video, 3D Graphics &amp; Visual Representation</a></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="bibtex-heading">
+      <h2 id="bibtex-heading">BibTeX Citation</h2>
+      <div class="bibtex-tabs" role="tablist" aria-label="BibTeX format tabs">
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-bibtex-exact" data-tab-target="panel-bibtex-exact">Canonical BibTeX (CITEME.bib)</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-bibtex-enriched" data-tab-target="panel-bibtex-enriched">Enriched BibTeX (Full Authors &amp; URLs)</button>
+      </div>
+
+      <div id="panel-bibtex-exact" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Exact CITEME.bib entry · zhou2024edge</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-exact">Copy BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-exact">@inproceedings{zhou2024edge,
+  title={Edge-enhanced dilated residual attention network for multimodal medical image fusion},
+  author={Zhou, Meng and Zhang, Yuxuan and Xu, Xiaolan and Wang, Jiayi and Khalvati, Farzad},
+  booktitle={2024 IEEE international conference on bioinformatics and biomedicine (BIBM)},
+  pages={4108--4111},
+  year={2024},
+  organization={IEEE}
+}</code></pre>
+      </div>
+
+      <div id="panel-bibtex-enriched" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Enriched BibTeX (eprint, URL, full authors) · zhou2024edge</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-enriched">@inproceedings{zhou2024edge,
+  title={Edge-enhanced dilated residual attention network for multimodal medical image fusion},
+  author={Meng Zhou and Yuxuan Zhang and Xiaolan Xu and Jiayi Wang and Farzad Khalvati},
+  booktitle={2024 IEEE international conference on bioinformatics and biomedicine (BIBM)},
+  pages={4108--4111},
+  year={2024},
+  organization={IEEE},
+  eprint={2411.11799},
+  archivePrefix={arXiv},
+  doi={10.1109/bibm62325.2024.10821967},
+  url={https://arxiv.org/abs/2411.11799}
+}</code></pre>
+      </div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related Papers in Same Topic</h2>
+      <div class="related-grid">
+        <article class="related-card">
+  <div class="related-meta">fan2026medclaw · Aug 14, 2026 · arXiv:2608.14015</div>
+  <h3><a href="fan2026medclaw.html">MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yingying Fan</span>, <span class="author-name">Penghui Du</span>, <span class="author-name">Leyan Zhu</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 9 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">he2025plaicraft · May 19, 2025 · arXiv:2505.12707</div>
+  <h3><a href="he2025plaicraft.html">PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yingchen He</span>, <span class="author-name">Christian D. Weilbach</span>, <span class="author-name">Martyna E. Wojciechowska</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 6 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">guan2025retri3d · May 1, 2025</div>
+  <h3><a href="guan2025retri3d.html">Retri3D: 3D Neural Graphics Representation Retrieval</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yushi Guan</span>, <span class="author-name">Daniel Kwan</span>, <span class="author-name">Jean Sebastien Dandurand</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 6 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhou2022attention · Dec 9, 2022 · arXiv:2212.04661</div>
+  <h3><a href="zhou2022attention.html">An Attention-based Multi-Scale Feature Learning Network for Multimodal Medical Image Fusion</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Meng Zhou</span>, <span class="author-name">Xiaolan Xu</span>, <strong class="author-primary">Yuxuan Zhang</strong></p>
+</article><article class="related-card">
+  <div class="related-meta">chen2021celebhair · Aug 7, 2021 · arXiv:2104.06885</div>
+  <h3><a href="chen2021celebhair.html">Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yutao Chen</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Zhongrui Huang</span>, <span class="author-name">Zhenyao Luo</span> <span class="author-more">+ 1 more</span></p>
+</article>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-23.
+    </div>
+    <div class="footer-links">
+      <a href="https://yuxuan.world">Homepage</a>
+      <a href="https://github.com/reacher-z">GitHub</a>
+      <a href="https://x.com/ReacherZhang">X / Twitter</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../llms-full.txt">llms-full.txt</a>
+      <a href="../api/v1/papers.json">API</a>
+      <a href="../feed.xml">Atom</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  if (!btn) return;
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem('citation-theme'); } catch(e) {}
+  if (saved === 'light' || saved === 'dark') {
+    root.setAttribute('data-theme', saved);
+    btn.textContent = saved === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+  }
+  btn.addEventListener('click', function(){
+    var current = root.getAttribute('data-theme');
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = current === 'dark' ? 'light' : (current === 'light' ? 'dark' : (prefersDark ? 'light' : 'dark'));
+    root.setAttribute('data-theme', next);
+    btn.textContent = next === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+    try { localStorage.setItem('citation-theme', next); } catch(e) {}
+  });
+})();
+</script>
+<script>
+(function(){
+  
+function copyTextToClipboard(text, btn) {
+  var original = btn.getAttribute('data-label') || btn.textContent;
+  btn.setAttribute('data-label', original);
+  function markCopied() {
+    btn.textContent = 'Copied!';
+    setTimeout(function(){ btn.textContent = original; }, 1600);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(markCopied, function(){
+      fallbackCopy(text, markCopied);
+    });
+  } else {
+    fallbackCopy(text, markCopied);
+  }
+}
+function fallbackCopy(text, done) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  document.body.removeChild(ta);
+  done();
+}
+
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest('.copy-btn');
+    if (btn) {
+      var targetId = btn.getAttribute('data-copy-target');
+      var el = targetId ? document.getElementById(targetId) : null;
+      if (el) copyTextToClipboard(el.textContent, btn);
+      return;
+    }
+    var tab = ev.target.closest('[data-tab-target]');
+    if (tab) {
+      var panelId = tab.getAttribute('data-tab-target');
+      var tabs = document.querySelectorAll('[data-tab-target]');
+      tabs.forEach(function(t){
+        var isCurrent = t === tab;
+        t.setAttribute('aria-selected', isCurrent ? 'true' : 'false');
+        var p = document.getElementById(t.getAttribute('data-tab-target'));
+        if (p) p.hidden = !isCurrent;
+      });
+    }
+  });
+  // Progressive enhancement: collapse enriched tab initially only when JS is active
+  var enrichedPanel = document.getElementById('panel-bibtex-enriched');
+  if (enrichedPanel) enrichedPanel.hidden = true;
+})();
+</script>
+</body>
+</html>

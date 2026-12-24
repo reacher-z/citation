@@ -1,0 +1,840 @@
+{
+  "schema_version": "1.0",
+  "site_url": "https://reacher-z.github.io/citation",
+  "generated_at": "2026-12-23T18:59:41Z",
+  "count": 8,
+  "topics": [
+    {
+      "slug": "agent-benchmarks",
+      "name": "Agent Benchmarks & Real-World Evaluation",
+      "description": "Benchmarks and evaluation frameworks measuring real-world end-to-end agent workflows, structured output fidelity, everyday consultation, deep research reporting, and self-improvement capabilities.",
+      "url": "https://reacher-z.github.io/citation/topics/agent-benchmarks.html",
+      "paper_count": 14,
+      "citekeys": [
+        "zhang2026websitebench",
+        "cao2026longbanana",
+        "wang2026webharbor",
+        "song2026premisecheck",
+        "peng2026xdailybench",
+        "wu2026harnessdev",
+        "wu2026aspire",
+        "shi2026s3gym",
+        "he2026vgi",
+        "zhu2026startupbench",
+        "zhu2026workflow",
+        "zhang2026clawbench",
+        "yao2025dr",
+        "yang2025structeval"
+      ],
+      "papers": [
+        {
+          "citekey": "zhang2026websitebench",
+          "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+          "year": 2026,
+          "published": "2026-12-23",
+          "url": "https://reacher-z.github.io/citation/papers/zhang2026websitebench.html"
+        },
+        {
+          "citekey": "cao2026longbanana",
+          "title": "LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis",
+          "year": 2026,
+          "published": "2026-11-04",
+          "url": "https://reacher-z.github.io/citation/papers/cao2026longbanana.html"
+        },
+        {
+          "citekey": "wang2026webharbor",
+          "title": "WebHarbor: Docking Real Websites for Evolving GUI Agent Environments",
+          "year": 2026,
+          "published": "2026-11-02",
+          "url": "https://reacher-z.github.io/citation/papers/wang2026webharbor.html"
+        },
+        {
+          "citekey": "song2026premisecheck",
+          "title": "PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews",
+          "year": 2026,
+          "published": "2026-10-15",
+          "url": "https://reacher-z.github.io/citation/papers/song2026premisecheck.html"
+        },
+        {
+          "citekey": "peng2026xdailybench",
+          "title": "xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems",
+          "year": 2026,
+          "published": "2026-09-07",
+          "url": "https://reacher-z.github.io/citation/papers/peng2026xdailybench.html"
+        },
+        {
+          "citekey": "wu2026harnessdev",
+          "title": "HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?",
+          "year": 2026,
+          "published": "2026-09-01",
+          "url": "https://reacher-z.github.io/citation/papers/wu2026harnessdev.html"
+        },
+        {
+          "citekey": "wu2026aspire",
+          "title": "Aspire: Can Models Self-Evolve from Vague Goals?",
+          "year": 2026,
+          "published": "2026-08-31",
+          "url": "https://reacher-z.github.io/citation/papers/wu2026aspire.html"
+        },
+        {
+          "citekey": "shi2026s3gym",
+          "title": "S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?",
+          "year": 2026,
+          "published": "2026-08-31",
+          "url": "https://reacher-z.github.io/citation/papers/shi2026s3gym.html"
+        },
+        {
+          "citekey": "he2026vgi",
+          "title": "VGI-Bench: Probing Visual Intelligence in Video Generation Models",
+          "year": 2026,
+          "published": "2026-08-20",
+          "url": "https://reacher-z.github.io/citation/papers/he2026vgi.html"
+        },
+        {
+          "citekey": "zhu2026startupbench",
+          "title": "StartupBench: Benchmarking General-Purpose Agents on Market-Validated End-to-End Workflows",
+          "year": 2026,
+          "published": "2026-08-18",
+          "url": "https://reacher-z.github.io/citation/papers/zhu2026startupbench.html"
+        },
+        {
+          "citekey": "zhu2026workflow",
+          "title": "Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields",
+          "year": 2026,
+          "published": "2026-06-09",
+          "url": "https://reacher-z.github.io/citation/papers/zhu2026workflow.html"
+        },
+        {
+          "citekey": "zhang2026clawbench",
+          "title": "ClawBench: Can AI Agents Complete Everyday Online Tasks?",
+          "year": 2026,
+          "published": "2026-04-09",
+          "url": "https://reacher-z.github.io/citation/papers/zhang2026clawbench.html"
+        },
+        {
+          "citekey": "yao2025dr",
+          "title": "Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports",
+          "year": 2025,
+          "published": "2025-10-02",
+          "url": "https://reacher-z.github.io/citation/papers/yao2025dr.html"
+        },
+        {
+          "citekey": "yang2025structeval",
+          "title": "StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs",
+          "year": 2025,
+          "published": "2025-05-26",
+          "url": "https://reacher-z.github.io/citation/papers/yang2025structeval.html"
+        }
+      ]
+    },
+    {
+      "slug": "self-evolving-agents",
+      "name": "Self-Evolving Agents & Agent Harnesses",
+      "description": "Recursive self-improvement, agent harness engineering and cost theory, tool-space optimization, experience synthesis, early failure prediction, and agentic CLI foundation models.",
+      "url": "https://reacher-z.github.io/citation/topics/self-evolving-agents.html",
+      "paper_count": 19,
+      "citekeys": [
+        "zheng2026emoreward",
+        "xiang2026evomemstate",
+        "liang2026rege",
+        "yang2026iquest",
+        "liang2026stoploss",
+        "zhao2026harnessing",
+        "du2026rsi",
+        "zhang2026self",
+        "wu2026modularrsi",
+        "wu2026harnessdev",
+        "song2026dr",
+        "wu2026aspire",
+        "shi2026s3gym",
+        "wu2026webworld",
+        "fan2026medclaw",
+        "wang2026function",
+        "zhangrewardharness",
+        "yan2026openskill",
+        "zhang2026rewardharness"
+      ],
+      "papers": [
+        {
+          "citekey": "zheng2026emoreward",
+          "title": "EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL",
+          "year": 2026,
+          "published": "2026-11-04",
+          "url": "https://reacher-z.github.io/citation/papers/zheng2026emoreward.html"
+        },
+        {
+          "citekey": "xiang2026evomemstate",
+          "title": "EvoMemState: Evolving Memory State for Personal Agents",
+          "year": 2026,
+          "published": "2026-11-02",
+          "url": "https://reacher-z.github.io/citation/papers/xiang2026evomemstate.html"
+        },
+        {
+          "citekey": "liang2026rege",
+          "title": "ReGE: Stronger Agents through Experience Synthesis",
+          "year": 2026,
+          "published": "2026-10-24",
+          "url": "https://reacher-z.github.io/citation/papers/liang2026rege.html"
+        },
+        {
+          "citekey": "yang2026iquest",
+          "title": "IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems",
+          "year": 2026,
+          "published": "2026-10-22",
+          "url": "https://reacher-z.github.io/citation/papers/yang2026iquest.html"
+        },
+        {
+          "citekey": "liang2026stoploss",
+          "title": "StopLoss: Teaching Agents to Predict Failure and Stop Early",
+          "year": 2026,
+          "published": "2026-10-18",
+          "url": "https://reacher-z.github.io/citation/papers/liang2026stoploss.html"
+        },
+        {
+          "citekey": "zhao2026harnessing",
+          "title": "Harnessing LLMs as Agents: What Does It Cost?",
+          "year": 2026,
+          "published": "2026-10-01",
+          "url": "https://reacher-z.github.io/citation/papers/zhao2026harnessing.html"
+        },
+        {
+          "citekey": "du2026rsi",
+          "title": "RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement",
+          "year": 2026,
+          "published": "2026-09-28",
+          "url": "https://reacher-z.github.io/citation/papers/du2026rsi.html"
+        },
+        {
+          "citekey": "zhang2026self",
+          "title": "Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization",
+          "year": 2026,
+          "published": "2026-09-28",
+          "url": "https://reacher-z.github.io/citation/papers/zhang2026self.html"
+        },
+        {
+          "citekey": "wu2026modularrsi",
+          "title": "ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement",
+          "year": 2026,
+          "published": "2026-09-14",
+          "url": "https://reacher-z.github.io/citation/papers/wu2026modularrsi.html"
+        },
+        {
+          "citekey": "wu2026harnessdev",
+          "title": "HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?",
+          "year": 2026,
+          "published": "2026-09-01",
+          "url": "https://reacher-z.github.io/citation/papers/wu2026harnessdev.html"
+        },
+        {
+          "citekey": "song2026dr",
+          "title": "Dr. Claw: An AI Scientist Workspace for Vibe Research",
+          "year": 2026,
+          "published": "2026-08-31",
+          "url": "https://reacher-z.github.io/citation/papers/song2026dr.html"
+        },
+        {
+          "citekey": "wu2026aspire",
+          "title": "Aspire: Can Models Self-Evolve from Vague Goals?",
+          "year": 2026,
+          "published": "2026-08-31",
+          "url": "https://reacher-z.github.io/citation/papers/wu2026aspire.html"
+        },
+        {
+          "citekey": "shi2026s3gym",
+          "title": "S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?",
+          "year": 2026,
+          "published": "2026-08-31",
+          "url": "https://reacher-z.github.io/citation/papers/shi2026s3gym.html"
+        },
+        {
+          "citekey": "wu2026webworld",
+          "title": "WebWorld: The Browser as a World Model for Self-Improving Web Code",
+          "year": 2026,
+          "published": "2026-08-31",
+          "url": "https://reacher-z.github.io/citation/papers/wu2026webworld.html"
+        },
+        {
+          "citekey": "fan2026medclaw",
+          "title": "MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning",
+          "year": 2026,
+          "published": "2026-08-14",
+          "url": "https://reacher-z.github.io/citation/papers/fan2026medclaw.html"
+        },
+        {
+          "citekey": "wang2026function",
+          "title": "Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models",
+          "year": 2026,
+          "published": "2026-07-14",
+          "url": "https://reacher-z.github.io/citation/papers/wang2026function.html"
+        },
+        {
+          "citekey": "zhangrewardharness",
+          "title": "RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations",
+          "year": 2026,
+          "published": "2026-07-08",
+          "url": "https://reacher-z.github.io/citation/papers/zhangrewardharness.html"
+        },
+        {
+          "citekey": "yan2026openskill",
+          "title": "OpenSkill: Open-World Self-Evolution for LLM Agents",
+          "year": 2026,
+          "published": "2026-06-04",
+          "url": "https://reacher-z.github.io/citation/papers/yan2026openskill.html"
+        },
+        {
+          "citekey": "zhang2026rewardharness",
+          "title": "RewardHarness: Self-Evolving Agentic Post-Training",
+          "year": 2026,
+          "published": "2026-05-09",
+          "url": "https://reacher-z.github.io/citation/papers/zhang2026rewardharness.html"
+        }
+      ]
+    },
+    {
+      "slug": "gui-web-agents",
+      "name": "GUI, Browser & Web Agent Environments",
+      "description": "Executable dockerized website sandboxes, browser-as-world-model self-improvement, website rebuilding via exploration, everyday online workflows, and long-horizon GUI computer-use evaluation.",
+      "url": "https://reacher-z.github.io/citation/topics/gui-web-agents.html",
+      "paper_count": 5,
+      "citekeys": [
+        "zhang2026websitebench",
+        "wang2026webharbor",
+        "wu2026webworld",
+        "zhu2026workflow",
+        "zhang2026clawbench"
+      ],
+      "papers": [
+        {
+          "citekey": "zhang2026websitebench",
+          "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+          "year": 2026,
+          "published": "2026-12-23",
+          "url": "https://reacher-z.github.io/citation/papers/zhang2026websitebench.html"
+        },
+        {
+          "citekey": "wang2026webharbor",
+          "title": "WebHarbor: Docking Real Websites for Evolving GUI Agent Environments",
+          "year": 2026,
+          "published": "2026-11-02",
+          "url": "https://reacher-z.github.io/citation/papers/wang2026webharbor.html"
+        },
+        {
+          "citekey": "wu2026webworld",
+          "title": "WebWorld: The Browser as a World Model for Self-Improving Web Code",
+          "year": 2026,
+          "published": "2026-08-31",
+          "url": "https://reacher-z.github.io/citation/papers/wu2026webworld.html"
+        },
+        {
+          "citekey": "zhu2026workflow",
+          "title": "Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields",
+          "year": 2026,
+          "published": "2026-06-09",
+          "url": "https://reacher-z.github.io/citation/papers/zhu2026workflow.html"
+        },
+        {
+          "citekey": "zhang2026clawbench",
+          "title": "ClawBench: Can AI Agents Complete Everyday Online Tasks?",
+          "year": 2026,
+          "published": "2026-04-09",
+          "url": "https://reacher-z.github.io/citation/papers/zhang2026clawbench.html"
+        }
+      ]
+    },
+    {
+      "slug": "post-training-reasoning",
+      "name": "Post-Training, Reward Modeling & Reasoning",
+      "description": "Self-evolving agentic reward calibration, local-preserving SFT, function-aware coding mid-training, on-policy self-distillation for diffusion LLMs, looped decision models, activation steering, and intent-reasoning safeguards.",
+      "url": "https://reacher-z.github.io/citation/topics/post-training-reasoning.html",
+      "paper_count": 18,
+      "citekeys": [
+        "zheng2026emoreward",
+        "yang2026iquest",
+        "liang2026stoploss",
+        "song2026lev",
+        "zhao2026harnessing",
+        "jin2026persona",
+        "du2026rsi",
+        "wu2026webworld",
+        "wang2026function",
+        "zhangrewardharness",
+        "wang2026lp",
+        "luo2026learning",
+        "zhang2026and",
+        "wang2026mira",
+        "zhang2026rewardharness",
+        "zhang2026watch",
+        "he2025videoscore2",
+        "shen2025intentionreasoner"
+      ],
+      "papers": [
+        {
+          "citekey": "zheng2026emoreward",
+          "title": "EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL",
+          "year": 2026,
+          "published": "2026-11-04",
+          "url": "https://reacher-z.github.io/citation/papers/zheng2026emoreward.html"
+        },
+        {
+          "citekey": "yang2026iquest",
+          "title": "IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems",
+          "year": 2026,
+          "published": "2026-10-22",
+          "url": "https://reacher-z.github.io/citation/papers/yang2026iquest.html"
+        },
+        {
+          "citekey": "liang2026stoploss",
+          "title": "StopLoss: Teaching Agents to Predict Failure and Stop Early",
+          "year": 2026,
+          "published": "2026-10-18",
+          "url": "https://reacher-z.github.io/citation/papers/liang2026stoploss.html"
+        },
+        {
+          "citekey": "song2026lev",
+          "title": "LEV: Thinking Fast and Deep with Looped Decision Models",
+          "year": 2026,
+          "published": "2026-10-14",
+          "url": "https://reacher-z.github.io/citation/papers/song2026lev.html"
+        },
+        {
+          "citekey": "zhao2026harnessing",
+          "title": "Harnessing LLMs as Agents: What Does It Cost?",
+          "year": 2026,
+          "published": "2026-10-01",
+          "url": "https://reacher-z.github.io/citation/papers/zhao2026harnessing.html"
+        },
+        {
+          "citekey": "jin2026persona",
+          "title": "Persona Dosing: Calibrated Activation Steering for Graded Trait Control",
+          "year": 2026,
+          "published": "2026-09-28",
+          "url": "https://reacher-z.github.io/citation/papers/jin2026persona.html"
+        },
+        {
+          "citekey": "du2026rsi",
+          "title": "RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement",
+          "year": 2026,
+          "published": "2026-09-28",
+          "url": "https://reacher-z.github.io/citation/papers/du2026rsi.html"
+        },
+        {
+          "citekey": "wu2026webworld",
+          "title": "WebWorld: The Browser as a World Model for Self-Improving Web Code",
+          "year": 2026,
+          "published": "2026-08-31",
+          "url": "https://reacher-z.github.io/citation/papers/wu2026webworld.html"
+        },
+        {
+          "citekey": "wang2026function",
+          "title": "Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models",
+          "year": 2026,
+          "published": "2026-07-14",
+          "url": "https://reacher-z.github.io/citation/papers/wang2026function.html"
+        },
+        {
+          "citekey": "zhangrewardharness",
+          "title": "RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations",
+          "year": 2026,
+          "published": "2026-07-08",
+          "url": "https://reacher-z.github.io/citation/papers/zhangrewardharness.html"
+        },
+        {
+          "citekey": "wang2026lp",
+          "title": "LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure",
+          "year": 2026,
+          "published": "2026-07-06",
+          "url": "https://reacher-z.github.io/citation/papers/wang2026lp.html"
+        },
+        {
+          "citekey": "luo2026learning",
+          "title": "Learning from the Self-future: On-policy Self-distillation for dLLMs",
+          "year": 2026,
+          "published": "2026-06-16",
+          "url": "https://reacher-z.github.io/citation/papers/luo2026learning.html"
+        },
+        {
+          "citekey": "zhang2026and",
+          "title": "Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback",
+          "year": 2026,
+          "published": "2026-06-04",
+          "url": "https://reacher-z.github.io/citation/papers/zhang2026and.html"
+        },
+        {
+          "citekey": "wang2026mira",
+          "title": "MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection",
+          "year": 2026,
+          "published": "2026-05-28",
+          "url": "https://reacher-z.github.io/citation/papers/wang2026mira.html"
+        },
+        {
+          "citekey": "zhang2026rewardharness",
+          "title": "RewardHarness: Self-Evolving Agentic Post-Training",
+          "year": 2026,
+          "published": "2026-05-09",
+          "url": "https://reacher-z.github.io/citation/papers/zhang2026rewardharness.html"
+        },
+        {
+          "citekey": "zhang2026watch",
+          "title": "Watch Before You Answer: Learning from Visually Grounded Post-Training",
+          "year": 2026,
+          "published": "2026-04-06",
+          "url": "https://reacher-z.github.io/citation/papers/zhang2026watch.html"
+        },
+        {
+          "citekey": "he2025videoscore2",
+          "title": "VideoScore2: Think before You Score in Generative Video Evaluation",
+          "year": 2025,
+          "published": "2025-09-26",
+          "url": "https://reacher-z.github.io/citation/papers/he2025videoscore2.html"
+        },
+        {
+          "citekey": "shen2025intentionreasoner",
+          "title": "IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement",
+          "year": 2025,
+          "published": "2025-08-27",
+          "url": "https://reacher-z.github.io/citation/papers/shen2025intentionreasoner.html"
+        }
+      ]
+    },
+    {
+      "slug": "multimodal-video-image",
+      "name": "Multimodal Video, Image Synthesis & Visual Evaluation",
+      "description": "Long-context multi-reference image synthesis, structured text-to-image defect grounding, generative video evaluation and visual intelligence probing, visually grounded video post-training, and embodied multimodal data.",
+      "url": "https://reacher-z.github.io/citation/topics/multimodal-video-image.html",
+      "paper_count": 13,
+      "citekeys": [
+        "lu2026omni2vec",
+        "cao2026longbanana",
+        "zheng2026emoreward",
+        "he2026vgi",
+        "fan2026medclaw",
+        "fang2026distributional",
+        "zhangrewardharness",
+        "zhang2026and",
+        "zhang2026rewardharness",
+        "zhang2026watch",
+        "he2025videoscore2",
+        "fang2025enhancing",
+        "he2025plaicraft"
+      ],
+      "papers": [
+        {
+          "citekey": "lu2026omni2vec",
+          "title": "Omni2Vec: From Omni-Modal Language Models to Unified Embeddings",
+          "year": 2026,
+          "published": "2026-12-06",
+          "url": "https://reacher-z.github.io/citation/papers/lu2026omni2vec.html"
+        },
+        {
+          "citekey": "cao2026longbanana",
+          "title": "LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis",
+          "year": 2026,
+          "published": "2026-11-04",
+          "url": "https://reacher-z.github.io/citation/papers/cao2026longbanana.html"
+        },
+        {
+          "citekey": "zheng2026emoreward",
+          "title": "EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL",
+          "year": 2026,
+          "published": "2026-11-04",
+          "url": "https://reacher-z.github.io/citation/papers/zheng2026emoreward.html"
+        },
+        {
+          "citekey": "he2026vgi",
+          "title": "VGI-Bench: Probing Visual Intelligence in Video Generation Models",
+          "year": 2026,
+          "published": "2026-08-20",
+          "url": "https://reacher-z.github.io/citation/papers/he2026vgi.html"
+        },
+        {
+          "citekey": "fan2026medclaw",
+          "title": "MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning",
+          "year": 2026,
+          "published": "2026-08-14",
+          "url": "https://reacher-z.github.io/citation/papers/fan2026medclaw.html"
+        },
+        {
+          "citekey": "fang2026distributional",
+          "title": "Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework",
+          "year": 2026,
+          "published": "2026-07-17",
+          "url": "https://reacher-z.github.io/citation/papers/fang2026distributional.html"
+        },
+        {
+          "citekey": "zhangrewardharness",
+          "title": "RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations",
+          "year": 2026,
+          "published": "2026-07-08",
+          "url": "https://reacher-z.github.io/citation/papers/zhangrewardharness.html"
+        },
+        {
+          "citekey": "zhang2026and",
+          "title": "Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback",
+          "year": 2026,
+          "published": "2026-06-04",
+          "url": "https://reacher-z.github.io/citation/papers/zhang2026and.html"
+        },
+        {
+          "citekey": "zhang2026rewardharness",
+          "title": "RewardHarness: Self-Evolving Agentic Post-Training",
+          "year": 2026,
+          "published": "2026-05-09",
+          "url": "https://reacher-z.github.io/citation/papers/zhang2026rewardharness.html"
+        },
+        {
+          "citekey": "zhang2026watch",
+          "title": "Watch Before You Answer: Learning from Visually Grounded Post-Training",
+          "year": 2026,
+          "published": "2026-04-06",
+          "url": "https://reacher-z.github.io/citation/papers/zhang2026watch.html"
+        },
+        {
+          "citekey": "he2025videoscore2",
+          "title": "VideoScore2: Think before You Score in Generative Video Evaluation",
+          "year": 2025,
+          "published": "2025-09-26",
+          "url": "https://reacher-z.github.io/citation/papers/he2025videoscore2.html"
+        },
+        {
+          "citekey": "fang2025enhancing",
+          "title": "Enhancing Vector Quantization with Distributional Matching: A Theoretical and Empirical Study",
+          "year": 2025,
+          "published": "2025-06-18",
+          "url": "https://reacher-z.github.io/citation/papers/fang2025enhancing.html"
+        },
+        {
+          "citekey": "he2025plaicraft",
+          "title": "PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI",
+          "year": 2025,
+          "published": "2025-05-19",
+          "url": "https://reacher-z.github.io/citation/papers/he2025plaicraft.html"
+        }
+      ]
+    },
+    {
+      "slug": "retrieval-memory-data",
+      "name": "Retrieval, Embeddings, Agent Memory & Data Curation",
+      "description": "Omni-modal unified embeddings, evolving relational and reasoning memory states for personal agents, token-compressed LLM reranking, mid-training rubric data selection, and cross-lingual knowledge equity.",
+      "url": "https://reacher-z.github.io/citation/topics/retrieval-memory-data.html",
+      "paper_count": 12,
+      "citekeys": [
+        "lu2026omni2vec",
+        "xiang2026evomemstate",
+        "liang2026rege",
+        "zhang2026self",
+        "lu2026comprank",
+        "wang2026mira",
+        "zhang2026watch",
+        "wang2025wikigap",
+        "he2025plaicraft",
+        "guan2025retri3d",
+        "wang2025scholarcopilot",
+        "chen2021celebhair"
+      ],
+      "papers": [
+        {
+          "citekey": "lu2026omni2vec",
+          "title": "Omni2Vec: From Omni-Modal Language Models to Unified Embeddings",
+          "year": 2026,
+          "published": "2026-12-06",
+          "url": "https://reacher-z.github.io/citation/papers/lu2026omni2vec.html"
+        },
+        {
+          "citekey": "xiang2026evomemstate",
+          "title": "EvoMemState: Evolving Memory State for Personal Agents",
+          "year": 2026,
+          "published": "2026-11-02",
+          "url": "https://reacher-z.github.io/citation/papers/xiang2026evomemstate.html"
+        },
+        {
+          "citekey": "liang2026rege",
+          "title": "ReGE: Stronger Agents through Experience Synthesis",
+          "year": 2026,
+          "published": "2026-10-24",
+          "url": "https://reacher-z.github.io/citation/papers/liang2026rege.html"
+        },
+        {
+          "citekey": "zhang2026self",
+          "title": "Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization",
+          "year": 2026,
+          "published": "2026-09-28",
+          "url": "https://reacher-z.github.io/citation/papers/zhang2026self.html"
+        },
+        {
+          "citekey": "lu2026comprank",
+          "title": "CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring",
+          "year": 2026,
+          "published": "2026-06-10",
+          "url": "https://reacher-z.github.io/citation/papers/lu2026comprank.html"
+        },
+        {
+          "citekey": "wang2026mira",
+          "title": "MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection",
+          "year": 2026,
+          "published": "2026-05-28",
+          "url": "https://reacher-z.github.io/citation/papers/wang2026mira.html"
+        },
+        {
+          "citekey": "zhang2026watch",
+          "title": "Watch Before You Answer: Learning from Visually Grounded Post-Training",
+          "year": 2026,
+          "published": "2026-04-06",
+          "url": "https://reacher-z.github.io/citation/papers/zhang2026watch.html"
+        },
+        {
+          "citekey": "wang2025wikigap",
+          "title": "WikiGap: Promoting Epistemic Equity by Surfacing Knowledge Gaps Between English Wikipedia and other Language Editions",
+          "year": 2025,
+          "published": "2025-05-30",
+          "url": "https://reacher-z.github.io/citation/papers/wang2025wikigap.html"
+        },
+        {
+          "citekey": "he2025plaicraft",
+          "title": "PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI",
+          "year": 2025,
+          "published": "2025-05-19",
+          "url": "https://reacher-z.github.io/citation/papers/he2025plaicraft.html"
+        },
+        {
+          "citekey": "guan2025retri3d",
+          "title": "Retri3D: 3D Neural Graphics Representation Retrieval",
+          "year": 2025,
+          "published": "2025-05-01",
+          "url": "https://reacher-z.github.io/citation/papers/guan2025retri3d.html"
+        },
+        {
+          "citekey": "wang2025scholarcopilot",
+          "title": "ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations",
+          "year": 2025,
+          "published": "2025-04-01",
+          "url": "https://reacher-z.github.io/citation/papers/wang2025scholarcopilot.html"
+        },
+        {
+          "citekey": "chen2021celebhair",
+          "title": "Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba",
+          "year": 2021,
+          "published": "2021-08-07",
+          "url": "https://reacher-z.github.io/citation/papers/chen2021celebhair.html"
+        }
+      ]
+    },
+    {
+      "slug": "scientific-academic-ai",
+      "name": "Scientific AI, Peer Review & Academic Workflows",
+      "description": "Human-in-the-loop AI scientist workspaces, factual verification of human and AI peer reviews, citation-grounded academic writing, deep research evaluation, and epistemic equity across knowledge bases.",
+      "url": "https://reacher-z.github.io/citation/topics/scientific-academic-ai.html",
+      "paper_count": 6,
+      "citekeys": [
+        "song2026premisecheck",
+        "du2026rsi",
+        "song2026dr",
+        "yao2025dr",
+        "wang2025wikigap",
+        "wang2025scholarcopilot"
+      ],
+      "papers": [
+        {
+          "citekey": "song2026premisecheck",
+          "title": "PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews",
+          "year": 2026,
+          "published": "2026-10-15",
+          "url": "https://reacher-z.github.io/citation/papers/song2026premisecheck.html"
+        },
+        {
+          "citekey": "du2026rsi",
+          "title": "RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement",
+          "year": 2026,
+          "published": "2026-09-28",
+          "url": "https://reacher-z.github.io/citation/papers/du2026rsi.html"
+        },
+        {
+          "citekey": "song2026dr",
+          "title": "Dr. Claw: An AI Scientist Workspace for Vibe Research",
+          "year": 2026,
+          "published": "2026-08-31",
+          "url": "https://reacher-z.github.io/citation/papers/song2026dr.html"
+        },
+        {
+          "citekey": "yao2025dr",
+          "title": "Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports",
+          "year": 2025,
+          "published": "2025-10-02",
+          "url": "https://reacher-z.github.io/citation/papers/yao2025dr.html"
+        },
+        {
+          "citekey": "wang2025wikigap",
+          "title": "WikiGap: Promoting Epistemic Equity by Surfacing Knowledge Gaps Between English Wikipedia and other Language Editions",
+          "year": 2025,
+          "published": "2025-05-30",
+          "url": "https://reacher-z.github.io/citation/papers/wang2025wikigap.html"
+        },
+        {
+          "citekey": "wang2025scholarcopilot",
+          "title": "ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations",
+          "year": 2025,
+          "published": "2025-04-01",
+          "url": "https://reacher-z.github.io/citation/papers/wang2025scholarcopilot.html"
+        }
+      ]
+    },
+    {
+      "slug": "vision-medical-3d",
+      "name": "Medical Imaging, Surgical Video, 3D Graphics & Visual Representation",
+      "description": "Long-horizon surgical video reasoning harnesses, multimodal medical image fusion architectures, 3D neural graphics representation retrieval, distributional vector quantization theory, and visual datasets.",
+      "url": "https://reacher-z.github.io/citation/topics/vision-medical-3d.html",
+      "paper_count": 6,
+      "citekeys": [
+        "fan2026medclaw",
+        "he2025plaicraft",
+        "guan2025retri3d",
+        "zhou2024edge",
+        "zhou2022attention",
+        "chen2021celebhair"
+      ],
+      "papers": [
+        {
+          "citekey": "fan2026medclaw",
+          "title": "MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning",
+          "year": 2026,
+          "published": "2026-08-14",
+          "url": "https://reacher-z.github.io/citation/papers/fan2026medclaw.html"
+        },
+        {
+          "citekey": "he2025plaicraft",
+          "title": "PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI",
+          "year": 2025,
+          "published": "2025-05-19",
+          "url": "https://reacher-z.github.io/citation/papers/he2025plaicraft.html"
+        },
+        {
+          "citekey": "guan2025retri3d",
+          "title": "Retri3D: 3D Neural Graphics Representation Retrieval",
+          "year": 2025,
+          "published": "2025-05-01",
+          "url": "https://reacher-z.github.io/citation/papers/guan2025retri3d.html"
+        },
+        {
+          "citekey": "zhou2024edge",
+          "title": "Edge-enhanced dilated residual attention network for multimodal medical image fusion",
+          "year": 2024,
+          "published": "2024-12-03",
+          "url": "https://reacher-z.github.io/citation/papers/zhou2024edge.html"
+        },
+        {
+          "citekey": "zhou2022attention",
+          "title": "An Attention-based Multi-Scale Feature Learning Network for Multimodal Medical Image Fusion",
+          "year": 2022,
+          "published": "2022-12-09",
+          "url": "https://reacher-z.github.io/citation/papers/zhou2022attention.html"
+        },
+        {
+          "citekey": "chen2021celebhair",
+          "title": "Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba",
+          "year": 2021,
+          "published": "2021-08-07",
+          "url": "https://reacher-z.github.io/citation/papers/chen2021celebhair.html"
+        }
+      ]
+    }
+  ]
+}

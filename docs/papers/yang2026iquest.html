@@ -1,0 +1,1432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems (yang2026iquest) — Yuxuan Zhang</title>
+  <meta name="description" content="We present IQuest-Q1, a sparse Mixture-of-Experts (MoE) agentic foundation model with 320B total parameters (15B activated). IQuest-Q1 is developed through a three-stage process: (1) stable and efficient pre-training, combining Stable…">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://reacher-z.github.io/citation/papers/yang2026iquest.html">
+  <link rel="alternate" type="text/markdown" title="Markdown version (yang2026iquest.md)" href="yang2026iquest.md">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX entry (yang2026iquest.bib)" href="yang2026iquest.bib">
+  <link rel="alternate" type="application/atom+xml" title="Yuxuan Zhang Publications Atom Feed" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Yuxuan Zhang Publications RSS Feed" href="../rss.xml">
+  <link rel="stylesheet" href="../style.css">
+  <!-- Google Scholar / Highwire Press Metadata -->
+  <meta name="citation_title" content="IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems">
+  <meta name="citation_author" content="A. Jian Yang">
+  <meta name="citation_author" content="An Huang">
+  <meta name="citation_author" content="Bo Dan">
+  <meta name="citation_author" content="Chen Mu">
+  <meta name="citation_author" content="Chengran Yang">
+  <meta name="citation_author" content="Chuan Shi">
+  <meta name="citation_author" content="Feng Chang">
+  <meta name="citation_author" content="Hongxin Li">
+  <meta name="citation_author" content="Hongyuan Tao">
+  <meta name="citation_author" content="Jinxing Zhang">
+  <meta name="citation_author" content="Jujie He">
+  <meta name="citation_author" content="Kun Wang">
+  <meta name="citation_author" content="Lin Jing">
+  <meta name="citation_author" content="Ming Yang">
+  <meta name="citation_author" content="Qicheng Hu">
+  <meta name="citation_author" content="Renyuan Li">
+  <meta name="citation_author" content="Shark Liu">
+  <meta name="citation_author" content="Shawn Guo">
+  <meta name="citation_author" content="Shi Qing">
+  <meta name="citation_author" content="Shi Zhong">
+  <meta name="citation_author" content="Tianyu Zheng">
+  <meta name="citation_author" content="Wei Liu">
+  <meta name="citation_author" content="Wei Zhang">
+  <meta name="citation_author" content="Wenrui Cai">
+  <meta name="citation_author" content="Wenxiao Chen">
+  <meta name="citation_author" content="Xuxing Chen">
+  <meta name="citation_author" content="Yan Xing">
+  <meta name="citation_author" content="Yi Xing">
+  <meta name="citation_author" content="Yifan Luo">
+  <meta name="citation_author" content="Yiran Xing">
+  <meta name="citation_author" content="Yizhi Li">
+  <meta name="citation_author" content="Yongsheng Kang">
+  <meta name="citation_author" content="Yucheng Ding">
+  <meta name="citation_author" content="Yue Song">
+  <meta name="citation_author" content="Yun Qing">
+  <meta name="citation_author" content="Yunqi Liu">
+  <meta name="citation_author" content="Zelong Huang">
+  <meta name="citation_author" content="Zhengmao Ye">
+  <meta name="citation_author" content="Zhentao Fan">
+  <meta name="citation_author" content="Zhiteng Li">
+  <meta name="citation_author" content="Ziling Huang">
+  <meta name="citation_author" content="Bihong Tang">
+  <meta name="citation_author" content="Bingli Wang">
+  <meta name="citation_author" content="Ce Jun">
+  <meta name="citation_author" content="Changhao Chen">
+  <meta name="citation_author" content="Chen Hu">
+  <meta name="citation_author" content="Chen Xiao">
+  <meta name="citation_author" content="Chi Liu">
+  <meta name="citation_author" content="Chunjiang Ge">
+  <meta name="citation_author" content="Danyang Li">
+  <meta name="citation_author" content="Deyang Kong">
+  <meta name="citation_author" content="Dian Qi">
+  <meta name="citation_author" content="Ding Tan">
+  <meta name="citation_author" content="Evan Yang">
+  <meta name="citation_author" content="Fanglin Xu">
+  <meta name="citation_author" content="Fei Bai">
+  <meta name="citation_author" content="Gang Liu">
+  <meta name="citation_author" content="Guochang Li">
+  <meta name="citation_author" content="Hao Tang">
+  <meta name="citation_author" content="Haoran Feng">
+  <meta name="citation_author" content="Haowen Wang">
+  <meta name="citation_author" content="Huahao Hu">
+  <meta name="citation_author" content="Huanjin Yao">
+  <meta name="citation_author" content="Huatong Song">
+  <meta name="citation_author" content="Jia Deng">
+  <meta name="citation_author" content="Jiajun Wu">
+  <meta name="citation_author" content="Jialiang Cheng">
+  <meta name="citation_author" content="Jiayi Liang">
+  <meta name="citation_author" content="Jiayi Wu">
+  <meta name="citation_author" content="Jie Deng">
+  <meta name="citation_author" content="Jiejun Tan">
+  <meta name="citation_author" content="Jing Yang">
+  <meta name="citation_author" content="Jingda Xu">
+  <meta name="citation_author" content="Junhang Cheng">
+  <meta name="citation_author" content="Junxiao Liu">
+  <meta name="citation_author" content="Kai Lv">
+  <meta name="citation_author" content="Kaixiang Pan">
+  <meta name="citation_author" content="Kecheng Lu">
+  <meta name="citation_author" content="Kun Zeng">
+  <meta name="citation_author" content="Kun Zheng">
+  <meta name="citation_author" content="Kunbo Ding">
+  <meta name="citation_author" content="Liang Qiu">
+  <meta name="citation_author" content="Lingyi Sun">
+  <meta name="citation_author" content="Luan Zhang">
+  <meta name="citation_author" content="Mengxiao Lv">
+  <meta name="citation_author" content="Ning Dong">
+  <meta name="citation_author" content="Pei Wang">
+  <meta name="citation_author" content="Peng Zhang">
+  <meta name="citation_author" content="Qingsong Cai">
+  <meta name="citation_author" content="Qixiang Yin">
+  <meta name="citation_author" content="Qiyao Wang">
+  <meta name="citation_author" content="Renbiao Liu">
+  <meta name="citation_author" content="Renfei Dang">
+  <meta name="citation_author" content="Ruihang Li">
+  <meta name="citation_author" content="Ruirui Huang">
+  <meta name="citation_author" content="Shanhui Yin">
+  <meta name="citation_author" content="Shen Jian">
+  <meta name="citation_author" content="Shengjie Fang">
+  <meta name="citation_author" content="Shikai Li">
+  <meta name="citation_author" content="Shinan Zhang">
+  <meta name="citation_author" content="Shiqi Chen">
+  <meta name="citation_author" content="Shuai Liu">
+  <meta name="citation_author" content="Shuangqi Li">
+  <meta name="citation_author" content="Shuo Tang">
+  <meta name="citation_author" content="Shuqing Deng">
+  <meta name="citation_author" content="Sijin Hao">
+  <meta name="citation_author" content="Siwei Wu">
+  <meta name="citation_author" content="Siyue Wang">
+  <meta name="citation_author" content="Tao Hai">
+  <meta name="citation_author" content="Tao Ren">
+  <meta name="citation_author" content="TingYang Chen">
+  <meta name="citation_author" content="Wei Shao">
+  <meta name="citation_author" content="Weicheng Gu">
+  <meta name="citation_author" content="Weihan Peng">
+  <meta name="citation_author" content="Wenlong Miao">
+  <meta name="citation_author" content="Xavier Yu">
+  <meta name="citation_author" content="Xiangyuan Ji">
+  <meta name="citation_author" content="Xiaocheng Li">
+  <meta name="citation_author" content="Xiaodong Huang">
+  <meta name="citation_author" content="Xiaohan Ge">
+  <meta name="citation_author" content="Xiaoxiang Shi">
+  <meta name="citation_author" content="Xiaoyang Zhang">
+  <meta name="citation_author" content="Xiaoyu Yang">
+  <meta name="citation_author" content="Xidong Wang">
+  <meta name="citation_author" content="Xin Li">
+  <meta name="citation_author" content="Xinyu Tang">
+  <meta name="citation_author" content="Xiyuan Yang">
+  <meta name="citation_author" content="Xudong Ma">
+  <meta name="citation_author" content="Ya Tong">
+  <meta name="citation_author" content="Yachao Wang">
+  <meta name="citation_author" content="Yang Tian">
+  <meta name="citation_author" content="Yaxin Du">
+  <meta name="citation_author" content="Yeli Ruan">
+  <meta name="citation_author" content="Yi Wang">
+  <meta name="citation_author" content="Yi Yu">
+  <meta name="citation_author" content="Yibin Feng">
+  <meta name="citation_author" content="Yibo Tan">
+  <meta name="citation_author" content="Yihang Wang">
+  <meta name="citation_author" content="Yiming Ju">
+  <meta name="citation_author" content="Yinda Chen">
+  <meta name="citation_author" content="Yinda Chen">
+  <meta name="citation_author" content="Yingjie Du">
+  <meta name="citation_author" content="Yiwei Liu">
+  <meta name="citation_author" content="Yizhi Zhou">
+  <meta name="citation_author" content="Yuan Wei">
+  <meta name="citation_author" content="Yuli Chen">
+  <meta name="citation_author" content="Yuqi Zhu">
+  <meta name="citation_author" content="Yuwen Li">
+  <meta name="citation_author" content="Yuxi Dong">
+  <meta name="citation_author" content="Yuxuan Zhang">
+  <meta name="citation_author" content="Yuyang Song">
+  <meta name="citation_author" content="Zhange Zhang">
+  <meta name="citation_author" content="Zhaohan Zhang">
+  <meta name="citation_author" content="Zhaoyi Li">
+  <meta name="citation_author" content="Zhen Zhang">
+  <meta name="citation_author" content="Zhengbo Zhang">
+  <meta name="citation_author" content="Zhihang Hu">
+  <meta name="citation_author" content="Zhiwei Yu">
+  <meta name="citation_author" content="Zhixin Xie">
+  <meta name="citation_author" content="Zhiyu Chen">
+  <meta name="citation_author" content="Zhizhao Luo">
+  <meta name="citation_author" content="Zhongyuan Wu">
+  <meta name="citation_author" content="Zhou Fang">
+  <meta name="citation_author" content="Zhu Lin">
+  <meta name="citation_author" content="Zhuocheng Gong">
+  <meta name="citation_author" content="Zixi Zhao">
+  <meta name="citation_author" content="Ziyang Zeng">
+  <meta name="citation_author" content="Ziyi Wang">
+  <meta name="citation_author" content="Ziyu Zhao">
+  <meta name="citation_author" content="Ran Tao">
+  <meta name="citation_author" content="Mingjie Tang">
+  <meta name="citation_author" content="Chuan Hao">
+  <meta name="citation_author" content="Peihao Wu">
+  <meta name="citation_author" content="Jianzhou Wang">
+  <meta name="citation_author" content="Nan Jiang">
+  <meta name="citation_author" content="Yuan Zhi">
+  <meta name="citation_author" content="Bryan Dai">
+  <meta name="citation_publication_date" content="2026/10/22">
+  <meta name="citation_online_date" content="2026/10/22">
+  <meta name="citation_arxiv_id" content="2610.30949">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2610.30949.pdf">
+  <meta name="citation_abstract_html_url" content="https://reacher-z.github.io/citation/papers/yang2026iquest.html">
+  <meta name="citation_doi" content="10.48550/arxiv.2610.30949">
+  <meta name="citation_journal_title" content="arXiv preprint arXiv:2610.30949">
+  <meta name="citation_keywords" content="agentic foundation model; Mixture-of-Experts; CLI coding agents; multi-scaffold post-training; model merging; Post-Training, Reward Modeling &amp; Reasoning; Self-Evolving Agents &amp; Agent Harnesses; cs.CL; Computation and Language">
+  <!-- Dublin Core Metadata -->
+  <meta name="DC.title" content="IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems">
+  <meta name="DC.creator" content="A. Jian Yang">
+  <meta name="DC.creator" content="An Huang">
+  <meta name="DC.creator" content="Bo Dan">
+  <meta name="DC.creator" content="Chen Mu">
+  <meta name="DC.creator" content="Chengran Yang">
+  <meta name="DC.creator" content="Chuan Shi">
+  <meta name="DC.creator" content="Feng Chang">
+  <meta name="DC.creator" content="Hongxin Li">
+  <meta name="DC.creator" content="Hongyuan Tao">
+  <meta name="DC.creator" content="Jinxing Zhang">
+  <meta name="DC.creator" content="Jujie He">
+  <meta name="DC.creator" content="Kun Wang">
+  <meta name="DC.creator" content="Lin Jing">
+  <meta name="DC.creator" content="Ming Yang">
+  <meta name="DC.creator" content="Qicheng Hu">
+  <meta name="DC.creator" content="Renyuan Li">
+  <meta name="DC.creator" content="Shark Liu">
+  <meta name="DC.creator" content="Shawn Guo">
+  <meta name="DC.creator" content="Shi Qing">
+  <meta name="DC.creator" content="Shi Zhong">
+  <meta name="DC.creator" content="Tianyu Zheng">
+  <meta name="DC.creator" content="Wei Liu">
+  <meta name="DC.creator" content="Wei Zhang">
+  <meta name="DC.creator" content="Wenrui Cai">
+  <meta name="DC.creator" content="Wenxiao Chen">
+  <meta name="DC.creator" content="Xuxing Chen">
+  <meta name="DC.creator" content="Yan Xing">
+  <meta name="DC.creator" content="Yi Xing">
+  <meta name="DC.creator" content="Yifan Luo">
+  <meta name="DC.creator" content="Yiran Xing">
+  <meta name="DC.creator" content="Yizhi Li">
+  <meta name="DC.creator" content="Yongsheng Kang">
+  <meta name="DC.creator" content="Yucheng Ding">
+  <meta name="DC.creator" content="Yue Song">
+  <meta name="DC.creator" content="Yun Qing">
+  <meta name="DC.creator" content="Yunqi Liu">
+  <meta name="DC.creator" content="Zelong Huang">
+  <meta name="DC.creator" content="Zhengmao Ye">
+  <meta name="DC.creator" content="Zhentao Fan">
+  <meta name="DC.creator" content="Zhiteng Li">
+  <meta name="DC.creator" content="Ziling Huang">
+  <meta name="DC.creator" content="Bihong Tang">
+  <meta name="DC.creator" content="Bingli Wang">
+  <meta name="DC.creator" content="Ce Jun">
+  <meta name="DC.creator" content="Changhao Chen">
+  <meta name="DC.creator" content="Chen Hu">
+  <meta name="DC.creator" content="Chen Xiao">
+  <meta name="DC.creator" content="Chi Liu">
+  <meta name="DC.creator" content="Chunjiang Ge">
+  <meta name="DC.creator" content="Danyang Li">
+  <meta name="DC.creator" content="Deyang Kong">
+  <meta name="DC.creator" content="Dian Qi">
+  <meta name="DC.creator" content="Ding Tan">
+  <meta name="DC.creator" content="Evan Yang">
+  <meta name="DC.creator" content="Fanglin Xu">
+  <meta name="DC.creator" content="Fei Bai">
+  <meta name="DC.creator" content="Gang Liu">
+  <meta name="DC.creator" content="Guochang Li">
+  <meta name="DC.creator" content="Hao Tang">
+  <meta name="DC.creator" content="Haoran Feng">
+  <meta name="DC.creator" content="Haowen Wang">
+  <meta name="DC.creator" content="Huahao Hu">
+  <meta name="DC.creator" content="Huanjin Yao">
+  <meta name="DC.creator" content="Huatong Song">
+  <meta name="DC.creator" content="Jia Deng">
+  <meta name="DC.creator" content="Jiajun Wu">
+  <meta name="DC.creator" content="Jialiang Cheng">
+  <meta name="DC.creator" content="Jiayi Liang">
+  <meta name="DC.creator" content="Jiayi Wu">
+  <meta name="DC.creator" content="Jie Deng">
+  <meta name="DC.creator" content="Jiejun Tan">
+  <meta name="DC.creator" content="Jing Yang">
+  <meta name="DC.creator" content="Jingda Xu">
+  <meta name="DC.creator" content="Junhang Cheng">
+  <meta name="DC.creator" content="Junxiao Liu">
+  <meta name="DC.creator" content="Kai Lv">
+  <meta name="DC.creator" content="Kaixiang Pan">
+  <meta name="DC.creator" content="Kecheng Lu">
+  <meta name="DC.creator" content="Kun Zeng">
+  <meta name="DC.creator" content="Kun Zheng">
+  <meta name="DC.creator" content="Kunbo Ding">
+  <meta name="DC.creator" content="Liang Qiu">
+  <meta name="DC.creator" content="Lingyi Sun">
+  <meta name="DC.creator" content="Luan Zhang">
+  <meta name="DC.creator" content="Mengxiao Lv">
+  <meta name="DC.creator" content="Ning Dong">
+  <meta name="DC.creator" content="Pei Wang">
+  <meta name="DC.creator" content="Peng Zhang">
+  <meta name="DC.creator" content="Qingsong Cai">
+  <meta name="DC.creator" content="Qixiang Yin">
+  <meta name="DC.creator" content="Qiyao Wang">
+  <meta name="DC.creator" content="Renbiao Liu">
+  <meta name="DC.creator" content="Renfei Dang">
+  <meta name="DC.creator" content="Ruihang Li">
+  <meta name="DC.creator" content="Ruirui Huang">
+  <meta name="DC.creator" content="Shanhui Yin">
+  <meta name="DC.creator" content="Shen Jian">
+  <meta name="DC.creator" content="Shengjie Fang">
+  <meta name="DC.creator" content="Shikai Li">
+  <meta name="DC.creator" content="Shinan Zhang">
+  <meta name="DC.creator" content="Shiqi Chen">
+  <meta name="DC.creator" content="Shuai Liu">
+  <meta name="DC.creator" content="Shuangqi Li">
+  <meta name="DC.creator" content="Shuo Tang">
+  <meta name="DC.creator" content="Shuqing Deng">
+  <meta name="DC.creator" content="Sijin Hao">
+  <meta name="DC.creator" content="Siwei Wu">
+  <meta name="DC.creator" content="Siyue Wang">
+  <meta name="DC.creator" content="Tao Hai">
+  <meta name="DC.creator" content="Tao Ren">
+  <meta name="DC.creator" content="TingYang Chen">
+  <meta name="DC.creator" content="Wei Shao">
+  <meta name="DC.creator" content="Weicheng Gu">
+  <meta name="DC.creator" content="Weihan Peng">
+  <meta name="DC.creator" content="Wenlong Miao">
+  <meta name="DC.creator" content="Xavier Yu">
+  <meta name="DC.creator" content="Xiangyuan Ji">
+  <meta name="DC.creator" content="Xiaocheng Li">
+  <meta name="DC.creator" content="Xiaodong Huang">
+  <meta name="DC.creator" content="Xiaohan Ge">
+  <meta name="DC.creator" content="Xiaoxiang Shi">
+  <meta name="DC.creator" content="Xiaoyang Zhang">
+  <meta name="DC.creator" content="Xiaoyu Yang">
+  <meta name="DC.creator" content="Xidong Wang">
+  <meta name="DC.creator" content="Xin Li">
+  <meta name="DC.creator" content="Xinyu Tang">
+  <meta name="DC.creator" content="Xiyuan Yang">
+  <meta name="DC.creator" content="Xudong Ma">
+  <meta name="DC.creator" content="Ya Tong">
+  <meta name="DC.creator" content="Yachao Wang">
+  <meta name="DC.creator" content="Yang Tian">
+  <meta name="DC.creator" content="Yaxin Du">
+  <meta name="DC.creator" content="Yeli Ruan">
+  <meta name="DC.creator" content="Yi Wang">
+  <meta name="DC.creator" content="Yi Yu">
+  <meta name="DC.creator" content="Yibin Feng">
+  <meta name="DC.creator" content="Yibo Tan">
+  <meta name="DC.creator" content="Yihang Wang">
+  <meta name="DC.creator" content="Yiming Ju">
+  <meta name="DC.creator" content="Yinda Chen">
+  <meta name="DC.creator" content="Yinda Chen">
+  <meta name="DC.creator" content="Yingjie Du">
+  <meta name="DC.creator" content="Yiwei Liu">
+  <meta name="DC.creator" content="Yizhi Zhou">
+  <meta name="DC.creator" content="Yuan Wei">
+  <meta name="DC.creator" content="Yuli Chen">
+  <meta name="DC.creator" content="Yuqi Zhu">
+  <meta name="DC.creator" content="Yuwen Li">
+  <meta name="DC.creator" content="Yuxi Dong">
+  <meta name="DC.creator" content="Yuxuan Zhang">
+  <meta name="DC.creator" content="Yuyang Song">
+  <meta name="DC.creator" content="Zhange Zhang">
+  <meta name="DC.creator" content="Zhaohan Zhang">
+  <meta name="DC.creator" content="Zhaoyi Li">
+  <meta name="DC.creator" content="Zhen Zhang">
+  <meta name="DC.creator" content="Zhengbo Zhang">
+  <meta name="DC.creator" content="Zhihang Hu">
+  <meta name="DC.creator" content="Zhiwei Yu">
+  <meta name="DC.creator" content="Zhixin Xie">
+  <meta name="DC.creator" content="Zhiyu Chen">
+  <meta name="DC.creator" content="Zhizhao Luo">
+  <meta name="DC.creator" content="Zhongyuan Wu">
+  <meta name="DC.creator" content="Zhou Fang">
+  <meta name="DC.creator" content="Zhu Lin">
+  <meta name="DC.creator" content="Zhuocheng Gong">
+  <meta name="DC.creator" content="Zixi Zhao">
+  <meta name="DC.creator" content="Ziyang Zeng">
+  <meta name="DC.creator" content="Ziyi Wang">
+  <meta name="DC.creator" content="Ziyu Zhao">
+  <meta name="DC.creator" content="Ran Tao">
+  <meta name="DC.creator" content="Mingjie Tang">
+  <meta name="DC.creator" content="Chuan Hao">
+  <meta name="DC.creator" content="Peihao Wu">
+  <meta name="DC.creator" content="Jianzhou Wang">
+  <meta name="DC.creator" content="Nan Jiang">
+  <meta name="DC.creator" content="Yuan Zhi">
+  <meta name="DC.creator" content="Bryan Dai">
+  <meta name="DC.date" content="2026-10-22">
+  <meta name="DC.identifier" content="https://reacher-z.github.io/citation/papers/yang2026iquest.html">
+  <meta name="DC.identifier" content="arXiv:2610.30949">
+  <meta name="DC.identifier" content="doi:10.48550/arxiv.2610.30949">
+  <meta name="DC.description" content="We present IQuest-Q1, a sparse Mixture-of-Experts (MoE) agentic foundation model with 320B total parameters (15B activated). IQuest-Q1 is developed through a three-stage process: (1) stable and efficient pre-training, combining Stable SplitNorm, Muon, and muP with a two-stage curriculum whose second stage increases the coding-data mixture, preserving a wide stability margin between safe and optimal learning rates; (2) fine-grained mid-training, expanding the data mixture across domains and formats and progressively extending the context; and (3) multi-scaffold with multi-version post-training, combining SFT, domain-specialized RL, and MOPD across various scaffolds to integrate complementary training signals and strengthen agentic coding capabilities. Furthermore, model merging combines different experts and checkpoints from different stages while mitigating conflicts among their parameter updates. The resulting IQuest-Q1 demonstrates capabilities in both coding and general tasks. We release IQuest-Q1 as an open-source model to support community research and development.">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.language" content="en">
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Yuxuan Zhang Citation Index">
+  <meta property="og:title" content="IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems">
+  <meta property="og:description" content="We present IQuest-Q1, a sparse Mixture-of-Experts (MoE) agentic foundation model with 320B total parameters (15B activated). IQuest-Q1 is developed through a three-stage process: (1) stable and efficient pre-training, combining Stable…">
+  <meta property="og:url" content="https://reacher-z.github.io/citation/papers/yang2026iquest.html">
+  <meta property="article:published_time" content="2026-10-22">
+  <meta property="article:author" content="A. Jian Yang">
+  <meta property="article:author" content="An Huang">
+  <meta property="article:author" content="Bo Dan">
+  <meta property="article:author" content="Chen Mu">
+  <meta property="article:author" content="Chengran Yang">
+  <meta property="article:author" content="Chuan Shi">
+  <meta property="article:author" content="Feng Chang">
+  <meta property="article:author" content="Hongxin Li">
+  <meta property="article:author" content="Hongyuan Tao">
+  <meta property="article:author" content="Jinxing Zhang">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="@ReacherZhang">
+  <meta name="twitter:title" content="IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems">
+  <meta name="twitter:description" content="We present IQuest-Q1, a sparse Mixture-of-Experts (MoE) agentic foundation model with 320B total parameters (15B activated). IQuest-Q1 is developed through a three-stage process: (1) stable and efficient pre-training, combining Stable…">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://reacher-z.github.io/citation/papers/yang2026iquest.html#article",
+  "headline": "IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems",
+  "name": "IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "A. Jian Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "An Huang"
+    },
+    {
+      "@type": "Person",
+      "name": "Bo Dan"
+    },
+    {
+      "@type": "Person",
+      "name": "Chen Mu"
+    },
+    {
+      "@type": "Person",
+      "name": "Chengran Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Chuan Shi"
+    },
+    {
+      "@type": "Person",
+      "name": "Feng Chang"
+    },
+    {
+      "@type": "Person",
+      "name": "Hongxin Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Hongyuan Tao"
+    },
+    {
+      "@type": "Person",
+      "name": "Jinxing Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jujie He"
+    },
+    {
+      "@type": "Person",
+      "name": "Kun Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Lin Jing"
+    },
+    {
+      "@type": "Person",
+      "name": "Ming Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Qicheng Hu"
+    },
+    {
+      "@type": "Person",
+      "name": "Renyuan Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Shark Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Shawn Guo"
+    },
+    {
+      "@type": "Person",
+      "name": "Shi Qing"
+    },
+    {
+      "@type": "Person",
+      "name": "Shi Zhong"
+    },
+    {
+      "@type": "Person",
+      "name": "Tianyu Zheng"
+    },
+    {
+      "@type": "Person",
+      "name": "Wei Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Wei Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Wenrui Cai"
+    },
+    {
+      "@type": "Person",
+      "name": "Wenxiao Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Xuxing Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Yan Xing"
+    },
+    {
+      "@type": "Person",
+      "name": "Yi Xing"
+    },
+    {
+      "@type": "Person",
+      "name": "Yifan Luo"
+    },
+    {
+      "@type": "Person",
+      "name": "Yiran Xing"
+    },
+    {
+      "@type": "Person",
+      "name": "Yizhi Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Yongsheng Kang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yucheng Ding"
+    },
+    {
+      "@type": "Person",
+      "name": "Yue Song"
+    },
+    {
+      "@type": "Person",
+      "name": "Yun Qing"
+    },
+    {
+      "@type": "Person",
+      "name": "Yunqi Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Zelong Huang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhengmao Ye"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhentao Fan"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhiteng Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Ziling Huang"
+    },
+    {
+      "@type": "Person",
+      "name": "Bihong Tang"
+    },
+    {
+      "@type": "Person",
+      "name": "Bingli Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Ce Jun"
+    },
+    {
+      "@type": "Person",
+      "name": "Changhao Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Chen Hu"
+    },
+    {
+      "@type": "Person",
+      "name": "Chen Xiao"
+    },
+    {
+      "@type": "Person",
+      "name": "Chi Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Chunjiang Ge"
+    },
+    {
+      "@type": "Person",
+      "name": "Danyang Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Deyang Kong"
+    },
+    {
+      "@type": "Person",
+      "name": "Dian Qi"
+    },
+    {
+      "@type": "Person",
+      "name": "Ding Tan"
+    },
+    {
+      "@type": "Person",
+      "name": "Evan Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Fanglin Xu"
+    },
+    {
+      "@type": "Person",
+      "name": "Fei Bai"
+    },
+    {
+      "@type": "Person",
+      "name": "Gang Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Guochang Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Hao Tang"
+    },
+    {
+      "@type": "Person",
+      "name": "Haoran Feng"
+    },
+    {
+      "@type": "Person",
+      "name": "Haowen Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Huahao Hu"
+    },
+    {
+      "@type": "Person",
+      "name": "Huanjin Yao"
+    },
+    {
+      "@type": "Person",
+      "name": "Huatong Song"
+    },
+    {
+      "@type": "Person",
+      "name": "Jia Deng"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiajun Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Jialiang Cheng"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiayi Liang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiayi Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Jie Deng"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiejun Tan"
+    },
+    {
+      "@type": "Person",
+      "name": "Jing Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jingda Xu"
+    },
+    {
+      "@type": "Person",
+      "name": "Junhang Cheng"
+    },
+    {
+      "@type": "Person",
+      "name": "Junxiao Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Kai Lv"
+    },
+    {
+      "@type": "Person",
+      "name": "Kaixiang Pan"
+    },
+    {
+      "@type": "Person",
+      "name": "Kecheng Lu"
+    },
+    {
+      "@type": "Person",
+      "name": "Kun Zeng"
+    },
+    {
+      "@type": "Person",
+      "name": "Kun Zheng"
+    },
+    {
+      "@type": "Person",
+      "name": "Kunbo Ding"
+    },
+    {
+      "@type": "Person",
+      "name": "Liang Qiu"
+    },
+    {
+      "@type": "Person",
+      "name": "Lingyi Sun"
+    },
+    {
+      "@type": "Person",
+      "name": "Luan Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Mengxiao Lv"
+    },
+    {
+      "@type": "Person",
+      "name": "Ning Dong"
+    },
+    {
+      "@type": "Person",
+      "name": "Pei Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Peng Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Qingsong Cai"
+    },
+    {
+      "@type": "Person",
+      "name": "Qixiang Yin"
+    },
+    {
+      "@type": "Person",
+      "name": "Qiyao Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Renbiao Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Renfei Dang"
+    },
+    {
+      "@type": "Person",
+      "name": "Ruihang Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Ruirui Huang"
+    },
+    {
+      "@type": "Person",
+      "name": "Shanhui Yin"
+    },
+    {
+      "@type": "Person",
+      "name": "Shen Jian"
+    },
+    {
+      "@type": "Person",
+      "name": "Shengjie Fang"
+    },
+    {
+      "@type": "Person",
+      "name": "Shikai Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Shinan Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Shiqi Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Shuai Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Shuangqi Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Shuo Tang"
+    },
+    {
+      "@type": "Person",
+      "name": "Shuqing Deng"
+    },
+    {
+      "@type": "Person",
+      "name": "Sijin Hao"
+    },
+    {
+      "@type": "Person",
+      "name": "Siwei Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Siyue Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Tao Hai"
+    },
+    {
+      "@type": "Person",
+      "name": "Tao Ren"
+    },
+    {
+      "@type": "Person",
+      "name": "TingYang Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Wei Shao"
+    },
+    {
+      "@type": "Person",
+      "name": "Weicheng Gu"
+    },
+    {
+      "@type": "Person",
+      "name": "Weihan Peng"
+    },
+    {
+      "@type": "Person",
+      "name": "Wenlong Miao"
+    },
+    {
+      "@type": "Person",
+      "name": "Xavier Yu"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiangyuan Ji"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaocheng Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaodong Huang"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaohan Ge"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaoxiang Shi"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaoyang Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaoyu Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Xidong Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Xin Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Xinyu Tang"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiyuan Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Xudong Ma"
+    },
+    {
+      "@type": "Person",
+      "name": "Ya Tong"
+    },
+    {
+      "@type": "Person",
+      "name": "Yachao Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yang Tian"
+    },
+    {
+      "@type": "Person",
+      "name": "Yaxin Du"
+    },
+    {
+      "@type": "Person",
+      "name": "Yeli Ruan"
+    },
+    {
+      "@type": "Person",
+      "name": "Yi Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yi Yu"
+    },
+    {
+      "@type": "Person",
+      "name": "Yibin Feng"
+    },
+    {
+      "@type": "Person",
+      "name": "Yibo Tan"
+    },
+    {
+      "@type": "Person",
+      "name": "Yihang Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yiming Ju"
+    },
+    {
+      "@type": "Person",
+      "name": "Yinda Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Yinda Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Yingjie Du"
+    },
+    {
+      "@type": "Person",
+      "name": "Yiwei Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Yizhi Zhou"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuan Wei"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuli Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuqi Zhu"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuwen Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuxi Dong"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuxuan Zhang",
+      "url": "https://yuxuan.world",
+      "sameAs": [
+        "https://github.com/reacher-z",
+        "https://yuxuan.world",
+        "https://x.com/ReacherZhang"
+      ]
+    },
+    {
+      "@type": "Person",
+      "name": "Yuyang Song"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhange Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhaohan Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhaoyi Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhen Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhengbo Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhihang Hu"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhiwei Yu"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhixin Xie"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhiyu Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhizhao Luo"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhongyuan Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhou Fang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhu Lin"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhuocheng Gong"
+    },
+    {
+      "@type": "Person",
+      "name": "Zixi Zhao"
+    },
+    {
+      "@type": "Person",
+      "name": "Ziyang Zeng"
+    },
+    {
+      "@type": "Person",
+      "name": "Ziyi Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Ziyu Zhao"
+    },
+    {
+      "@type": "Person",
+      "name": "Ran Tao"
+    },
+    {
+      "@type": "Person",
+      "name": "Mingjie Tang"
+    },
+    {
+      "@type": "Person",
+      "name": "Chuan Hao"
+    },
+    {
+      "@type": "Person",
+      "name": "Peihao Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Jianzhou Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Nan Jiang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuan Zhi"
+    },
+    {
+      "@type": "Person",
+      "name": "Bryan Dai"
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "BibTeX Citekey",
+      "value": "yang2026iquest"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "arXiv",
+      "value": "arXiv:2610.30949"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arxiv.2610.30949"
+    }
+  ],
+  "url": "https://reacher-z.github.io/citation/papers/yang2026iquest.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://reacher-z.github.io/citation/papers/yang2026iquest.html"
+  },
+  "inLanguage": "en",
+  "keywords": [
+    "agentic foundation model",
+    "Mixture-of-Experts",
+    "CLI coding agents",
+    "multi-scaffold post-training",
+    "model merging",
+    "Post-Training, Reward Modeling & Reasoning",
+    "Self-Evolving Agents & Agent Harnesses",
+    "cs.CL",
+    "Computation and Language"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Yuxuan Zhang Research Publication & Citation Catalog",
+    "url": "https://reacher-z.github.io/citation/"
+  },
+  "datePublished": "2026-10-22",
+  "dateModified": "2026-10-22",
+  "abstract": "We present IQuest-Q1, a sparse Mixture-of-Experts (MoE) agentic foundation model with 320B total parameters (15B activated). IQuest-Q1 is developed through a three-stage process: (1) stable and efficient pre-training, combining Stable SplitNorm, Muon, and muP with a two-stage curriculum whose second stage increases the coding-data mixture, preserving a wide stability margin between safe and optimal learning rates; (2) fine-grained mid-training, expanding the data mixture across domains and formats and progressively extending the context; and (3) multi-scaffold with multi-version post-training, combining SFT, domain-specialized RL, and MOPD across various scaffolds to integrate complementary training signals and strengthen agentic coding capabilities. Furthermore, model merging combines different experts and checkpoints from different stages while mitigating conflicts among their parameter updates. The resulting IQuest-Q1 demonstrates capabilities in both coding and general tasks. We release IQuest-Q1 as an open-source model to support community research and development.",
+  "description": "We present IQuest-Q1, a sparse Mixture-of-Experts (MoE) agentic foundation model with 320B total parameters (15B activated). IQuest-Q1 is developed through a three-stage process: (1) stable and efficient pre-training, combining Stable…",
+  "sameAs": [
+    "https://arxiv.org/abs/2610.30949",
+    "https://arxiv.org/html/2610.30949",
+    "https://doi.org/10.48550/arxiv.2610.30949"
+  ],
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://arxiv.org/pdf/2610.30949.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "publication": {
+    "@type": "Periodical",
+    "name": "arXiv preprint arXiv:2610.30949"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://reacher-z.github.io/citation/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Post-Training, Reward Modeling & Reasoning",
+      "item": "https://reacher-z.github.io/citation/topics/post-training-reasoning.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems",
+      "item": "https://reacher-z.github.io/citation/papers/yang2026iquest.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="../index.html">
+      <span>Yuxuan Zhang</span>
+      <span class="site-brand-sub">/ citation</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html#topics">Topics</a>
+      <a href="../index.html#papers">Papers</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../api/v1/papers.json">JSON API</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../feed.xml">Atom Feed</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme: Auto</button>
+    </nav>
+  </div>
+</header>
+<main id="main-content" class="container container-narrow">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a><span class="breadcrumb-sep">/</span><a href="../topics/post-training-reasoning.html">Post-Training, Reward Modeling &amp; Reasoning</a><span class="breadcrumb-sep">/</span><span aria-current="page">yang2026iquest</span>
+  </nav>
+
+  <article>
+    <header class="paper-detail-header">
+      <div class="paper-badges"><span class="badge badge-year">2026</span><span class="badge badge-key">yang2026iquest</span><span class="badge badge-arxiv">arXiv:2610.30949</span><span class="badge">cs.CL</span></div>
+      <h1 class="paper-detail-title">IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems</h1>
+      <p class="paper-detail-authors"><span class="author-name">A. Jian Yang</span>, <span class="author-name">An Huang</span>, <span class="author-name">Bo Dan</span>, <span class="author-name">Chen Mu</span>, <span class="author-name">Chengran Yang</span>, <span class="author-name">Chuan Shi</span>, <span class="author-name">Feng Chang</span>, <span class="author-name">Hongxin Li</span>, <span class="author-name">Hongyuan Tao</span>, <span class="author-name">Jinxing Zhang</span>, <span class="author-name">Jujie He</span>, <span class="author-name">Kun Wang</span>, <span class="author-name">Lin Jing</span>, <span class="author-name">Ming Yang</span>, <span class="author-name">Qicheng Hu</span>, <span class="author-name">Renyuan Li</span>, <span class="author-name">Shark Liu</span>, <span class="author-name">Shawn Guo</span>, <span class="author-name">Shi Qing</span>, <span class="author-name">Shi Zhong</span>, <span class="author-name">Tianyu Zheng</span>, <span class="author-name">Wei Liu</span>, <span class="author-name">Wei Zhang</span>, <span class="author-name">Wenrui Cai</span>, <span class="author-name">Wenxiao Chen</span>, <span class="author-name">Xuxing Chen</span>, <span class="author-name">Yan Xing</span>, <span class="author-name">Yi Xing</span>, <span class="author-name">Yifan Luo</span>, <span class="author-name">Yiran Xing</span>, <span class="author-name">Yizhi Li</span>, <span class="author-name">Yongsheng Kang</span>, <span class="author-name">Yucheng Ding</span>, <span class="author-name">Yue Song</span>, <span class="author-name">Yun Qing</span>, <span class="author-name">Yunqi Liu</span>, <span class="author-name">Zelong Huang</span>, <span class="author-name">Zhengmao Ye</span>, <span class="author-name">Zhentao Fan</span>, <span class="author-name">Zhiteng Li</span>, <span class="author-name">Ziling Huang</span>, <span class="author-name">Bihong Tang</span>, <span class="author-name">Bingli Wang</span>, <span class="author-name">Ce Jun</span>, <span class="author-name">Changhao Chen</span>, <span class="author-name">Chen Hu</span>, <span class="author-name">Chen Xiao</span>, <span class="author-name">Chi Liu</span>, <span class="author-name">Chunjiang Ge</span>, <span class="author-name">Danyang Li</span>, <span class="author-name">Deyang Kong</span>, <span class="author-name">Dian Qi</span>, <span class="author-name">Ding Tan</span>, <span class="author-name">Evan Yang</span>, <span class="author-name">Fanglin Xu</span>, <span class="author-name">Fei Bai</span>, <span class="author-name">Gang Liu</span>, <span class="author-name">Guochang Li</span>, <span class="author-name">Hao Tang</span>, <span class="author-name">Haoran Feng</span>, <span class="author-name">Haowen Wang</span>, <span class="author-name">Huahao Hu</span>, <span class="author-name">Huanjin Yao</span>, <span class="author-name">Huatong Song</span>, <span class="author-name">Jia Deng</span>, <span class="author-name">Jiajun Wu</span>, <span class="author-name">Jialiang Cheng</span>, <span class="author-name">Jiayi Liang</span>, <span class="author-name">Jiayi Wu</span>, <span class="author-name">Jie Deng</span>, <span class="author-name">Jiejun Tan</span>, <span class="author-name">Jing Yang</span>, <span class="author-name">Jingda Xu</span>, <span class="author-name">Junhang Cheng</span>, <span class="author-name">Junxiao Liu</span>, <span class="author-name">Kai Lv</span>, <span class="author-name">Kaixiang Pan</span>, <span class="author-name">Kecheng Lu</span>, <span class="author-name">Kun Zeng</span>, <span class="author-name">Kun Zheng</span>, <span class="author-name">Kunbo Ding</span>, <span class="author-name">Liang Qiu</span>, <span class="author-name">Lingyi Sun</span>, <span class="author-name">Luan Zhang</span>, <span class="author-name">Mengxiao Lv</span>, <span class="author-name">Ning Dong</span>, <span class="author-name">Pei Wang</span>, <span class="author-name">Peng Zhang</span>, <span class="author-name">Qingsong Cai</span>, <span class="author-name">Qixiang Yin</span>, <span class="author-name">Qiyao Wang</span>, <span class="author-name">Renbiao Liu</span>, <span class="author-name">Renfei Dang</span>, <span class="author-name">Ruihang Li</span>, <span class="author-name">Ruirui Huang</span>, <span class="author-name">Shanhui Yin</span>, <span class="author-name">Shen Jian</span>, <span class="author-name">Shengjie Fang</span>, <span class="author-name">Shikai Li</span>, <span class="author-name">Shinan Zhang</span>, <span class="author-name">Shiqi Chen</span>, <span class="author-name">Shuai Liu</span>, <span class="author-name">Shuangqi Li</span>, <span class="author-name">Shuo Tang</span>, <span class="author-name">Shuqing Deng</span>, <span class="author-name">Sijin Hao</span>, <span class="author-name">Siwei Wu</span>, <span class="author-name">Siyue Wang</span>, <span class="author-name">Tao Hai</span>, <span class="author-name">Tao Ren</span>, <span class="author-name">TingYang Chen</span>, <span class="author-name">Wei Shao</span>, <span class="author-name">Weicheng Gu</span>, <span class="author-name">Weihan Peng</span>, <span class="author-name">Wenlong Miao</span>, <span class="author-name">Xavier Yu</span>, <span class="author-name">Xiangyuan Ji</span>, <span class="author-name">Xiaocheng Li</span>, <span class="author-name">Xiaodong Huang</span>, <span class="author-name">Xiaohan Ge</span>, <span class="author-name">Xiaoxiang Shi</span>, <span class="author-name">Xiaoyang Zhang</span>, <span class="author-name">Xiaoyu Yang</span>, <span class="author-name">Xidong Wang</span>, <span class="author-name">Xin Li</span>, <span class="author-name">Xinyu Tang</span>, <span class="author-name">Xiyuan Yang</span>, <span class="author-name">Xudong Ma</span>, <span class="author-name">Ya Tong</span>, <span class="author-name">Yachao Wang</span>, <span class="author-name">Yang Tian</span>, <span class="author-name">Yaxin Du</span>, <span class="author-name">Yeli Ruan</span>, <span class="author-name">Yi Wang</span>, <span class="author-name">Yi Yu</span>, <span class="author-name">Yibin Feng</span>, <span class="author-name">Yibo Tan</span>, <span class="author-name">Yihang Wang</span>, <span class="author-name">Yiming Ju</span>, <span class="author-name">Yinda Chen</span>, <span class="author-name">Yinda Chen</span>, <span class="author-name">Yingjie Du</span>, <span class="author-name">Yiwei Liu</span>, <span class="author-name">Yizhi Zhou</span>, <span class="author-name">Yuan Wei</span>, <span class="author-name">Yuli Chen</span>, <span class="author-name">Yuqi Zhu</span>, <span class="author-name">Yuwen Li</span>, <span class="author-name">Yuxi Dong</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Yuyang Song</span>, <span class="author-name">Zhange Zhang</span>, <span class="author-name">Zhaohan Zhang</span>, <span class="author-name">Zhaoyi Li</span>, <span class="author-name">Zhen Zhang</span>, <span class="author-name">Zhengbo Zhang</span>, <span class="author-name">Zhihang Hu</span>, <span class="author-name">Zhiwei Yu</span>, <span class="author-name">Zhixin Xie</span>, <span class="author-name">Zhiyu Chen</span>, <span class="author-name">Zhizhao Luo</span>, <span class="author-name">Zhongyuan Wu</span>, <span class="author-name">Zhou Fang</span>, <span class="author-name">Zhu Lin</span>, <span class="author-name">Zhuocheng Gong</span>, <span class="author-name">Zixi Zhao</span>, <span class="author-name">Ziyang Zeng</span>, <span class="author-name">Ziyi Wang</span>, <span class="author-name">Ziyu Zhao</span>, <span class="author-name">Ran Tao</span>, <span class="author-name">Mingjie Tang</span>, <span class="author-name">Chuan Hao</span>, <span class="author-name">Peihao Wu</span>, <span class="author-name">Jianzhou Wang</span>, <span class="author-name">Nan Jiang</span>, <span class="author-name">Yuan Zhi</span>, <span class="author-name">Bryan Dai</span></p>
+      <div class="meta-table">
+        <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>yang2026iquest</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Oct 22, 2026</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">arXiv preprint arXiv:2610.30949</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2610.30949" rel="noopener">arXiv:2610.30949</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.48550/arxiv.2610.30949" rel="noopener">10.48550/arxiv.2610.30949</a></div></div><div><div class="meta-item-label">Notes</div><div class="meta-item-value">IQuest Report</div></div>
+      </div>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2610.30949" rel="noopener">arXiv Abstract</a><a class="btn" href="https://arxiv.org/pdf/2610.30949.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2610.30949" rel="noopener">arXiv HTML</a><a class="btn" href="yang2026iquest.md">Markdown (.md)</a><a class="btn" href="yang2026iquest.bib">BibTeX (.bib)</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+      </div>
+    </header>
+
+    <section class="detail-section" aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <div class="abstract-box"><p>We present IQuest-Q1, a sparse Mixture-of-Experts (MoE) agentic foundation model with 320B total parameters (15B activated). IQuest-Q1 is developed through a three-stage process: (1) stable and efficient pre-training, combining Stable SplitNorm, Muon, and muP with a two-stage curriculum whose second stage increases the coding-data mixture, preserving a wide stability margin between safe and optimal learning rates; (2) fine-grained mid-training, expanding the data mixture across domains and formats and progressively extending the context; and (3) multi-scaffold with multi-version post-training, combining SFT, domain-specialized RL, and MOPD across various scaffolds to integrate complementary training signals and strengthen agentic coding capabilities. Furthermore, model merging combines different experts and checkpoints from different stages while mitigating conflicts among their parameter updates. The resulting IQuest-Q1 demonstrates capabilities in both coding and general tasks. We release IQuest-Q1 as an open-source model to support community research and development.</p></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="topics-heading">
+      <h2 id="topics-heading">Research Topics</h2>
+      <div class="topic-pills"><a class="topic-pill" href="../topics/post-training-reasoning.html">Post-Training, Reward Modeling &amp; Reasoning</a><a class="topic-pill" href="../topics/self-evolving-agents.html">Self-Evolving Agents &amp; Agent Harnesses</a></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="bibtex-heading">
+      <h2 id="bibtex-heading">BibTeX Citation</h2>
+      <div class="bibtex-tabs" role="tablist" aria-label="BibTeX format tabs">
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-bibtex-exact" data-tab-target="panel-bibtex-exact">Canonical BibTeX (CITEME.bib)</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-bibtex-enriched" data-tab-target="panel-bibtex-enriched">Enriched BibTeX (Full Authors &amp; URLs)</button>
+      </div>
+
+      <div id="panel-bibtex-exact" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Exact CITEME.bib entry · yang2026iquest</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-exact">Copy BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-exact">@article{yang2026iquest,
+  title={IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems},
+  author={Yang, A Jian and Huang, An and Dan, Bo and Mu, Chen and Yang, Chengran and Shi, Chuan and Chang, Feng and Li, Hongxin and Tao, Hongyuan and Zhang, Jinxing and others},
+  journal={arXiv preprint arXiv:2610.30949},
+  year={2026}
+}</code></pre>
+      </div>
+
+      <div id="panel-bibtex-enriched" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Enriched BibTeX (eprint, URL, full authors) · yang2026iquest</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-enriched">@article{yang2026iquest,
+  title={IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems},
+  author={A. Jian Yang and An Huang and Bo Dan and Chen Mu and Chengran Yang and Chuan Shi and Feng Chang and Hongxin Li and Hongyuan Tao and Jinxing Zhang and Jujie He and Kun Wang and Lin Jing and Ming Yang and Qicheng Hu and Renyuan Li and Shark Liu and Shawn Guo and Shi Qing and Shi Zhong and Tianyu Zheng and Wei Liu and Wei Zhang and Wenrui Cai and Wenxiao Chen and Xuxing Chen and Yan Xing and Yi Xing and Yifan Luo and Yiran Xing and Yizhi Li and Yongsheng Kang and Yucheng Ding and Yue Song and Yun Qing and Yunqi Liu and Zelong Huang and Zhengmao Ye and Zhentao Fan and Zhiteng Li and Ziling Huang and Bihong Tang and Bingli Wang and Ce Jun and Changhao Chen and Chen Hu and Chen Xiao and Chi Liu and Chunjiang Ge and Danyang Li and Deyang Kong and Dian Qi and Ding Tan and Evan Yang and Fanglin Xu and Fei Bai and Gang Liu and Guochang Li and Hao Tang and Haoran Feng and Haowen Wang and Huahao Hu and Huanjin Yao and Huatong Song and Jia Deng and Jiajun Wu and Jialiang Cheng and Jiayi Liang and Jiayi Wu and Jie Deng and Jiejun Tan and Jing Yang and Jingda Xu and Junhang Cheng and Junxiao Liu and Kai Lv and Kaixiang Pan and Kecheng Lu and Kun Zeng and Kun Zheng and Kunbo Ding and Liang Qiu and Lingyi Sun and Luan Zhang and Mengxiao Lv and Ning Dong and Pei Wang and Peng Zhang and Qingsong Cai and Qixiang Yin and Qiyao Wang and Renbiao Liu and Renfei Dang and Ruihang Li and Ruirui Huang and Shanhui Yin and Shen Jian and Shengjie Fang and Shikai Li and Shinan Zhang and Shiqi Chen and Shuai Liu and Shuangqi Li and Shuo Tang and Shuqing Deng and Sijin Hao and Siwei Wu and Siyue Wang and Tao Hai and Tao Ren and TingYang Chen and Wei Shao and Weicheng Gu and Weihan Peng and Wenlong Miao and Xavier Yu and Xiangyuan Ji and Xiaocheng Li and Xiaodong Huang and Xiaohan Ge and Xiaoxiang Shi and Xiaoyang Zhang and Xiaoyu Yang and Xidong Wang and Xin Li and Xinyu Tang and Xiyuan Yang and Xudong Ma and Ya Tong and Yachao Wang and Yang Tian and Yaxin Du and Yeli Ruan and Yi Wang and Yi Yu and Yibin Feng and Yibo Tan and Yihang Wang and Yiming Ju and Yinda Chen and Yinda Chen and Yingjie Du and Yiwei Liu and Yizhi Zhou and Yuan Wei and Yuli Chen and Yuqi Zhu and Yuwen Li and Yuxi Dong and Yuxuan Zhang and Yuyang Song and Zhange Zhang and Zhaohan Zhang and Zhaoyi Li and Zhen Zhang and Zhengbo Zhang and Zhihang Hu and Zhiwei Yu and Zhixin Xie and Zhiyu Chen and Zhizhao Luo and Zhongyuan Wu and Zhou Fang and Zhu Lin and Zhuocheng Gong and Zixi Zhao and Ziyang Zeng and Ziyi Wang and Ziyu Zhao and Ran Tao and Mingjie Tang and Chuan Hao and Peihao Wu and Jianzhou Wang and Nan Jiang and Yuan Zhi and Bryan Dai},
+  journal={arXiv preprint arXiv:2610.30949},
+  year={2026},
+  eprint={2610.30949},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  doi={10.48550/arxiv.2610.30949},
+  url={https://arxiv.org/abs/2610.30949}
+}</code></pre>
+      </div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related Papers in Same Topic</h2>
+      <div class="related-grid">
+        <article class="related-card">
+  <div class="related-meta">wu2026webworld · Aug 31, 2026 · arXiv:2608.30530</div>
+  <h3><a href="wu2026webworld.html">WebWorld: The Browser as a World Model for Self-Improving Web Code</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Jiajun Wu</span>, <span class="author-name">Jian Yang</span>, <span class="author-name">Yaxin Du</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 6 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">wang2026function · Jul 14, 2026 · arXiv:2607.12463</div>
+  <h3><a href="wang2026function.html">Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yubo Wang</span>, <span class="author-name">Jiarong Liang</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Xuye Liu</span> <span class="author-more">+ 4 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhang2026rewardharness · May 9, 2026 · arXiv:2605.08703</div>
+  <h3><a href="zhang2026rewardharness.html">RewardHarness: Self-Evolving Agentic Post-Training</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Cong Wei</span>, <span class="author-name">Penghui Du</span>, <span class="author-name">Bo Li</span> <span class="author-more">+ 10 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zheng2026emoreward · Nov 4, 2026 · arXiv:2611.06518</div>
+  <h3><a href="zheng2026emoreward.html">EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Mingzhe Zheng</span>, <span class="author-name">Yue Wu</span>, <span class="author-name">Jing Tan</span>, <span class="author-name">Chang Zou</span> <span class="author-more">+ 18 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">liang2026stoploss · Oct 18, 2026 · arXiv:2610.25525</div>
+  <h3><a href="liang2026stoploss.html">StopLoss: Teaching Agents to Predict Failure and Stop Early</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Jiarong Liang</span>, <span class="author-name">Xueguang Ma</span>, <span class="author-name">Dongfu Jiang</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 2 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhao2026harnessing · Oct 1, 2026 · arXiv:2610.02488</div>
+  <h3><a href="zhao2026harnessing.html">Harnessing LLMs as Agents: What Does It Cost?</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Zelin Zhao</span>, <span class="author-name">Xinyu Guo</span>, <span class="author-name">Jingyuan Zhang</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 1 more</span></p>
+</article>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-23.
+    </div>
+    <div class="footer-links">
+      <a href="https://yuxuan.world">Homepage</a>
+      <a href="https://github.com/reacher-z">GitHub</a>
+      <a href="https://x.com/ReacherZhang">X / Twitter</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../llms-full.txt">llms-full.txt</a>
+      <a href="../api/v1/papers.json">API</a>
+      <a href="../feed.xml">Atom</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  if (!btn) return;
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem('citation-theme'); } catch(e) {}
+  if (saved === 'light' || saved === 'dark') {
+    root.setAttribute('data-theme', saved);
+    btn.textContent = saved === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+  }
+  btn.addEventListener('click', function(){
+    var current = root.getAttribute('data-theme');
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = current === 'dark' ? 'light' : (current === 'light' ? 'dark' : (prefersDark ? 'light' : 'dark'));
+    root.setAttribute('data-theme', next);
+    btn.textContent = next === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+    try { localStorage.setItem('citation-theme', next); } catch(e) {}
+  });
+})();
+</script>
+<script>
+(function(){
+  
+function copyTextToClipboard(text, btn) {
+  var original = btn.getAttribute('data-label') || btn.textContent;
+  btn.setAttribute('data-label', original);
+  function markCopied() {
+    btn.textContent = 'Copied!';
+    setTimeout(function(){ btn.textContent = original; }, 1600);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(markCopied, function(){
+      fallbackCopy(text, markCopied);
+    });
+  } else {
+    fallbackCopy(text, markCopied);
+  }
+}
+function fallbackCopy(text, done) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  document.body.removeChild(ta);
+  done();
+}
+
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest('.copy-btn');
+    if (btn) {
+      var targetId = btn.getAttribute('data-copy-target');
+      var el = targetId ? document.getElementById(targetId) : null;
+      if (el) copyTextToClipboard(el.textContent, btn);
+      return;
+    }
+    var tab = ev.target.closest('[data-tab-target]');
+    if (tab) {
+      var panelId = tab.getAttribute('data-tab-target');
+      var tabs = document.querySelectorAll('[data-tab-target]');
+      tabs.forEach(function(t){
+        var isCurrent = t === tab;
+        t.setAttribute('aria-selected', isCurrent ? 'true' : 'false');
+        var p = document.getElementById(t.getAttribute('data-tab-target'));
+        if (p) p.hidden = !isCurrent;
+      });
+    }
+  });
+  // Progressive enhancement: collapse enriched tab initially only when JS is active
+  var enrichedPanel = document.getElementById('panel-bibtex-enriched');
+  if (enrichedPanel) enrichedPanel.hidden = true;
+})();
+</script>
+</body>
+</html>

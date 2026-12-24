@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure (wang2026lp) — Yuxuan Zhang</title>
+  <meta name="description" content="Supervised fine-tuning (SFT) is widely used to adapt pretrained language models to downstream domains, but can over-specialize the model and degrade its pre-existing capabilities. Standard cross-entropy drives probability mass onto the…">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://reacher-z.github.io/citation/papers/wang2026lp.html">
+  <link rel="alternate" type="text/markdown" title="Markdown version (wang2026lp.md)" href="wang2026lp.md">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX entry (wang2026lp.bib)" href="wang2026lp.bib">
+  <link rel="alternate" type="application/atom+xml" title="Yuxuan Zhang Publications Atom Feed" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Yuxuan Zhang Publications RSS Feed" href="../rss.xml">
+  <link rel="stylesheet" href="../style.css">
+  <!-- Google Scholar / Highwire Press Metadata -->
+  <meta name="citation_title" content="LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure">
+  <meta name="citation_author" content="Yueyang Wang">
+  <meta name="citation_author" content="Baolong Bi">
+  <meta name="citation_author" content="Shuo Lu">
+  <meta name="citation_author" content="Jingyuan Zhang">
+  <meta name="citation_author" content="Jiajun Shi">
+  <meta name="citation_author" content="Yuxuan Zhang">
+  <meta name="citation_publication_date" content="2026/07/06">
+  <meta name="citation_online_date" content="2026/07/06">
+  <meta name="citation_arxiv_id" content="2607.04733">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2607.04733.pdf">
+  <meta name="citation_abstract_html_url" content="https://reacher-z.github.io/citation/papers/wang2026lp.html">
+  <meta name="citation_doi" content="10.48550/arxiv.2607.04733">
+  <meta name="citation_journal_title" content="arXiv preprint arXiv:2607.04733">
+  <meta name="citation_keywords" content="supervised fine-tuning; entropy structure; local-preserving KL loss; pass@k; over-specialization; Post-Training, Reward Modeling &amp; Reasoning; cs.CL; Computation and Language; cs.LG; Machine Learning">
+  <!-- Dublin Core Metadata -->
+  <meta name="DC.title" content="LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure">
+  <meta name="DC.creator" content="Yueyang Wang">
+  <meta name="DC.creator" content="Baolong Bi">
+  <meta name="DC.creator" content="Shuo Lu">
+  <meta name="DC.creator" content="Jingyuan Zhang">
+  <meta name="DC.creator" content="Jiajun Shi">
+  <meta name="DC.creator" content="Yuxuan Zhang">
+  <meta name="DC.date" content="2026-07-06">
+  <meta name="DC.identifier" content="https://reacher-z.github.io/citation/papers/wang2026lp.html">
+  <meta name="DC.identifier" content="arXiv:2607.04733">
+  <meta name="DC.identifier" content="doi:10.48550/arxiv.2607.04733">
+  <meta name="DC.description" content="Supervised fine-tuning (SFT) is widely used to adapt pretrained language models to downstream domains, but can over-specialize the model and degrade its pre-existing capabilities. Standard cross-entropy drives probability mass onto the observed target token and can make plausible alternatives that the pretrained model itself endorsed vanish. Using Shannon and Renyi entropies, we show that pretrained next-token distributions exhibit a regular multimodal structure, with entropy peaks corresponding to different numbers of plausible alternatives. Motivated by this observation, we propose LP-SFT, a Local-Preserving Supervised Fine-Tuning objective with two key design principles: it removes the supervised token from a local top-K candidate set to avoid conflict with cross-entropy, and applies a locally normalized KL loss to preserve relative preferences among the remaining non-label alternatives. Across mixed-domain and domain-specific fine-tuning experiments, LP-SFT consistently outperforms standard SFT and recent baselines in aggregate performance while keeping base-endorsed alternatives from vanishing, achieving a favorable balance between single-sample accuracy and finite-budget solution accessibility, as measured by pass@1 and pass@k, respectively, with only a modest increase in training cost.">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.language" content="en">
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Yuxuan Zhang Citation Index">
+  <meta property="og:title" content="LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure">
+  <meta property="og:description" content="Supervised fine-tuning (SFT) is widely used to adapt pretrained language models to downstream domains, but can over-specialize the model and degrade its pre-existing capabilities. Standard cross-entropy drives probability mass onto the…">
+  <meta property="og:url" content="https://reacher-z.github.io/citation/papers/wang2026lp.html">
+  <meta property="article:published_time" content="2026-07-06">
+  <meta property="article:author" content="Yueyang Wang">
+  <meta property="article:author" content="Baolong Bi">
+  <meta property="article:author" content="Shuo Lu">
+  <meta property="article:author" content="Jingyuan Zhang">
+  <meta property="article:author" content="Jiajun Shi">
+  <meta property="article:author" content="Yuxuan Zhang">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="@ReacherZhang">
+  <meta name="twitter:title" content="LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure">
+  <meta name="twitter:description" content="Supervised fine-tuning (SFT) is widely used to adapt pretrained language models to downstream domains, but can over-specialize the model and degrade its pre-existing capabilities. Standard cross-entropy drives probability mass onto the…">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://reacher-z.github.io/citation/papers/wang2026lp.html#article",
+  "headline": "LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure",
+  "name": "LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Yueyang Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Baolong Bi"
+    },
+    {
+      "@type": "Person",
+      "name": "Shuo Lu"
+    },
+    {
+      "@type": "Person",
+      "name": "Jingyuan Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiajun Shi"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuxuan Zhang",
+      "url": "https://yuxuan.world",
+      "sameAs": [
+        "https://github.com/reacher-z",
+        "https://yuxuan.world",
+        "https://x.com/ReacherZhang"
+      ]
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "BibTeX Citekey",
+      "value": "wang2026lp"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "arXiv",
+      "value": "arXiv:2607.04733"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arxiv.2607.04733"
+    }
+  ],
+  "url": "https://reacher-z.github.io/citation/papers/wang2026lp.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://reacher-z.github.io/citation/papers/wang2026lp.html"
+  },
+  "inLanguage": "en",
+  "keywords": [
+    "supervised fine-tuning",
+    "entropy structure",
+    "local-preserving KL loss",
+    "pass@k",
+    "over-specialization",
+    "Post-Training, Reward Modeling & Reasoning",
+    "cs.CL",
+    "Computation and Language",
+    "cs.LG",
+    "Machine Learning"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Yuxuan Zhang Research Publication & Citation Catalog",
+    "url": "https://reacher-z.github.io/citation/"
+  },
+  "datePublished": "2026-07-06",
+  "dateModified": "2026-10-03",
+  "abstract": "Supervised fine-tuning (SFT) is widely used to adapt pretrained language models to downstream domains, but can over-specialize the model and degrade its pre-existing capabilities. Standard cross-entropy drives probability mass onto the observed target token and can make plausible alternatives that the pretrained model itself endorsed vanish. Using Shannon and Renyi entropies, we show that pretrained next-token distributions exhibit a regular multimodal structure, with entropy peaks corresponding to different numbers of plausible alternatives. Motivated by this observation, we propose LP-SFT, a Local-Preserving Supervised Fine-Tuning objective with two key design principles: it removes the supervised token from a local top-K candidate set to avoid conflict with cross-entropy, and applies a locally normalized KL loss to preserve relative preferences among the remaining non-label alternatives. Across mixed-domain and domain-specific fine-tuning experiments, LP-SFT consistently outperforms standard SFT and recent baselines in aggregate performance while keeping base-endorsed alternatives from vanishing, achieving a favorable balance between single-sample accuracy and finite-budget solution accessibility, as measured by pass@1 and pass@k, respectively, with only a modest increase in training cost.",
+  "description": "Supervised fine-tuning (SFT) is widely used to adapt pretrained language models to downstream domains, but can over-specialize the model and degrade its pre-existing capabilities. Standard cross-entropy drives probability mass onto the…",
+  "sameAs": [
+    "https://arxiv.org/abs/2607.04733",
+    "https://arxiv.org/html/2607.04733",
+    "https://doi.org/10.48550/arxiv.2607.04733"
+  ],
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://arxiv.org/pdf/2607.04733.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "publication": {
+    "@type": "Periodical",
+    "name": "arXiv preprint arXiv:2607.04733"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://reacher-z.github.io/citation/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Post-Training, Reward Modeling & Reasoning",
+      "item": "https://reacher-z.github.io/citation/topics/post-training-reasoning.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure",
+      "item": "https://reacher-z.github.io/citation/papers/wang2026lp.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="../index.html">
+      <span>Yuxuan Zhang</span>
+      <span class="site-brand-sub">/ citation</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html#topics">Topics</a>
+      <a href="../index.html#papers">Papers</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../api/v1/papers.json">JSON API</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../feed.xml">Atom Feed</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme: Auto</button>
+    </nav>
+  </div>
+</header>
+<main id="main-content" class="container container-narrow">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a><span class="breadcrumb-sep">/</span><a href="../topics/post-training-reasoning.html">Post-Training, Reward Modeling &amp; Reasoning</a><span class="breadcrumb-sep">/</span><span aria-current="page">wang2026lp</span>
+  </nav>
+
+  <article>
+    <header class="paper-detail-header">
+      <div class="paper-badges"><span class="badge badge-year">2026</span><span class="badge badge-key">wang2026lp</span><span class="badge badge-arxiv">arXiv:2607.04733</span><span class="badge">cs.CL</span><span class="badge">cs.LG</span></div>
+      <h1 class="paper-detail-title">LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure</h1>
+      <p class="paper-detail-authors"><span class="author-name">Yueyang Wang</span>, <span class="author-name">Baolong Bi</span>, <span class="author-name">Shuo Lu</span>, <span class="author-name">Jingyuan Zhang</span>, <span class="author-name">Jiajun Shi</span>, <strong class="author-primary">Yuxuan Zhang</strong></p>
+      <div class="meta-table">
+        <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>wang2026lp</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Jul 6, 2026</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">arXiv preprint arXiv:2607.04733</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2607.04733" rel="noopener">arXiv:2607.04733</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.48550/arxiv.2607.04733" rel="noopener">10.48550/arxiv.2607.04733</a></div></div><div><div class="meta-item-label">Notes</div><div class="meta-item-value">23 pages, 6 figures</div></div>
+      </div>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2607.04733" rel="noopener">arXiv Abstract</a><a class="btn" href="https://arxiv.org/pdf/2607.04733.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2607.04733" rel="noopener">arXiv HTML</a><a class="btn" href="wang2026lp.md">Markdown (.md)</a><a class="btn" href="wang2026lp.bib">BibTeX (.bib)</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+      </div>
+    </header>
+
+    <section class="detail-section" aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <div class="abstract-box"><p>Supervised fine-tuning (SFT) is widely used to adapt pretrained language models to downstream domains, but can over-specialize the model and degrade its pre-existing capabilities. Standard cross-entropy drives probability mass onto the observed target token and can make plausible alternatives that the pretrained model itself endorsed vanish. Using Shannon and Renyi entropies, we show that pretrained next-token distributions exhibit a regular multimodal structure, with entropy peaks corresponding to different numbers of plausible alternatives. Motivated by this observation, we propose LP-SFT, a Local-Preserving Supervised Fine-Tuning objective with two key design principles: it removes the supervised token from a local top-K candidate set to avoid conflict with cross-entropy, and applies a locally normalized KL loss to preserve relative preferences among the remaining non-label alternatives. Across mixed-domain and domain-specific fine-tuning experiments, LP-SFT consistently outperforms standard SFT and recent baselines in aggregate performance while keeping base-endorsed alternatives from vanishing, achieving a favorable balance between single-sample accuracy and finite-budget solution accessibility, as measured by pass@1 and pass@k, respectively, with only a modest increase in training cost.</p></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="topics-heading">
+      <h2 id="topics-heading">Research Topics</h2>
+      <div class="topic-pills"><a class="topic-pill" href="../topics/post-training-reasoning.html">Post-Training, Reward Modeling &amp; Reasoning</a></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="bibtex-heading">
+      <h2 id="bibtex-heading">BibTeX Citation</h2>
+      <div class="bibtex-tabs" role="tablist" aria-label="BibTeX format tabs">
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-bibtex-exact" data-tab-target="panel-bibtex-exact">Canonical BibTeX (CITEME.bib)</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-bibtex-enriched" data-tab-target="panel-bibtex-enriched">Enriched BibTeX (Full Authors &amp; URLs)</button>
+      </div>
+
+      <div id="panel-bibtex-exact" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Exact CITEME.bib entry · wang2026lp</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-exact">Copy BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-exact">@article{wang2026lp,
+  title={LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure},
+  author={Wang, Yueyang and Bi, Baolong and Lu, Shuo and Zhang, Jingyuan and Shi, Jiajun},
+  journal={arXiv preprint arXiv:2607.04733},
+  year={2026}
+}</code></pre>
+      </div>
+
+      <div id="panel-bibtex-enriched" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Enriched BibTeX (eprint, URL, full authors) · wang2026lp</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-enriched">@article{wang2026lp,
+  title={LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure},
+  author={Yueyang Wang and Baolong Bi and Shuo Lu and Jingyuan Zhang and Jiajun Shi and Yuxuan Zhang},
+  journal={arXiv preprint arXiv:2607.04733},
+  year={2026},
+  eprint={2607.04733},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  doi={10.48550/arxiv.2607.04733},
+  url={https://arxiv.org/abs/2607.04733}
+}</code></pre>
+      </div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related Papers in Same Topic</h2>
+      <div class="related-grid">
+        <article class="related-card">
+  <div class="related-meta">song2026lev · Oct 14, 2026 · arXiv:2610.20951</div>
+  <h3><a href="song2026lev.html">LEV: Thinking Fast and Deep with Looped Decision Models</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Dingjie Song</span>, <span class="author-name">Zhiling Yan</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Lichao Sun</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhang2026rewardharness · May 9, 2026 · arXiv:2605.08703</div>
+  <h3><a href="zhang2026rewardharness.html">RewardHarness: Self-Evolving Agentic Post-Training</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Cong Wei</span>, <span class="author-name">Penghui Du</span>, <span class="author-name">Bo Li</span> <span class="author-more">+ 10 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">yang2026iquest · Oct 22, 2026 · arXiv:2610.30949</div>
+  <h3><a href="yang2026iquest.html">IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">A. Jian Yang</span>, <span class="author-name">An Huang</span>, <span class="author-name">Bo Dan</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 173 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhao2026harnessing · Oct 1, 2026 · arXiv:2610.02488</div>
+  <h3><a href="zhao2026harnessing.html">Harnessing LLMs as Agents: What Does It Cost?</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Zelin Zhao</span>, <span class="author-name">Xinyu Guo</span>, <span class="author-name">Jingyuan Zhang</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 1 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">wu2026webworld · Aug 31, 2026 · arXiv:2608.30530</div>
+  <h3><a href="wu2026webworld.html">WebWorld: The Browser as a World Model for Self-Improving Web Code</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Jiajun Wu</span>, <span class="author-name">Jian Yang</span>, <span class="author-name">Yaxin Du</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 6 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">wang2026function · Jul 14, 2026 · arXiv:2607.12463</div>
+  <h3><a href="wang2026function.html">Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yubo Wang</span>, <span class="author-name">Jiarong Liang</span>, <strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Xuye Liu</span> <span class="author-more">+ 4 more</span></p>
+</article>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-23.
+    </div>
+    <div class="footer-links">
+      <a href="https://yuxuan.world">Homepage</a>
+      <a href="https://github.com/reacher-z">GitHub</a>
+      <a href="https://x.com/ReacherZhang">X / Twitter</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../llms-full.txt">llms-full.txt</a>
+      <a href="../api/v1/papers.json">API</a>
+      <a href="../feed.xml">Atom</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  if (!btn) return;
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem('citation-theme'); } catch(e) {}
+  if (saved === 'light' || saved === 'dark') {
+    root.setAttribute('data-theme', saved);
+    btn.textContent = saved === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+  }
+  btn.addEventListener('click', function(){
+    var current = root.getAttribute('data-theme');
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = current === 'dark' ? 'light' : (current === 'light' ? 'dark' : (prefersDark ? 'light' : 'dark'));
+    root.setAttribute('data-theme', next);
+    btn.textContent = next === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+    try { localStorage.setItem('citation-theme', next); } catch(e) {}
+  });
+})();
+</script>
+<script>
+(function(){
+  
+function copyTextToClipboard(text, btn) {
+  var original = btn.getAttribute('data-label') || btn.textContent;
+  btn.setAttribute('data-label', original);
+  function markCopied() {
+    btn.textContent = 'Copied!';
+    setTimeout(function(){ btn.textContent = original; }, 1600);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(markCopied, function(){
+      fallbackCopy(text, markCopied);
+    });
+  } else {
+    fallbackCopy(text, markCopied);
+  }
+}
+function fallbackCopy(text, done) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  document.body.removeChild(ta);
+  done();
+}
+
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest('.copy-btn');
+    if (btn) {
+      var targetId = btn.getAttribute('data-copy-target');
+      var el = targetId ? document.getElementById(targetId) : null;
+      if (el) copyTextToClipboard(el.textContent, btn);
+      return;
+    }
+    var tab = ev.target.closest('[data-tab-target]');
+    if (tab) {
+      var panelId = tab.getAttribute('data-tab-target');
+      var tabs = document.querySelectorAll('[data-tab-target]');
+      tabs.forEach(function(t){
+        var isCurrent = t === tab;
+        t.setAttribute('aria-selected', isCurrent ? 'true' : 'false');
+        var p = document.getElementById(t.getAttribute('data-tab-target'));
+        if (p) p.hidden = !isCurrent;
+      });
+    }
+  });
+  // Progressive enhancement: collapse enriched tab initially only when JS is active
+  var enrichedPanel = document.getElementById('panel-bibtex-enriched');
+  if (enrichedPanel) enrichedPanel.hidden = true;
+})();
+</script>
+</body>
+</html>

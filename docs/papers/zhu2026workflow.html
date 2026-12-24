@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields (zhu2026workflow) — Yuxuan Zhang</title>
+  <meta name="description" content="Recent years have witnessed the rapid evolution of AI agents toward handling increasingly complex, real-world tasks. However, existing benchmarks rarely evaluate whether agents can operate graphical user interfaces to complete…">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://reacher-z.github.io/citation/papers/zhu2026workflow.html">
+  <link rel="alternate" type="text/markdown" title="Markdown version (zhu2026workflow.md)" href="zhu2026workflow.md">
+  <link rel="alternate" type="application/x-bibtex" title="BibTeX entry (zhu2026workflow.bib)" href="zhu2026workflow.bib">
+  <link rel="alternate" type="application/atom+xml" title="Yuxuan Zhang Publications Atom Feed" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Yuxuan Zhang Publications RSS Feed" href="../rss.xml">
+  <link rel="stylesheet" href="../style.css">
+  <!-- Google Scholar / Highwire Press Metadata -->
+  <meta name="citation_title" content="Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields">
+  <meta name="citation_author" content="Liya Zhu">
+  <meta name="citation_author" content="Jingzhe Ding">
+  <meta name="citation_author" content="Jian Zhang">
+  <meta name="citation_author" content="Jianbo Xue">
+  <meta name="citation_author" content="Shihao Liang">
+  <meta name="citation_author" content="Ge Zhang">
+  <meta name="citation_author" content="Yi Zhu">
+  <meta name="citation_author" content="Duju Zeng">
+  <meta name="citation_author" content="Xiang Gao">
+  <meta name="citation_author" content="Qingshui Gu">
+  <meta name="citation_author" content="Mailun Gao">
+  <meta name="citation_author" content="Huimin Che">
+  <meta name="citation_author" content="Yan Zhao">
+  <meta name="citation_author" content="Peiheng Zhou">
+  <meta name="citation_author" content="Haojun Wang">
+  <meta name="citation_author" content="Chaobo Xian">
+  <meta name="citation_author" content="Lili Le">
+  <meta name="citation_author" content="Chi Wu">
+  <meta name="citation_author" content="Yiwei Liu">
+  <meta name="citation_author" content="Shengda Long">
+  <meta name="citation_author" content="Jiale Yang">
+  <meta name="citation_author" content="Fangzhi Xu">
+  <meta name="citation_author" content="Sijin Wu">
+  <meta name="citation_author" content="Haodong Duan">
+  <meta name="citation_author" content="Chao He">
+  <meta name="citation_author" content="Zhaojian Li">
+  <meta name="citation_author" content="Minchao Wang">
+  <meta name="citation_author" content="Huan Zhou">
+  <meta name="citation_author" content="Jiani Hou">
+  <meta name="citation_author" content="Chuqian Yu">
+  <meta name="citation_author" content="Weiran Shi">
+  <meta name="citation_author" content="Hongwan Gao">
+  <meta name="citation_author" content="Jiamin Chen">
+  <meta name="citation_author" content="Guanhong Chen">
+  <meta name="citation_author" content="Tingqin Luo">
+  <meta name="citation_author" content="Kaiyuan Zhang">
+  <meta name="citation_author" content="Zhixin Yao">
+  <meta name="citation_author" content="Qing Hua">
+  <meta name="citation_author" content="Yuhao Jiang">
+  <meta name="citation_author" content="Jin Chen">
+  <meta name="citation_author" content="Pu Chen">
+  <meta name="citation_author" content="Zhenyu Hu">
+  <meta name="citation_author" content="Xingyu Li">
+  <meta name="citation_author" content="Zhengxuan Jiang">
+  <meta name="citation_author" content="Meng Cao">
+  <meta name="citation_author" content="Tianfeng Long">
+  <meta name="citation_author" content="Haozhe Wang">
+  <meta name="citation_author" content="Mingzhang Wang">
+  <meta name="citation_author" content="Yichen Zhang">
+  <meta name="citation_author" content="Yiming Dai">
+  <meta name="citation_author" content="Chenchen Zhang">
+  <meta name="citation_author" content="Jiaying Wang">
+  <meta name="citation_author" content="Xinying Liu">
+  <meta name="citation_author" content="Xingzu Liu">
+  <meta name="citation_author" content="Lingling Zhang">
+  <meta name="citation_author" content="Xinjie Chen">
+  <meta name="citation_author" content="Yujia Qin">
+  <meta name="citation_author" content="Wangchunshu Zhou">
+  <meta name="citation_author" content="Zhiyong Wu">
+  <meta name="citation_author" content="Yang Liu">
+  <meta name="citation_author" content="Jiaheng Liu">
+  <meta name="citation_author" content="Lei Zhang">
+  <meta name="citation_author" content="Shen Yan">
+  <meta name="citation_author" content="Wenhao Huang">
+  <meta name="citation_author" content="Zaiyuan Wang">
+  <meta name="citation_author" content="Xiaolong Chang">
+  <meta name="citation_publication_date" content="2026/06/09">
+  <meta name="citation_online_date" content="2026/06/09">
+  <meta name="citation_arxiv_id" content="2606.11042">
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2606.11042.pdf">
+  <meta name="citation_abstract_html_url" content="https://reacher-z.github.io/citation/papers/zhu2026workflow.html">
+  <meta name="citation_doi" content="10.48550/arxiv.2606.11042">
+  <meta name="citation_journal_title" content="arXiv preprint arXiv:2606.11042">
+  <meta name="citation_keywords" content="computer-use agents; GUI benchmark; long-horizon workflows; professional software; error propagation; Agent Benchmarks &amp; Real-World Evaluation; GUI, Browser &amp; Web Agent Environments; cs.AI; Artificial Intelligence">
+  <!-- Dublin Core Metadata -->
+  <meta name="DC.title" content="Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields">
+  <meta name="DC.creator" content="Liya Zhu">
+  <meta name="DC.creator" content="Jingzhe Ding">
+  <meta name="DC.creator" content="Jian Zhang">
+  <meta name="DC.creator" content="Jianbo Xue">
+  <meta name="DC.creator" content="Shihao Liang">
+  <meta name="DC.creator" content="Ge Zhang">
+  <meta name="DC.creator" content="Yi Zhu">
+  <meta name="DC.creator" content="Duju Zeng">
+  <meta name="DC.creator" content="Xiang Gao">
+  <meta name="DC.creator" content="Qingshui Gu">
+  <meta name="DC.creator" content="Mailun Gao">
+  <meta name="DC.creator" content="Huimin Che">
+  <meta name="DC.creator" content="Yan Zhao">
+  <meta name="DC.creator" content="Peiheng Zhou">
+  <meta name="DC.creator" content="Haojun Wang">
+  <meta name="DC.creator" content="Chaobo Xian">
+  <meta name="DC.creator" content="Lili Le">
+  <meta name="DC.creator" content="Chi Wu">
+  <meta name="DC.creator" content="Yiwei Liu">
+  <meta name="DC.creator" content="Shengda Long">
+  <meta name="DC.creator" content="Jiale Yang">
+  <meta name="DC.creator" content="Fangzhi Xu">
+  <meta name="DC.creator" content="Sijin Wu">
+  <meta name="DC.creator" content="Haodong Duan">
+  <meta name="DC.creator" content="Chao He">
+  <meta name="DC.creator" content="Zhaojian Li">
+  <meta name="DC.creator" content="Minchao Wang">
+  <meta name="DC.creator" content="Huan Zhou">
+  <meta name="DC.creator" content="Jiani Hou">
+  <meta name="DC.creator" content="Chuqian Yu">
+  <meta name="DC.creator" content="Weiran Shi">
+  <meta name="DC.creator" content="Hongwan Gao">
+  <meta name="DC.creator" content="Jiamin Chen">
+  <meta name="DC.creator" content="Guanhong Chen">
+  <meta name="DC.creator" content="Tingqin Luo">
+  <meta name="DC.creator" content="Kaiyuan Zhang">
+  <meta name="DC.creator" content="Zhixin Yao">
+  <meta name="DC.creator" content="Qing Hua">
+  <meta name="DC.creator" content="Yuhao Jiang">
+  <meta name="DC.creator" content="Jin Chen">
+  <meta name="DC.creator" content="Pu Chen">
+  <meta name="DC.creator" content="Zhenyu Hu">
+  <meta name="DC.creator" content="Xingyu Li">
+  <meta name="DC.creator" content="Zhengxuan Jiang">
+  <meta name="DC.creator" content="Meng Cao">
+  <meta name="DC.creator" content="Tianfeng Long">
+  <meta name="DC.creator" content="Haozhe Wang">
+  <meta name="DC.creator" content="Mingzhang Wang">
+  <meta name="DC.creator" content="Yichen Zhang">
+  <meta name="DC.creator" content="Yiming Dai">
+  <meta name="DC.creator" content="Chenchen Zhang">
+  <meta name="DC.creator" content="Jiaying Wang">
+  <meta name="DC.creator" content="Xinying Liu">
+  <meta name="DC.creator" content="Xingzu Liu">
+  <meta name="DC.creator" content="Lingling Zhang">
+  <meta name="DC.creator" content="Xinjie Chen">
+  <meta name="DC.creator" content="Yujia Qin">
+  <meta name="DC.creator" content="Wangchunshu Zhou">
+  <meta name="DC.creator" content="Zhiyong Wu">
+  <meta name="DC.creator" content="Yang Liu">
+  <meta name="DC.creator" content="Jiaheng Liu">
+  <meta name="DC.creator" content="Lei Zhang">
+  <meta name="DC.creator" content="Shen Yan">
+  <meta name="DC.creator" content="Wenhao Huang">
+  <meta name="DC.creator" content="Zaiyuan Wang">
+  <meta name="DC.creator" content="Xiaolong Chang">
+  <meta name="DC.date" content="2026-06-09">
+  <meta name="DC.identifier" content="https://reacher-z.github.io/citation/papers/zhu2026workflow.html">
+  <meta name="DC.identifier" content="arXiv:2606.11042">
+  <meta name="DC.identifier" content="doi:10.48550/arxiv.2606.11042">
+  <meta name="DC.description" content="Recent years have witnessed the rapid evolution of AI agents toward handling increasingly complex, real-world tasks. However, existing benchmarks rarely evaluate whether agents can operate graphical user interfaces to complete long-horizon, high-value professional workflows across diverse domains. Current GUI benchmarks still predominantly focus on general-purpose software, relatively simple applications, and short-horizon tasks, leaving it largely unknown whether modern agents can follow user instructions to autonomously operate domain-specific professional software and accomplish economically valuable work in an end-to-end manner. To bridge this gap, we introduce Workflow-GYM, a benchmark for long-horizon GUI tasks centered on professional domains and specialized software environments. Through extensive experiments on state-of-the-art models, we find that even the strongest models achieve only slightly above 30% success rates, highlighting that professional long-horizon GUI workflows remain highly challenging for current GUI agents. Further analysis reveals that current agents struggle to maintain long-horizon workflow consistency, frequently exhibiting workflow stage omission, error propagation, objective drift, and insufficient understanding of professional software environments. Our findings provide important insights into the limitations of current agent systems and suggest key directions for the next generation of GUI-agent research.">
+  <meta name="DC.type" content="Text">
+  <meta name="DC.language" content="en">
+  <!-- OpenGraph & Twitter Cards -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Yuxuan Zhang Citation Index">
+  <meta property="og:title" content="Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields">
+  <meta property="og:description" content="Recent years have witnessed the rapid evolution of AI agents toward handling increasingly complex, real-world tasks. However, existing benchmarks rarely evaluate whether agents can operate graphical user interfaces to complete…">
+  <meta property="og:url" content="https://reacher-z.github.io/citation/papers/zhu2026workflow.html">
+  <meta property="article:published_time" content="2026-06-09">
+  <meta property="article:author" content="Liya Zhu">
+  <meta property="article:author" content="Jingzhe Ding">
+  <meta property="article:author" content="Jian Zhang">
+  <meta property="article:author" content="Jianbo Xue">
+  <meta property="article:author" content="Shihao Liang">
+  <meta property="article:author" content="Ge Zhang">
+  <meta property="article:author" content="Yi Zhu">
+  <meta property="article:author" content="Duju Zeng">
+  <meta property="article:author" content="Xiang Gao">
+  <meta property="article:author" content="Qingshui Gu">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:creator" content="@ReacherZhang">
+  <meta name="twitter:title" content="Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields">
+  <meta name="twitter:description" content="Recent years have witnessed the rapid evolution of AI agents toward handling increasingly complex, real-world tasks. However, existing benchmarks rarely evaluate whether agents can operate graphical user interfaces to complete…">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://reacher-z.github.io/citation/papers/zhu2026workflow.html#article",
+  "headline": "Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields",
+  "name": "Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Liya Zhu"
+    },
+    {
+      "@type": "Person",
+      "name": "Jingzhe Ding"
+    },
+    {
+      "@type": "Person",
+      "name": "Jian Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jianbo Xue"
+    },
+    {
+      "@type": "Person",
+      "name": "Shihao Liang"
+    },
+    {
+      "@type": "Person",
+      "name": "Ge Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yi Zhu"
+    },
+    {
+      "@type": "Person",
+      "name": "Duju Zeng"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiang Gao"
+    },
+    {
+      "@type": "Person",
+      "name": "Qingshui Gu"
+    },
+    {
+      "@type": "Person",
+      "name": "Mailun Gao"
+    },
+    {
+      "@type": "Person",
+      "name": "Huimin Che"
+    },
+    {
+      "@type": "Person",
+      "name": "Yan Zhao"
+    },
+    {
+      "@type": "Person",
+      "name": "Peiheng Zhou"
+    },
+    {
+      "@type": "Person",
+      "name": "Haojun Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Chaobo Xian"
+    },
+    {
+      "@type": "Person",
+      "name": "Lili Le"
+    },
+    {
+      "@type": "Person",
+      "name": "Chi Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Yiwei Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Shengda Long"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiale Yang"
+    },
+    {
+      "@type": "Person",
+      "name": "Fangzhi Xu"
+    },
+    {
+      "@type": "Person",
+      "name": "Sijin Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Haodong Duan"
+    },
+    {
+      "@type": "Person",
+      "name": "Chao He"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhaojian Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Minchao Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Huan Zhou"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiani Hou"
+    },
+    {
+      "@type": "Person",
+      "name": "Chuqian Yu"
+    },
+    {
+      "@type": "Person",
+      "name": "Weiran Shi"
+    },
+    {
+      "@type": "Person",
+      "name": "Hongwan Gao"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiamin Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Guanhong Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Tingqin Luo"
+    },
+    {
+      "@type": "Person",
+      "name": "Kaiyuan Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhixin Yao"
+    },
+    {
+      "@type": "Person",
+      "name": "Qing Hua"
+    },
+    {
+      "@type": "Person",
+      "name": "Yuhao Jiang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jin Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Pu Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhenyu Hu"
+    },
+    {
+      "@type": "Person",
+      "name": "Xingyu Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhengxuan Jiang"
+    },
+    {
+      "@type": "Person",
+      "name": "Meng Cao"
+    },
+    {
+      "@type": "Person",
+      "name": "Tianfeng Long"
+    },
+    {
+      "@type": "Person",
+      "name": "Haozhe Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Mingzhang Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yichen Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Yiming Dai"
+    },
+    {
+      "@type": "Person",
+      "name": "Chenchen Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiaying Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Xinying Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Xingzu Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Lingling Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Xinjie Chen"
+    },
+    {
+      "@type": "Person",
+      "name": "Yujia Qin"
+    },
+    {
+      "@type": "Person",
+      "name": "Wangchunshu Zhou"
+    },
+    {
+      "@type": "Person",
+      "name": "Zhiyong Wu"
+    },
+    {
+      "@type": "Person",
+      "name": "Yang Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Jiaheng Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Lei Zhang"
+    },
+    {
+      "@type": "Person",
+      "name": "Shen Yan"
+    },
+    {
+      "@type": "Person",
+      "name": "Wenhao Huang"
+    },
+    {
+      "@type": "Person",
+      "name": "Zaiyuan Wang"
+    },
+    {
+      "@type": "Person",
+      "name": "Xiaolong Chang"
+    }
+  ],
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "BibTeX Citekey",
+      "value": "zhu2026workflow"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "arXiv",
+      "value": "arXiv:2606.11042"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "DOI",
+      "value": "10.48550/arxiv.2606.11042"
+    }
+  ],
+  "url": "https://reacher-z.github.io/citation/papers/zhu2026workflow.html",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://reacher-z.github.io/citation/papers/zhu2026workflow.html"
+  },
+  "inLanguage": "en",
+  "keywords": [
+    "computer-use agents",
+    "GUI benchmark",
+    "long-horizon workflows",
+    "professional software",
+    "error propagation",
+    "Agent Benchmarks & Real-World Evaluation",
+    "GUI, Browser & Web Agent Environments",
+    "cs.AI",
+    "Artificial Intelligence"
+  ],
+  "isPartOf": {
+    "@type": "DataCatalog",
+    "name": "Yuxuan Zhang Research Publication & Citation Catalog",
+    "url": "https://reacher-z.github.io/citation/"
+  },
+  "datePublished": "2026-06-09",
+  "dateModified": "2026-07-17",
+  "abstract": "Recent years have witnessed the rapid evolution of AI agents toward handling increasingly complex, real-world tasks. However, existing benchmarks rarely evaluate whether agents can operate graphical user interfaces to complete long-horizon, high-value professional workflows across diverse domains. Current GUI benchmarks still predominantly focus on general-purpose software, relatively simple applications, and short-horizon tasks, leaving it largely unknown whether modern agents can follow user instructions to autonomously operate domain-specific professional software and accomplish economically valuable work in an end-to-end manner. To bridge this gap, we introduce Workflow-GYM, a benchmark for long-horizon GUI tasks centered on professional domains and specialized software environments. Through extensive experiments on state-of-the-art models, we find that even the strongest models achieve only slightly above 30% success rates, highlighting that professional long-horizon GUI workflows remain highly challenging for current GUI agents. Further analysis reveals that current agents struggle to maintain long-horizon workflow consistency, frequently exhibiting workflow stage omission, error propagation, objective drift, and insufficient understanding of professional software environments. Our findings provide important insights into the limitations of current agent systems and suggest key directions for the next generation of GUI-agent research.",
+  "description": "Recent years have witnessed the rapid evolution of AI agents toward handling increasingly complex, real-world tasks. However, existing benchmarks rarely evaluate whether agents can operate graphical user interfaces to complete…",
+  "sameAs": [
+    "https://arxiv.org/abs/2606.11042",
+    "https://arxiv.org/html/2606.11042",
+    "https://doi.org/10.48550/arxiv.2606.11042"
+  ],
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://arxiv.org/pdf/2606.11042.pdf",
+    "encodingFormat": "application/pdf"
+  },
+  "publication": {
+    "@type": "Periodical",
+    "name": "arXiv preprint arXiv:2606.11042"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://reacher-z.github.io/citation/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Agent Benchmarks & Real-World Evaluation",
+      "item": "https://reacher-z.github.io/citation/topics/agent-benchmarks.html"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields",
+      "item": "https://reacher-z.github.io/citation/papers/zhu2026workflow.html"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-brand" href="../index.html">
+      <span>Yuxuan Zhang</span>
+      <span class="site-brand-sub">/ citation</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="../index.html#topics">Topics</a>
+      <a href="../index.html#papers">Papers</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../api/v1/papers.json">JSON API</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../feed.xml">Atom Feed</a>
+      <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Toggle color theme">Theme: Auto</button>
+    </nav>
+  </div>
+</header>
+<main id="main-content" class="container container-narrow">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="../index.html">Home</a><span class="breadcrumb-sep">/</span><a href="../topics/agent-benchmarks.html">Agent Benchmarks &amp; Real-World Evaluation</a><span class="breadcrumb-sep">/</span><span aria-current="page">zhu2026workflow</span>
+  </nav>
+
+  <article>
+    <header class="paper-detail-header">
+      <div class="paper-badges"><span class="badge badge-year">2026</span><span class="badge badge-key">zhu2026workflow</span><span class="badge badge-arxiv">arXiv:2606.11042</span><span class="badge">cs.AI</span></div>
+      <h1 class="paper-detail-title">Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields</h1>
+      <p class="paper-detail-authors"><span class="author-name">Liya Zhu</span>, <span class="author-name">Jingzhe Ding</span>, <span class="author-name">Jian Zhang</span>, <span class="author-name">Jianbo Xue</span>, <span class="author-name">Shihao Liang</span>, <span class="author-name">Ge Zhang</span>, <span class="author-name">Yi Zhu</span>, <span class="author-name">Duju Zeng</span>, <span class="author-name">Xiang Gao</span>, <span class="author-name">Qingshui Gu</span>, <span class="author-name">Mailun Gao</span>, <span class="author-name">Huimin Che</span>, <span class="author-name">Yan Zhao</span>, <span class="author-name">Peiheng Zhou</span>, <span class="author-name">Haojun Wang</span>, <span class="author-name">Chaobo Xian</span>, <span class="author-name">Lili Le</span>, <span class="author-name">Chi Wu</span>, <span class="author-name">Yiwei Liu</span>, <span class="author-name">Shengda Long</span>, <span class="author-name">Jiale Yang</span>, <span class="author-name">Fangzhi Xu</span>, <span class="author-name">Sijin Wu</span>, <span class="author-name">Haodong Duan</span>, <span class="author-name">Chao He</span>, <span class="author-name">Zhaojian Li</span>, <span class="author-name">Minchao Wang</span>, <span class="author-name">Huan Zhou</span>, <span class="author-name">Jiani Hou</span>, <span class="author-name">Chuqian Yu</span>, <span class="author-name">Weiran Shi</span>, <span class="author-name">Hongwan Gao</span>, <span class="author-name">Jiamin Chen</span>, <span class="author-name">Guanhong Chen</span>, <span class="author-name">Tingqin Luo</span>, <span class="author-name">Kaiyuan Zhang</span>, <span class="author-name">Zhixin Yao</span>, <span class="author-name">Qing Hua</span>, <span class="author-name">Yuhao Jiang</span>, <span class="author-name">Jin Chen</span>, <span class="author-name">Pu Chen</span>, <span class="author-name">Zhenyu Hu</span>, <span class="author-name">Xingyu Li</span>, <span class="author-name">Zhengxuan Jiang</span>, <span class="author-name">Meng Cao</span>, <span class="author-name">Tianfeng Long</span>, <span class="author-name">Haozhe Wang</span>, <span class="author-name">Mingzhang Wang</span>, <span class="author-name">Yichen Zhang</span>, <span class="author-name">Yiming Dai</span>, <span class="author-name">Chenchen Zhang</span>, <span class="author-name">Jiaying Wang</span>, <span class="author-name">Xinying Liu</span>, <span class="author-name">Xingzu Liu</span>, <span class="author-name">Lingling Zhang</span>, <span class="author-name">Xinjie Chen</span>, <span class="author-name">Yujia Qin</span>, <span class="author-name">Wangchunshu Zhou</span>, <span class="author-name">Zhiyong Wu</span>, <span class="author-name">Yang Liu</span>, <span class="author-name">Jiaheng Liu</span>, <span class="author-name">Lei Zhang</span>, <span class="author-name">Shen Yan</span>, <span class="author-name">Wenhao Huang</span>, <span class="author-name">Zaiyuan Wang</span>, <span class="author-name">Xiaolong Chang</span></p>
+      <div class="meta-table">
+        <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>zhu2026workflow</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Jun 9, 2026</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">arXiv preprint arXiv:2606.11042</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2606.11042" rel="noopener">arXiv:2606.11042</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.48550/arxiv.2606.11042" rel="noopener">10.48550/arxiv.2606.11042</a></div></div>
+      </div>
+      <div class="paper-actions">
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2606.11042" rel="noopener">arXiv Abstract</a><a class="btn" href="https://arxiv.org/pdf/2606.11042.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2606.11042" rel="noopener">arXiv HTML</a><a class="btn" href="zhu2026workflow.md">Markdown (.md)</a><a class="btn" href="zhu2026workflow.bib">BibTeX (.bib)</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+      </div>
+    </header>
+
+    <section class="detail-section" aria-labelledby="abstract-heading">
+      <h2 id="abstract-heading">Abstract</h2>
+      <div class="abstract-box"><p>Recent years have witnessed the rapid evolution of AI agents toward handling increasingly complex, real-world tasks. However, existing benchmarks rarely evaluate whether agents can operate graphical user interfaces to complete long-horizon, high-value professional workflows across diverse domains. Current GUI benchmarks still predominantly focus on general-purpose software, relatively simple applications, and short-horizon tasks, leaving it largely unknown whether modern agents can follow user instructions to autonomously operate domain-specific professional software and accomplish economically valuable work in an end-to-end manner. To bridge this gap, we introduce Workflow-GYM, a benchmark for long-horizon GUI tasks centered on professional domains and specialized software environments. Through extensive experiments on state-of-the-art models, we find that even the strongest models achieve only slightly above 30% success rates, highlighting that professional long-horizon GUI workflows remain highly challenging for current GUI agents. Further analysis reveals that current agents struggle to maintain long-horizon workflow consistency, frequently exhibiting workflow stage omission, error propagation, objective drift, and insufficient understanding of professional software environments. Our findings provide important insights into the limitations of current agent systems and suggest key directions for the next generation of GUI-agent research.</p></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="topics-heading">
+      <h2 id="topics-heading">Research Topics</h2>
+      <div class="topic-pills"><a class="topic-pill" href="../topics/agent-benchmarks.html">Agent Benchmarks &amp; Real-World Evaluation</a><a class="topic-pill" href="../topics/gui-web-agents.html">GUI, Browser &amp; Web Agent Environments</a></div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="bibtex-heading">
+      <h2 id="bibtex-heading">BibTeX Citation</h2>
+      <div class="bibtex-tabs" role="tablist" aria-label="BibTeX format tabs">
+        <button type="button" class="tab-btn" role="tab" aria-selected="true" aria-controls="panel-bibtex-exact" data-tab-target="panel-bibtex-exact">Canonical BibTeX (CITEME.bib)</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-bibtex-enriched" data-tab-target="panel-bibtex-enriched">Enriched BibTeX (Full Authors &amp; URLs)</button>
+      </div>
+
+      <div id="panel-bibtex-exact" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Exact CITEME.bib entry · zhu2026workflow</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-exact">Copy BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-exact">@article{zhu2026workflow,
+  title={Workflow-gym: Towards long-horizon evaluation of computer-use agentic tasks in real-world professional fields},
+  author={Zhu, Liya and Ding, Jingzhe and Zhang, Jian and Xue, Jianbo and Liang, Shihao and Zhang, Ge and Zhu, Yi and Zeng, Duju and Gao, Xiang and Gu, Qingshui and others},
+  journal={arXiv preprint arXiv:2606.11042},
+  year={2026}
+}</code></pre>
+      </div>
+
+      <div id="panel-bibtex-enriched" class="bibtex-panel" role="tabpanel">
+        <div class="bibtex-panel-bar">
+          <span class="bibtex-panel-title">Enriched BibTeX (eprint, URL, full authors) · zhu2026workflow</span>
+          <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
+        </div>
+        <pre class="code-block"><code id="bibtex-enriched">@article{zhu2026workflow,
+  title={Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields},
+  author={Liya Zhu and Jingzhe Ding and Jian Zhang and Jianbo Xue and Shihao Liang and Ge Zhang and Yi Zhu and Duju Zeng and Xiang Gao and Qingshui Gu and Mailun Gao and Huimin Che and Yan Zhao and Peiheng Zhou and Haojun Wang and Chaobo Xian and Lili Le and Chi Wu and Yiwei Liu and Shengda Long and Jiale Yang and Fangzhi Xu and Sijin Wu and Haodong Duan and Chao He and Zhaojian Li and Minchao Wang and Huan Zhou and Jiani Hou and Chuqian Yu and Weiran Shi and Hongwan Gao and Jiamin Chen and Guanhong Chen and Tingqin Luo and Kaiyuan Zhang and Zhixin Yao and Qing Hua and Yuhao Jiang and Jin Chen and Pu Chen and Zhenyu Hu and Xingyu Li and Zhengxuan Jiang and Meng Cao and Tianfeng Long and Haozhe Wang and Mingzhang Wang and Yichen Zhang and Yiming Dai and Chenchen Zhang and Jiaying Wang and Xinying Liu and Xingzu Liu and Lingling Zhang and Xinjie Chen and Yujia Qin and Wangchunshu Zhou and Zhiyong Wu and Yang Liu and Jiaheng Liu and Lei Zhang and Shen Yan and Wenhao Huang and Zaiyuan Wang and Xiaolong Chang},
+  journal={arXiv preprint arXiv:2606.11042},
+  year={2026},
+  eprint={2606.11042},
+  archivePrefix={arXiv},
+  primaryClass={cs.AI},
+  doi={10.48550/arxiv.2606.11042},
+  url={https://arxiv.org/abs/2606.11042}
+}</code></pre>
+      </div>
+    </section>
+
+    <section class="detail-section" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related Papers in Same Topic</h2>
+      <div class="related-grid">
+        <article class="related-card">
+  <div class="related-meta">wang2026webharbor · Nov 2, 2026 · arXiv:2611.03634</div>
+  <h3><a href="wang2026webharbor.html">WebHarbor: Docking Real Websites for Evolving GUI Agent Environments</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Zhaoyang Wang</span>, <span class="author-name">Qianhui Wu</span>, <span class="author-name">Boyu Gou</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 53 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhang2026clawbench · Apr 9, 2026 · arXiv:2604.08523</div>
+  <h3><a href="zhang2026clawbench.html">ClawBench: Can AI Agents Complete Everyday Online Tasks?</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Yubo Wang</span>, <span class="author-name">Yipeng Zhu</span>, <span class="author-name">Penghui Du</span> <span class="author-more">+ 24 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">zhang2026websitebench · Dec 23, 2026 · arXiv:2612.39766</div>
+  <h3><a href="zhang2026websitebench.html">WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><strong class="author-primary">Yuxuan Zhang</strong>, <span class="author-name">Yiwen Xie</span>, <span class="author-name">Haoxiang Cao</span>, <span class="author-name">Shaoyong Li</span> <span class="author-more">+ 51 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">song2026premisecheck · Oct 15, 2026 · arXiv:2610.21046</div>
+  <h3><a href="song2026premisecheck.html">PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Dingjie Song</span>, <span class="author-name">Zhiling Yan</span>, <span class="author-name">Ziqian Zhang</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 1 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">peng2026xdailybench · Sep 7, 2026 · arXiv:2609.07784</div>
+  <h3><a href="peng2026xdailybench.html">xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Yongchang Peng</span>, <span class="author-name">Qingshui Gu</span>, <span class="author-name">Liya Zhu</span>, <span class="author-name">Ge Zhang</span> <span class="author-more">+ 30 more</span></p>
+</article><article class="related-card">
+  <div class="related-meta">he2026vgi · Aug 20, 2026 · arXiv:2608.19583</div>
+  <h3><a href="he2026vgi.html">VGI-Bench: Probing Visual Intelligence in Video Generation Models</a></h3>
+  <p class="paper-authors" style="margin:0;font-size:0.83rem;"><span class="author-name">Xuan He</span>, <span class="author-name">Cong Wei</span>, <span class="author-name">Yuhao Cheng</span>, <strong class="author-primary">Yuxuan Zhang</strong> <span class="author-more">+ 19 more</span></p>
+</article>
+      </div>
+    </section>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-23.
+    </div>
+    <div class="footer-links">
+      <a href="https://yuxuan.world">Homepage</a>
+      <a href="https://github.com/reacher-z">GitHub</a>
+      <a href="https://x.com/ReacherZhang">X / Twitter</a>
+      <a href="../CITEME.bib">CITEME.bib</a>
+      <a href="../llms.txt">llms.txt</a>
+      <a href="../llms-full.txt">llms-full.txt</a>
+      <a href="../api/v1/papers.json">API</a>
+      <a href="../feed.xml">Atom</a>
+      <a href="../sitemap.xml">Sitemap</a>
+    </div>
+  </div>
+</footer>
+<script>
+(function(){
+  var btn = document.getElementById('theme-toggle');
+  if (!btn) return;
+  var root = document.documentElement;
+  var saved = null;
+  try { saved = localStorage.getItem('citation-theme'); } catch(e) {}
+  if (saved === 'light' || saved === 'dark') {
+    root.setAttribute('data-theme', saved);
+    btn.textContent = saved === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+  }
+  btn.addEventListener('click', function(){
+    var current = root.getAttribute('data-theme');
+    var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var next = current === 'dark' ? 'light' : (current === 'light' ? 'dark' : (prefersDark ? 'light' : 'dark'));
+    root.setAttribute('data-theme', next);
+    btn.textContent = next === 'dark' ? 'Theme: Dark' : 'Theme: Light';
+    try { localStorage.setItem('citation-theme', next); } catch(e) {}
+  });
+})();
+</script>
+<script>
+(function(){
+  
+function copyTextToClipboard(text, btn) {
+  var original = btn.getAttribute('data-label') || btn.textContent;
+  btn.setAttribute('data-label', original);
+  function markCopied() {
+    btn.textContent = 'Copied!';
+    setTimeout(function(){ btn.textContent = original; }, 1600);
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(text).then(markCopied, function(){
+      fallbackCopy(text, markCopied);
+    });
+  } else {
+    fallbackCopy(text, markCopied);
+  }
+}
+function fallbackCopy(text, done) {
+  var ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try { document.execCommand('copy'); } catch(e) {}
+  document.body.removeChild(ta);
+  done();
+}
+
+  document.addEventListener('click', function(ev){
+    var btn = ev.target.closest('.copy-btn');
+    if (btn) {
+      var targetId = btn.getAttribute('data-copy-target');
+      var el = targetId ? document.getElementById(targetId) : null;
+      if (el) copyTextToClipboard(el.textContent, btn);
+      return;
+    }
+    var tab = ev.target.closest('[data-tab-target]');
+    if (tab) {
+      var panelId = tab.getAttribute('data-tab-target');
+      var tabs = document.querySelectorAll('[data-tab-target]');
+      tabs.forEach(function(t){
+        var isCurrent = t === tab;
+        t.setAttribute('aria-selected', isCurrent ? 'true' : 'false');
+        var p = document.getElementById(t.getAttribute('data-tab-target'));
+        if (p) p.hidden = !isCurrent;
+      });
+    }
+  });
+  // Progressive enhancement: collapse enriched tab initially only when JS is active
+  var enrichedPanel = document.getElementById('panel-bibtex-enriched');
+  if (enrichedPanel) enrichedPanel.hidden = true;
+})();
+</script>
+</body>
+</html>
