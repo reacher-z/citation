@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2606.11042
 - **DOI:** https://doi.org/10.48550/arxiv.2606.11042
 - **PDF:** https://arxiv.org/pdf/2606.11042.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/zhu2026workflow.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/zhu2026workflow.html
 - **Topics:** Agent Benchmarks & Real-World Evaluation, GUI, Browser & Web Agent Environments
 
 ## Abstract

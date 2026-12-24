@@ -8,7 +8,7 @@
 - **DOI:** https://doi.org/10.48550/arxiv.2606.18195
 - **PDF:** https://arxiv.org/pdf/2606.18195.pdf
 - **Source Code:** https://github.com/xingzhejun/d-OPSD
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/luo2026learning.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/luo2026learning.html
 - **Topics:** Post-Training, Reward Modeling & Reasoning
 
 ## Abstract

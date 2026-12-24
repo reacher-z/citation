@@ -1,0 +1,505 @@
+generated_at: "2026-12-23T18:59:41Z"
+site_url: "https://yuxuan.world/citation"
+repository: "https://github.com/reacher-z/citation"
+count: 50
+papers:
+  - citekey: "zhang2026websitebench"
+    title: "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?"
+    year: 2026
+    venue: "arXiv preprint arXiv:2612.39766"
+    arxiv_id: "2612.39766"
+    doi: "10.48550/arXiv.2612.39766"
+    url: "https://arxiv.org/abs/2612.39766"
+    authors: ["Yuxuan Zhang", "Yiwen Xie", "Haoxiang Cao", "Shaoyong Li", "Hao Zhang", "Dingjie Song", "Junwen Miao", "Tianlin Qu", "Xinyang Bai", "Yuxuan Wu", "Jiarong Liang", "Songcheng Cai", "Qiulin Shang", "Qiqi Lin", "Rui-Jie Zhu", "Cong Wei", "Ruoxi Ning", "Ziyang Wu", "Yubo Wang", "Cheng Luo", "Haowen Xue", "Yanfu Chen", "Yulin Qiu", "Liya Zhu", "Zonglin Wu", "Yipeng Zhu", "Xinrui Qin", "Xiangchao Chen", "Zelin Zhao", "Zining Huang", "Yueyang Wang", "Zehao Jin", "Wenlong Deng", "Jingyuan Zhang", "Mingyang Gao", "Jingzhe Ding", "Xingwei Qu", "Jiajun Shi", "Keming Wu", "Ziyan Jiang", "Weicheng Gu", "Xian Wu", "Xueguang Ma", "Wentao Ma", "Yi Lu", "Yuyu Zhang", "Jimmy Lin", "Haodong Duan", "Rui Meng", "Ge Zhang", "Dongfu Jiang", "Wenhu Chen", "Ping Nie", "Shen Yan", "Kelsey R. Allen"]
+    topics: ["agent-benchmarks", "gui-web-agents"]
+    tldr: "Introduces WebsiteBench, a benchmark of 70 expert-built full-stack websites with 46,916 hidden tests evaluating whether AI agents can explore a website via a browser and rebuild a functional offline replica without source-code access."
+  - citekey: "lu2026omni2vec"
+    title: "Omni2Vec: From Omni-Modal Language Models to Unified Embeddings"
+    year: 2026
+    venue: "arXiv preprint arXiv:2612.09747"
+    arxiv_id: "2612.09747"
+    doi: "10.48550/arxiv.2612.09747"
+    url: "https://arxiv.org/abs/2612.09747"
+    authors: ["Xuan Lu", "Haohang Huang", "Qiang Li", "Weixiong Lin", "Anhao Zhao", "Junlong Tong", "Yuxuan Zhang", "Rui Meng", "Xiaoyu Shen"]
+    topics: ["retrieval-memory-data", "multimodal-video-image"]
+    tldr: "Presents Omni2Vec, an open framework that transforms omni-modal language models into unified any-to-any multimodal embedding models using balanced exposure, source-homogeneous batching, and multi-positive contrastive learning."
+  - citekey: "cao2026longbanana"
+    title: "LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis"
+    year: 2026
+    venue: "NeurIPS 2026 (Evaluations and Datasets Track)"
+    arxiv_id: "2611.06856"
+    doi: "10.48550/arxiv.2611.06856"
+    url: "https://arxiv.org/abs/2611.06856"
+    authors: ["Haoxiang Cao", "Yuxuan Zhang", "Penghui Du", "Bo Li", "Jiajiong Cao", "Yingying Fan", "Zimeng Wu", "Yifu Luo", "Mingzhe Zheng", "Junwen Miao", "Huaisong Zhang", "Yang Yao", "Yu Wang", "Dongfu Jiang", "Ping Nie", "Wenhu Chen", "Chaoqun Wang", "Changqian Yu", "Kelsey R. Allen"]
+    topics: ["agent-benchmarks", "multimodal-video-image"]
+    tldr: "Introduces LongBanana, an expert-verified benchmark of 90 tasks and 4,670 atomic checklist items evaluating long-context multi-reference image synthesis, alongside the LongBanana-Gen agent-harness framework."
+  - citekey: "zheng2026emoreward"
+    title: "EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL"
+    year: 2026
+    venue: "arXiv preprint arXiv:2611.06518"
+    arxiv_id: "2611.06518"
+    doi: "10.48550/arxiv.2611.06518"
+    url: "https://arxiv.org/abs/2611.06518"
+    authors: ["Mingzhe Zheng", "Yue Wu", "Jing Tan", "Chang Zou", "Dengyang Jiang", "Zeyue Tian", "Xuanhua He", "Ryan Xu", "Yunyang Ge", "Sihui Ji", "Yunlong Lin", "Kaihang Pan", "Hongru Yan", "Sixiang Chen", "Dianyi Wang", "Julian Zhang", "Weijie Kong", "Changlin Li", "Lanqing Guo", "Zhao Zhong", "Qifeng Chen", "Harry Yang"]
+    topics: ["post-training-reasoning", "multimodal-video-image", "self-evolving-agents"]
+    tldr: "Proposes EmoReward, a self-evolving reward calibration mechanism using Reflective Reward Gating and cross-run RewardMemory to adaptively weight heterogeneous emotional cues during reinforcement learning for video generation."
+  - citekey: "xiang2026evomemstate"
+    title: "EvoMemState: Evolving Memory State for Personal Agents"
+    year: 2026
+    venue: "arXiv preprint arXiv:2611.03743"
+    arxiv_id: "2611.03743"
+    doi: "10.20944/preprints202611.0407.v1"
+    url: "https://arxiv.org/abs/2611.03743"
+    authors: ["Zhishang Xiang", "Yunbo Tang", "Zhongqiao Liu", "Junkai Chen", "Zerui Chen", "Qingguo Hu", "Yuxuan Zhang", "William Grant", "Qinggang Zhang", "Jinsong Su"]
+    topics: ["retrieval-memory-data", "self-evolving-agents"]
+    tldr: "Introduces EvoMemState, a state-centric personal-agent memory framework that augments persistent facts with ontology-guided Relational States and RL-evolved Reasoning States to improve retrieval completeness and grounded responses."
+  - citekey: "wang2026webharbor"
+    title: "WebHarbor: Docking Real Websites for Evolving GUI Agent Environments"
+    year: 2026
+    venue: "arXiv preprint arXiv:2611.03634"
+    arxiv_id: "2611.03634"
+    doi: "10.48550/arxiv.2611.03634"
+    url: "https://arxiv.org/abs/2611.03634"
+    authors: ["Zhaoyang Wang", "Qianhui Wu", "Boyu Gou", "Demi Wang", "Jiacheng Zhang", "Peichun Hua", "Qize Li", "Shi Qiu", "Yifan Jiang", "Yifan Zhang", "Zexu Jin", "Baolin Peng", "Bolin Shen", "Chetan Bansal", "Dehan Kong", "Deren Lei", "Dongshen Peng", "Fengqing Jiang", "Hao Cheng", "Haoqing Wang", "Jiaming Shan", "Jicheng Wang", "Jingguang Zhou", "Jixuan He", "Kaide Zeng", "Kangyu Zhu", "Lama Moukheiber", "Mufan Qiu", "Peng Xia", "Qihan Sun", "Qingwei Lin", "Qiushi Sun", "Ruichen Zhang", "Shuqing Luo", "Si Qin", "Sicheng Fan", "Tao Xiong", "Wenlin Yao", "Xinyu Zhang", "Xinyue Zeng", "Xuanrui Li", "Xuchao Zhang", "Yian Wang", "Yichao Liu", "Yiming Liang", "Yiyang Zhou", "Yizhu Jiao", "Yuetai Li", "Yurun Chen", "Yuxuan Zhang", "Zheyuan Yang", "Zhiyuan Yao", "Zhongyang Li", "Zihao Li", "Zili Wang", "Jianfeng Gao", "Huaxiu Yao"]
+    topics: ["gui-web-agents", "agent-benchmarks"]
+    tldr: "Presents WebHarbor, a suite of 153 executable dockerized website environments with 3,518 multi-step and post-authentication tasks built via human-agent collaboration for deterministic GUI agent evaluation and RL training."
+  - citekey: "liang2026rege"
+    title: "ReGE: Stronger Agents through Experience Synthesis"
+    year: 2026
+    venue: "arXiv preprint arXiv:2610.33861"
+    arxiv_id: "2610.33861"
+    doi: "10.48550/arxiv.2610.33861"
+    url: "https://arxiv.org/abs/2610.33861"
+    authors: ["Jiarong Liang", "Yubo Wang", "Zijie Liu", "Yuxuan Zhang", "Ping Nie", "Wenhu Chen"]
+    topics: ["self-evolving-agents", "retrieval-memory-data"]
+    tldr: "Introduces ReGE, a parameter-free framework whose ReGE-Syn coach synthesizes prior execution records and artifacts into compact, self-contained guidance that improves subsequent agent accuracy while substantially reducing token usage."
+  - citekey: "yang2026iquest"
+    title: "IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems"
+    year: 2026
+    venue: "arXiv preprint arXiv:2610.30949"
+    arxiv_id: "2610.30949"
+    doi: "10.48550/arxiv.2610.30949"
+    url: "https://arxiv.org/abs/2610.30949"
+    authors: ["A. Jian Yang", "An Huang", "Bo Dan", "Chen Mu", "Chengran Yang", "Chuan Shi", "Feng Chang", "Hongxin Li", "Hongyuan Tao", "Jinxing Zhang", "Jujie He", "Kun Wang", "Lin Jing", "Ming Yang", "Qicheng Hu", "Renyuan Li", "Shark Liu", "Shawn Guo", "Shi Qing", "Shi Zhong", "Tianyu Zheng", "Wei Liu", "Wei Zhang", "Wenrui Cai", "Wenxiao Chen", "Xuxing Chen", "Yan Xing", "Yi Xing", "Yifan Luo", "Yiran Xing", "Yizhi Li", "Yongsheng Kang", "Yucheng Ding", "Yue Song", "Yun Qing", "Yunqi Liu", "Zelong Huang", "Zhengmao Ye", "Zhentao Fan", "Zhiteng Li", "Ziling Huang", "Bihong Tang", "Bingli Wang", "Ce Jun", "Changhao Chen", "Chen Hu", "Chen Xiao", "Chi Liu", "Chunjiang Ge", "Danyang Li", "Deyang Kong", "Dian Qi", "Ding Tan", "Evan Yang", "Fanglin Xu", "Fei Bai", "Gang Liu", "Guochang Li", "Hao Tang", "Haoran Feng", "Haowen Wang", "Huahao Hu", "Huanjin Yao", "Huatong Song", "Jia Deng", "Jiajun Wu", "Jialiang Cheng", "Jiayi Liang", "Jiayi Wu", "Jie Deng", "Jiejun Tan", "Jing Yang", "Jingda Xu", "Junhang Cheng", "Junxiao Liu", "Kai Lv", "Kaixiang Pan", "Kecheng Lu", "Kun Zeng", "Kun Zheng", "Kunbo Ding", "Liang Qiu", "Lingyi Sun", "Luan Zhang", "Mengxiao Lv", "Ning Dong", "Pei Wang", "Peng Zhang", "Qingsong Cai", "Qixiang Yin", "Qiyao Wang", "Renbiao Liu", "Renfei Dang", "Ruihang Li", "Ruirui Huang", "Shanhui Yin", "Shen Jian", "Shengjie Fang", "Shikai Li", "Shinan Zhang", "Shiqi Chen", "Shuai Liu", "Shuangqi Li", "Shuo Tang", "Shuqing Deng", "Sijin Hao", "Siwei Wu", "Siyue Wang", "Tao Hai", "Tao Ren", "TingYang Chen", "Wei Shao", "Weicheng Gu", "Weihan Peng", "Wenlong Miao", "Xavier Yu", "Xiangyuan Ji", "Xiaocheng Li", "Xiaodong Huang", "Xiaohan Ge", "Xiaoxiang Shi", "Xiaoyang Zhang", "Xiaoyu Yang", "Xidong Wang", "Xin Li", "Xinyu Tang", "Xiyuan Yang", "Xudong Ma", "Ya Tong", "Yachao Wang", "Yang Tian", "Yaxin Du", "Yeli Ruan", "Yi Wang", "Yi Yu", "Yibin Feng", "Yibo Tan", "Yihang Wang", "Yiming Ju", "Yinda Chen", "Yinda Chen", "Yingjie Du", "Yiwei Liu", "Yizhi Zhou", "Yuan Wei", "Yuli Chen", "Yuqi Zhu", "Yuwen Li", "Yuxi Dong", "Yuxuan Zhang", "Yuyang Song", "Zhange Zhang", "Zhaohan Zhang", "Zhaoyi Li", "Zhen Zhang", "Zhengbo Zhang", "Zhihang Hu", "Zhiwei Yu", "Zhixin Xie", "Zhiyu Chen", "Zhizhao Luo", "Zhongyuan Wu", "Zhou Fang", "Zhu Lin", "Zhuocheng Gong", "Zixi Zhao", "Ziyang Zeng", "Ziyi Wang", "Ziyu Zhao", "Ran Tao", "Mingjie Tang", "Chuan Hao", "Peihao Wu", "Jianzhou Wang", "Nan Jiang", "Yuan Zhi", "Bryan Dai"]
+    topics: ["post-training-reasoning", "self-evolving-agents"]
+    tldr: "Presents IQuest-Q1, an open-source 320B-parameter (15B-activated) sparse MoE agentic foundation model built through pre-training, mid-training, multi-scaffold post-training, and model merging for agentic CLI and coding systems."
+  - citekey: "liang2026stoploss"
+    title: "StopLoss: Teaching Agents to Predict Failure and Stop Early"
+    year: 2026
+    venue: "arXiv preprint arXiv:2610.25525"
+    arxiv_id: "2610.25525"
+    doi: "10.48550/arxiv.2610.25525"
+    url: "https://arxiv.org/abs/2610.25525"
+    authors: ["Jiarong Liang", "Xueguang Ma", "Dongfu Jiang", "Yuxuan Zhang", "Ping Nie", "Wenhu Chen"]
+    topics: ["self-evolving-agents", "post-training-reasoning"]
+    tldr: "Introduces StopLoss, a lightweight outcome-supervised external monitor that scores recent tool-step windows in a single forward pass to abort failing coding-agent runs early and substantially reduce cost per retained solve."
+  - citekey: "song2026premisecheck"
+    title: "PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews"
+    year: 2026
+    venue: "arXiv preprint arXiv:2610.21046"
+    arxiv_id: "2610.21046"
+    doi: "10.48550/arxiv.2610.21046"
+    url: "https://arxiv.org/abs/2610.21046"
+    authors: ["Dingjie Song", "Zhiling Yan", "Ziqian Zhang", "Yuxuan Zhang", "Lichao Sun"]
+    topics: ["scientific-academic-ai", "agent-benchmarks"]
+    tldr: "Introduces the ReviewFact benchmark and PremiseCheck framework, which rewrites human or AI peer-review comments into explicit premises checked by a lightweight decision model to match frontier LLM accuracy at much lower cost and latency."
+  - citekey: "song2026lev"
+    title: "LEV: Thinking Fast and Deep with Looped Decision Models"
+    year: 2026
+    venue: "arXiv preprint arXiv:2610.20951"
+    arxiv_id: "2610.20951"
+    doi: "10.48550/arxiv.2610.20951"
+    url: "https://arxiv.org/abs/2610.20951"
+    authors: ["Dingjie Song", "Zhiling Yan", "Yuxuan Zhang", "Lichao Sun"]
+    topics: ["post-training-reasoning"]
+    tldr: "Presents LEV, a looped decision model that thinks deeper by rerunning its layers without decoding tokens and uses an on-demand stopper to raise accuracy on hard questions while preserving sub-50 ms latency."
+  - citekey: "zhao2026harnessing"
+    title: "Harnessing LLMs as Agents: What Does It Cost?"
+    year: 2026
+    venue: "arXiv preprint arXiv:2610.02488"
+    arxiv_id: "2610.02488"
+    doi: "10.48550/arxiv.2610.02488"
+    url: "https://arxiv.org/abs/2610.02488"
+    authors: ["Zelin Zhao", "Xinyu Guo", "Jingyuan Zhang", "Yuxuan Zhang", "Yongxin Chen"]
+    topics: ["self-evolving-agents", "post-training-reasoning"]
+    tldr: "Introduces the Language Model Agent Machine (LAM), a resource-bounded abstraction establishing tight communication, memory-access, recomputation, and optimal verification-checkpointing bounds for LLM agent harnesses."
+  - citekey: "jin2026persona"
+    title: "Persona Dosing: Calibrated Activation Steering for Graded Trait Control"
+    year: 2026
+    venue: "arXiv preprint arXiv:2609.36388"
+    arxiv_id: "2609.36388"
+    doi: "10.48550/arxiv.2609.36388"
+    url: "https://arxiv.org/abs/2609.36388"
+    authors: ["Zehao Jin", "Junran Wang", "Ruixuan Deng", "Jiahao Chen", "Jingyuan Zhang", "Yuxuan Zhang", "Xinjie Shen"]
+    topics: ["post-training-reasoning"]
+    tldr: "Studies graded persona dosing and introduces PersonaDose, a description-conditioned activation-steering controller calibrated against measured trait expression to hit targeted persona intensities while preserving coherence."
+  - citekey: "du2026rsi"
+    title: "RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement"
+    year: 2026
+    venue: "arXiv preprint arXiv:2609.35561"
+    arxiv_id: "2609.35561"
+    doi: "10.48550/arxiv.2609.35561"
+    url: "https://arxiv.org/abs/2609.35561"
+    authors: ["Yaxin Du", "Xiyuan Yang", "Zhifan Zhou", "Yujie Ge", "Cheng Wang", "Jiajun Wang", "Sijie Chen", "Zehui Liu", "Yuxin Zhang", "Weicheng Gu", "Julian Zhang", "Zixing Lei", "Siheng Chen"]
+    topics: ["self-evolving-agents", "post-training-reasoning", "scientific-academic-ai"]
+    tldr: "Introduces RSI-Master, a recursive self-improvement framework combining a regularized Experiment OS with Reviewer-Guided Research Orchestration over a research DAG to prevent hacking and strategy lock-in during autonomous post-training."
+  - citekey: "zhang2026self"
+    title: "Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization"
+    year: 2026
+    venue: "arXiv preprint arXiv:2609.34151"
+    arxiv_id: "2609.34151"
+    doi: "10.48550/arxiv.2609.34151"
+    url: "https://arxiv.org/abs/2609.34151"
+    authors: ["Xuanqi Zhang", "Ruinan Jin", "Running Yang", "Yuxuan Zhang", "Minghui Chen", "Wenlong Deng", "Xiaoxiao Li"]
+    topics: ["self-evolving-agents", "retrieval-memory-data"]
+    tldr: "Proposes LOTS (Likelihood-Only Tool Scoring), a parameter-free tool-space evolution method estimating each tool's contribution from counterfactual answer-likelihood changes to maintain persistent, transferable task-specific tool spaces."
+  - citekey: "wu2026modularrsi"
+    title: "ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement"
+    year: 2026
+    venue: "arXiv preprint arXiv:2609.14857"
+    arxiv_id: "2609.14857"
+    doi: "10.48550/arxiv.2609.14857"
+    url: "https://arxiv.org/abs/2609.14857"
+    authors: ["Siwei Wu", "Jincheng Ren", "Yizhi Li", "Haau-Sing Li", "Chengran Yang", "Xudong Ma", "Yuxuan Zhang", "Weicheng Gu", "Jian Yang", "Riza Batista-Navarro", "Chuanyi Zhang", "Xianglong Liu", "Ming Zhou", "Bryan Dai", "Chenghua Lin"]
+    topics: ["self-evolving-agents"]
+    tldr: "Presents ModularRSI, a benchmark-disjoint contrastive framework that decomposes an agent harness into five functional modules, evolves each independently on 2,000 external tasks, and integrates them for generalizable cross-model gains."
+  - citekey: "peng2026xdailybench"
+    title: "xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems"
+    year: 2026
+    venue: "arXiv preprint arXiv:2609.07784"
+    arxiv_id: "2609.07784"
+    doi: "10.48550/arxiv.2609.07784"
+    url: "https://arxiv.org/abs/2609.07784"
+    authors: ["Yongchang Peng", "Qingshui Gu", "Liya Zhu", "Ge Zhang", "Duo Wang", "Haodong Wang", "Jingzhe Ding", "Tianhao Yu", "Letian Gao", "Yongjie Zhong", "Chaoxin Li", "Zixin Su", "Jinchao Tao", "Xingyu Ma", "Xin'ao Guo", "Feng Tian", "Shiyuan Dong", "Xiaoyan He", "Sen Liu", "Xin Chen", "Jiajun Li", "Zejia Zhang", "Xi Lin", "Wen Zhang", "Yi Zhu", "Duju Zeng", "Xiang Gao", "Yunyang Wang", "Jiahao Wang", "Yujia Qin", "Jiaheng Liu", "Shen Yan", "Xiaolong Chang", "Wenhao Huang"]
+    topics: ["agent-benchmarks"]
+    tldr: "Introduces xDailyBench, a 248-task benchmark across 51 real-life consultation scenarios graded with binary rubrics that exposes implicit-requirement inference as a persistent bottleneck for frontier LLMs."
+  - citekey: "wu2026harnessdev"
+    title: "HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?"
+    year: 2026
+    venue: "arXiv preprint arXiv:2609.01437"
+    arxiv_id: "2609.01437"
+    doi: "10.48550/arxiv.2609.01437"
+    url: "https://arxiv.org/abs/2609.01437"
+    authors: ["Yuhao Wu", "Jingyuan Zhang", "Jiajun Shi", "Xinping Lei", "Qingshui Gu", "Yuxuan Zhang", "Zexuan Wang", "Chen He", "Chen Huang", "Maojia Song", "Zhiyuan Zeng", "Shaowen Wang", "Jinkai Liu", "Yunfeng Shi", "Jiaheng Liu", "Shen Yan", "Wenhao Huang", "Ge Zhang", "Wenxuan Zhang"]
+    topics: ["agent-benchmarks", "self-evolving-agents"]
+    tldr: "Introduces HarnessDev, a benchmark shifting evaluation from task outputs to runnable infrastructure by testing whether LLMs can create and iteratively evolve agent harnesses across four domains and 2,207 downstream instances."
+  - citekey: "song2026dr"
+    title: "Dr. Claw: An AI Scientist Workspace for Vibe Research"
+    year: 2026
+    venue: "EMNLP 2026 (System Demonstrations)"
+    arxiv_id: "2609.00365"
+    doi: "10.18653/2026.emnlp-demos.82"
+    url: "https://arxiv.org/abs/2609.00365"
+    authors: ["Dingjie Song", "Hanrong Zhang", "Dawei Liu", "Yixin Liu", "Zongxia Li", "Zhengqing Yuan", "Siqi Zhang", "Henry Peng Zou", "Zhiling Yan", "Yuxuan Zhang", "Yanfang Ye", "Philip S. Yu", "Lichao Sun"]
+    topics: ["scientific-academic-ai", "self-evolving-agents"]
+    tldr: "Presents Dr. Claw, an open-source human-in-the-loop research workspace wrapping CLI coding-agent executors with persistent state objects, a reusable skill library, and multi-executor coordination for auditable, recoverable research."
+  - citekey: "wu2026aspire"
+    title: "Aspire: Can Models Self-Evolve from Vague Goals?"
+    year: 2026
+    venue: "arXiv preprint arXiv:2608.31111"
+    arxiv_id: "2608.31111"
+    doi: "10.48550/arxiv.2608.31111"
+    url: "https://arxiv.org/abs/2608.31111"
+    authors: ["Yuhao Wu", "Jingyuan Zhang", "Jiajun Shi", "Yuxuan Zhang", "Xinping Lei", "Junting Zhou", "Zexuan Wang", "Yuchen Wu", "Huan Zhou", "Duo Wang", "Yinzhu Piao", "Yongchang Peng", "Yunfeng Shi", "Jin Chen", "Zuo Wang", "Jinkai Liu", "Jiaheng Liu", "Wenxuan Zhang", "Shen Yan", "Wenhao Huang", "Ge Zhang"]
+    topics: ["agent-benchmarks", "self-evolving-agents"]
+    tldr: "Introduces ASPIRE, an interactive benchmark of 520 hidden expert-authored items across six natural-language capability goals testing whether models can self-evolve weights and harnesses from vague goals alone."
+  - citekey: "shi2026s3gym"
+    title: "S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?"
+    year: 2026
+    venue: "arXiv preprint arXiv:2608.31100"
+    arxiv_id: "2608.31100"
+    doi: "10.48550/arxiv.2608.31100"
+    url: "https://arxiv.org/abs/2608.31100"
+    authors: ["Jiajun Shi", "Siyuan Tao", "Yuhao Wu", "Zexuan Wang", "Jingyuan Zhang", "Jiaheng Liu", "Xinping Lei", "Xinrong Zhang", "Siyuan Fang", "Zhewen Tan", "Tianle Cai", "Junhao Fang", "Jiameng Huang", "Yueyang Wang", "Jinkai Liu", "Yuxuan Zhang", "Jian Yang", "Zhoujun Li", "Shen Yan", "Wenhao Huang", "Ge Zhang"]
+    topics: ["agent-benchmarks", "self-evolving-agents"]
+    tldr: "Introduces S3Gym, an interactive benchmark across seven text-based games with executable verifiers diagnosing how effectively LLMs convert self-testing and self-judging into held-out self-improvement via ICL, memory, or training."
+  - citekey: "wu2026webworld"
+    title: "WebWorld: The Browser as a World Model for Self-Improving Web Code"
+    year: 2026
+    venue: "EMNLP 2026"
+    arxiv_id: "2608.30530"
+    doi: "10.18653/2026.emnlp-main.612"
+    url: "https://arxiv.org/abs/2608.30530"
+    authors: ["Jiajun Wu", "Jian Yang", "Yaxin Du", "Wei Zhang", "Haowen Wang", "Junhang Cheng", "Yuxuan Zhang", "Tuney Zheng", "Xianglong Liu", "Ming Zhou"]
+    topics: ["gui-web-agents", "self-evolving-agents", "post-training-reasoning"]
+    tldr: "Presents WebWorld, a self-improvement interface that uses an executable browser as a deterministic world model to verify typed interaction contracts and admit only certified interactive HTML transitions into SFT supervision."
+  - citekey: "he2026vgi"
+    title: "VGI-Bench: Probing Visual Intelligence in Video Generation Models"
+    year: 2026
+    venue: "EMNLP 2026"
+    arxiv_id: "2608.19583"
+    doi: "10.18653/2026.emnlp-main.1770"
+    url: "https://arxiv.org/abs/2608.19583"
+    authors: ["Xuan He", "Cong Wei", "Yuhao Cheng", "Linrui Ma", "Yuxuan Zhang", "Zuojun Li", "Yuhao Wen", "Jize Jiang", "Zeyi Liu", "Yuren Hao", "Songcheng Cai", "Keming Wu", "Penghui Du", "Kai Zou", "Rui Yang", "Chenkai Sun", "Ke Yang", "Ping Nie", "Kelsey R Allen", "Chenglong Wang", "Michel Galley", "Jianfeng Gao", "ChengXiang Zhai"]
+    topics: ["agent-benchmarks", "multimodal-video-image"]
+    tldr: "Introduces VGI-Bench, a 27-task, 810-instance benchmark organized by task domains and skill tags probing zero-shot visually grounded reasoning and evolving-process validity in video generation models."
+  - citekey: "zhu2026startupbench"
+    title: "StartupBench: Benchmarking General-Purpose Agents on Market-Validated End-to-End Workflows"
+    year: 2026
+    venue: "arXiv preprint arXiv:2608.17800"
+    arxiv_id: "2608.17800"
+    doi: "10.48550/arxiv.2608.17800"
+    url: "https://arxiv.org/abs/2608.17800"
+    authors: ["Liya Zhu", "Xin Ma", "Tao Liu", "Haodong Wang", "Ge Zhang", "Jingzhe Ding", "Qingshui Gu", "Yongjie Zhong", "Jinxiang Meng", "Yuan Gao", "Yunqiu Zhou", "Hao Zhu", "Jifeng He", "Yongzhi Liao", "Xinyi Zhang", "Chaoxin Li", "Yi Zhu", "Xi Lin", "Duju Zeng", "Xiang Gao", "Wen Zhang", "Yunyang Wang", "Duo Wang", "Huan Zhou", "Zuo Wang", "Jin Chen", "Kaiyuan Zhang", "Chuqian Yu", "Tianhao Yu", "Longxiang Liu", "Jianbo Xue", "Huimin Che", "Jiahao Wang", "Yujia Qin", "Jiaheng Liu", "Shen Yan", "Xiaolong Chang", "Wenhao Huang"]
+    topics: ["agent-benchmarks"]
+    tldr: "Introduces StartupBench, an end-to-end general-purpose agent benchmark grounded in market-validated AI startup product workflows and fine-grained deliverable rubrics, where even top models complete only about 30% of tasks."
+  - citekey: "fan2026medclaw"
+    title: "MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning"
+    year: 2026
+    venue: "arXiv preprint arXiv:2608.14015"
+    arxiv_id: "2608.14015"
+    doi: "10.48550/arxiv.2608.14015"
+    url: "https://arxiv.org/abs/2608.14015"
+    authors: ["Yingying Fan", "Penghui Du", "Leyan Zhu", "Runze He", "Zimeng Wu", "Yuxuan Zhang", "Liang Chen", "Jiahao Xie", "Jiangtang Wang", "Shuai Shao", "Anchao Yang", "Yutong Bai", "Yan Wang"]
+    topics: ["vision-medical-3d", "self-evolving-agents", "multimodal-video-image"]
+    tldr: "Presents MedClaw, a context-evolving agent harness using reward-gated Heuristic Skill Distillation for long-horizon surgical video reasoning, together with MedClawBench featuring 1,123 doctor-grounded neurosurgery and lecture video questions."
+  - citekey: "fang2026distributional"
+    title: "Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework"
+    year: 2026
+    venue: "arXiv preprint arXiv:2607.15933"
+    arxiv_id: "2607.15933"
+    doi: "10.48550/arxiv.2607.15933"
+    url: "https://arxiv.org/abs/2607.15933"
+    authors: ["Xianghong Fang", "Litao Guo", "Hengchao Chen", "Yuxuan Zhang", "XiaofanXia", "Dingjie Song", "Yexin Liu", "Hao Wang", "Harry Yang", "Qiang Sun", "Yuan Yuan"]
+    topics: ["multimodal-video-image"]
+    tldr: "Presents a unified theoretical and empirical distributional matching framework for vector quantization using closed-form Wasserstein and nonparametric MMD objectives to mitigate training instability and codebook collapse in visual tokenization."
+  - citekey: "wang2026function"
+    title: "Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models"
+    year: 2026
+    venue: "arXiv preprint arXiv:2607.12463"
+    arxiv_id: "2607.12463"
+    doi: "10.48550/arxiv.2607.12463"
+    url: "https://arxiv.org/abs/2607.12463"
+    authors: ["Yubo Wang", "Jiarong Liang", "Yuxuan Zhang", "Xuye Liu", "Cong Wei", "Yuyu Zhang", "Ping Nie", "Wenhu Chen"]
+    topics: ["post-training-reasoning", "self-evolving-agents"]
+    tldr: "Introduces function-aware fill-in-the-middle (FIM) mid-training using program dependency graph masking on 2.6B tokens of repository code to boost SWE-bench coding-agent performance while curbing post-training capability erosion."
+  - citekey: "zhangrewardharness"
+    title: "RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations"
+    year: 2026
+    venue: "COLM 2026"
+    arxiv_id: ""
+    doi: "10.52202/087202-0626"
+    url: "https://openreview.net/forum?id=tXv4YSeA2j"
+    authors: ["Yuxuan Zhang", "Cong Wei", "Penghui Du", "Bo Li", "Huaisong Zhang", "Songcheng Cai", "Yubo Wang", "Dongfu Jiang", "Yuyu Zhang", "Changqian Yu", "Ping Nie", "Wenhu Chen", "Kelsey R Allen"]
+    topics: ["self-evolving-agents", "post-training-reasoning", "multimodal-video-image"]
+    tldr: "Presents the COLM 2026 publication of RewardHarness, a self-evolving agentic reward framework that reframes reward modeling as context evolution to learn human preferences for instruction-guided image editing from only 100 demonstrations."
+  - citekey: "wang2026lp"
+    title: "LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure"
+    year: 2026
+    venue: "arXiv preprint arXiv:2607.04733"
+    arxiv_id: "2607.04733"
+    doi: "10.48550/arxiv.2607.04733"
+    url: "https://arxiv.org/abs/2607.04733"
+    authors: ["Yueyang Wang", "Baolong Bi", "Shuo Lu", "Jingyuan Zhang", "Jiajun Shi", "Yuxuan Zhang"]
+    topics: ["post-training-reasoning"]
+    tldr: "Proposes LP-SFT, a local-preserving supervised fine-tuning objective applying a locally normalized KL loss over non-label top-K candidates to keep plausible base-endorsed alternatives alive while improving both pass@1 and pass@k."
+  - citekey: "luo2026learning"
+    title: "Learning from the Self-future: On-policy Self-distillation for dLLMs"
+    year: 2026
+    venue: "NeurIPS 2026"
+    arxiv_id: "2606.18195"
+    doi: "10.48550/arxiv.2606.18195"
+    url: "https://arxiv.org/abs/2606.18195"
+    authors: ["Yifu Luo", "Zeyu Chen", "Haoyu Wang", "Xinhao Hu", "Yuxuan Zhang", "Zhizhou Sha", "Shiwei Liu"]
+    topics: ["post-training-reasoning"]
+    tldr: "Introduces d-OPSD, an on-policy self-distillation framework for diffusion LLMs using self-generated answer suffix conditioning and step-level denoising supervision that outperforms RLVR and SFT with roughly 10% of the optimization steps."
+  - citekey: "lu2026comprank"
+    title: "CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring"
+    year: 2026
+    venue: "arXiv preprint arXiv:2606.11700"
+    arxiv_id: "2606.11700"
+    doi: "10.48550/arxiv.2606.11700"
+    url: "https://arxiv.org/abs/2606.11700"
+    authors: ["Xuan Lu", "Haohang Huang", "Yingqi Fan", "Junlong Tong", "Yuxuan Zhang", "Ping Nie", "Rui Meng", "Xiaoyu Shen"]
+    topics: ["retrieval-memory-data"]
+    tldr: "Proposes CompRank, a token-efficient LLM reranking framework combining decoupled document states, segment-wise token compression, and decoding-free scoring to achieve 4.9x-9.5x speedup while retaining only 10.2% of document tokens."
+  - citekey: "zhu2026workflow"
+    title: "Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields"
+    year: 2026
+    venue: "arXiv preprint arXiv:2606.11042"
+    arxiv_id: "2606.11042"
+    doi: "10.48550/arxiv.2606.11042"
+    url: "https://arxiv.org/abs/2606.11042"
+    authors: ["Liya Zhu", "Jingzhe Ding", "Jian Zhang", "Jianbo Xue", "Shihao Liang", "Ge Zhang", "Yi Zhu", "Duju Zeng", "Xiang Gao", "Qingshui Gu", "Mailun Gao", "Huimin Che", "Yan Zhao", "Peiheng Zhou", "Haojun Wang", "Chaobo Xian", "Lili Le", "Chi Wu", "Yiwei Liu", "Shengda Long", "Jiale Yang", "Fangzhi Xu", "Sijin Wu", "Haodong Duan", "Chao He", "Zhaojian Li", "Minchao Wang", "Huan Zhou", "Jiani Hou", "Chuqian Yu", "Weiran Shi", "Hongwan Gao", "Jiamin Chen", "Guanhong Chen", "Tingqin Luo", "Kaiyuan Zhang", "Zhixin Yao", "Qing Hua", "Yuhao Jiang", "Jin Chen", "Pu Chen", "Zhenyu Hu", "Xingyu Li", "Zhengxuan Jiang", "Meng Cao", "Tianfeng Long", "Haozhe Wang", "Mingzhang Wang", "Yichen Zhang", "Yiming Dai", "Chenchen Zhang", "Jiaying Wang", "Xinying Liu", "Xingzu Liu", "Lingling Zhang", "Xinjie Chen", "Yujia Qin", "Wangchunshu Zhou", "Zhiyong Wu", "Yang Liu", "Jiaheng Liu", "Lei Zhang", "Shen Yan", "Wenhao Huang", "Zaiyuan Wang", "Xiaolong Chang"]
+    topics: ["agent-benchmarks", "gui-web-agents"]
+    tldr: "Introduces Workflow-GYM, a benchmark for long-horizon computer-use GUI tasks in specialized professional software environments, revealing that even the strongest models only slightly exceed 30% end-to-end success."
+  - citekey: "yan2026openskill"
+    title: "OpenSkill: Open-World Self-Evolution for LLM Agents"
+    year: 2026
+    venue: "EMNLP 2026"
+    arxiv_id: "2606.06741"
+    doi: "10.18653/2026.emnlp-main.1118"
+    url: "https://arxiv.org/abs/2606.06741"
+    authors: ["Zhiling Yan", "Dingjie Song", "Hanrong Zhang", "Wei Liang", "Yuxuan Zhang", "Yutong Dai", "Lifang He", "Philip S. Yu", "Ran Xu", "Xiang Li", "Lichao Sun"]
+    topics: ["self-evolving-agents"]
+    tldr: "Presents OpenSkill, an open-world self-evolution framework that extracts grounded knowledge and verification anchors from docs, repos, and the web to synthesize and refine transferable agent skills without target-task supervision."
+  - citekey: "zhang2026and"
+    title: "Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback"
+    year: 2026
+    venue: "NeurIPS 2026"
+    arxiv_id: "2606.06113"
+    doi: "10.48550/arxiv.2606.06113"
+    url: "https://arxiv.org/abs/2606.06113"
+    authors: ["Huaisong Zhang", "Hao Yu", "Yuxuan Zhang", "Jiahe Wang", "Xinrui Chen", "Haoxiang Cao", "Feng Lu", "Wendong Zhang", "Changqian Yu", "Chun Yuan"]
+    topics: ["multimodal-video-image", "post-training-reasoning"]
+    tldr: "Proposes Structured Defect Grounding (SDG), casting text-to-image defect diagnosis as structured (location, type, reason, importance) set prediction with the SDG-30K dataset and BoxFlow-GRPO for spatially weighted diffusion alignment."
+  - citekey: "wang2026mira"
+    title: "MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection"
+    year: 2026
+    venue: "arXiv preprint arXiv:2605.30288"
+    arxiv_id: "2605.30288"
+    doi: "10.48550/arxiv.2605.30288"
+    url: "https://arxiv.org/abs/2605.30288"
+    authors: ["Haowen Wang", "Yaxin Du", "Jian Yang", "Jiajun Wu", "Shukai Liu", "Yuxuan Zhang", "Pingjie Wang", "Siheng Chen", "Tuney Zheng", "Ming Zhou", "Xianglong Liu", "Bryan Dai"]
+    topics: ["retrieval-memory-data", "post-training-reasoning"]
+    tldr: "Proposes MIRA, a source-aware mid-training data-selection framework that discovers per-source rubrics and distills them into scalable student scorers, matching full-corpus code benchmark performance with half the training tokens."
+  - citekey: "zhang2026rewardharness"
+    title: "RewardHarness: Self-Evolving Agentic Post-Training"
+    year: 2026
+    venue: "arXiv preprint arXiv:2605.08703"
+    arxiv_id: "2605.08703"
+    doi: "10.48550/arxiv.2605.08703"
+    url: "https://arxiv.org/abs/2605.08703"
+    authors: ["Yuxuan Zhang", "Cong Wei", "Penghui Du", "Bo Li", "Junwen Miao", "Huaisong Zhang", "Songcheng Cai", "Yubo Wang", "Dongfu Jiang", "Yuyu Zhang", "Changqian Yu", "Ping Nie", "Wenhu Chen", "Kelsey R. Allen"]
+    topics: ["self-evolving-agents", "post-training-reasoning", "multimodal-video-image"]
+    tldr: "Presents RewardHarness, a training-free self-evolving agentic reward framework that iteratively refines a tool-and-skill library from as few as 100 preference demonstrations to evaluate and RL-align instruction-guided image editing."
+  - citekey: "zhang2026clawbench"
+    title: "ClawBench: Can AI Agents Complete Everyday Online Tasks?"
+    year: 2026
+    venue: "Findings of EMNLP 2026"
+    arxiv_id: "2604.08523"
+    doi: "10.18653/2026.findings-emnlp.447"
+    url: "https://arxiv.org/abs/2604.08523"
+    authors: ["Yuxuan Zhang", "Yubo Wang", "Yipeng Zhu", "Penghui Du", "Junwen Miao", "Xuan Lu", "Zhuofeng Li", "Xingwei Qu", "Zhengkang Guo", "Yuanzhe Shen", "Dingjie Song", "Han Zhou", "Tuney Zheng", "Xian Wu", "Hao Yu", "Songcheng Cai", "Yi Lu", "Yunzhuo Hao", "Minyi Lei", "Liang Chen", "Kai Zou", "Huifeng Yin", "Wendong Xu", "Dongfu Jiang", "Ping Nie", "Jiaheng Liu", "Wenhu Chen", "Kelsey R. Allen"]
+    topics: ["agent-benchmarks", "gui-web-agents"]
+    tldr: "Introduces ClawBench, an evaluation framework of 153 everyday online tasks across 144 live production platforms with a safe submission-interception layer, showing frontier AI agents still complete only a small fraction of tasks."
+  - citekey: "zhang2026watch"
+    title: "Watch Before You Answer: Learning from Visually Grounded Post-Training"
+    year: 2026
+    venue: "arXiv preprint arXiv:2604.05117"
+    arxiv_id: "2604.05117"
+    doi: "10.48550/arxiv.2604.05117"
+    url: "https://arxiv.org/abs/2604.05117"
+    authors: ["Yuxuan Zhang", "EunJeong Hwang", "Huaisong Zhang", "Penghui Du", "Yiming Jia", "Dongfu Jiang", "Xuan He", "Shenhui Zhang", "Ping Nie", "Peter West", "Kelsey R. Allen"]
+    topics: ["multimodal-video-image", "post-training-reasoning", "retrieval-memory-data"]
+    tldr: "Shows that 40-60% of questions in common long-video benchmarks can be answered from text cues alone, and introduces VidGround to curate visually grounded RL post-training data yielding up to +6.2 points with 69.1% of the original data."
+  - citekey: "yao2025dr"
+    title: "Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports"
+    year: 2025
+    venue: "arXiv preprint arXiv:2510.02190"
+    arxiv_id: "2510.02190"
+    doi: "10.48550/arxiv.2510.02190"
+    url: "https://arxiv.org/abs/2510.02190"
+    authors: ["Yang Yao", "Yixu Wang", "Yuxuan Zhang", "Yi Lu", "Tianle Gu", "Lingyu Li", "Dingyi Zhao", "Keming Wu", "Haozhe Wang", "Ping Nie", "Yan Teng", "Yingchun Wang"]
+    topics: ["agent-benchmarks", "scientific-academic-ai"]
+    tldr: "Introduces Dr. Bench, a multidimensional evaluation framework of 214 expert-curated tasks across 10 domains assessing long-form reports produced by Deep Research Agents on semantic quality, topical focus, and retrieval trustworthiness."
+  - citekey: "he2025videoscore2"
+    title: "VideoScore2: Think before You Score in Generative Video Evaluation"
+    year: 2025
+    venue: "TMLR 2026"
+    arxiv_id: "2509.22799"
+    doi: "10.48550/arxiv.2509.22799"
+    url: "https://arxiv.org/abs/2509.22799"
+    authors: ["Xuan He", "Dongfu Jiang", "Ping Nie", "Minghao Liu", "Zhengxuan Jiang", "Mingyi Su", "Wentao Ma", "Junru Lin", "Chun Ye", "Yi Lu", "Keming Wu", "Benjamin Schneider", "Quy Duc Do", "Zhuofeng Li", "Yiming Jia", "Yuxuan Zhang", "Guo Cheng", "Haozhe Wang", "Wangchunshu Zhou", "Qunshu Lin", "Yuanxing Zhang", "Ge Zhang", "Wenhao Huang", "Wenhu Chen"]
+    topics: ["multimodal-video-image", "post-training-reasoning"]
+    tldr: "Presents VideoScore2, a multi-dimensional interpretable video evaluator trained via SFT and GRPO on 27,168 human-annotated videos (VideoFeedback2) to score visual quality, text alignment, and physical consistency with chain-of-thought rationales."
+  - citekey: "shen2025intentionreasoner"
+    title: "IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement"
+    year: 2025
+    venue: "arXiv preprint arXiv:2508.20151"
+    arxiv_id: "2508.20151"
+    doi: "10.48550/arxiv.2508.20151"
+    url: "https://arxiv.org/abs/2508.20151"
+    authors: ["Yuanzhe Shen", "Zisu Huang", "Zhengkang Guo", "Yide Liu", "Guanxu Chen", "Ruicheng Yin", "Xiaoqing Zheng", "Xuanjing Huang"]
+    topics: ["post-training-reasoning"]
+    tldr: "Introduces IntentionReasoner, a dedicated LLM safeguard model trained via SFT and multi-reward RL on 163K annotated queries for intent reasoning, safety classification, and selective query rewriting to boost safety while reducing over-refusal."
+  - citekey: "fang2025enhancing"
+    title: "Enhancing Vector Quantization with Distributional Matching: A Theoretical and Empirical Study"
+    year: 2025
+    venue: "arXiv preprint arXiv:2506.15078"
+    arxiv_id: "2506.15078"
+    doi: "10.48550/arxiv.2506.15078"
+    url: "https://arxiv.org/abs/2506.15078"
+    authors: ["Xianghong Fang", "Litao Guo", "Hengchao Chen", "Yuxuan Zhang", "XiaofanXia", "Dingjie Song", "Yexin Liu", "Hao Wang", "Harry Yang", "Yuan Yuan", "Qiang Sun"]
+    topics: ["multimodal-video-image"]
+    tldr: "Demonstrates theoretically and empirically that aligning feature and code vector distributions with Wasserstein distance mitigates training instability and codebook collapse in vector quantization, achieving near-100% utilization."
+  - citekey: "wang2025wikigap"
+    title: "WikiGap: Promoting Epistemic Equity by Surfacing Knowledge Gaps Between English Wikipedia and other Language Editions"
+    year: 2025
+    venue: "arXiv preprint arXiv:2505.24195"
+    arxiv_id: "2505.24195"
+    doi: "10.48550/arxiv.2505.24195"
+    url: "https://arxiv.org/abs/2505.24195"
+    authors: ["Zining Wang", "Yuxuan Zhang", "Dongwook Yoon", "Nicholas Vincent", "Farhan Samir", "Vered Shwartz"]
+    topics: ["scientific-academic-ai", "retrieval-memory-data"]
+    tldr: "Presents WikiGap, a user-centered interface surfacing complementary facts from French, Russian, and Chinese Wikipedia inside English Wikipedia, improving fact-finding accuracy, speed, and usability in a mixed-methods study."
+  - citekey: "yang2025structeval"
+    title: "StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs"
+    year: 2025
+    venue: "TMLR 2026"
+    arxiv_id: "2505.20139"
+    doi: "10.48550/arxiv.2505.20139"
+    url: "https://arxiv.org/abs/2505.20139"
+    authors: ["Jialin Yang", "Dongfu Jiang", "Lipeng He", "Sherman Siu", "Yuxuan Zhang", "Disen Liao", "Zhuofeng Li", "Huaye Zeng", "Yiming Jia", "Haozhe Wang", "Benjamin Schneider", "Chi Ruan", "Wentao Ma", "Zhiheng Lyu", "Yifei Wang", "Yi Lu", "Quy Duc Do", "Ziyan Jiang", "Ping Nie", "Wenhu Chen"]
+    topics: ["agent-benchmarks"]
+    tldr: "Introduces StructEval, a benchmark spanning 18 non-renderable and renderable structured formats across 44 generation and conversion task types with fidelity metrics exposing persistent gaps in structured output generation."
+  - citekey: "he2025plaicraft"
+    title: "PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI"
+    year: 2025
+    venue: "arXiv preprint arXiv:2505.12707"
+    arxiv_id: "2505.12707"
+    doi: "10.48550/arxiv.2505.12707"
+    url: "https://arxiv.org/abs/2505.12707"
+    authors: ["Yingchen He", "Christian D. Weilbach", "Martyna E. Wojciechowska", "Yiyuan Sun", "Jason Yoo", "Yuxuan Zhang", "Oluwanifemi A. Adekanye", "Chia-Hong Hsu", "Vasileios Lioutas", "Frank Wood"]
+    topics: ["vision-medical-3d", "multimodal-video-image", "retrieval-memory-data"]
+    tldr: "Presents PLAICraft, a 5,525-hour multiplayer Minecraft dataset from over 232 participants capturing millisecond-aligned video, game audio, speech, mouse, and keyboard actions with an embodied-AI evaluation suite."
+  - citekey: "guan2025retri3d"
+    title: "Retri3D: 3D Neural Graphics Representation Retrieval"
+    year: 2025
+    venue: "ICLR 2025 (Spotlight)"
+    arxiv_id: ""
+    doi: ""
+    url: "https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html"
+    authors: ["Yushi Guan", "Daniel Kwan", "Jean Sebastien Dandurand", "Xi Yan", "Ruofan Liang", "Yuxuan Zhang", "Nilesh Jain", "Nilesh Ahuja", "Selvakumar Panneer", "Nandita Vijaykumar"]
+    topics: ["vision-medical-3d", "retrieval-memory-data"]
+    tldr: "Proposes Retri3D, a representation-agnostic text-to-3D retrieval framework for NeRF and 3D Gaussian Splatting data stores using Neural Field Artifact Analysis and a Smart Camera Movement Module to extract clean multi-view embeddings."
+  - citekey: "wang2025scholarcopilot"
+    title: "ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations"
+    year: 2025
+    venue: "COLM 2025"
+    arxiv_id: "2504.00824"
+    doi: "10.52202/087201-0047"
+    url: "https://arxiv.org/abs/2504.00824"
+    authors: ["Yubo Wang", "Xueguang Ma", "Ping Nie", "Huaye Zeng", "Zhiheng Lyu", "Yuxuan Zhang", "Benjamin Schneider", "Yi Lu", "Xiang Yue", "Wenhu Chen"]
+    topics: ["scientific-academic-ai", "retrieval-memory-data"]
+    tldr: "Introduces ScholarCopilot, a Qwen-2.5-7B academic writing model trained on 500K arXiv papers that dynamically triggers reference lookup via a [RET] token and jointly optimizes coherent generation with accurate citations."
+  - citekey: "zhou2024edge"
+    title: "Edge-enhanced dilated residual attention network for multimodal medical image fusion"
+    year: 2024
+    venue: "IEEE BIBM 2024"
+    arxiv_id: "2411.11799"
+    doi: "10.1109/bibm62325.2024.10821967"
+    url: "https://arxiv.org/abs/2411.11799"
+    authors: ["Meng Zhou", "Yuxuan Zhang", "Xiaolan Xu", "Jiayi Wang", "Farzad Khalvati"]
+    topics: ["vision-medical-3d"]
+    tldr: "Proposes an edge-enhanced Dilated Residual Attention Network with a gradient operator and parameter-free softmax weighted nuclear-norm fusion strategy for fast multimodal medical image fusion evaluated on brain tumor classification."
+  - citekey: "zhou2022attention"
+    title: "An Attention-based Multi-Scale Feature Learning Network for Multimodal Medical Image Fusion"
+    year: 2022
+    venue: "arXiv preprint arXiv:2212.04661"
+    arxiv_id: "2212.04661"
+    doi: "10.48550/arxiv.2212.04661"
+    url: "https://arxiv.org/abs/2212.04661"
+    authors: ["Meng Zhou", "Xiaolan Xu", "Yuxuan Zhang"]
+    topics: ["vision-medical-3d"]
+    tldr: "Introduces a Dilated Residual Attention Network for multi-scale deep semantic feature extraction paired with a softmax and matrix nuclear-norm weighted fusion strategy for multimodal medical image fusion."
+  - citekey: "chen2021celebhair"
+    title: "Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba"
+    year: 2021
+    venue: "KSEM 2021 (Springer LNCS)"
+    arxiv_id: "2104.06885"
+    doi: "10.1007/978-3-030-82153-1_27"
+    url: "https://arxiv.org/abs/2104.06885"
+    authors: ["Yutao Chen", "Yuxuan Zhang", "Zhongrui Huang", "Zhenyao Luo", "Jinpeng Chen"]
+    topics: ["vision-medical-3d", "retrieval-memory-data"]
+    tldr: "Presents CelebHair, a large-scale CelebA-derived hairstyle recommendation dataset enriched with facial landmark features and deep CNN face-shape and hairstyle classifications."

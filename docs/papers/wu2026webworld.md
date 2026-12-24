@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2608.30530
 - **DOI:** https://doi.org/10.18653/2026.emnlp-main.612
 - **PDF:** https://arxiv.org/pdf/2608.30530.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/wu2026webworld.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/wu2026webworld.html
 - **Topics:** GUI, Browser & Web Agent Environments, Self-Evolving Agents & Agent Harnesses, Post-Training, Reward Modeling & Reasoning
 
 ## Abstract

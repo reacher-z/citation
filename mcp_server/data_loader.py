@@ -5,7 +5,7 @@ Loads Yuxuan Zhang's citation corpus from:
 2. Local repository files (``data/papers.json`` -> ``docs/api/v1/papers.json``
    -> ``data/raw_metadata.json`` -> ``CITEME.bib``).
 3. Local cache (``~/.cache/yuxuan-citation-hub/papers.json``).
-4. Remote canonical endpoints (``https://reacher-z.github.io/citation/api/v1/papers.json``
+4. Remote canonical endpoints (``https://yuxuan.world/citation/api/v1/papers.json``
    with GitHub raw fallbacks).
 """
 
@@ -24,7 +24,7 @@ from pathlib import Path
 from typing import Any, Iterable, Optional, Union
 
 REMOTE_PAPERS_URLS: tuple[str, ...] = (
-    "https://reacher-z.github.io/citation/api/v1/papers.json",
+    "https://yuxuan.world/citation/api/v1/papers.json",
     "https://raw.githubusercontent.com/reacher-z/citation/main/data/papers.json",
     "https://raw.githubusercontent.com/reacher-z/citation/main/data/raw_metadata.json",
     "https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib",
@@ -1130,7 +1130,7 @@ class CitationCorpus:
         payload = {
             "name": "yuxuan-citation-hub",
             "version": "1.0.0",
-            "homepage": "https://reacher-z.github.io/citation/",
+            "homepage": "https://yuxuan.world/citation/",
             "repository": "https://github.com/reacher-z/citation",
             "source": self.source,
             "count": len(self.papers),
@@ -1153,7 +1153,7 @@ class CitationCorpus:
             "> Canonical BibTeX & metadata catalog from `reacher-z/citation`.",
             f"> Total papers: **{stats['total_papers']}** | "
             f"First-author papers: **{stats['first_author_count']}** | "
-            f"Homepage: https://reacher-z.github.io/citation/",
+            f"Homepage: https://yuxuan.world/citation/",
             "",
             "## Topics",
             "",

@@ -8,7 +8,7 @@
 - **DOI:** https://doi.org/10.48550/arxiv.2612.09747
 - **PDF:** https://arxiv.org/pdf/2612.09747.pdf
 - **Source Code:** https://github.com/EIT-NLP/Omni2Vec
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/lu2026omni2vec.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/lu2026omni2vec.html
 - **Topics:** Retrieval, Embeddings, Agent Memory & Data Curation, Multimodal Video, Image Synthesis & Visual Evaluation
 
 ## Abstract

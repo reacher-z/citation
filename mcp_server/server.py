@@ -467,7 +467,7 @@ def main(argv: Optional[list[str]] = None) -> int:
     parser.add_argument(
         "--remote",
         action="store_true",
-        help="Prefer fetching the latest corpus from reacher-z.github.io/citation.",
+        help="Prefer fetching the latest corpus from yuxuan.world/citation.",
     )
     parser.add_argument(
         "--version",

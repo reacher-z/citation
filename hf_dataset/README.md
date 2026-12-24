@@ -33,7 +33,7 @@ A curated, machine-readable bibliography and annotated research metadata corpus 
 
 Every record pairs canonical and enriched BibTeX entries with verified arXiv metadata, DOIs, project/code links, multi-label topic taxonomy, extracted keywords, concise TL;DR summaries, full abstracts, and a clean **`full_text_markdown`** document formatted for direct ingestion by RAG pipelines, citation-grounding tools, academic research agents, and text-pretraining loaders.
 
-- **Interactive Citation Hub**: [https://reacher-z.github.io/citation/](https://reacher-z.github.io/citation/)
+- **Interactive Citation Hub**: [https://yuxuan.world/citation/](https://yuxuan.world/citation/)
 - **Source Repository**: [https://github.com/reacher-z/citation](https://github.com/reacher-z/citation)
 - **Author Homepage**: [https://yuxuan.world](https://yuxuan.world)
 - **X / Twitter**: [@ReacherZhang](https://x.com/ReacherZhang)
@@ -154,7 +154,7 @@ If you use this corpus or cite papers from this collection, please cite the indi
   author={Zhang, Yuxuan},
   year={2026},
   howpublished={Hugging Face Datasets \& GitHub},
-  url={https://reacher-z.github.io/citation/},
+  url={https://yuxuan.world/citation/},
   note={Source repository: https://github.com/reacher-z/citation}
 }
 ```

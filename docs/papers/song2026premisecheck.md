@@ -8,7 +8,7 @@
 - **DOI:** https://doi.org/10.48550/arxiv.2610.21046
 - **PDF:** https://arxiv.org/pdf/2610.21046.pdf
 - **Source Code:** https://github.com/OpenLAIR/PremiseCheck
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/song2026premisecheck.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/song2026premisecheck.html
 - **Topics:** Scientific AI, Peer Review & Academic Workflows, Agent Benchmarks & Real-World Evaluation
 
 ## Abstract

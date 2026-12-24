@@ -8,7 +8,7 @@
 - **DOI:** https://doi.org/10.48550/arxiv.2608.14015
 - **PDF:** https://arxiv.org/pdf/2608.14015.pdf
 - **Project Page:** https://fyycs.github.io/medclaw/
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/fan2026medclaw.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/fan2026medclaw.html
 - **Topics:** Medical Imaging, Surgical Video, 3D Graphics & Visual Representation, Self-Evolving Agents & Agent Harnesses, Multimodal Video, Image Synthesis & Visual Evaluation
 
 ## Abstract

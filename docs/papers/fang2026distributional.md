@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2607.15933
 - **DOI:** https://doi.org/10.48550/arxiv.2607.15933
 - **PDF:** https://arxiv.org/pdf/2607.15933.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/fang2026distributional.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/fang2026distributional.html
 - **Topics:** Multimodal Video, Image Synthesis & Visual Evaluation
 
 ## Abstract

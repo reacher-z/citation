@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2609.36388
 - **DOI:** https://doi.org/10.48550/arxiv.2609.36388
 - **PDF:** https://arxiv.org/pdf/2609.36388.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/jin2026persona.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/jin2026persona.html
 - **Topics:** Post-Training, Reward Modeling & Reasoning
 
 ## Abstract

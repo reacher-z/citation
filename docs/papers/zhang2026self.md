@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2609.34151
 - **DOI:** https://doi.org/10.48550/arxiv.2609.34151
 - **PDF:** https://arxiv.org/pdf/2609.34151.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/zhang2026self.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/zhang2026self.html
 - **Topics:** Self-Evolving Agents & Agent Harnesses, Retrieval, Embeddings, Agent Memory & Data Curation
 
 ## Abstract

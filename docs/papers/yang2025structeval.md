@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2505.20139
 - **DOI:** https://doi.org/10.48550/arxiv.2505.20139
 - **PDF:** https://arxiv.org/pdf/2505.20139.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/yang2025structeval.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/yang2025structeval.html
 - **Topics:** Agent Benchmarks & Real-World Evaluation
 
 ## Abstract

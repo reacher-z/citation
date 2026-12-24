@@ -8,7 +8,7 @@
 - **DOI:** https://doi.org/10.20944/preprints202611.0407.v1
 - **PDF:** https://arxiv.org/pdf/2611.03743.pdf
 - **Source Code:** https://github.com/XMUDeepLIT/EvoMemState
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/xiang2026evomemstate.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/xiang2026evomemstate.html
 - **Topics:** Retrieval, Embeddings, Agent Memory & Data Curation, Self-Evolving Agents & Agent Harnesses
 
 ## Abstract

@@ -1,0 +1,4651 @@
+[
+  {
+    "id": "zhang2026websitebench",
+    "type": "article-journal",
+    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+    "author": [
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yiwen",
+        "family": "Xie"
+      },
+      {
+        "given": "Haoxiang",
+        "family": "Cao"
+      },
+      {
+        "given": "Shaoyong",
+        "family": "Li"
+      },
+      {
+        "given": "Hao",
+        "family": "Zhang"
+      },
+      {
+        "given": "Dingjie",
+        "family": "Song"
+      },
+      {
+        "given": "Junwen",
+        "family": "Miao"
+      },
+      {
+        "given": "Tianlin",
+        "family": "Qu"
+      },
+      {
+        "given": "Xinyang",
+        "family": "Bai"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Wu"
+      },
+      {
+        "given": "Jiarong",
+        "family": "Liang"
+      },
+      {
+        "given": "Songcheng",
+        "family": "Cai"
+      },
+      {
+        "given": "Qiulin",
+        "family": "Shang"
+      },
+      {
+        "given": "Qiqi",
+        "family": "Lin"
+      },
+      {
+        "given": "Rui-Jie",
+        "family": "Zhu"
+      },
+      {
+        "given": "Cong",
+        "family": "Wei"
+      },
+      {
+        "given": "Ruoxi",
+        "family": "Ning"
+      },
+      {
+        "given": "Ziyang",
+        "family": "Wu"
+      },
+      {
+        "given": "Yubo",
+        "family": "Wang"
+      },
+      {
+        "given": "Cheng",
+        "family": "Luo"
+      },
+      {
+        "given": "Haowen",
+        "family": "Xue"
+      },
+      {
+        "given": "Yanfu",
+        "family": "Chen"
+      },
+      {
+        "given": "Yulin",
+        "family": "Qiu"
+      },
+      {
+        "given": "Liya",
+        "family": "Zhu"
+      },
+      {
+        "given": "Zonglin",
+        "family": "Wu"
+      },
+      {
+        "given": "Yipeng",
+        "family": "Zhu"
+      },
+      {
+        "given": "Xinrui",
+        "family": "Qin"
+      },
+      {
+        "given": "Xiangchao",
+        "family": "Chen"
+      },
+      {
+        "given": "Zelin",
+        "family": "Zhao"
+      },
+      {
+        "given": "Zining",
+        "family": "Huang"
+      },
+      {
+        "given": "Yueyang",
+        "family": "Wang"
+      },
+      {
+        "given": "Zehao",
+        "family": "Jin"
+      },
+      {
+        "given": "Wenlong",
+        "family": "Deng"
+      },
+      {
+        "given": "Jingyuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Mingyang",
+        "family": "Gao"
+      },
+      {
+        "given": "Jingzhe",
+        "family": "Ding"
+      },
+      {
+        "given": "Xingwei",
+        "family": "Qu"
+      },
+      {
+        "given": "Jiajun",
+        "family": "Shi"
+      },
+      {
+        "given": "Keming",
+        "family": "Wu"
+      },
+      {
+        "given": "Ziyan",
+        "family": "Jiang"
+      },
+      {
+        "given": "Weicheng",
+        "family": "Gu"
+      },
+      {
+        "given": "Xian",
+        "family": "Wu"
+      },
+      {
+        "given": "Xueguang",
+        "family": "Ma"
+      },
+      {
+        "given": "Wentao",
+        "family": "Ma"
+      },
+      {
+        "given": "Yi",
+        "family": "Lu"
+      },
+      {
+        "given": "Yuyu",
+        "family": "Zhang"
+      },
+      {
+        "given": "Jimmy",
+        "family": "Lin"
+      },
+      {
+        "given": "Haodong",
+        "family": "Duan"
+      },
+      {
+        "given": "Rui",
+        "family": "Meng"
+      },
+      {
+        "given": "Ge",
+        "family": "Zhang"
+      },
+      {
+        "given": "Dongfu",
+        "family": "Jiang"
+      },
+      {
+        "given": "Wenhu",
+        "family": "Chen"
+      },
+      {
+        "given": "Ping",
+        "family": "Nie"
+      },
+      {
+        "given": "Shen",
+        "family": "Yan"
+      },
+      {
+        "given": "Kelsey R.",
+        "family": "Allen"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2612.39766",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2612.39766",
+    "DOI": "10.48550/arXiv.2612.39766",
+    "abstract": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/"
+  },
+  {
+    "id": "lu2026omni2vec",
+    "type": "article-journal",
+    "title": "Omni2Vec: From Omni-Modal Language Models to Unified Embeddings",
+    "author": [
+      {
+        "given": "Xuan",
+        "family": "Lu"
+      },
+      {
+        "given": "Haohang",
+        "family": "Huang"
+      },
+      {
+        "given": "Qiang",
+        "family": "Li"
+      },
+      {
+        "given": "Weixiong",
+        "family": "Lin"
+      },
+      {
+        "given": "Anhao",
+        "family": "Zhao"
+      },
+      {
+        "given": "Junlong",
+        "family": "Tong"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Rui",
+        "family": "Meng"
+      },
+      {
+        "given": "Xiaoyu",
+        "family": "Shen"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2612.09747",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2612.09747",
+    "DOI": "10.48550/arxiv.2612.09747",
+    "abstract": "Recent advances in omni-modal large language models (Omni LLMs) offer unprecedented opportunities for learning unified representations across text, images, videos, and audio. However, how to effectively transfer their capabilities into general-purpose embedding models remains underexplored. We introduce Omni2Vec, the first fully open framework for transforming Omni LLMs into unified embedding models for any-to-any multimodal retrieval. Our training recipe combines balanced data exposure, source-homogeneous batching, and multi-positive contrastive learning to accommodate heterogeneous retrieval tasks. Using approximately three million training exposures exclusively from public datasets, Omni2Vec achieves an overall score of 54.7 across 190 tasks on MMEB-V3, outperforming all baselines in our public-data and comparable-scale evaluation. Through systematic experiments, we characterize the interplay between data and model scaling and identify effective strategies for training omni-modal embeddings, including KL distillation, which yields a 3.27-point improvement on video tasks under a matched training budget. Comparisons with models trained on substantially larger corpora suggest considerable potential for further scaling. Beyond semantic alignment, we demonstrate that target-modality preferences can be effectively controlled through lightweight query calibration without modifying the encoder or candidate index. We release the complete training and evaluation pipeline, including data construction recipes, training data, training logs, intermediate checkpoints, model weights, and comprehensive evaluation results, providing a fully reproducible foundation for future research on omni-modal embeddings. Code and models are available at https://github.com/EIT-NLP/Omni2Vec"
+  },
+  {
+    "id": "cao2026longbanana",
+    "type": "article-journal",
+    "title": "LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis",
+    "author": [
+      {
+        "given": "Haoxiang",
+        "family": "Cao"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Penghui",
+        "family": "Du"
+      },
+      {
+        "given": "Bo",
+        "family": "Li"
+      },
+      {
+        "given": "Jiajiong",
+        "family": "Cao"
+      },
+      {
+        "given": "Yingying",
+        "family": "Fan"
+      },
+      {
+        "given": "Zimeng",
+        "family": "Wu"
+      },
+      {
+        "given": "Yifu",
+        "family": "Luo"
+      },
+      {
+        "given": "Mingzhe",
+        "family": "Zheng"
+      },
+      {
+        "given": "Junwen",
+        "family": "Miao"
+      },
+      {
+        "given": "Huaisong",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yang",
+        "family": "Yao"
+      },
+      {
+        "given": "Yu",
+        "family": "Wang"
+      },
+      {
+        "given": "Dongfu",
+        "family": "Jiang"
+      },
+      {
+        "given": "Ping",
+        "family": "Nie"
+      },
+      {
+        "given": "Wenhu",
+        "family": "Chen"
+      },
+      {
+        "given": "Chaoqun",
+        "family": "Wang"
+      },
+      {
+        "given": "Changqian",
+        "family": "Yu"
+      },
+      {
+        "given": "Kelsey R.",
+        "family": "Allen"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2611.06856",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "NeurIPS 2026 (Evaluations and Datasets Track)",
+    "DOI": "10.48550/arxiv.2611.06856",
+    "abstract": "We introduce LongBanana, to our knowledge the first expert-designed and expert-verified benchmark for long-context multi-reference image synthesis in the age of agent-driven image generation. The task requires retrieving dispersed visual evidence, rejecting distractors, binding entities and relations, and composing one coherent final image from multiple references. LongBanana contains 90 carefully designed tasks organized by a 3-by-3 taxonomy; each task includes about 32 reference images, 20 constraints, and 50 evaluation items, yielding 4,670 expert-specified atomic evaluation items in total. Its graph-grounded evaluation design instantiates each task with reference images and an entity-relation graph, then converts node, edge, and whole-graph obligations into checklist items for Content Fidelity, Relational Binding, and Global Constraint Satisfaction. Reviewed expert labels include a 15% double-labeled subset with 89.4% exact agreement and 0.83 quadratic weighted kappa. We further introduce LongBanana-Gen, an agent-harness framework for long-horizon image generation; experiments show that minimal agent harnesses improve over direct generation, while a ReAct-Plan-Exec-Reflect (RPR) workflow yields harness-dependent gains by strengthening evidence grounding and repair. Together, LongBanana provides an auditable testbed for measuring dense visual evidence use and a shared target for developing stronger agent-driven image-generation systems. Code and data are available at the project page: https://long-banana.com/."
+  },
+  {
+    "id": "zheng2026emoreward",
+    "type": "article-journal",
+    "title": "EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL",
+    "author": [
+      {
+        "given": "Mingzhe",
+        "family": "Zheng"
+      },
+      {
+        "given": "Yue",
+        "family": "Wu"
+      },
+      {
+        "given": "Jing",
+        "family": "Tan"
+      },
+      {
+        "given": "Chang",
+        "family": "Zou"
+      },
+      {
+        "given": "Dengyang",
+        "family": "Jiang"
+      },
+      {
+        "given": "Zeyue",
+        "family": "Tian"
+      },
+      {
+        "given": "Xuanhua",
+        "family": "He"
+      },
+      {
+        "given": "Ryan",
+        "family": "Xu"
+      },
+      {
+        "given": "Yunyang",
+        "family": "Ge"
+      },
+      {
+        "given": "Sihui",
+        "family": "Ji"
+      },
+      {
+        "given": "Yunlong",
+        "family": "Lin"
+      },
+      {
+        "given": "Kaihang",
+        "family": "Pan"
+      },
+      {
+        "given": "Hongru",
+        "family": "Yan"
+      },
+      {
+        "given": "Sixiang",
+        "family": "Chen"
+      },
+      {
+        "given": "Dianyi",
+        "family": "Wang"
+      },
+      {
+        "given": "Julian",
+        "family": "Zhang"
+      },
+      {
+        "given": "Weijie",
+        "family": "Kong"
+      },
+      {
+        "given": "Changlin",
+        "family": "Li"
+      },
+      {
+        "given": "Lanqing",
+        "family": "Guo"
+      },
+      {
+        "given": "Zhao",
+        "family": "Zhong"
+      },
+      {
+        "given": "Qifeng",
+        "family": "Chen"
+      },
+      {
+        "given": "Harry",
+        "family": "Yang"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2611.06518",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2611.06518",
+    "DOI": "10.48550/arxiv.2611.06518",
+    "abstract": "Group Relative Policy Optimization (GRPO) has advanced generative model post-training in verifiable domains such as code and mathematics, but evaluating video quality, especially emotional expression, often depends on subjective aesthetics and has no uniquely correct target. Existing approaches typically rely on fixed rewards for visual quality, motion quality, and text alignment that poorly capture emotional intent and can invite reward hacking, while RLHF is difficult to scale and subject to individual aesthetic differences that complicate the calibration of facial, body motion, and chromatic cues across narrative contexts. We introduce EmoReward, a new self-evolving training mechanism that distills evidence reliability from reward traces collected during an actual training run to adaptively guide multi-reward weight allocation in subsequent training by determining which emotional evidence to trust and how much to weight it. EmoReward first plans specific grounding cues from the emotional prompt to guide evaluation, then uses heterogeneous signal primitives to score the generated video during the act stage. Reflective Reward Gating calibrates their contributions through instance-level gates for phase, face confidence, conflict, and subtlety, then renormalizes weights over the active set to produce the sample's fused reward. RewardMemory then estimates each primitive's reliability from rollout scores and outcomes within each emotional regime in the finished training run, then fixes bounded multipliers that calibrate fusion weights in the next training run without updating reward models. Experiments on HunyuanVideo 1.5 show improvements across multiple RL algorithms and compare EmoReward with other agentic reward methods under SAGE-GRPO. Ablations and transfer experiments on SD 3.5 and FLUX further support adaptive reward calibration for visual generation."
+  },
+  {
+    "id": "xiang2026evomemstate",
+    "type": "article-journal",
+    "title": "EvoMemState: Evolving Memory State for Personal Agents",
+    "author": [
+      {
+        "given": "Zhishang",
+        "family": "Xiang"
+      },
+      {
+        "given": "Yunbo",
+        "family": "Tang"
+      },
+      {
+        "given": "Zhongqiao",
+        "family": "Liu"
+      },
+      {
+        "given": "Junkai",
+        "family": "Chen"
+      },
+      {
+        "given": "Zerui",
+        "family": "Chen"
+      },
+      {
+        "given": "Qingguo",
+        "family": "Hu"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "William",
+        "family": "Grant"
+      },
+      {
+        "given": "Qinggang",
+        "family": "Zhang"
+      },
+      {
+        "given": "Jinsong",
+        "family": "Su"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2611.03743",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2611.03743",
+    "DOI": "10.20944/preprints202611.0407.v1",
+    "abstract": "Long-term memory enables large language model (LLM) agents to provide continuous personalized assistance by retaining user information across interactions. Existing systems support this process through fact extraction, organization, updating, and retrieval, but largely maintain memories as independent facts. This fact-centric paradigm may overlook how new facts update, constrain, or conflict with earlier ones, while leaving their applicability, role, and priority for the current request implicit. In this paper, we introduce EvoMemState, a state-centric framework that augments persistent facts with two complementary states: Relational States that capture how facts remain valid and relate to one another as memory evolves, and a Reasoning State that determines how these facts should be applied to the current request. Specifically, EvoMemState consists of three key components: (i) Ontology-Guided Memory State Induction extracts Persistent Facts and constructs Relational States that maintain their validity, scope, and evolving relations. (ii) RL-Based State Evolution internalizes memory-use experience into a policy through reinforcement learning to generate a request-specific Reasoning State. (iii) State-Aware Reasoning then combines the relevant facts with their Relational States and the generated Reasoning State to guide the personal agent. Extensive experiments on long-term dialogue and memory-use benchmarks demonstrate consistent improvements over existing memory systems in retrieval completeness and memory-grounded response accuracy. Our code and implementation details are available at https://github.com/XMUDeepLIT/EvoMemState.git."
+  },
+  {
+    "id": "wang2026webharbor",
+    "type": "article-journal",
+    "title": "WebHarbor: Docking Real Websites for Evolving GUI Agent Environments",
+    "author": [
+      {
+        "given": "Zhaoyang",
+        "family": "Wang"
+      },
+      {
+        "given": "Qianhui",
+        "family": "Wu"
+      },
+      {
+        "given": "Boyu",
+        "family": "Gou"
+      },
+      {
+        "given": "Demi",
+        "family": "Wang"
+      },
+      {
+        "given": "Jiacheng",
+        "family": "Zhang"
+      },
+      {
+        "given": "Peichun",
+        "family": "Hua"
+      },
+      {
+        "given": "Qize",
+        "family": "Li"
+      },
+      {
+        "given": "Shi",
+        "family": "Qiu"
+      },
+      {
+        "given": "Yifan",
+        "family": "Jiang"
+      },
+      {
+        "given": "Yifan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Zexu",
+        "family": "Jin"
+      },
+      {
+        "given": "Baolin",
+        "family": "Peng"
+      },
+      {
+        "given": "Bolin",
+        "family": "Shen"
+      },
+      {
+        "given": "Chetan",
+        "family": "Bansal"
+      },
+      {
+        "given": "Dehan",
+        "family": "Kong"
+      },
+      {
+        "given": "Deren",
+        "family": "Lei"
+      },
+      {
+        "given": "Dongshen",
+        "family": "Peng"
+      },
+      {
+        "given": "Fengqing",
+        "family": "Jiang"
+      },
+      {
+        "given": "Hao",
+        "family": "Cheng"
+      },
+      {
+        "given": "Haoqing",
+        "family": "Wang"
+      },
+      {
+        "given": "Jiaming",
+        "family": "Shan"
+      },
+      {
+        "given": "Jicheng",
+        "family": "Wang"
+      },
+      {
+        "given": "Jingguang",
+        "family": "Zhou"
+      },
+      {
+        "given": "Jixuan",
+        "family": "He"
+      },
+      {
+        "given": "Kaide",
+        "family": "Zeng"
+      },
+      {
+        "given": "Kangyu",
+        "family": "Zhu"
+      },
+      {
+        "given": "Lama",
+        "family": "Moukheiber"
+      },
+      {
+        "given": "Mufan",
+        "family": "Qiu"
+      },
+      {
+        "given": "Peng",
+        "family": "Xia"
+      },
+      {
+        "given": "Qihan",
+        "family": "Sun"
+      },
+      {
+        "given": "Qingwei",
+        "family": "Lin"
+      },
+      {
+        "given": "Qiushi",
+        "family": "Sun"
+      },
+      {
+        "given": "Ruichen",
+        "family": "Zhang"
+      },
+      {
+        "given": "Shuqing",
+        "family": "Luo"
+      },
+      {
+        "given": "Si",
+        "family": "Qin"
+      },
+      {
+        "given": "Sicheng",
+        "family": "Fan"
+      },
+      {
+        "given": "Tao",
+        "family": "Xiong"
+      },
+      {
+        "given": "Wenlin",
+        "family": "Yao"
+      },
+      {
+        "given": "Xinyu",
+        "family": "Zhang"
+      },
+      {
+        "given": "Xinyue",
+        "family": "Zeng"
+      },
+      {
+        "given": "Xuanrui",
+        "family": "Li"
+      },
+      {
+        "given": "Xuchao",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yian",
+        "family": "Wang"
+      },
+      {
+        "given": "Yichao",
+        "family": "Liu"
+      },
+      {
+        "given": "Yiming",
+        "family": "Liang"
+      },
+      {
+        "given": "Yiyang",
+        "family": "Zhou"
+      },
+      {
+        "given": "Yizhu",
+        "family": "Jiao"
+      },
+      {
+        "given": "Yuetai",
+        "family": "Li"
+      },
+      {
+        "given": "Yurun",
+        "family": "Chen"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Zheyuan",
+        "family": "Yang"
+      },
+      {
+        "given": "Zhiyuan",
+        "family": "Yao"
+      },
+      {
+        "given": "Zhongyang",
+        "family": "Li"
+      },
+      {
+        "given": "Zihao",
+        "family": "Li"
+      },
+      {
+        "given": "Zili",
+        "family": "Wang"
+      },
+      {
+        "given": "Jianfeng",
+        "family": "Gao"
+      },
+      {
+        "given": "Huaxiu",
+        "family": "Yao"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2611.03634",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2611.03634",
+    "DOI": "10.48550/arxiv.2611.03634",
+    "abstract": "GUI web agents require realistic and interactive environments that remain stable during both evaluation and training. Live website evaluation suffers from changing content, access restrictions, and limited coverage of authenticated workflows, while existing synthetic environments for training often lack functional depth and visual fidelity. We propose WebHarbor, a suite of 153 executable and dockerized website environments that faithfully reconstruct the visual interfaces, content, and functional workflows of real-world web services under deterministic control. We build WebHarbor through task-driven human-agent collaboration, where environments evolve as new tasks expand their functional scope, coding agents implement the required changes, and human contributors audit visual fidelity, functional correctness, and task validity. The resulting suite comprises 3,518 tasks spanning multi-step and post-authentication workflows, where existing works often fail to cover. Beyond reliable evaluation, WebHarbor provides high-fidelity synthetic web environments for cost-efficient reinforcement learning (RL). We demonstrate that a Qwen 4B-level GUI agent trained with RL in WebHarbor generalizes to unseen tasks and performs competitively with leading open-source GUI web agents across four benchmarks. The code and data are publicly available at https://github.com/aiming-lab/WebHarbor."
+  },
+  {
+    "id": "liang2026rege",
+    "type": "article-journal",
+    "title": "ReGE: Stronger Agents through Experience Synthesis",
+    "author": [
+      {
+        "given": "Jiarong",
+        "family": "Liang"
+      },
+      {
+        "given": "Yubo",
+        "family": "Wang"
+      },
+      {
+        "given": "Zijie",
+        "family": "Liu"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Ping",
+        "family": "Nie"
+      },
+      {
+        "given": "Wenhu",
+        "family": "Chen"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2610.33861",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2610.33861",
+    "DOI": "10.48550/arxiv.2610.33861",
+    "abstract": "Repeated attempts at interactive tasks uncover facts, useful operations, and failures that can inform subsequent execution. We introduce ReGE, a framework for turning this recorded experience into guidance for a fresh attempt. Its main implementation, ReGE-Syn, uses a single coach call to jointly synthesize bounded execution records and available artifacts into self-contained guidance, connecting task-specific findings with proposed actions and relevant pitfalls. A student starts from the task's initial environment state and adapts this guidance to current observations. Source generation, synthesis, and student execution use the same base model, without parameter updates or a stronger teacher. Across four benchmarks, ReGE improves accuracy by an average of 9.9 percentage points for GPT and 8.8 percentage points for Claude compared with unguided execution. On matched BrowseComp-Plus subsets, ReGE-Syn reduces guidance-construction tokens by 98.2% on GPT and 95.5% on Claude relative to adapted AggAgent, with observed success. Combined construction and execution tokens decrease by 15.7% and 35.4%, respectively, counting input plus output and excluding source generation. BrowseComp-Plus ablations further associate access to process information with fewer student steps and show that joint synthesis produces substantially shorter guidance than Direct history or Independent summaries, with observed success. These results demonstrate how agents can use their own recorded experience to improve subsequent task completion, and suggest a low-cost way to consolidate the execution records of parallel agent systems such as agent swarms."
+  },
+  {
+    "id": "yang2026iquest",
+    "type": "article-journal",
+    "title": "IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems",
+    "author": [
+      {
+        "given": "A. Jian",
+        "family": "Yang"
+      },
+      {
+        "given": "An",
+        "family": "Huang"
+      },
+      {
+        "given": "Bo",
+        "family": "Dan"
+      },
+      {
+        "given": "Chen",
+        "family": "Mu"
+      },
+      {
+        "given": "Chengran",
+        "family": "Yang"
+      },
+      {
+        "given": "Chuan",
+        "family": "Shi"
+      },
+      {
+        "given": "Feng",
+        "family": "Chang"
+      },
+      {
+        "given": "Hongxin",
+        "family": "Li"
+      },
+      {
+        "given": "Hongyuan",
+        "family": "Tao"
+      },
+      {
+        "given": "Jinxing",
+        "family": "Zhang"
+      },
+      {
+        "given": "Jujie",
+        "family": "He"
+      },
+      {
+        "given": "Kun",
+        "family": "Wang"
+      },
+      {
+        "given": "Lin",
+        "family": "Jing"
+      },
+      {
+        "given": "Ming",
+        "family": "Yang"
+      },
+      {
+        "given": "Qicheng",
+        "family": "Hu"
+      },
+      {
+        "given": "Renyuan",
+        "family": "Li"
+      },
+      {
+        "given": "Shark",
+        "family": "Liu"
+      },
+      {
+        "given": "Shawn",
+        "family": "Guo"
+      },
+      {
+        "given": "Shi",
+        "family": "Qing"
+      },
+      {
+        "given": "Shi",
+        "family": "Zhong"
+      },
+      {
+        "given": "Tianyu",
+        "family": "Zheng"
+      },
+      {
+        "given": "Wei",
+        "family": "Liu"
+      },
+      {
+        "given": "Wei",
+        "family": "Zhang"
+      },
+      {
+        "given": "Wenrui",
+        "family": "Cai"
+      },
+      {
+        "given": "Wenxiao",
+        "family": "Chen"
+      },
+      {
+        "given": "Xuxing",
+        "family": "Chen"
+      },
+      {
+        "given": "Yan",
+        "family": "Xing"
+      },
+      {
+        "given": "Yi",
+        "family": "Xing"
+      },
+      {
+        "given": "Yifan",
+        "family": "Luo"
+      },
+      {
+        "given": "Yiran",
+        "family": "Xing"
+      },
+      {
+        "given": "Yizhi",
+        "family": "Li"
+      },
+      {
+        "given": "Yongsheng",
+        "family": "Kang"
+      },
+      {
+        "given": "Yucheng",
+        "family": "Ding"
+      },
+      {
+        "given": "Yue",
+        "family": "Song"
+      },
+      {
+        "given": "Yun",
+        "family": "Qing"
+      },
+      {
+        "given": "Yunqi",
+        "family": "Liu"
+      },
+      {
+        "given": "Zelong",
+        "family": "Huang"
+      },
+      {
+        "given": "Zhengmao",
+        "family": "Ye"
+      },
+      {
+        "given": "Zhentao",
+        "family": "Fan"
+      },
+      {
+        "given": "Zhiteng",
+        "family": "Li"
+      },
+      {
+        "given": "Ziling",
+        "family": "Huang"
+      },
+      {
+        "given": "Bihong",
+        "family": "Tang"
+      },
+      {
+        "given": "Bingli",
+        "family": "Wang"
+      },
+      {
+        "given": "Ce",
+        "family": "Jun"
+      },
+      {
+        "given": "Changhao",
+        "family": "Chen"
+      },
+      {
+        "given": "Chen",
+        "family": "Hu"
+      },
+      {
+        "given": "Chen",
+        "family": "Xiao"
+      },
+      {
+        "given": "Chi",
+        "family": "Liu"
+      },
+      {
+        "given": "Chunjiang",
+        "family": "Ge"
+      },
+      {
+        "given": "Danyang",
+        "family": "Li"
+      },
+      {
+        "given": "Deyang",
+        "family": "Kong"
+      },
+      {
+        "given": "Dian",
+        "family": "Qi"
+      },
+      {
+        "given": "Ding",
+        "family": "Tan"
+      },
+      {
+        "given": "Evan",
+        "family": "Yang"
+      },
+      {
+        "given": "Fanglin",
+        "family": "Xu"
+      },
+      {
+        "given": "Fei",
+        "family": "Bai"
+      },
+      {
+        "given": "Gang",
+        "family": "Liu"
+      },
+      {
+        "given": "Guochang",
+        "family": "Li"
+      },
+      {
+        "given": "Hao",
+        "family": "Tang"
+      },
+      {
+        "given": "Haoran",
+        "family": "Feng"
+      },
+      {
+        "given": "Haowen",
+        "family": "Wang"
+      },
+      {
+        "given": "Huahao",
+        "family": "Hu"
+      },
+      {
+        "given": "Huanjin",
+        "family": "Yao"
+      },
+      {
+        "given": "Huatong",
+        "family": "Song"
+      },
+      {
+        "given": "Jia",
+        "family": "Deng"
+      },
+      {
+        "given": "Jiajun",
+        "family": "Wu"
+      },
+      {
+        "given": "Jialiang",
+        "family": "Cheng"
+      },
+      {
+        "given": "Jiayi",
+        "family": "Liang"
+      },
+      {
+        "given": "Jiayi",
+        "family": "Wu"
+      },
+      {
+        "given": "Jie",
+        "family": "Deng"
+      },
+      {
+        "given": "Jiejun",
+        "family": "Tan"
+      },
+      {
+        "given": "Jing",
+        "family": "Yang"
+      },
+      {
+        "given": "Jingda",
+        "family": "Xu"
+      },
+      {
+        "given": "Junhang",
+        "family": "Cheng"
+      },
+      {
+        "given": "Junxiao",
+        "family": "Liu"
+      },
+      {
+        "given": "Kai",
+        "family": "Lv"
+      },
+      {
+        "given": "Kaixiang",
+        "family": "Pan"
+      },
+      {
+        "given": "Kecheng",
+        "family": "Lu"
+      },
+      {
+        "given": "Kun",
+        "family": "Zeng"
+      },
+      {
+        "given": "Kun",
+        "family": "Zheng"
+      },
+      {
+        "given": "Kunbo",
+        "family": "Ding"
+      },
+      {
+        "given": "Liang",
+        "family": "Qiu"
+      },
+      {
+        "given": "Lingyi",
+        "family": "Sun"
+      },
+      {
+        "given": "Luan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Mengxiao",
+        "family": "Lv"
+      },
+      {
+        "given": "Ning",
+        "family": "Dong"
+      },
+      {
+        "given": "Pei",
+        "family": "Wang"
+      },
+      {
+        "given": "Peng",
+        "family": "Zhang"
+      },
+      {
+        "given": "Qingsong",
+        "family": "Cai"
+      },
+      {
+        "given": "Qixiang",
+        "family": "Yin"
+      },
+      {
+        "given": "Qiyao",
+        "family": "Wang"
+      },
+      {
+        "given": "Renbiao",
+        "family": "Liu"
+      },
+      {
+        "given": "Renfei",
+        "family": "Dang"
+      },
+      {
+        "given": "Ruihang",
+        "family": "Li"
+      },
+      {
+        "given": "Ruirui",
+        "family": "Huang"
+      },
+      {
+        "given": "Shanhui",
+        "family": "Yin"
+      },
+      {
+        "given": "Shen",
+        "family": "Jian"
+      },
+      {
+        "given": "Shengjie",
+        "family": "Fang"
+      },
+      {
+        "given": "Shikai",
+        "family": "Li"
+      },
+      {
+        "given": "Shinan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Shiqi",
+        "family": "Chen"
+      },
+      {
+        "given": "Shuai",
+        "family": "Liu"
+      },
+      {
+        "given": "Shuangqi",
+        "family": "Li"
+      },
+      {
+        "given": "Shuo",
+        "family": "Tang"
+      },
+      {
+        "given": "Shuqing",
+        "family": "Deng"
+      },
+      {
+        "given": "Sijin",
+        "family": "Hao"
+      },
+      {
+        "given": "Siwei",
+        "family": "Wu"
+      },
+      {
+        "given": "Siyue",
+        "family": "Wang"
+      },
+      {
+        "given": "Tao",
+        "family": "Hai"
+      },
+      {
+        "given": "Tao",
+        "family": "Ren"
+      },
+      {
+        "given": "TingYang",
+        "family": "Chen"
+      },
+      {
+        "given": "Wei",
+        "family": "Shao"
+      },
+      {
+        "given": "Weicheng",
+        "family": "Gu"
+      },
+      {
+        "given": "Weihan",
+        "family": "Peng"
+      },
+      {
+        "given": "Wenlong",
+        "family": "Miao"
+      },
+      {
+        "given": "Xavier",
+        "family": "Yu"
+      },
+      {
+        "given": "Xiangyuan",
+        "family": "Ji"
+      },
+      {
+        "given": "Xiaocheng",
+        "family": "Li"
+      },
+      {
+        "given": "Xiaodong",
+        "family": "Huang"
+      },
+      {
+        "given": "Xiaohan",
+        "family": "Ge"
+      },
+      {
+        "given": "Xiaoxiang",
+        "family": "Shi"
+      },
+      {
+        "given": "Xiaoyang",
+        "family": "Zhang"
+      },
+      {
+        "given": "Xiaoyu",
+        "family": "Yang"
+      },
+      {
+        "given": "Xidong",
+        "family": "Wang"
+      },
+      {
+        "given": "Xin",
+        "family": "Li"
+      },
+      {
+        "given": "Xinyu",
+        "family": "Tang"
+      },
+      {
+        "given": "Xiyuan",
+        "family": "Yang"
+      },
+      {
+        "given": "Xudong",
+        "family": "Ma"
+      },
+      {
+        "given": "Ya",
+        "family": "Tong"
+      },
+      {
+        "given": "Yachao",
+        "family": "Wang"
+      },
+      {
+        "given": "Yang",
+        "family": "Tian"
+      },
+      {
+        "given": "Yaxin",
+        "family": "Du"
+      },
+      {
+        "given": "Yeli",
+        "family": "Ruan"
+      },
+      {
+        "given": "Yi",
+        "family": "Wang"
+      },
+      {
+        "given": "Yi",
+        "family": "Yu"
+      },
+      {
+        "given": "Yibin",
+        "family": "Feng"
+      },
+      {
+        "given": "Yibo",
+        "family": "Tan"
+      },
+      {
+        "given": "Yihang",
+        "family": "Wang"
+      },
+      {
+        "given": "Yiming",
+        "family": "Ju"
+      },
+      {
+        "given": "Yinda",
+        "family": "Chen"
+      },
+      {
+        "given": "Yinda",
+        "family": "Chen"
+      },
+      {
+        "given": "Yingjie",
+        "family": "Du"
+      },
+      {
+        "given": "Yiwei",
+        "family": "Liu"
+      },
+      {
+        "given": "Yizhi",
+        "family": "Zhou"
+      },
+      {
+        "given": "Yuan",
+        "family": "Wei"
+      },
+      {
+        "given": "Yuli",
+        "family": "Chen"
+      },
+      {
+        "given": "Yuqi",
+        "family": "Zhu"
+      },
+      {
+        "given": "Yuwen",
+        "family": "Li"
+      },
+      {
+        "given": "Yuxi",
+        "family": "Dong"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yuyang",
+        "family": "Song"
+      },
+      {
+        "given": "Zhange",
+        "family": "Zhang"
+      },
+      {
+        "given": "Zhaohan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Zhaoyi",
+        "family": "Li"
+      },
+      {
+        "given": "Zhen",
+        "family": "Zhang"
+      },
+      {
+        "given": "Zhengbo",
+        "family": "Zhang"
+      },
+      {
+        "given": "Zhihang",
+        "family": "Hu"
+      },
+      {
+        "given": "Zhiwei",
+        "family": "Yu"
+      },
+      {
+        "given": "Zhixin",
+        "family": "Xie"
+      },
+      {
+        "given": "Zhiyu",
+        "family": "Chen"
+      },
+      {
+        "given": "Zhizhao",
+        "family": "Luo"
+      },
+      {
+        "given": "Zhongyuan",
+        "family": "Wu"
+      },
+      {
+        "given": "Zhou",
+        "family": "Fang"
+      },
+      {
+        "given": "Zhu",
+        "family": "Lin"
+      },
+      {
+        "given": "Zhuocheng",
+        "family": "Gong"
+      },
+      {
+        "given": "Zixi",
+        "family": "Zhao"
+      },
+      {
+        "given": "Ziyang",
+        "family": "Zeng"
+      },
+      {
+        "given": "Ziyi",
+        "family": "Wang"
+      },
+      {
+        "given": "Ziyu",
+        "family": "Zhao"
+      },
+      {
+        "given": "Ran",
+        "family": "Tao"
+      },
+      {
+        "given": "Mingjie",
+        "family": "Tang"
+      },
+      {
+        "given": "Chuan",
+        "family": "Hao"
+      },
+      {
+        "given": "Peihao",
+        "family": "Wu"
+      },
+      {
+        "given": "Jianzhou",
+        "family": "Wang"
+      },
+      {
+        "given": "Nan",
+        "family": "Jiang"
+      },
+      {
+        "given": "Yuan",
+        "family": "Zhi"
+      },
+      {
+        "given": "Bryan",
+        "family": "Dai"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2610.30949",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2610.30949",
+    "DOI": "10.48550/arxiv.2610.30949",
+    "abstract": "We present IQuest-Q1, a sparse Mixture-of-Experts (MoE) agentic foundation model with 320B total parameters (15B activated). IQuest-Q1 is developed through a three-stage process: (1) stable and efficient pre-training, combining Stable SplitNorm, Muon, and muP with a two-stage curriculum whose second stage increases the coding-data mixture, preserving a wide stability margin between safe and optimal learning rates; (2) fine-grained mid-training, expanding the data mixture across domains and formats and progressively extending the context; and (3) multi-scaffold with multi-version post-training, combining SFT, domain-specialized RL, and MOPD across various scaffolds to integrate complementary training signals and strengthen agentic coding capabilities. Furthermore, model merging combines different experts and checkpoints from different stages while mitigating conflicts among their parameter updates. The resulting IQuest-Q1 demonstrates capabilities in both coding and general tasks. We release IQuest-Q1 as an open-source model to support community research and development."
+  },
+  {
+    "id": "liang2026stoploss",
+    "type": "article-journal",
+    "title": "StopLoss: Teaching Agents to Predict Failure and Stop Early",
+    "author": [
+      {
+        "given": "Jiarong",
+        "family": "Liang"
+      },
+      {
+        "given": "Xueguang",
+        "family": "Ma"
+      },
+      {
+        "given": "Dongfu",
+        "family": "Jiang"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Ping",
+        "family": "Nie"
+      },
+      {
+        "given": "Wenhu",
+        "family": "Chen"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2610.25525",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2610.25525",
+    "DOI": "10.48550/arxiv.2610.25525",
+    "abstract": "Coding agents keep working on runs that will fail verification, and asking a frontier model to watch for this is expensive in its own right. We introduce StopLoss, a small external monitor that learns failure recognition from completed trajectories and their verifier outcomes. The name is inspired by the stop-loss order in finance: StopLoss ends a run early when the run is likely to fail, which saves resources. Final outcomes label earlier local windows, so a fine-tuned language model can score the most recent tool steps in a single forward pass, and a threshold calibrated on successful runs turns that score into an abort decision without changing the executor. Trained on GPT-family SWE-rebench trajectories and evaluated on SWE-bench Verified and a SWE-bench Pro subset with GPT and Claude executors, StopLoss is compared against six general-purpose judges reading identical windows. Outcome supervision lifts failure prediction from near chance to a useful signal at the first check, at one to two orders of magnitude lower cost per check than any tested judge. This translates into savings: relative to completing every task, StopLoss lowers cost per retained solve by 4.5% on Verified while preserving 99% of successful runs, and by up to 31% on the costlier Pro subset, reaching 48% with a Qwen3-8B backbone, and in all four settings its cost per retained solve is below that of every judge policy. Outcome-trained small monitors can make failure recognition cheap enough for early stopping to pay for itself."
+  },
+  {
+    "id": "song2026premisecheck",
+    "type": "article-journal",
+    "title": "PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews",
+    "author": [
+      {
+        "given": "Dingjie",
+        "family": "Song"
+      },
+      {
+        "given": "Zhiling",
+        "family": "Yan"
+      },
+      {
+        "given": "Ziqian",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Lichao",
+        "family": "Sun"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2610.21046",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2610.21046",
+    "DOI": "10.48550/arxiv.2610.21046",
+    "abstract": "Peer review is under strain from the growth of submissions, and review comments written by humans or AI can misstate what a paper says. We introduce ReviewFact, a benchmark that labels such factual errors in review comments under one definition across NLP, machine learning, and the natural sciences, and that measures cost and latency alongside accuracy. A frontier LLM checks comments well but must read the whole paper for each check, while cheap decision models, which score whether a statement holds in a text, fall far short on whole comments that mix several implicit assertions. PremiseCheck is a framework that combines the two. An LLM rewrites each comment as explicit premises without reading the paper, and a decision model checks each premise against the paper. When each comment is checked on its own, PremiseCheck reaches accuracy comparable to GPT-5.5 across all three fields at about half its cost, and on NLP reviews at a quarter of its cost and less than half its latency."
+  },
+  {
+    "id": "song2026lev",
+    "type": "article-journal",
+    "title": "LEV: Thinking Fast and Deep with Looped Decision Models",
+    "author": [
+      {
+        "given": "Dingjie",
+        "family": "Song"
+      },
+      {
+        "given": "Zhiling",
+        "family": "Yan"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Lichao",
+        "family": "Sun"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2610.20951",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2610.20951",
+    "DOI": "10.48550/arxiv.2610.20951",
+    "abstract": "Decision models answer typed questions about an input with one probability per option, computed in a single forward pass without generating text. Like the fast System 1 of dual-process theory, they answer at once, but their depth is fixed at training time, so they spend the same computation on easy and hard questions. Models that reason in generated text can think longer, but they pay for every extra step in decoded tokens. We present LEV, a decision model that thinks deeper by rerunning its layers in a loop instead of generating tokens. LEV builds on a language model pretrained as a loop, reads the options after every loop step and trains all steps jointly, so one checkpoint can answer at any depth. On three looped backbones, accuracy rises with depth on the same weights, mostly on hard questions, and a 2.6B LEV goes from 63.2% at depth one to 76.2% at depth four on JevBench. On-demand depth, set per question by a small stopper with a threshold fitted on unlabelled requests, saves 15% to 24% of the computation at a cost of under one accuracy point, level with or slightly above a fixed mix of depths. On a locked test set, the 1.4B and 3B models are 5.4 to 8.8 points more accurate than dense (non-looped) models and cascades of the same latency below 50 ms."
+  },
+  {
+    "id": "zhao2026harnessing",
+    "type": "article-journal",
+    "title": "Harnessing LLMs as Agents: What Does It Cost?",
+    "author": [
+      {
+        "given": "Zelin",
+        "family": "Zhao"
+      },
+      {
+        "given": "Xinyu",
+        "family": "Guo"
+      },
+      {
+        "given": "Jingyuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yongxin",
+        "family": "Chen"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2610.02488",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2610.02488",
+    "DOI": "10.48550/arxiv.2610.02488",
+    "abstract": "Language-model agents increasingly rely on harnesses that manage bounded context, persistent memory, tools, verification, and repeated execution, yet existing notions of model capability do not quantify the computational resources these mechanisms consume. We introduce the Language Model Agent Machine (LAM), a resource-bounded abstraction that fixes the underlying semantic model while explicitly charging harness-level resources. We establish four classes of results. Communication: LAM execution is instancewise equivalent to red–blue pebbling under simultaneous call–transfer budgets, transferring classical I/O lower bounds to context–memory traffic. Access: memory interfaces induce asymptotic separations, including a $Θ(n)$ gap between random and non-speculative sequential access on pointer chasing. Recomputation: bit-reversal DAGs require $Θ(n^2/(C+S)+n)$ model calls with context capacity C and persistent-memory capacity S, quantifying when stored intermediate state avoids repeated semantic computation. Reliability: we derive tight stage-local sampling bounds, exact imperfect-verification costs, and a Young–Daly-type checkpoint law with a closed-form optimal verification interval. Controlled and held-out experiments on GPT-6 Astra test communication and reliability predictions, including checkpoint optima, policy selection under programmatic checking, and tradeoffs among call granularity, logical input traffic, and reliability on chained MATH tasks. Together, these results provide a resource theory for the computational cost of language-model agent harnesses."
+  },
+  {
+    "id": "jin2026persona",
+    "type": "article-journal",
+    "title": "Persona Dosing: Calibrated Activation Steering for Graded Trait Control",
+    "author": [
+      {
+        "given": "Zehao",
+        "family": "Jin"
+      },
+      {
+        "given": "Junran",
+        "family": "Wang"
+      },
+      {
+        "given": "Ruixuan",
+        "family": "Deng"
+      },
+      {
+        "given": "Jiahao",
+        "family": "Chen"
+      },
+      {
+        "given": "Jingyuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Xinjie",
+        "family": "Shen"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2609.36388",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2609.36388",
+    "DOI": "10.48550/arxiv.2609.36388",
+    "abstract": "An activation-steering coefficient sets intervention strength, but requesting a particular degree of persona expression requires a behavioral scale. We study persona dosing: controlling a language model through a trait description and a requested mean intensity. PersonaDose specializes a shared, description-conditioned FLAS controller on persona responses, then calibrates its flow time against measured trait expression. Training responses are not paired with requested target intensities. Across Llama-3.1-8B, Qwen3-8B, and Gemma-3-4B, PersonaDose raises core-trait expression at the Persona Vectors coherence floor of 75 by 33.2, 18.3, and 17.8 points over contrastive activation addition. Calibration-selected settings retain an expression advantage on held-out questions, although the coherence floor does not hold for every trait there. Across seven trained traits, calibrated requests yield mean targeting errors of 4.7-6.2 points over 14-22 calibration-reachable targets out of 28 per model. These results separate the behavioral range learned by a controller from the accuracy of requests within that range."
+  },
+  {
+    "id": "du2026rsi",
+    "type": "article-journal",
+    "title": "RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement",
+    "author": [
+      {
+        "given": "Yaxin",
+        "family": "Du"
+      },
+      {
+        "given": "Xiyuan",
+        "family": "Yang"
+      },
+      {
+        "given": "Zhifan",
+        "family": "Zhou"
+      },
+      {
+        "given": "Yujie",
+        "family": "Ge"
+      },
+      {
+        "given": "Cheng",
+        "family": "Wang"
+      },
+      {
+        "given": "Jiajun",
+        "family": "Wang"
+      },
+      {
+        "given": "Sijie",
+        "family": "Chen"
+      },
+      {
+        "given": "Zehui",
+        "family": "Liu"
+      },
+      {
+        "given": "Yuxin",
+        "family": "Zhang"
+      },
+      {
+        "given": "Weicheng",
+        "family": "Gu"
+      },
+      {
+        "given": "Julian",
+        "family": "Zhang"
+      },
+      {
+        "given": "Zixing",
+        "family": "Lei"
+      },
+      {
+        "given": "Siheng",
+        "family": "Chen"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2609.35561",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2609.35561",
+    "DOI": "10.48550/arxiv.2609.35561",
+    "abstract": "Recursive self-improvement (RSI) seeks to enable AI systems to participate in improving their own capabilities. A concrete pathway is autonomous model development, where agents iteratively explore post-training strategies to improve a base model. This setting faces two challenges: agents may exploit open-ended experimental actions through hacking, and repeated experimentation may lead to strategy lock-in, where an early direction is refined rather than reconsidered. We introduce RSI-Master, which addresses the two challenges at two levels: regularize step-wise actions, avoiding hacking behaviors, and promote well-structured exploration of research directions, avoiding strategy lock-in. RSI-Master consists of an Experiment OS, which enables regularized experimental actions and maintains persistent, traceable experimental records, and Reviewer-Guided Research Orchestration, which organizes Workers and Reviewers in a dynamically growing research DAG. Workers explore diverse research directions and Reviewers compare evidence across related experiments for subsequent explorations. On PostTrainBench with Qwen3-4B-Base, it averages 54.49 versus 46.53 for the strongest agent baseline, with a 0.0% hacking rate. Scaling to 35B model, RSI-Master surpasses the human-developed Instruct model on LiveCodeBench-v6 (41.21 vs. 37.36) and SciCode, and reaches a nonzero score on HorizonMath, a benchmark of unsolved research problems on which most frontier models score near zero."
+  },
+  {
+    "id": "zhang2026self",
+    "type": "article-journal",
+    "title": "Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization",
+    "author": [
+      {
+        "given": "Xuanqi",
+        "family": "Zhang"
+      },
+      {
+        "given": "Ruinan",
+        "family": "Jin"
+      },
+      {
+        "given": "Running",
+        "family": "Yang"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Minghui",
+        "family": "Chen"
+      },
+      {
+        "given": "Wenlong",
+        "family": "Deng"
+      },
+      {
+        "given": "Xiaoxiao",
+        "family": "Li"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2609.34151",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2609.34151",
+    "DOI": "10.48550/arxiv.2609.34151",
+    "abstract": "Self-evolving agents can continually improve their behavior, while tools define the executable action space through which they interact with the environment. However, exposing the full tool library to model introduces substantial irrelevant context and can impair tool-use decisions. We study tool-space self-evolution, where each recurring task type maintains a persistent tool space which is constructed from accumulated output experience. We identify three limitations of existing methods: (1) output-unaware selection: they rely primarily on tool descriptions or model priors rather than observed tool outputs; (2) statelessness across request: they select tools independently for each request without consolidating prior output experience into persistent task-specific state; (3) inference cost: they repeatedly search, rank, or reason over candidate tools for subsequent requests of the same task. We address these limitations through output-aware tool scoring, persistent task-specific tool spaces, amortized tool selection, and reusable configurations across models. We introduce LOTS (Likelihood-Only Tool Scoring), which evolves an agent's tool space from accumulated output experience while keeping model parameters fixed. After each request, LOTS holds the model's generated answer and estimates each tool's contribution by measuring how much the answer likelihood changes when its observed output is removed. These contributions are aggregated within each recurring task to rank tools and update its persistent space. Across three benchmarks, LOTS improves task performance while substantially reducing tool context. More importantly, sequential experiments demonstrate that task-specific spaces persist and continue to improve over time, while cross-model experiments show that learned configurations transfer across different models."
+  },
+  {
+    "id": "wu2026modularrsi",
+    "type": "article-journal",
+    "title": "ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement",
+    "author": [
+      {
+        "given": "Siwei",
+        "family": "Wu"
+      },
+      {
+        "given": "Jincheng",
+        "family": "Ren"
+      },
+      {
+        "given": "Yizhi",
+        "family": "Li"
+      },
+      {
+        "given": "Haau-Sing",
+        "family": "Li"
+      },
+      {
+        "given": "Chengran",
+        "family": "Yang"
+      },
+      {
+        "given": "Xudong",
+        "family": "Ma"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Weicheng",
+        "family": "Gu"
+      },
+      {
+        "given": "Jian",
+        "family": "Yang"
+      },
+      {
+        "given": "Riza",
+        "family": "Batista-Navarro"
+      },
+      {
+        "given": "Chuanyi",
+        "family": "Zhang"
+      },
+      {
+        "given": "Xianglong",
+        "family": "Liu"
+      },
+      {
+        "given": "Ming",
+        "family": "Zhou"
+      },
+      {
+        "given": "Bryan",
+        "family": "Dai"
+      },
+      {
+        "given": "Chenghua",
+        "family": "Lin"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2609.14857",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2609.14857",
+    "DOI": "10.48550/arxiv.2609.14857",
+    "abstract": "Recent work extends recursive self-improvement (RSI) to agent harnesses for long-horizon coding and terminal tasks, enabling agents to improve execution mechanisms from experience. However, generalizable harness RSI remains challenging. First, evolving harnesses on evaluation benchmarks or their subsets makes it difficult to distinguish reusable improvements from benchmark-specific adaptation. Second, single-trajectory updates can conflate systematic harness deficiencies with instance-specific reasoning and solution details, producing modifications that transfer poorly to unseen tasks. Third, localizing recurring behavioral deficiencies within monolithic harnesses is difficult, while whole-harness optimization can entangle unrelated mechanisms and complicate attribution and validation. We propose ModularRSI, a benchmark-disjoint, contrastive, and modular framework for generalizable harness evolution. ModularRSI contrasts successful and failed trajectories for the same task and aggregates evidence across tasks to identify recurring behavioral deficiencies. It decomposes the evolvable harness into five functional modules: Agent Loop, Tool Use, Observation Management, Context Management, and Task Completion Detection. Each module evolves independently within a restricted modification scope, followed by an integration stage that combines the evolved modules into a unified harness and resolves potential conflicts. To support benchmark-disjoint evolution, we curate 2,000 executable evolution tasks from external sources that are disjoint from downstream evaluation benchmarks. Experiments on TB2.0 and SWE-Bench Verified show consistent improvements on unseen in-domain and cross-domain tasks, with the evolved harness also transferring across different foundation models."
+  },
+  {
+    "id": "peng2026xdailybench",
+    "type": "article-journal",
+    "title": "xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems",
+    "author": [
+      {
+        "given": "Yongchang",
+        "family": "Peng"
+      },
+      {
+        "given": "Qingshui",
+        "family": "Gu"
+      },
+      {
+        "given": "Liya",
+        "family": "Zhu"
+      },
+      {
+        "given": "Ge",
+        "family": "Zhang"
+      },
+      {
+        "given": "Duo",
+        "family": "Wang"
+      },
+      {
+        "given": "Haodong",
+        "family": "Wang"
+      },
+      {
+        "given": "Jingzhe",
+        "family": "Ding"
+      },
+      {
+        "given": "Tianhao",
+        "family": "Yu"
+      },
+      {
+        "given": "Letian",
+        "family": "Gao"
+      },
+      {
+        "given": "Yongjie",
+        "family": "Zhong"
+      },
+      {
+        "given": "Chaoxin",
+        "family": "Li"
+      },
+      {
+        "given": "Zixin",
+        "family": "Su"
+      },
+      {
+        "given": "Jinchao",
+        "family": "Tao"
+      },
+      {
+        "given": "Xingyu",
+        "family": "Ma"
+      },
+      {
+        "given": "Xin'ao",
+        "family": "Guo"
+      },
+      {
+        "given": "Feng",
+        "family": "Tian"
+      },
+      {
+        "given": "Shiyuan",
+        "family": "Dong"
+      },
+      {
+        "given": "Xiaoyan",
+        "family": "He"
+      },
+      {
+        "given": "Sen",
+        "family": "Liu"
+      },
+      {
+        "given": "Xin",
+        "family": "Chen"
+      },
+      {
+        "given": "Jiajun",
+        "family": "Li"
+      },
+      {
+        "given": "Zejia",
+        "family": "Zhang"
+      },
+      {
+        "given": "Xi",
+        "family": "Lin"
+      },
+      {
+        "given": "Wen",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yi",
+        "family": "Zhu"
+      },
+      {
+        "given": "Duju",
+        "family": "Zeng"
+      },
+      {
+        "given": "Xiang",
+        "family": "Gao"
+      },
+      {
+        "given": "Yunyang",
+        "family": "Wang"
+      },
+      {
+        "given": "Jiahao",
+        "family": "Wang"
+      },
+      {
+        "given": "Yujia",
+        "family": "Qin"
+      },
+      {
+        "given": "Jiaheng",
+        "family": "Liu"
+      },
+      {
+        "given": "Shen",
+        "family": "Yan"
+      },
+      {
+        "given": "Xiaolong",
+        "family": "Chang"
+      },
+      {
+        "given": "Wenhao",
+        "family": "Huang"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2609.07784",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2609.07784",
+    "DOI": "10.48550/arxiv.2609.07784",
+    "abstract": "Large language models (LLMs) are increasingly used for everyday assistance, yet existing benchmarks only partially reflect the requests users naturally make in practice. Real-world requests are often open-ended, casually specified, and context-dependent, requiring models not only to follow explicit instructions but also to infer unstated needs from user background and situational context. We introduce xDailyBench, a benchmark of 248 carefully curated tasks spanning 51 scenarios across personal life, white-collar work, learning and research, and cross-domain activities. The tasks are grounded in requests that users have actually completed or genuinely intended to accomplish with AI, and are evaluated with fine-grained binary rubrics covering both explicit and implicit requirements. We evaluate 11 frontier models under standardized agentic settings. The best models achieve a task-level score of 75.6%, while all models perform substantially worse on implicit than explicit requirements, with gaps no less than 9 percentage points. These results reveal implicit requirement inference as a persistent bottleneck for reliably satisfying real-world everyday user needs."
+  },
+  {
+    "id": "wu2026harnessdev",
+    "type": "article-journal",
+    "title": "HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?",
+    "author": [
+      {
+        "given": "Yuhao",
+        "family": "Wu"
+      },
+      {
+        "given": "Jingyuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Jiajun",
+        "family": "Shi"
+      },
+      {
+        "given": "Xinping",
+        "family": "Lei"
+      },
+      {
+        "given": "Qingshui",
+        "family": "Gu"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Zexuan",
+        "family": "Wang"
+      },
+      {
+        "given": "Chen",
+        "family": "He"
+      },
+      {
+        "given": "Chen",
+        "family": "Huang"
+      },
+      {
+        "given": "Maojia",
+        "family": "Song"
+      },
+      {
+        "given": "Zhiyuan",
+        "family": "Zeng"
+      },
+      {
+        "given": "Shaowen",
+        "family": "Wang"
+      },
+      {
+        "given": "Jinkai",
+        "family": "Liu"
+      },
+      {
+        "given": "Yunfeng",
+        "family": "Shi"
+      },
+      {
+        "given": "Jiaheng",
+        "family": "Liu"
+      },
+      {
+        "given": "Shen",
+        "family": "Yan"
+      },
+      {
+        "given": "Wenhao",
+        "family": "Huang"
+      },
+      {
+        "given": "Ge",
+        "family": "Zhang"
+      },
+      {
+        "given": "Wenxuan",
+        "family": "Zhang"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2609.01437",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2609.01437",
+    "DOI": "10.48550/arxiv.2609.01437",
+    "abstract": "As agents move from research prototypes to deployed tools, their capability increasingly depends on model-external execution infrastructure, commonly termed the agent harness. Changing this harness while holding model weights fixed can substantially alter task performance. Current agent evaluations typically report downstream performance under a chosen harness, leaving a model's ability to develop the harness itself comparatively underexplored. We introduce HarnessDev, a benchmark that shifts the unit of evaluation from task outputs to runnable infrastructure. HarnessDev covers two stages. In Creation, the agent starts from a minimal seed and a small number of cases, then builds a complete execution system. In Evolution, it starts from its own created harness and iteratively revises it using downstream execution feedback, with the goal of improving benchmark performance. We then evaluate each constructed harness on capability (task success on held-out benchmarks) and efficiency (execution-token cost). The reported Creation results cover six creator LLMs, four domains, and five downstream benchmarks totaling 2,207 unique downstream instances, with hidden evaluation tasks withheld from development. We find that generated harnesses remain substantially behind mature human-engineered references on code and on search and research, while matching or exceeding the selected references on writing and machine-learning experimentation, with large variation in execution cost. Evolution produces some performance gains, but they are unstable and transfer only partially to held-out tasks. Experiments with a fixed runtime model further show that the gains depend strongly on the model executing the harness, indicating limited transfer across models."
+  },
+  {
+    "id": "song2026dr",
+    "type": "article-journal",
+    "title": "Dr. Claw: An AI Scientist Workspace for Vibe Research",
+    "author": [
+      {
+        "given": "Dingjie",
+        "family": "Song"
+      },
+      {
+        "given": "Hanrong",
+        "family": "Zhang"
+      },
+      {
+        "given": "Dawei",
+        "family": "Liu"
+      },
+      {
+        "given": "Yixin",
+        "family": "Liu"
+      },
+      {
+        "given": "Zongxia",
+        "family": "Li"
+      },
+      {
+        "given": "Zhengqing",
+        "family": "Yuan"
+      },
+      {
+        "given": "Siqi",
+        "family": "Zhang"
+      },
+      {
+        "given": "Henry Peng",
+        "family": "Zou"
+      },
+      {
+        "given": "Zhiling",
+        "family": "Yan"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yanfang",
+        "family": "Ye"
+      },
+      {
+        "given": "Philip S.",
+        "family": "Yu"
+      },
+      {
+        "given": "Lichao",
+        "family": "Sun"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2609.00365",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "EMNLP 2026 (System Demonstrations)",
+    "DOI": "10.18653/2026.emnlp-demos.82",
+    "abstract": "Command-line coding agents (e.g., Claude Code, Gemini CLI) can already read and write files and sustain long sessions, yet end-to-end research still fragments across chat tools, IDEs, terminals, and writing environments, and the decisions that make it auditable are rarely preserved. We present Dr. Claw, an open-source workspace that wraps existing coding-agent executors in a controllable and auditable human-in-the-loop workflow rather than introducing another autonomous agent. Persistent state objects, a reusable skill library, and multi-executor coordination link human decisions to AI execution, turning planning, execution, and writing into one traceable, recoverable loop. We demonstrate Dr. Claw through an interactive three-view scenario and a failure-recovery walkthrough, and evaluate it against a bare command-line agent sharing the same backend executor, so the comparison contrasts the whole orchestration layer (task graph, state objects, and skill library) with the agent it wraps. Holding the executor fixed, Dr. Claw scores higher on research completeness while persisting an auditable, recoverable process trail. Demo access: repository https://github.com/OpenLAIR/dr-claw, released under AGPL-3.0 with GPL-3.0 upstream components."
+  },
+  {
+    "id": "wu2026aspire",
+    "type": "article-journal",
+    "title": "Aspire: Can Models Self-Evolve from Vague Goals?",
+    "author": [
+      {
+        "given": "Yuhao",
+        "family": "Wu"
+      },
+      {
+        "given": "Jingyuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Jiajun",
+        "family": "Shi"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Xinping",
+        "family": "Lei"
+      },
+      {
+        "given": "Junting",
+        "family": "Zhou"
+      },
+      {
+        "given": "Zexuan",
+        "family": "Wang"
+      },
+      {
+        "given": "Yuchen",
+        "family": "Wu"
+      },
+      {
+        "given": "Huan",
+        "family": "Zhou"
+      },
+      {
+        "given": "Duo",
+        "family": "Wang"
+      },
+      {
+        "given": "Yinzhu",
+        "family": "Piao"
+      },
+      {
+        "given": "Yongchang",
+        "family": "Peng"
+      },
+      {
+        "given": "Yunfeng",
+        "family": "Shi"
+      },
+      {
+        "given": "Jin",
+        "family": "Chen"
+      },
+      {
+        "given": "Zuo",
+        "family": "Wang"
+      },
+      {
+        "given": "Jinkai",
+        "family": "Liu"
+      },
+      {
+        "given": "Jiaheng",
+        "family": "Liu"
+      },
+      {
+        "given": "Wenxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Shen",
+        "family": "Yan"
+      },
+      {
+        "given": "Wenhao",
+        "family": "Huang"
+      },
+      {
+        "given": "Ge",
+        "family": "Zhang"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2608.31111",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2608.31111",
+    "DOI": "10.48550/arxiv.2608.31111",
+    "abstract": "Many important forms of human learning begin with a vague goal, such as \"become a better physicist\" or \"improve at research.\" Learners must interpret the goal, identify capability gaps, decide how to learn, and determine whether they have actually improved. In contrast, existing work on LLM self-evolution typically begins with tasks and evaluation metrics specified by humans, reducing self-evolution to optimizing an explicit objective rather than deciding what and how to learn. We introduce ASPIRE, a benchmark for vague-goal-driven self-evolution. ASPIRE provides only a natural-language capability goal while downstream evaluation tasks remain hidden. The agent must operationalize the goal by choosing data and update methods, constructing training and validation signals, and deciding when to evaluate. ASPIRE supports both model-weight and agent-harness evolution in a unified interactive environment and evaluates the resulting systems on a hidden, expert-authored set of 520 items spanning six goals. Our experiments show that vague goals redirect search effort toward goal interpretation. Current agents routinely complete training and harness-editing loops, but weight-level gains remain sparse and unstable, and the strongest evolved harness remains below the engineered Qwen-Agent reference. Agents often train on mismatched data and trust narrow self-evaluations, so local gains fail to transfer to hidden evaluation and continued search and training can erase earlier improvements."
+  },
+  {
+    "id": "shi2026s3gym",
+    "type": "article-journal",
+    "title": "S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?",
+    "author": [
+      {
+        "given": "Jiajun",
+        "family": "Shi"
+      },
+      {
+        "given": "Siyuan",
+        "family": "Tao"
+      },
+      {
+        "given": "Yuhao",
+        "family": "Wu"
+      },
+      {
+        "given": "Zexuan",
+        "family": "Wang"
+      },
+      {
+        "given": "Jingyuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Jiaheng",
+        "family": "Liu"
+      },
+      {
+        "given": "Xinping",
+        "family": "Lei"
+      },
+      {
+        "given": "Xinrong",
+        "family": "Zhang"
+      },
+      {
+        "given": "Siyuan",
+        "family": "Fang"
+      },
+      {
+        "given": "Zhewen",
+        "family": "Tan"
+      },
+      {
+        "given": "Tianle",
+        "family": "Cai"
+      },
+      {
+        "given": "Junhao",
+        "family": "Fang"
+      },
+      {
+        "given": "Jiameng",
+        "family": "Huang"
+      },
+      {
+        "given": "Yueyang",
+        "family": "Wang"
+      },
+      {
+        "given": "Jinkai",
+        "family": "Liu"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Jian",
+        "family": "Yang"
+      },
+      {
+        "given": "Zhoujun",
+        "family": "Li"
+      },
+      {
+        "given": "Shen",
+        "family": "Yan"
+      },
+      {
+        "given": "Wenhao",
+        "family": "Huang"
+      },
+      {
+        "given": "Ge",
+        "family": "Zhang"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2608.31100",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2608.31100",
+    "DOI": "10.48550/arxiv.2608.31100",
+    "abstract": "Large language models (LLMs) increasingly interact with external environments and accumulate substantial behavioral experience, yet existing agent benchmarks largely evaluate them as fixed policies. It therefore remains unclear whether an agent can actively test its behavior, judge the resulting experience, and use that experience to improve future decisions. We introduce S3Gym, an interactive benchmark for evaluating LLM self-improvement through three coupled capabilities: Self-Testing, Self-Judging, and Self-Improvement. S3Gym separates permissive exploration from strict held-out evaluation and instantiates this protocol in seven text-based games with executable environment verifiers. We evaluate three pathways for incorporating interaction experience: direct History ICL, score-conditioned Summary Memory, and parameter Training. Our experiments reveal that self-improvement is neither automatic nor uniform. Context-level experience improves performance for several model–game pairs, but the most effective pathway depends strongly on the task structure: summaries are beneficial when experience can be compressed into reusable strategic rules, yet often underperform raw history when success depends on precise, state-contingent information. Parameter training produces substantial gains on some tasks, but also exhibits unstable improvement and severe negative transfer on others. These findings show that recognizing successful actions is insufficient; agents must also transform feedback into executable and transferable policies. S3Gym provides a unified framework for diagnosing this process and identifying the bottlenecks that prevent agents from translating interaction experience into reliable self-improvement."
+  },
+  {
+    "id": "wu2026webworld",
+    "type": "article-journal",
+    "title": "WebWorld: The Browser as a World Model for Self-Improving Web Code",
+    "author": [
+      {
+        "given": "Jiajun",
+        "family": "Wu"
+      },
+      {
+        "given": "Jian",
+        "family": "Yang"
+      },
+      {
+        "given": "Yaxin",
+        "family": "Du"
+      },
+      {
+        "given": "Wei",
+        "family": "Zhang"
+      },
+      {
+        "given": "Haowen",
+        "family": "Wang"
+      },
+      {
+        "given": "Junhang",
+        "family": "Cheng"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Tuney",
+        "family": "Zheng"
+      },
+      {
+        "given": "Xianglong",
+        "family": "Liu"
+      },
+      {
+        "given": "Ming",
+        "family": "Zhou"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2608.30530",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "EMNLP 2026",
+    "DOI": "10.18653/2026.emnlp-main.612",
+    "abstract": "VLM-driven self-improvement of web code has a structural flaw: the model that proposes the repair is the model that judges it, and visual plausibility under that judge is a poor proxy for whether the page actually works. What the loop is missing is a counterparty the VLM cannot fool, and the browser already is that counterparty: a deterministic, executable simulator of how an HTML artifact behaves under user actions, and in everything but name a world model for web code. We present WebWorld, the interface that lets a VLM prior interact with this browser-as-world-model autonomously and decides which interactions become supervision. Each round, the VLM emits a critique that the planner compiles into a typed interaction contract; the browser re-executes the candidate and issues an acceptance certificate only when both target progress and preservation of every previously verified capability hold; certified transitions accumulate as a quality ratchet that is the only thing the SFT export ever sees. Under matched training, WebWorld-27B improves Raw-27B by 5.3 points on HTMLBench-400 and 14.9 points on MiniAppBench-Val, and reaches the level of strong frontier systems such as Kimi-K2.6 and GPT-5.4 on interactive HTML generation. Equal-size ablations show that browser-backed admission carries the gain: without the certificate, the matched 9B lift nearly disappears."
+  },
+  {
+    "id": "he2026vgi",
+    "type": "article-journal",
+    "title": "VGI-Bench: Probing Visual Intelligence in Video Generation Models",
+    "author": [
+      {
+        "given": "Xuan",
+        "family": "He"
+      },
+      {
+        "given": "Cong",
+        "family": "Wei"
+      },
+      {
+        "given": "Yuhao",
+        "family": "Cheng"
+      },
+      {
+        "given": "Linrui",
+        "family": "Ma"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Zuojun",
+        "family": "Li"
+      },
+      {
+        "given": "Yuhao",
+        "family": "Wen"
+      },
+      {
+        "given": "Jize",
+        "family": "Jiang"
+      },
+      {
+        "given": "Zeyi",
+        "family": "Liu"
+      },
+      {
+        "given": "Yuren",
+        "family": "Hao"
+      },
+      {
+        "given": "Songcheng",
+        "family": "Cai"
+      },
+      {
+        "given": "Keming",
+        "family": "Wu"
+      },
+      {
+        "given": "Penghui",
+        "family": "Du"
+      },
+      {
+        "given": "Kai",
+        "family": "Zou"
+      },
+      {
+        "given": "Rui",
+        "family": "Yang"
+      },
+      {
+        "given": "Chenkai",
+        "family": "Sun"
+      },
+      {
+        "given": "Ke",
+        "family": "Yang"
+      },
+      {
+        "given": "Ping",
+        "family": "Nie"
+      },
+      {
+        "given": "Kelsey R",
+        "family": "Allen"
+      },
+      {
+        "given": "Chenglong",
+        "family": "Wang"
+      },
+      {
+        "given": "Michel",
+        "family": "Galley"
+      },
+      {
+        "given": "Jianfeng",
+        "family": "Gao"
+      },
+      {
+        "given": "ChengXiang",
+        "family": "Zhai"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2608.19583",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "EMNLP 2026",
+    "DOI": "10.18653/2026.emnlp-main.1770",
+    "abstract": "Recent studies suggest that video generation models can exhibit certain forms of zero-shot visual reasoning through generated frames. Yet reliable evaluation remains challenging: benchmarks should adopt inputs aligned with the visual priors of current video models, require valid evolving processes rather than only plausible final states, and calibrate task difficulty to remain challenging yet partly feasible. To this end, we introduce VGI-bench, containing 27 tasks and 810 instances, organized by a two-level taxonomy of task domains and skill tags for fine-grained evaluation of visual reasoning capabilities of video generation models. Our evaluations show that current generative systems can solve a subset of visually grounded reasoning tasks, but remain far from reliable, with even the strongest model, Seedance 2.0, achieving only 51.0% under our evaluation criteria. Our analysis further explore the output failure modes, input condition sensitivity, performance transfer boundary from synthetic fine-tuning, and internal denoising perspective revealing limited self-correction, where later steps mainly refine early hypotheses rather than correct reasoning errors. We hope VGI-bench will help stimulate the development of next-generation video generation models. Website: https://hexuan21.github.io/VGI-Bench/"
+  },
+  {
+    "id": "zhu2026startupbench",
+    "type": "article-journal",
+    "title": "StartupBench: Benchmarking General-Purpose Agents on Market-Validated End-to-End Workflows",
+    "author": [
+      {
+        "given": "Liya",
+        "family": "Zhu"
+      },
+      {
+        "given": "Xin",
+        "family": "Ma"
+      },
+      {
+        "given": "Tao",
+        "family": "Liu"
+      },
+      {
+        "given": "Haodong",
+        "family": "Wang"
+      },
+      {
+        "given": "Ge",
+        "family": "Zhang"
+      },
+      {
+        "given": "Jingzhe",
+        "family": "Ding"
+      },
+      {
+        "given": "Qingshui",
+        "family": "Gu"
+      },
+      {
+        "given": "Yongjie",
+        "family": "Zhong"
+      },
+      {
+        "given": "Jinxiang",
+        "family": "Meng"
+      },
+      {
+        "given": "Yuan",
+        "family": "Gao"
+      },
+      {
+        "given": "Yunqiu",
+        "family": "Zhou"
+      },
+      {
+        "given": "Hao",
+        "family": "Zhu"
+      },
+      {
+        "given": "Jifeng",
+        "family": "He"
+      },
+      {
+        "given": "Yongzhi",
+        "family": "Liao"
+      },
+      {
+        "given": "Xinyi",
+        "family": "Zhang"
+      },
+      {
+        "given": "Chaoxin",
+        "family": "Li"
+      },
+      {
+        "given": "Yi",
+        "family": "Zhu"
+      },
+      {
+        "given": "Xi",
+        "family": "Lin"
+      },
+      {
+        "given": "Duju",
+        "family": "Zeng"
+      },
+      {
+        "given": "Xiang",
+        "family": "Gao"
+      },
+      {
+        "given": "Wen",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yunyang",
+        "family": "Wang"
+      },
+      {
+        "given": "Duo",
+        "family": "Wang"
+      },
+      {
+        "given": "Huan",
+        "family": "Zhou"
+      },
+      {
+        "given": "Zuo",
+        "family": "Wang"
+      },
+      {
+        "given": "Jin",
+        "family": "Chen"
+      },
+      {
+        "given": "Kaiyuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Chuqian",
+        "family": "Yu"
+      },
+      {
+        "given": "Tianhao",
+        "family": "Yu"
+      },
+      {
+        "given": "Longxiang",
+        "family": "Liu"
+      },
+      {
+        "given": "Jianbo",
+        "family": "Xue"
+      },
+      {
+        "given": "Huimin",
+        "family": "Che"
+      },
+      {
+        "given": "Jiahao",
+        "family": "Wang"
+      },
+      {
+        "given": "Yujia",
+        "family": "Qin"
+      },
+      {
+        "given": "Jiaheng",
+        "family": "Liu"
+      },
+      {
+        "given": "Shen",
+        "family": "Yan"
+      },
+      {
+        "given": "Xiaolong",
+        "family": "Chang"
+      },
+      {
+        "given": "Wenhao",
+        "family": "Huang"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2608.17800",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2608.17800",
+    "DOI": "10.48550/arxiv.2608.17800",
+    "abstract": "Recent advances in Large Language Models(LLMs) and agents have substantially improved the ability of AI systems to execute complex tasks. Yet existing benchmarks largely rely on researcher-selected tasks, leaving uncertain whether such progress extends to the work that real-world users actually demand from AI systems. We introduce StartupBench, an E2E agent benchmark grounded in market-validated AI startup products. Rather than defining tasks from pre-defined assumptions about useful agent capabilities, we systematically study AI products with demonstrated adoption, together with their product workflows and users, to identify real-world tasks for which AI has established practical demand across diverse professional domains. We translate these workflows into complete deliverable-oriented tasks and evaluate them with fine-grained rubrics capturing their complex requirements. Across representative models evaluated under a unified agent harness, even the strongest model successfully completes only approximately 30% of StartupBench, despite making substantial partial progress on many tasks. Further analysis identifies aspects like complex instruction following and domain-specific expertise as major sources of failure. Our results reveal that many market-validated workflows remain beyond the reliable capabilities of current general-purpose agents, establishing StartupBench as an empirical measure of progress toward E2E completions of real-world user tasks."
+  },
+  {
+    "id": "fan2026medclaw",
+    "type": "article-journal",
+    "title": "MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning",
+    "author": [
+      {
+        "given": "Yingying",
+        "family": "Fan"
+      },
+      {
+        "given": "Penghui",
+        "family": "Du"
+      },
+      {
+        "given": "Leyan",
+        "family": "Zhu"
+      },
+      {
+        "given": "Runze",
+        "family": "He"
+      },
+      {
+        "given": "Zimeng",
+        "family": "Wu"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Liang",
+        "family": "Chen"
+      },
+      {
+        "given": "Jiahao",
+        "family": "Xie"
+      },
+      {
+        "given": "Jiangtang",
+        "family": "Wang"
+      },
+      {
+        "given": "Shuai",
+        "family": "Shao"
+      },
+      {
+        "given": "Anchao",
+        "family": "Yang"
+      },
+      {
+        "given": "Yutong",
+        "family": "Bai"
+      },
+      {
+        "given": "Yan",
+        "family": "Wang"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2608.14015",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2608.14015",
+    "DOI": "10.48550/arxiv.2608.14015",
+    "abstract": "Understanding tens-of-minutes surgical videos requires long-horizon temporal reasoning, answering what happens before, after, or across stages of a procedure by grounding the question in visual evidence spread across time. Existing approaches handle this poorly: a one-shot vision-language model (VLM) compresses the whole procedure to fit its context window and loses the detail a \"before\" or \"after\" question depends on, while video agents that train the model where to look are data-hungry and transfer poorly to out-of-domain surgery. We build an agent harness that separates reasoning from perception and improves by evolving context rather than optimizing weights. A text-only orchestrator plans which evidence to gather and issues an auditable sequence of tool calls, while frozen vision-language sub-agents execute each call over the pixels, viewing, cropping, inspecting frames, and retrieving external knowledge. We further propose a gradient-free, reward-gated Heuristic Skill Distillation loop that mines the agent's own low-scoring traces and keeps a candidate skill only when it raises a validation reward, yielding reusable retrieval skills, notably directed re-look. Growing an external skill library rather than tuning weights, the loop adapts from only about 100 labeled examples, far fewer than supervised or reinforcement fine-tuning requires. To evaluate this agent, we introduce MedClawBench, a de-leaked, doctor-grounded benchmark of 1,123 questions over self-built long neurosurgery recordings and a held-out public lecture-video test split. Across both datasets and all four evaluation dimensions, our agent consistently outperforms one-shot VLMs and general video-agent frameworks, with the largest gains on the long, out-of-domain neurosurgery videos. Project page: https://fyycs.github.io/medclaw/."
+  },
+  {
+    "id": "fang2026distributional",
+    "type": "article-journal",
+    "title": "Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework",
+    "author": [
+      {
+        "given": "Xianghong",
+        "family": "Fang"
+      },
+      {
+        "given": "Litao",
+        "family": "Guo"
+      },
+      {
+        "given": "Hengchao",
+        "family": "Chen"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "literal": "XiaofanXia"
+      },
+      {
+        "given": "Dingjie",
+        "family": "Song"
+      },
+      {
+        "given": "Yexin",
+        "family": "Liu"
+      },
+      {
+        "given": "Hao",
+        "family": "Wang"
+      },
+      {
+        "given": "Harry",
+        "family": "Yang"
+      },
+      {
+        "given": "Qiang",
+        "family": "Sun"
+      },
+      {
+        "given": "Yuan",
+        "family": "Yuan"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2607.15933",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2607.15933",
+    "DOI": "10.48550/arxiv.2607.15933",
+    "abstract": "The effectiveness of modern visual representation learning and autoregressive models critically depends on vector quantization (VQ), which discretizes continuous feature representations using a learnable codebook. Despite its widespread use, existing VQ methods often suffer from training instability and codebook collapse, arising from gradient mismatch induced by the straight-through estimator and the under-utilization of code vectors. In this work, we show that both issues can be traced to a fundamental mismatch between the distributions of feature vectors and code vectors, leading to inefficient representation and information loss. Building on this observation, we propose a distributional matching framework for vector quantization. We introduce principled criteria for desirable VQ behavior and demonstrate through theoretical analysis and empirical evaluation that aligning feature and code vector distributions provides a unifying mechanism for mitigating training instability and codebook collapse. We instantiate this framework using a Wasserstein-based objective with an efficient closed-form under a mild Gaussian approximation, and further show that a nonparametric alternative based on maximum mean discrepancy yields comparable performance. Extensive experiments on visual tokenization benchmarks support the effectiveness and robustness of the proposed approach."
+  },
+  {
+    "id": "wang2026function",
+    "type": "article-journal",
+    "title": "Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models",
+    "author": [
+      {
+        "given": "Yubo",
+        "family": "Wang"
+      },
+      {
+        "given": "Jiarong",
+        "family": "Liang"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Xuye",
+        "family": "Liu"
+      },
+      {
+        "given": "Cong",
+        "family": "Wei"
+      },
+      {
+        "given": "Yuyu",
+        "family": "Zhang"
+      },
+      {
+        "given": "Ping",
+        "family": "Nie"
+      },
+      {
+        "given": "Wenhu",
+        "family": "Chen"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2607.12463",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2607.12463",
+    "DOI": "10.48550/arxiv.2607.12463",
+    "abstract": "Coding agents must integrate external tool returns into ongoing reasoning - a capability that standard left-to-right pretraining on code exposes only in its forward direction. We observe that the action-observation-continuation loop of a coding agent is structurally isomorphic to a function call site, where a caller binds arguments, a callee returns a value computed elsewhere, and downstream code consumes that value. This conditioning structure exists at internet scale in ordinary code. We exploit it through function-aware fill-in-the-middle (FIM) mid-training: a self-supervised objective that masks functions selected via program dependency graph analysis and a complexity-inferability double criterion. We mid-train Qwen2.5-Coder-Instruct (7B/14B) and Qwen3-8B on a 2.6B-token decontaminated corpus drawn from 968 GitHub repositories, then apply existing agentic post-training pipelines. Mid-training improves SWE-Bench-Verified by +2.8/+3.0 at 7B/14B and by +3.2 on Qwen3-8B; SWE-Bench-Lite gains are +3.7/+4.0/+5.4 on the same models. The improvement holds across two post-training pipelines (R2E-Gym, SWE-Smith) and on a non-Qwen2.5 base (Qwen3-8B with SWE-Lego). Beyond in-domain gains, mid-training also mitigates the capability erosion that agentic post-training otherwise inflicts on non-agent coding (e.g., LiveCodeBench) and non-coding tool-use benchmarks (tau-bench, BFCL): although the mid-training corpus contains Python code only, the function-call inductive bias survives post-training and yields consistent gains."
+  },
+  {
+    "id": "zhangrewardharness",
+    "type": "paper-conference",
+    "title": "RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations",
+    "author": [
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Cong",
+        "family": "Wei"
+      },
+      {
+        "given": "Penghui",
+        "family": "Du"
+      },
+      {
+        "given": "Bo",
+        "family": "Li"
+      },
+      {
+        "given": "Huaisong",
+        "family": "Zhang"
+      },
+      {
+        "given": "Songcheng",
+        "family": "Cai"
+      },
+      {
+        "given": "Yubo",
+        "family": "Wang"
+      },
+      {
+        "given": "Dongfu",
+        "family": "Jiang"
+      },
+      {
+        "given": "Yuyu",
+        "family": "Zhang"
+      },
+      {
+        "given": "Changqian",
+        "family": "Yu"
+      },
+      {
+        "given": "Ping",
+        "family": "Nie"
+      },
+      {
+        "given": "Wenhu",
+        "family": "Chen"
+      },
+      {
+        "given": "Kelsey R",
+        "family": "Allen"
+      }
+    ],
+    "URL": "https://openreview.net/forum?id=tXv4YSeA2j",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "COLM 2026",
+    "DOI": "10.52202/087202-0626",
+    "abstract": "Aligning generative models with human preferences remains a central challenge. While RLHF is widely adopted, it relies on large-scale preference data. This limitation is particularly evident in evaluating instruction-guided image edits, even though humans can often learn such preferences from only a few examples. We present RewardHarness, a self-evolving agentic reward framework that reframes reward modeling as context evolution rather than weight optimization. Instead of learning from large-scale annotations, RewardHarness aligns with human preferences by iteratively evolving a library of tools and skills from as few as 100 preference demonstrations. Given a source image, an edited image, and an editing instruction, an orchestrator agent selects the most relevant subset of tools and skills from the maintained library, and sub-agents invoke them to construct a reasoning chain that produces a reward score. By comparing predicted scores with ground-truth preferences and analyzing successes and failures in the reasoning process, the orchestrator automatically refines the library of tools and skills without additional human annotation. Using only 0.05% of the EditReward preference data, RewardHarness achieves 47.4% average accuracy on EditReward-Bench K=2/3/4 and GenAI-Bench, surpassing GPT-5 by 5.3 points. When used as a reward signal in FlowGRPO, RL-tuned models achieve 3.52 on ImgEdit-Bench. Project page: https://rewardharness.com/"
+  },
+  {
+    "id": "wang2026lp",
+    "type": "article-journal",
+    "title": "LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure",
+    "author": [
+      {
+        "given": "Yueyang",
+        "family": "Wang"
+      },
+      {
+        "given": "Baolong",
+        "family": "Bi"
+      },
+      {
+        "given": "Shuo",
+        "family": "Lu"
+      },
+      {
+        "given": "Jingyuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Jiajun",
+        "family": "Shi"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2607.04733",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2607.04733",
+    "DOI": "10.48550/arxiv.2607.04733",
+    "abstract": "Supervised fine-tuning (SFT) is widely used to adapt pretrained language models to downstream domains, but can over-specialize the model and degrade its pre-existing capabilities. Standard cross-entropy drives probability mass onto the observed target token and can make plausible alternatives that the pretrained model itself endorsed vanish. Using Shannon and Renyi entropies, we show that pretrained next-token distributions exhibit a regular multimodal structure, with entropy peaks corresponding to different numbers of plausible alternatives. Motivated by this observation, we propose LP-SFT, a Local-Preserving Supervised Fine-Tuning objective with two key design principles: it removes the supervised token from a local top-K candidate set to avoid conflict with cross-entropy, and applies a locally normalized KL loss to preserve relative preferences among the remaining non-label alternatives. Across mixed-domain and domain-specific fine-tuning experiments, LP-SFT consistently outperforms standard SFT and recent baselines in aggregate performance while keeping base-endorsed alternatives from vanishing, achieving a favorable balance between single-sample accuracy and finite-budget solution accessibility, as measured by pass@1 and pass@k, respectively, with only a modest increase in training cost."
+  },
+  {
+    "id": "luo2026learning",
+    "type": "article-journal",
+    "title": "Learning from the Self-future: On-policy Self-distillation for dLLMs",
+    "author": [
+      {
+        "given": "Yifu",
+        "family": "Luo"
+      },
+      {
+        "given": "Zeyu",
+        "family": "Chen"
+      },
+      {
+        "given": "Haoyu",
+        "family": "Wang"
+      },
+      {
+        "given": "Xinhao",
+        "family": "Hu"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Zhizhou",
+        "family": "Sha"
+      },
+      {
+        "given": "Shiwei",
+        "family": "Liu"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2606.18195",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "NeurIPS 2026",
+    "DOI": "10.48550/arxiv.2606.18195",
+    "abstract": "On-policy self-distillation (OPSD) has proven effective for post-training large language models (LLMs), yet its application to diffusion LLMs (dLLMs) remains unexplored. Existing OPSD methods are inherently autoregressive-centric. They inject privileged information via left-to-right prefix conditioning with token-level divergence supervision, a design that fundamentally conflicts with the arbitraryorder generation of dLLMs. We introduce d-OPSD, the first OPSD framework tailored for dLLMs. Our approach makes two core contributions. First, we reframe self-teacher construction by using self-generated answers as suffix conditioning, enabling the student model to learn from \"self future-experience\" rather than privileged prefixes. Second, we shift supervision from token-level to step-level, aligning training with the iterative denoising process of dLLMs. Experiments across four reasoning benchmarks show that d-OPSD consistently outperforms RLVR and SFT baselines with superior sample efficiency, requiring only around 10% of the optimization steps by RLVR and opening a promising pathway for dLLM posttraining. The code is available at https://github.com/xingzhejun/d-OPSD."
+  },
+  {
+    "id": "lu2026comprank",
+    "type": "article-journal",
+    "title": "CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring",
+    "author": [
+      {
+        "given": "Xuan",
+        "family": "Lu"
+      },
+      {
+        "given": "Haohang",
+        "family": "Huang"
+      },
+      {
+        "given": "Yingqi",
+        "family": "Fan"
+      },
+      {
+        "given": "Junlong",
+        "family": "Tong"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Ping",
+        "family": "Nie"
+      },
+      {
+        "given": "Rui",
+        "family": "Meng"
+      },
+      {
+        "given": "Xiaoyu",
+        "family": "Shen"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2606.11700",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2606.11700",
+    "DOI": "10.48550/arxiv.2606.11700",
+    "abstract": "Large language model (LLM) rerankers have become an important component of modern retrieval and retrieval-augmented generation pipelines, but their high computational cost limits their applicability to long candidate lists. In this paper, we propose CompRank, a token-efficient reranking framework that reduces redundant computation by aligning reranker design with the sparsity of ranking signals. CompRank decouples document representations from candidate order and query context, enabling reusable document-side states; applies segment-wise token compression to reduce query–document interaction cost; and introduces a CopyNet-style objective that directly aligns attention-based document scoring with training supervision. Experiments on seven BEIR datasets show that CompRank achieves strong reranking performance while retaining only 10.2% of document tokens, reaching an average NDCG@10 of 39.2 compared with 39.7 under full-token attention. Further scaling experiments on TREC-COVID show that CompRank remains stable when evaluated on candidate lists of up to 500 documents after training on 30-document lists, while achieving 4.9×–9.5× end-to-end speedup over generation-based listwise reranking and approximately 1.3× speedup over the full-token CompRank variant. These results suggest that token-level compression and decoding-free attention scoring provide an effective path toward scalable LLM-based reranking."
+  },
+  {
+    "id": "zhu2026workflow",
+    "type": "article-journal",
+    "title": "Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields",
+    "author": [
+      {
+        "given": "Liya",
+        "family": "Zhu"
+      },
+      {
+        "given": "Jingzhe",
+        "family": "Ding"
+      },
+      {
+        "given": "Jian",
+        "family": "Zhang"
+      },
+      {
+        "given": "Jianbo",
+        "family": "Xue"
+      },
+      {
+        "given": "Shihao",
+        "family": "Liang"
+      },
+      {
+        "given": "Ge",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yi",
+        "family": "Zhu"
+      },
+      {
+        "given": "Duju",
+        "family": "Zeng"
+      },
+      {
+        "given": "Xiang",
+        "family": "Gao"
+      },
+      {
+        "given": "Qingshui",
+        "family": "Gu"
+      },
+      {
+        "given": "Mailun",
+        "family": "Gao"
+      },
+      {
+        "given": "Huimin",
+        "family": "Che"
+      },
+      {
+        "given": "Yan",
+        "family": "Zhao"
+      },
+      {
+        "given": "Peiheng",
+        "family": "Zhou"
+      },
+      {
+        "given": "Haojun",
+        "family": "Wang"
+      },
+      {
+        "given": "Chaobo",
+        "family": "Xian"
+      },
+      {
+        "given": "Lili",
+        "family": "Le"
+      },
+      {
+        "given": "Chi",
+        "family": "Wu"
+      },
+      {
+        "given": "Yiwei",
+        "family": "Liu"
+      },
+      {
+        "given": "Shengda",
+        "family": "Long"
+      },
+      {
+        "given": "Jiale",
+        "family": "Yang"
+      },
+      {
+        "given": "Fangzhi",
+        "family": "Xu"
+      },
+      {
+        "given": "Sijin",
+        "family": "Wu"
+      },
+      {
+        "given": "Haodong",
+        "family": "Duan"
+      },
+      {
+        "given": "Chao",
+        "family": "He"
+      },
+      {
+        "given": "Zhaojian",
+        "family": "Li"
+      },
+      {
+        "given": "Minchao",
+        "family": "Wang"
+      },
+      {
+        "given": "Huan",
+        "family": "Zhou"
+      },
+      {
+        "given": "Jiani",
+        "family": "Hou"
+      },
+      {
+        "given": "Chuqian",
+        "family": "Yu"
+      },
+      {
+        "given": "Weiran",
+        "family": "Shi"
+      },
+      {
+        "given": "Hongwan",
+        "family": "Gao"
+      },
+      {
+        "given": "Jiamin",
+        "family": "Chen"
+      },
+      {
+        "given": "Guanhong",
+        "family": "Chen"
+      },
+      {
+        "given": "Tingqin",
+        "family": "Luo"
+      },
+      {
+        "given": "Kaiyuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Zhixin",
+        "family": "Yao"
+      },
+      {
+        "given": "Qing",
+        "family": "Hua"
+      },
+      {
+        "given": "Yuhao",
+        "family": "Jiang"
+      },
+      {
+        "given": "Jin",
+        "family": "Chen"
+      },
+      {
+        "given": "Pu",
+        "family": "Chen"
+      },
+      {
+        "given": "Zhenyu",
+        "family": "Hu"
+      },
+      {
+        "given": "Xingyu",
+        "family": "Li"
+      },
+      {
+        "given": "Zhengxuan",
+        "family": "Jiang"
+      },
+      {
+        "given": "Meng",
+        "family": "Cao"
+      },
+      {
+        "given": "Tianfeng",
+        "family": "Long"
+      },
+      {
+        "given": "Haozhe",
+        "family": "Wang"
+      },
+      {
+        "given": "Mingzhang",
+        "family": "Wang"
+      },
+      {
+        "given": "Yichen",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yiming",
+        "family": "Dai"
+      },
+      {
+        "given": "Chenchen",
+        "family": "Zhang"
+      },
+      {
+        "given": "Jiaying",
+        "family": "Wang"
+      },
+      {
+        "given": "Xinying",
+        "family": "Liu"
+      },
+      {
+        "given": "Xingzu",
+        "family": "Liu"
+      },
+      {
+        "given": "Lingling",
+        "family": "Zhang"
+      },
+      {
+        "given": "Xinjie",
+        "family": "Chen"
+      },
+      {
+        "given": "Yujia",
+        "family": "Qin"
+      },
+      {
+        "given": "Wangchunshu",
+        "family": "Zhou"
+      },
+      {
+        "given": "Zhiyong",
+        "family": "Wu"
+      },
+      {
+        "given": "Yang",
+        "family": "Liu"
+      },
+      {
+        "given": "Jiaheng",
+        "family": "Liu"
+      },
+      {
+        "given": "Lei",
+        "family": "Zhang"
+      },
+      {
+        "given": "Shen",
+        "family": "Yan"
+      },
+      {
+        "given": "Wenhao",
+        "family": "Huang"
+      },
+      {
+        "given": "Zaiyuan",
+        "family": "Wang"
+      },
+      {
+        "given": "Xiaolong",
+        "family": "Chang"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2606.11042",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2606.11042",
+    "DOI": "10.48550/arxiv.2606.11042",
+    "abstract": "Recent years have witnessed the rapid evolution of AI agents toward handling increasingly complex, real-world tasks. However, existing benchmarks rarely evaluate whether agents can operate graphical user interfaces to complete long-horizon, high-value professional workflows across diverse domains. Current GUI benchmarks still predominantly focus on general-purpose software, relatively simple applications, and short-horizon tasks, leaving it largely unknown whether modern agents can follow user instructions to autonomously operate domain-specific professional software and accomplish economically valuable work in an end-to-end manner. To bridge this gap, we introduce Workflow-GYM, a benchmark for long-horizon GUI tasks centered on professional domains and specialized software environments. Through extensive experiments on state-of-the-art models, we find that even the strongest models achieve only slightly above 30% success rates, highlighting that professional long-horizon GUI workflows remain highly challenging for current GUI agents. Further analysis reveals that current agents struggle to maintain long-horizon workflow consistency, frequently exhibiting workflow stage omission, error propagation, objective drift, and insufficient understanding of professional software environments. Our findings provide important insights into the limitations of current agent systems and suggest key directions for the next generation of GUI-agent research."
+  },
+  {
+    "id": "yan2026openskill",
+    "type": "article-journal",
+    "title": "OpenSkill: Open-World Self-Evolution for LLM Agents",
+    "author": [
+      {
+        "given": "Zhiling",
+        "family": "Yan"
+      },
+      {
+        "given": "Dingjie",
+        "family": "Song"
+      },
+      {
+        "given": "Hanrong",
+        "family": "Zhang"
+      },
+      {
+        "given": "Wei",
+        "family": "Liang"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yutong",
+        "family": "Dai"
+      },
+      {
+        "given": "Lifang",
+        "family": "He"
+      },
+      {
+        "given": "Philip S.",
+        "family": "Yu"
+      },
+      {
+        "given": "Ran",
+        "family": "Xu"
+      },
+      {
+        "given": "Xiang",
+        "family": "Li"
+      },
+      {
+        "given": "Lichao",
+        "family": "Sun"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2606.06741",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "EMNLP 2026",
+    "DOI": "10.18653/2026.emnlp-main.1118",
+    "abstract": "Self-evolving agents requires adaptation after deployment, but existing approaches assume a usable learning loop, such as curated skills, successful trajectories, or verifier signals. Real open-world deployments may provide none of these, offering only a task prompt. In this work, we study open-world self-evolution, where an agent must build both its skills and its own verification signals from scratch, using open-world resources but no target-task supervision. We propose OpenSkill, a framework that bootstraps this loop: it acquires grounded knowledge and verification anchors from documentation, repositories, and the web, synthesizes them into transferable skills, and refines those skills against self-built virtual tasks grounded in the anchors rather than in target answers. The open world thus supplies both the knowledge to be learned and a supervision-independent practice environment, with target-task supervision reserved for final evaluation. Across three benchmarks and two target agents, OpenSkill attains the best automated pass rate while satisfying the no-supervision constraint. Analysis shows its skills transfer across models without model-specific adaptation, and its self-built verifier aligns with ground-truth outcomes despite never accessing them."
+  },
+  {
+    "id": "zhang2026and",
+    "type": "article-journal",
+    "title": "Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback",
+    "author": [
+      {
+        "given": "Huaisong",
+        "family": "Zhang"
+      },
+      {
+        "given": "Hao",
+        "family": "Yu"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Jiahe",
+        "family": "Wang"
+      },
+      {
+        "given": "Xinrui",
+        "family": "Chen"
+      },
+      {
+        "given": "Haoxiang",
+        "family": "Cao"
+      },
+      {
+        "given": "Feng",
+        "family": "Lu"
+      },
+      {
+        "given": "Wendong",
+        "family": "Zhang"
+      },
+      {
+        "given": "Changqian",
+        "family": "Yu"
+      },
+      {
+        "given": "Chun",
+        "family": "Yuan"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2606.06113",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "NeurIPS 2026",
+    "DOI": "10.48550/arxiv.2606.06113",
+    "abstract": "Despite generating increasingly photorealistic images, text-to-image (T2I) models still exhibit localized, subtle, and structurally complex failures. Diagnosing these failures requires instance-level feedback that answers where a defect occurs, what type it is, why it is defective, and its importance to overall image quality. While recent dense-feedback methods move beyond scalar supervision, their heatmap-centric representations still formulate diagnosis as pixel-field regression, making it difficult to localize variable-cardinality defects and bind semantic reasons to individual failures. To address this representation bottleneck, we propose Structured Defect Grounding (SDG), which casts T2I diagnosis as structured set prediction by modeling each defect as a (location, type, reason, importance) tuple. To make this formulation trainable and measurable, we introduce SDG-30K, a 30K-image dataset with box-grounded annotations across four modern T2I generators, together with a dedicated evaluation protocol, SDG-Eval. Building on this structured representation, we further present a diagnosis-to-alignment framework in which a Vision-Language Model (VLM) serves as the SDG detector, and BoxFlow-GRPO converts predicted defect sets into box-derived, importance-weighted spatial rewards for diffusion model alignment. Extensive experiments show that our SDG detector outperforms leading proprietary VLMs on structured defect grounding, while SDG-guided rewards consistently improve T2I alignment and support localized image refinement. These results establish SDG as a unified, instance-level interface for diagnosing, evaluating, and enhancing modern generative models."
+  },
+  {
+    "id": "wang2026mira",
+    "type": "article-journal",
+    "title": "MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection",
+    "author": [
+      {
+        "given": "Haowen",
+        "family": "Wang"
+      },
+      {
+        "given": "Yaxin",
+        "family": "Du"
+      },
+      {
+        "given": "Jian",
+        "family": "Yang"
+      },
+      {
+        "given": "Jiajun",
+        "family": "Wu"
+      },
+      {
+        "given": "Shukai",
+        "family": "Liu"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Pingjie",
+        "family": "Wang"
+      },
+      {
+        "given": "Siheng",
+        "family": "Chen"
+      },
+      {
+        "given": "Tuney",
+        "family": "Zheng"
+      },
+      {
+        "given": "Ming",
+        "family": "Zhou"
+      },
+      {
+        "given": "Xianglong",
+        "family": "Liu"
+      },
+      {
+        "given": "Bryan",
+        "family": "Dai"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2605.30288",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2605.30288",
+    "DOI": "10.48550/arxiv.2605.30288",
+    "abstract": "Mid-training has become an important stage in modern LLM development, using large-scale curated mixtures to strengthen capabilities before final post-training. Its data selection problem is distinct: the data are optimized under a pretraining-style objective at near-pretraining scale, but are curated toward downstream capabilities and drawn from heterogeneous sources with different formats and training roles. As a result, effective selection requires both scalability and source-adaptive semantic criteria. Existing model-based methods scale well, but provide only implicit quality signals. Semantic selection methods offer stronger judgments, but usually assume fixed rubrics or standardized data formats. To address this mismatch, we propose MIRA, a source-aware filtering framework based on self-anchored rubric discovery. The key idea is to make rubric construction part of data selection: MIRA first discovers what should be evaluated for each source group, then distills those judgments into scalable student scorers for full-corpus filtering. On code-oriented mid-training with 21 sources and 5 source groups, MIRA outperforms selection baselines across nine code benchmarks and matches the full-corpus run while using only half the tokens."
+  },
+  {
+    "id": "zhang2026rewardharness",
+    "type": "article-journal",
+    "title": "RewardHarness: Self-Evolving Agentic Post-Training",
+    "author": [
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Cong",
+        "family": "Wei"
+      },
+      {
+        "given": "Penghui",
+        "family": "Du"
+      },
+      {
+        "given": "Bo",
+        "family": "Li"
+      },
+      {
+        "given": "Junwen",
+        "family": "Miao"
+      },
+      {
+        "given": "Huaisong",
+        "family": "Zhang"
+      },
+      {
+        "given": "Songcheng",
+        "family": "Cai"
+      },
+      {
+        "given": "Yubo",
+        "family": "Wang"
+      },
+      {
+        "given": "Dongfu",
+        "family": "Jiang"
+      },
+      {
+        "given": "Yuyu",
+        "family": "Zhang"
+      },
+      {
+        "given": "Changqian",
+        "family": "Yu"
+      },
+      {
+        "given": "Ping",
+        "family": "Nie"
+      },
+      {
+        "given": "Wenhu",
+        "family": "Chen"
+      },
+      {
+        "given": "Kelsey R.",
+        "family": "Allen"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2605.08703",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2605.08703",
+    "DOI": "10.48550/arxiv.2605.08703",
+    "abstract": "Aligning generative models with human preferences remains a central challenge. While RLHF is widely adopted, it relies on large-scale preference data. This limitation is particularly evident in evaluating instruction-guided image edits, even though humans can often learn such preferences from only a few examples. We present RewardHarness, a training-free, self-evolving agentic reward framework that reframes reward modeling as context evolution rather than weight optimization. Instead of learning from large-scale annotations, RewardHarness aligns with human preferences by iteratively evolving a library of tools and skills from as few as 100 preference demonstrations. Given a source image, an edited image, and an editing instruction, an orchestrator agent selects the most relevant subset of tools and skills from the maintained library, and sub-agents invoke them to construct a reasoning chain that produces a reward score. By comparing predicted scores with ground-truth preferences and analyzing successes and failures in the reasoning process, the orchestrator automatically refines its library of tools and skills without additional human annotation. Using only 0.05% of the EditReward preference data, RewardHarness achieves 47.4% average accuracy on EditReward-Bench K=2/3/4 and GenAI-Bench, surpassing GPT-5 by 5.3 points. When used as a reward signal in FlowGRPO, RL-tuned models achieve 3.52 on ImgEdit-Bench. Code and model are available at the project page: https://rewardharness.com/"
+  },
+  {
+    "id": "zhang2026clawbench",
+    "type": "article-journal",
+    "title": "ClawBench: Can AI Agents Complete Everyday Online Tasks?",
+    "author": [
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yubo",
+        "family": "Wang"
+      },
+      {
+        "given": "Yipeng",
+        "family": "Zhu"
+      },
+      {
+        "given": "Penghui",
+        "family": "Du"
+      },
+      {
+        "given": "Junwen",
+        "family": "Miao"
+      },
+      {
+        "given": "Xuan",
+        "family": "Lu"
+      },
+      {
+        "given": "Zhuofeng",
+        "family": "Li"
+      },
+      {
+        "given": "Xingwei",
+        "family": "Qu"
+      },
+      {
+        "given": "Zhengkang",
+        "family": "Guo"
+      },
+      {
+        "given": "Yuanzhe",
+        "family": "Shen"
+      },
+      {
+        "given": "Dingjie",
+        "family": "Song"
+      },
+      {
+        "given": "Han",
+        "family": "Zhou"
+      },
+      {
+        "given": "Tuney",
+        "family": "Zheng"
+      },
+      {
+        "given": "Xian",
+        "family": "Wu"
+      },
+      {
+        "given": "Hao",
+        "family": "Yu"
+      },
+      {
+        "given": "Songcheng",
+        "family": "Cai"
+      },
+      {
+        "given": "Yi",
+        "family": "Lu"
+      },
+      {
+        "given": "Yunzhuo",
+        "family": "Hao"
+      },
+      {
+        "given": "Minyi",
+        "family": "Lei"
+      },
+      {
+        "given": "Liang",
+        "family": "Chen"
+      },
+      {
+        "given": "Kai",
+        "family": "Zou"
+      },
+      {
+        "given": "Huifeng",
+        "family": "Yin"
+      },
+      {
+        "given": "Wendong",
+        "family": "Xu"
+      },
+      {
+        "given": "Dongfu",
+        "family": "Jiang"
+      },
+      {
+        "given": "Ping",
+        "family": "Nie"
+      },
+      {
+        "given": "Jiaheng",
+        "family": "Liu"
+      },
+      {
+        "given": "Wenhu",
+        "family": "Chen"
+      },
+      {
+        "given": "Kelsey R.",
+        "family": "Allen"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2604.08523",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "Findings of EMNLP 2026",
+    "DOI": "10.18653/2026.findings-emnlp.447",
+    "abstract": "AI agents may be able to assist with emails and documents, but can they reliably complete everyday online workflows on real websites? Everyday online tasks offer a realistic yet unsolved testbed for evaluating the next generation of AI agents. To this end, we introduce ClawBench, an evaluation framework comprising 153 everyday online tasks that people need to accomplish regularly in their lives and work, spanning 144 platforms across 15 categories, from completing purchases and booking appointments to submitting job applications. These tasks require capabilities beyond existing benchmarks, such as obtaining relevant information from user-provided documents, navigating multi-step workflows across diverse platforms, and write-heavy operations like filling in many detailed forms correctly. Unlike existing benchmarks that evaluate agents in offline sandboxes with static pages, ClawBench operates on production websites, preserving the full complexity, dynamic nature, and interaction challenges of real-world web environments. An interception layer captures and blocks the final submission request, ensuring safe evaluation without real-world side effects. Our evaluations of 8 frontier models show that both proprietary and open-source models complete only a small portion of these tasks. For example, Claude Sonnet 4.6 achieves only 33.3%, which exposes gaps in current AI agents. Progress on ClawBench brings us closer to AI agents that can function as general-purpose assistants."
+  },
+  {
+    "id": "zhang2026watch",
+    "type": "article-journal",
+    "title": "Watch Before You Answer: Learning from Visually Grounded Post-Training",
+    "author": [
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "EunJeong",
+        "family": "Hwang"
+      },
+      {
+        "given": "Huaisong",
+        "family": "Zhang"
+      },
+      {
+        "given": "Penghui",
+        "family": "Du"
+      },
+      {
+        "given": "Yiming",
+        "family": "Jia"
+      },
+      {
+        "given": "Dongfu",
+        "family": "Jiang"
+      },
+      {
+        "given": "Xuan",
+        "family": "He"
+      },
+      {
+        "given": "Shenhui",
+        "family": "Zhang"
+      },
+      {
+        "given": "Ping",
+        "family": "Nie"
+      },
+      {
+        "given": "Peter",
+        "family": "West"
+      },
+      {
+        "given": "Kelsey R.",
+        "family": "Allen"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2604.05117",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2604.05117",
+    "DOI": "10.48550/arxiv.2604.05117",
+    "abstract": "It is critical for vision-language models (VLMs) to comprehensively understand visual, temporal, and textual cues. However, despite rapid progress in multimodal modeling, video understanding performance still lags behind text-based reasoning. In this work, we find that progress is even worse than previously assumed: commonly reported long video understanding benchmarks contain 40-60% of questions that can be answered using text cues alone. Furthermore, we find that these issues are also pervasive in widely used post-training datasets, potentially undercutting the ability of post-training to improve VLM video understanding performance. Guided by this observation, we introduce VidGround as a simple yet effective solution: using only the actual visually grounded questions without any linguistic biases for post-training. When used in tandem with RL-based post-training algorithms, this simple technique improves performance by up to 6.2 points relative to using the full dataset, while using only 69.1% of the original post-training data. Moreover, we show that data curation with a simple post-training algorithm outperforms several more complex post-training techniques, highlighting that data quality is a major bottleneck for improving video understanding in VLMs. These results underscore the importance of curating post-training data and evaluation benchmarks that truly require visual grounding to advance the development of more capable VLMs. Project page: http://vidground.etuagi.com."
+  },
+  {
+    "id": "yao2025dr",
+    "type": "article-journal",
+    "title": "Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports",
+    "author": [
+      {
+        "given": "Yang",
+        "family": "Yao"
+      },
+      {
+        "given": "Yixu",
+        "family": "Wang"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yi",
+        "family": "Lu"
+      },
+      {
+        "given": "Tianle",
+        "family": "Gu"
+      },
+      {
+        "given": "Lingyu",
+        "family": "Li"
+      },
+      {
+        "given": "Dingyi",
+        "family": "Zhao"
+      },
+      {
+        "given": "Keming",
+        "family": "Wu"
+      },
+      {
+        "given": "Haozhe",
+        "family": "Wang"
+      },
+      {
+        "given": "Ping",
+        "family": "Nie"
+      },
+      {
+        "given": "Yan",
+        "family": "Teng"
+      },
+      {
+        "given": "Yingchun",
+        "family": "Wang"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2510.02190",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2510.02190",
+    "DOI": "10.48550/arxiv.2510.02190",
+    "abstract": "As an embodiment of intelligence evolution toward interconnected architectures, Deep Research Agents (DRAs) systematically exhibit the capabilities in task decomposition, cross-source retrieval, multi-stage reasoning, information integration, and structured output, which markedly enhance performance on complex and open-ended tasks. However, existing benchmarks remain deficient in evaluation dimensions, response format, and scoring mechanisms, limiting their effectiveness in assessing such agents. This paper introduces Dr. Bench, a multidimensional evaluation framework tailored to DRAs and long-form report-style responses. The benchmark comprises 214 expert-curated challenging tasks across 10 broad domains, each accompanied by manually constructed reference bundles to support composite evaluation. This framework incorporates metrics for semantic quality, topical focus, and retrieval trustworthiness, enabling a comprehensive evaluation of long reports generated by DRAs. Extensive experimentation confirms the superior performance of mainstream DRAs over web-search-tool-augmented reasoning models, yet reveals considerable scope for further improvement. This study provides a robust foundation for capability assessment, architectural refinement, and paradigm advancement of DRAs."
+  },
+  {
+    "id": "he2025videoscore2",
+    "type": "article-journal",
+    "title": "VideoScore2: Think before You Score in Generative Video Evaluation",
+    "author": [
+      {
+        "given": "Xuan",
+        "family": "He"
+      },
+      {
+        "given": "Dongfu",
+        "family": "Jiang"
+      },
+      {
+        "given": "Ping",
+        "family": "Nie"
+      },
+      {
+        "given": "Minghao",
+        "family": "Liu"
+      },
+      {
+        "given": "Zhengxuan",
+        "family": "Jiang"
+      },
+      {
+        "given": "Mingyi",
+        "family": "Su"
+      },
+      {
+        "given": "Wentao",
+        "family": "Ma"
+      },
+      {
+        "given": "Junru",
+        "family": "Lin"
+      },
+      {
+        "given": "Chun",
+        "family": "Ye"
+      },
+      {
+        "given": "Yi",
+        "family": "Lu"
+      },
+      {
+        "given": "Keming",
+        "family": "Wu"
+      },
+      {
+        "given": "Benjamin",
+        "family": "Schneider"
+      },
+      {
+        "given": "Quy Duc",
+        "family": "Do"
+      },
+      {
+        "given": "Zhuofeng",
+        "family": "Li"
+      },
+      {
+        "given": "Yiming",
+        "family": "Jia"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Guo",
+        "family": "Cheng"
+      },
+      {
+        "given": "Haozhe",
+        "family": "Wang"
+      },
+      {
+        "given": "Wangchunshu",
+        "family": "Zhou"
+      },
+      {
+        "given": "Qunshu",
+        "family": "Lin"
+      },
+      {
+        "given": "Yuanxing",
+        "family": "Zhang"
+      },
+      {
+        "given": "Ge",
+        "family": "Zhang"
+      },
+      {
+        "given": "Wenhao",
+        "family": "Huang"
+      },
+      {
+        "given": "Wenhu",
+        "family": "Chen"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2509.22799",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "TMLR 2026",
+    "DOI": "10.48550/arxiv.2509.22799",
+    "abstract": "Recent advances in text-to-video generation have produced increasingly realistic and diverse content, yet evaluating such videos remains a fundamental challenge due to their multi-faceted nature encompassing visual quality, semantic alignment, and physical consistency. Existing evaluators and reward models are limited to single opaque scores, lack interpretability, or provide only coarse analysis, making them insufficient for capturing the comprehensive nature of video quality assessment. We present VideoScore2, a multi-dimensional, interpretable, and human-aligned framework that explicitly evaluates visual quality, text-to-video alignment, and physical/common-sense consistency while producing detailed chain-of-thought rationales. Our model is trained on a large-scale dataset VideoFeedback2 containing 27,168 human-annotated videos with both scores and reasoning traces across three dimensions, using a two-stage pipeline of supervised fine-tuning followed by reinforcement learning with Group Relative Policy Optimization (GRPO) to enhance analytical robustness. Extensive experiments demonstrate that VideoScore2 achieves superior performance with 44.35 (+5.94) accuracy on our in-domain benchmark VideoScore-Bench-v2 and 50.37 (+4.32) average performance across four out-of-domain benchmarks (VideoGenReward-Bench, VideoPhy2, etc), while providing interpretable assessments that bridge the gap between evaluation and controllable generation through effective reward modeling for Best-of-N sampling. Project Page: https://tiger-ai-lab.github.io/VideoScore2/"
+  },
+  {
+    "id": "shen2025intentionreasoner",
+    "type": "article-journal",
+    "title": "IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement",
+    "author": [
+      {
+        "given": "Yuanzhe",
+        "family": "Shen"
+      },
+      {
+        "given": "Zisu",
+        "family": "Huang"
+      },
+      {
+        "given": "Zhengkang",
+        "family": "Guo"
+      },
+      {
+        "given": "Yide",
+        "family": "Liu"
+      },
+      {
+        "given": "Guanxu",
+        "family": "Chen"
+      },
+      {
+        "given": "Ruicheng",
+        "family": "Yin"
+      },
+      {
+        "given": "Xiaoqing",
+        "family": "Zheng"
+      },
+      {
+        "given": "Xuanjing",
+        "family": "Huang"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2508.20151",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2508.20151",
+    "DOI": "10.48550/arxiv.2508.20151",
+    "abstract": "The rapid advancement of large language models (LLMs) has driven their adoption across diverse domains, yet their ability to generate harmful content poses significant safety challenges. While extensive research has focused on mitigating harmful outputs, such efforts often come at the cost of excessively rejecting harmless prompts. Striking a balance among safety, over-refusal, and utility remains a critical challenge. In this work, we introduce IntentionReasoner, a novel safeguard mechanism that leverages a dedicated guard model to perform intent reasoning, multi-level safety classification, and query rewriting to neutralize potentially harmful intent in edge-case queries. Specifically, we first construct a comprehensive dataset comprising approximately 163,000 queries, each annotated with intent reasoning, safety labels, and rewritten versions. Supervised fine-tuning is then applied to equip the guard model with foundational capabilities in format adherence, intent analysis, and safe rewriting. Finally, we apply a tailored multi-reward optimization strategy that integrates rule-based heuristics and reward model signals within a reinforcement learning framework to further enhance performance. Extensive experiments show that IntentionReasoner excels in multiple safeguard benchmarks, generation quality evaluations, and jailbreak attack scenarios, significantly enhancing safety while effectively reducing over-refusal rates and improving the quality of responses."
+  },
+  {
+    "id": "fang2025enhancing",
+    "type": "article-journal",
+    "title": "Enhancing Vector Quantization with Distributional Matching: A Theoretical and Empirical Study",
+    "author": [
+      {
+        "given": "Xianghong",
+        "family": "Fang"
+      },
+      {
+        "given": "Litao",
+        "family": "Guo"
+      },
+      {
+        "given": "Hengchao",
+        "family": "Chen"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "literal": "XiaofanXia"
+      },
+      {
+        "given": "Dingjie",
+        "family": "Song"
+      },
+      {
+        "given": "Yexin",
+        "family": "Liu"
+      },
+      {
+        "given": "Hao",
+        "family": "Wang"
+      },
+      {
+        "given": "Harry",
+        "family": "Yang"
+      },
+      {
+        "given": "Yuan",
+        "family": "Yuan"
+      },
+      {
+        "given": "Qiang",
+        "family": "Sun"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2506.15078",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2506.15078",
+    "DOI": "10.48550/arxiv.2506.15078",
+    "abstract": "The success of autoregressive models largely depends on the effectiveness of vector quantization, a technique that discretizes continuous features by mapping them to the nearest code vectors within a learnable codebook. Two critical issues in existing vector quantization methods are training instability and codebook collapse. Training instability arises from the gradient discrepancy introduced by the straight-through estimator, especially in the presence of significant quantization errors, while codebook collapse occurs when only a small subset of code vectors are utilized during training. A closer examination of these issues reveals that they are primarily driven by a mismatch between the distributions of the features and code vectors, leading to unrepresentative code vectors and significant data information loss during compression. To address this, we employ the Wasserstein distance to align these two distributions, achieving near 100% codebook utilization and significantly reducing the quantization error. Both empirical and theoretical analyses validate the effectiveness of the proposed approach."
+  },
+  {
+    "id": "wang2025wikigap",
+    "type": "article-journal",
+    "title": "WikiGap: Promoting Epistemic Equity by Surfacing Knowledge Gaps Between English Wikipedia and other Language Editions",
+    "author": [
+      {
+        "given": "Zining",
+        "family": "Wang"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Dongwook",
+        "family": "Yoon"
+      },
+      {
+        "given": "Nicholas",
+        "family": "Vincent"
+      },
+      {
+        "given": "Farhan",
+        "family": "Samir"
+      },
+      {
+        "given": "Vered",
+        "family": "Shwartz"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2505.24195",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2505.24195",
+    "DOI": "10.48550/arxiv.2505.24195",
+    "abstract": "With more than 11 times as many pageviews as the next largest edition, English Wikipedia dominates global knowledge access relative to other language editions. Readers are prone to assuming English Wikipedia as a superset of all language editions, leading many to prefer it even when their primary language is not English. Other language editions, however, comprise complementary facts rooted in their respective cultures and media environments, which are marginalized in English Wikipedia. While Wikipedia's user interface enables switching between language editions through its Interlanguage Link (ILL) system, it does not reveal to readers that other language editions contain valuable, complementary information. We present WikiGap, a system that surfaces complementary facts sourced from other Wikipedias within the English Wikipedia interface. Specifically, by combining a recent multilingual information-gap discovery method with a user-centered design, WikiGap enables access to complementary information from French, Russian, and Chinese Wikipedia. In a mixed-methods study (n=21), WikiGap significantly improved fact-finding accuracy, reduced task time, and received a 32-point higher usability score relative to Wikipedia's current ILL-based navigation system. Participants reported increased awareness of the availability of complementary information in non-English editions and reconsidered the completeness of English Wikipedia. WikiGap thus paves the way for improved epistemic equity across language editions."
+  },
+  {
+    "id": "yang2025structeval",
+    "type": "article-journal",
+    "title": "StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs",
+    "author": [
+      {
+        "given": "Jialin",
+        "family": "Yang"
+      },
+      {
+        "given": "Dongfu",
+        "family": "Jiang"
+      },
+      {
+        "given": "Lipeng",
+        "family": "He"
+      },
+      {
+        "given": "Sherman",
+        "family": "Siu"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Disen",
+        "family": "Liao"
+      },
+      {
+        "given": "Zhuofeng",
+        "family": "Li"
+      },
+      {
+        "given": "Huaye",
+        "family": "Zeng"
+      },
+      {
+        "given": "Yiming",
+        "family": "Jia"
+      },
+      {
+        "given": "Haozhe",
+        "family": "Wang"
+      },
+      {
+        "given": "Benjamin",
+        "family": "Schneider"
+      },
+      {
+        "given": "Chi",
+        "family": "Ruan"
+      },
+      {
+        "given": "Wentao",
+        "family": "Ma"
+      },
+      {
+        "given": "Zhiheng",
+        "family": "Lyu"
+      },
+      {
+        "given": "Yifei",
+        "family": "Wang"
+      },
+      {
+        "given": "Yi",
+        "family": "Lu"
+      },
+      {
+        "given": "Quy Duc",
+        "family": "Do"
+      },
+      {
+        "given": "Ziyan",
+        "family": "Jiang"
+      },
+      {
+        "given": "Ping",
+        "family": "Nie"
+      },
+      {
+        "given": "Wenhu",
+        "family": "Chen"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2505.20139",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "TMLR 2026",
+    "DOI": "10.48550/arxiv.2505.20139",
+    "abstract": "As Large Language Models (LLMs) become integral to software development workflows, their ability to generate structured outputs has become critically important. We introduce StructEval, a comprehensive benchmark for evaluating LLMs' capabilities in producing both non-renderable (JSON, YAML, CSV) and renderable (HTML, React, SVG) structured formats. Unlike prior benchmarks, StructEval systematically evaluates structural fidelity across diverse formats through two paradigms: 1) generation tasks, producing structured output from natural language prompts, and 2) conversion tasks, translating between structured formats. Our benchmark encompasses 18 formats and 44 types of task, with novel metrics for format adherence and structural correctness. Results reveal significant performance gaps-even state-of-the-art models like o1-mini achieve only 75.58 average score, with open-source alternatives lagging approximately 10 points behind. We find generation tasks more challenging than conversion tasks, and producing correct visual content more difficult than generating text-only structures."
+  },
+  {
+    "id": "he2025plaicraft",
+    "type": "article-journal",
+    "title": "PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI",
+    "author": [
+      {
+        "given": "Yingchen",
+        "family": "He"
+      },
+      {
+        "given": "Christian D.",
+        "family": "Weilbach"
+      },
+      {
+        "given": "Martyna E.",
+        "family": "Wojciechowska"
+      },
+      {
+        "given": "Yiyuan",
+        "family": "Sun"
+      },
+      {
+        "given": "Jason",
+        "family": "Yoo"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Oluwanifemi A.",
+        "family": "Adekanye"
+      },
+      {
+        "given": "Chia-Hong",
+        "family": "Hsu"
+      },
+      {
+        "given": "Vasileios",
+        "family": "Lioutas"
+      },
+      {
+        "given": "Frank",
+        "family": "Wood"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2505.12707",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2505.12707",
+    "DOI": "10.48550/arxiv.2505.12707",
+    "abstract": "Advances in deep generative modeling have made it increasingly plausible to train human-level embodied agents. Yet progress has been limited by the absence of large-scale, real-time, multi-modal, and socially interactive datasets that reflect the sensory-motor complexity of natural environments. To address this, we present PLAICraft, a novel data collection platform and dataset capturing multiplayer Minecraft interactions across five time-aligned modalities: video, game output audio, microphone input audio, mouse, and keyboard actions. Each modality is logged with millisecond time precision, enabling the study of synchronous, embodied behaviour in a rich, open-ended world. The dataset comprises 5525 hours of interactive gameplay from more than 232 participants. Alongside the dataset, we provide an evaluation suite for benchmarking model capabilities in object recognition, spatial awareness, language grounding, and long-term memory. PLAICraft opens a path toward training and evaluating agents that act fluently and purposefully in real time, paving the way for truly embodied artificial intelligence."
+  },
+  {
+    "id": "guan2025retri3d",
+    "type": "paper-conference",
+    "title": "Retri3D: 3D Neural Graphics Representation Retrieval",
+    "author": [
+      {
+        "given": "Yushi",
+        "family": "Guan"
+      },
+      {
+        "given": "Daniel",
+        "family": "Kwan"
+      },
+      {
+        "given": "Jean Sebastien",
+        "family": "Dandurand"
+      },
+      {
+        "given": "Xi",
+        "family": "Yan"
+      },
+      {
+        "given": "Ruofan",
+        "family": "Liang"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Nilesh",
+        "family": "Jain"
+      },
+      {
+        "given": "Nilesh",
+        "family": "Ahuja"
+      },
+      {
+        "given": "Selvakumar",
+        "family": "Panneer"
+      },
+      {
+        "given": "Nandita",
+        "family": "Vijaykumar"
+      }
+    ],
+    "URL": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "ICLR 2025 (Spotlight)",
+    "abstract": "Learnable 3D Neural Graphics Representations (3DNGR) have emerged as promising 3D representations for reconstructing 3D scenes from 2D images. Numerous works, including Neural Radiance Fields (NeRF), 3D Gaussian Splatting (3DGS), and their variants, have significantly enhanced the quality of these representations. The ease of construction from 2D images, suitability for online viewing/sharing, and applications in game/art design downstream tasks make it a vital 3D representation, with potential creation of large numbers of such 3D models. This necessitates large data stores, local or online, to save 3D visual data in these formats. However, no existing framework enables accurate retrieval of stored 3DNGRs. In this work, we propose, Retri3D, a framework that enables accurate and efficient retrieval of 3D scenes represented as NGRs from large data stores using text queries. We introduce a novel Neural Field Artifact Analysis technique, combined with a Smart Camera Movement Module, to select clean views and navigate pre-trained 3DNGRs. These techniques enable accurate retrieval by selecting the best viewing directions in the 3D scene for high-quality visual feature embeddings. We demonstrate that Retri3D is compatible with any NGR representation. On the LERF and ScanNet++ datasets, we show significant improvement in retrieval accuracy compared to existing techniques, while being orders of magnitude faster and storage efficient."
+  },
+  {
+    "id": "wang2025scholarcopilot",
+    "type": "article-journal",
+    "title": "ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations",
+    "author": [
+      {
+        "given": "Yubo",
+        "family": "Wang"
+      },
+      {
+        "given": "Xueguang",
+        "family": "Ma"
+      },
+      {
+        "given": "Ping",
+        "family": "Nie"
+      },
+      {
+        "given": "Huaye",
+        "family": "Zeng"
+      },
+      {
+        "given": "Zhiheng",
+        "family": "Lyu"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Benjamin",
+        "family": "Schneider"
+      },
+      {
+        "given": "Yi",
+        "family": "Lu"
+      },
+      {
+        "given": "Xiang",
+        "family": "Yue"
+      },
+      {
+        "given": "Wenhu",
+        "family": "Chen"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2504.00824",
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "container-title": "COLM 2025",
+    "DOI": "10.52202/087201-0047",
+    "abstract": "Academic writing requires both coherent text generation and precise citation of relevant literature. Although recent Retrieval-Augmented Generation (RAG) systems have significantly improved factual accuracy in general-purpose text generation, their ability to support professional academic writing remains limited. In this work, we introduce ScholarCopilot, a unified framework designed to enhance existing large language models for generating professional academic articles with accurate and contextually relevant citations. ScholarCopilot dynamically determines when to retrieve scholarly references by generating a retrieval token [RET], which is then used to query a citation database. The retrieved references are fed into the model to augment the generation process. We jointly optimize both the generation and citation tasks within a single framework to improve efficiency. Our model is built upon Qwen-2.5-7B and trained on 500K papers from arXiv. It achieves a top-1 retrieval accuracy of 40.1% on our evaluation dataset, outperforming baselines such as E5-Mistral-7B-Instruct (15.0%) and BM25 (9.8%). On a dataset of 1,000 academic writing samples, ScholarCopilot scores 16.2/25 in generation quality – measured across relevance, coherence, academic rigor, completeness, and innovation – significantly surpassing all existing models, including much larger ones like the Retrieval-Augmented Qwen2.5-72B-Instruct. Human studies further demonstrate that ScholarCopilot, despite being a 7B model, significantly outperforms ChatGPT, achieving 100% preference in citation quality and over 70% in overall usefulness."
+  },
+  {
+    "id": "zhou2024edge",
+    "type": "paper-conference",
+    "title": "Edge-enhanced dilated residual attention network for multimodal medical image fusion",
+    "author": [
+      {
+        "given": "Meng",
+        "family": "Zhou"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Xiaolan",
+        "family": "Xu"
+      },
+      {
+        "given": "Jiayi",
+        "family": "Wang"
+      },
+      {
+        "given": "Farzad",
+        "family": "Khalvati"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2411.11799",
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "container-title": "IEEE BIBM 2024",
+    "DOI": "10.1109/bibm62325.2024.10821967",
+    "abstract": "Multimodal medical image fusion is a crucial task that combines complementary information from different imaging modalities into a unified representation, thereby enhancing diagnostic accuracy and treatment planning. While deep learning methods, particularly Convolutional Neural Networks (CNNs) and Transformers, have significantly advanced fusion performance, some of the existing CNN-based methods fall short in capturing fine-grained multiscale and edge features, leading to suboptimal feature integration. Transformer-based models, on the other hand, are computationally intensive in both the training and fusion stages, making them impractical for real-time clinical use. Moreover, the clinical application of fused images remains unexplored. In this paper, we propose a novel CNN-based architecture that addresses these limitations by introducing a Dilated Residual Attention Network Module for effective multiscale feature extraction, coupled with a gradient operator to enhance edge detail learning. To ensure fast and efficient fusion, we present a parameter-free fusion strategy based on the weighted nuclear norm of softmax, which requires no additional computations during training or inference. Extensive experiments, including a downstream brain tumor classification task, demonstrate that our approach outperforms various baseline methods in terms of visual quality, texture preservation, and fusion speed, making it a possible practical solution for real-world clinical applications. The code will be released at https://github.com/simonZhou86/en_dran."
+  },
+  {
+    "id": "zhou2022attention",
+    "type": "article-journal",
+    "title": "An Attention-based Multi-Scale Feature Learning Network for Multimodal Medical Image Fusion",
+    "author": [
+      {
+        "given": "Meng",
+        "family": "Zhou"
+      },
+      {
+        "given": "Xiaolan",
+        "family": "Xu"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2212.04661",
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "container-title": "arXiv preprint arXiv:2212.04661",
+    "DOI": "10.48550/arxiv.2212.04661",
+    "abstract": "Medical images play an important role in clinical applications. Multimodal medical images could provide rich information about patients for physicians to diagnose. The image fusion technique is able to synthesize complementary information from multimodal images into a single image. This technique will prevent radiologists switch back and forth between different images and save lots of time in the diagnostic process. In this paper, we introduce a novel Dilated Residual Attention Network for the medical image fusion task. Our network is capable to extract multi-scale deep semantic features. Furthermore, we propose a novel fixed fusion strategy termed Softmax-based weighted strategy based on the Softmax weights and matrix nuclear norm. Extensive experiments show our proposed network and fusion strategy exceed the state-of-the-art performance compared with reference image fusion methods on four commonly used fusion metrics."
+  },
+  {
+    "id": "chen2021celebhair",
+    "type": "paper-conference",
+    "title": "Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba",
+    "author": [
+      {
+        "given": "Yutao",
+        "family": "Chen"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Zhongrui",
+        "family": "Huang"
+      },
+      {
+        "given": "Zhenyao",
+        "family": "Luo"
+      },
+      {
+        "given": "Jinpeng",
+        "family": "Chen"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2104.06885",
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "container-title": "KSEM 2021 (Springer LNCS)",
+    "DOI": "10.1007/978-3-030-82153-1_27",
+    "abstract": "In this paper, we present a new large-scale dataset for hairstyle recommendation, CelebHair, based on the celebrity facial attributes dataset, CelebA. Our dataset inherited the majority of facial images along with some beauty-related facial attributes from CelebA. Additionally, we employed facial landmark detection techniques to extract extra features such as nose length and pupillary distance, and deep convolutional neural networks for face shape and hairstyle classification. Empirical comparison has demonstrated the superiority of our dataset to other existing hairstyle-related datasets regarding variety, veracity, and volume. Analysis and experiments have been conducted on the dataset in order to evaluate its robustness and usability."
+  }
+]

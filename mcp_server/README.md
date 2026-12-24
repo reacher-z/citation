@@ -5,7 +5,7 @@ Zero-dependency **Model Context Protocol (MCP)** stdio server and CLI for search
 - **Zero external runtime dependencies** — Python 3.9+ standard library only.
 - **Spec-compliant MCP JSON-RPC 2.0 over stdio** (`protocolVersion: "2024-11-05"`), supporting both newline-delimited JSON-RPC and `Content-Length` framing.
 - **BM25 token-weighted search** across title, abstract, authors, venue, topics, keywords, and citekey.
-- **Local-first with remote fallback**: automatically loads `data/papers.json` -> `docs/api/v1/papers.json` -> `data/raw_metadata.json` -> `CITEME.bib`, or fetches `https://reacher-z.github.io/citation/api/v1/papers.json` when installed standalone via PyPI / `uvx` (or when `--remote` is passed).
+- **Local-first with remote fallback**: automatically loads `data/papers.json` -> `docs/api/v1/papers.json` -> `data/raw_metadata.json` -> `CITEME.bib`, or fetches `https://yuxuan.world/citation/api/v1/papers.json` when installed standalone via PyPI / `uvx` (or when `--remote` is passed).
 
 ---
 

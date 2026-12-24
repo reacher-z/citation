@@ -1,6 +1,6 @@
 # AGENTS.md — Instructions for AI Coding & Research Agents
 
-This repository (`https://github.com/reacher-z/citation`, hosted at `https://reacher-z.github.io/citation/`) is the canonical, machine-readable bibliography and citation hub for **Yuxuan Zhang** (`reacher-z`, CS PhD Student @ UBC | Agentic AI Researcher @ Natural and Artificial Intelligence Lab | Tiger Lab @ Waterloo | `https://yuxuan.world` | X: `@ReacherZhang`).
+This repository (`https://github.com/reacher-z/citation`, hosted at `https://yuxuan.world/citation/`) is the canonical, machine-readable bibliography and citation hub for **Yuxuan Zhang** (`reacher-z`, CS PhD Student @ UBC | Agentic AI Researcher @ Natural and Artificial Intelligence Lab | Tiger Lab @ Waterloo | `https://yuxuan.world` | X: `@ReacherZhang`).
 
 It contains **50 verified publications (2021–2026)** spanning agentic AI, LLM & web/GUI benchmarks, self-evolving agents, agent harnesses, computer-use agents, multimodal post-training & evaluation, vector quantization, and scholarly citation assistants.
 
@@ -19,7 +19,7 @@ This guide is written for **Claude Code, Codex, Cursor, Antigravity, OpenClaw, a
 | `data/papers.sqlite` | Indexed SQLite database (with full-text search) for fast local queries. | CLI/coding agents (`sqlite3` / Python `sqlite3`) |
 | `mcp_server/server.py` | Zero-dependency Model Context Protocol (MCP) server (`yuxuan-cite-mcp`) exposing structured paper search and BibTeX verification tools. | Claude Code, Cursor, Antigravity, Codex, OpenClaw |
 | `skills/yuxuan-citations/SKILL.md` | Reusable agent skill describing citation search, filtering, and verification workflows. | Skill-capable agents (Claude Code, Codex, Antigravity, Cursor) |
-| `docs/` | Generated GitHub Pages site (`https://reacher-z.github.io/citation/`) and static JSON API (`docs/api/v1/papers.json`). | Browsers, web crawlers, HTTP fetchers |
+| `docs/` | Generated GitHub Pages site (`https://yuxuan.world/citation/`) and static JSON API (`docs/api/v1/papers.json`). | Browsers, web crawlers, HTTP fetchers |
 | `scripts/build_all.py` | Rebuilds all derived outputs (`llms.txt`, `llms-full.txt`, `data/papers.*`, `docs/`) from `CITEME.bib`. | Maintainers & coding agents after editing `CITEME.bib` |
 | `scripts/verify_discoverability.py` | Validates schema consistency, BibTeX integrity, and generated site/discoverability artifacts. | CI and local verification |
 
@@ -28,9 +28,9 @@ This guide is written for **Claude Code, Codex, Cursor, Antigravity, OpenClaw, a
 ## Fast Paths for Querying Papers
 
 ### 1. Web & Deep Research Agents (Perplexity, Deep Research, OpenClaw)
-- Start with `llms.txt` (or `https://reacher-z.github.io/citation/llms.txt`) to map topics to papers.
-- Fetch `llms-full.txt` (or `https://reacher-z.github.io/citation/llms-full.txt`) when you need full descriptions and verbatim BibTeX in one read.
-- For structured HTTP lookups without parsing HTML, fetch `https://reacher-z.github.io/citation/api/v1/papers.json`.
+- Start with `llms.txt` (or `https://yuxuan.world/citation/llms.txt`) to map topics to papers.
+- Fetch `llms-full.txt` (or `https://yuxuan.world/citation/llms-full.txt`) when you need full descriptions and verbatim BibTeX in one read.
+- For structured HTTP lookups without parsing HTML, fetch `https://yuxuan.world/citation/api/v1/papers.json`.
 
 ### 2. Local Coding & CLI Agents (Claude Code, Codex, Cursor, Antigravity)
 - **JSONL quick search** (zero extra deps):

@@ -8,7 +8,7 @@
 - **DOI:** https://doi.org/10.18653/2026.emnlp-main.1770
 - **PDF:** https://arxiv.org/pdf/2608.19583.pdf
 - **Project Page:** https://hexuan21.github.io/VGI-Bench/
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/he2026vgi.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/he2026vgi.html
 - **Topics:** Agent Benchmarks & Real-World Evaluation, Multimodal Video, Image Synthesis & Visual Evaluation
 
 ## Abstract

@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2606.11700
 - **DOI:** https://doi.org/10.48550/arxiv.2606.11700
 - **PDF:** https://arxiv.org/pdf/2606.11700.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/lu2026comprank.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/lu2026comprank.html
 - **Topics:** Retrieval, Embeddings, Agent Memory & Data Curation
 
 ## Abstract

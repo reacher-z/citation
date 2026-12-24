@@ -2,7 +2,7 @@
 
 Zero-dependency Node.js package bundling the canonical `CITEME.bib`, structured `papers.json`, and `llms-full.txt` from [`reacher-z/citation`](https://github.com/reacher-z/citation), plus a ready-to-run **Model Context Protocol (MCP)** stdio server for AI coding and research agents.
 
-- **Web Portal:** https://reacher-z.github.io/citation/
+- **Web Portal:** https://yuxuan.world/citation/
 - **Raw BibTeX (via unpkg / jsDelivr once published):**
   - `https://unpkg.com/yuxuan-citation-hub/data/CITEME.bib`
   - `https://cdn.jsdelivr.net/npm/yuxuan-citation-hub/data/CITEME.bib`

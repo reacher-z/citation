@@ -8,7 +8,7 @@
 - **DOI:** https://doi.org/10.48550/arxiv.2611.06518
 - **PDF:** https://arxiv.org/pdf/2611.06518.pdf
 - **Project Page:** https://emoreward-project.github.io/
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/zheng2026emoreward.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/zheng2026emoreward.html
 - **Topics:** Post-Training, Reward Modeling & Reasoning, Multimodal Video, Image Synthesis & Visual Evaluation, Self-Evolving Agents & Agent Harnesses
 
 ## Abstract

@@ -5,7 +5,7 @@
 - **Date:** 2025-05-01
 - **Venue:** ICLR 2025 (Spotlight)
 - **PDF:** https://proceedings.iclr.cc/paper_files/paper/2025/file/4ec3ddc465c6d650c9c419fb91f1c00a-Paper-Conference.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/guan2025retri3d.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/guan2025retri3d.html
 - **Topics:** Medical Imaging, Surgical Video, 3D Graphics & Visual Representation, Retrieval, Embeddings, Agent Memory & Data Curation
 
 ## Abstract

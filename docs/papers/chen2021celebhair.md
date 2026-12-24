@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2104.06885
 - **DOI:** https://doi.org/10.1007/978-3-030-82153-1_27
 - **PDF:** https://arxiv.org/pdf/2104.06885.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/chen2021celebhair.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/chen2021celebhair.html
 - **Topics:** Medical Imaging, Surgical Video, 3D Graphics & Visual Representation, Retrieval, Embeddings, Agent Memory & Data Curation
 
 ## Abstract

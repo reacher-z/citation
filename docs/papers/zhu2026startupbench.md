@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2608.17800
 - **DOI:** https://doi.org/10.48550/arxiv.2608.17800
 - **PDF:** https://arxiv.org/pdf/2608.17800.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/zhu2026startupbench.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/zhu2026startupbench.html
 - **Topics:** Agent Benchmarks & Real-World Evaluation
 
 ## Abstract

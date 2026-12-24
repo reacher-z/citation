@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2212.04661
 - **DOI:** https://doi.org/10.48550/arxiv.2212.04661
 - **PDF:** https://arxiv.org/pdf/2212.04661.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/zhou2022attention.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/zhou2022attention.html
 - **Topics:** Medical Imaging, Surgical Video, 3D Graphics & Visual Representation
 
 ## Abstract

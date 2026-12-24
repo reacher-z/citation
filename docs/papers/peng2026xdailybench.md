@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2609.07784
 - **DOI:** https://doi.org/10.48550/arxiv.2609.07784
 - **PDF:** https://arxiv.org/pdf/2609.07784.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/peng2026xdailybench.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/peng2026xdailybench.html
 - **Topics:** Agent Benchmarks & Real-World Evaluation
 
 ## Abstract

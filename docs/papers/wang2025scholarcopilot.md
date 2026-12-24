@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2504.00824
 - **DOI:** https://doi.org/10.52202/087201-0047
 - **PDF:** https://arxiv.org/pdf/2504.00824.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/wang2025scholarcopilot.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/wang2025scholarcopilot.html
 - **Topics:** Scientific AI, Peer Review & Academic Workflows, Retrieval, Embeddings, Agent Memory & Data Curation
 
 ## Abstract

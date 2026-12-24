@@ -8,7 +8,7 @@
 - **DOI:** https://doi.org/10.1109/bibm62325.2024.10821967
 - **PDF:** https://arxiv.org/pdf/2411.11799.pdf
 - **Source Code:** https://github.com/simonZhou86/en_dran
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/zhou2024edge.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/zhou2024edge.html
 - **Topics:** Medical Imaging, Surgical Video, 3D Graphics & Visual Representation
 
 ## Abstract

@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2606.06113
 - **DOI:** https://doi.org/10.48550/arxiv.2606.06113
 - **PDF:** https://arxiv.org/pdf/2606.06113.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/zhang2026and.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/zhang2026and.html
 - **Topics:** Multimodal Video, Image Synthesis & Visual Evaluation, Post-Training, Reward Modeling & Reasoning
 
 ## Abstract

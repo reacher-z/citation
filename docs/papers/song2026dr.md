@@ -8,7 +8,7 @@
 - **DOI:** https://doi.org/10.18653/2026.emnlp-demos.82
 - **PDF:** https://arxiv.org/pdf/2609.00365.pdf
 - **Source Code:** https://github.com/OpenLAIR/dr-claw
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/song2026dr.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/song2026dr.html
 - **Topics:** Scientific AI, Peer Review & Academic Workflows, Self-Evolving Agents & Agent Harnesses
 
 ## Abstract

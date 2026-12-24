@@ -2,27 +2,28 @@ cff-version: 1.2.0
 message: "If you cite papers from this bibliography or use its structured datasets, llms.txt catalog, or MCP citation tools, please cite the individual papers in CITEME.bib and optionally cite this catalog using the metadata below."
 type: dataset
 title: "Yuxuan Zhang Research Bibliography & Agent-Ready Citation Catalog"
-version: "1.0.0"
-date-released: "2026-12-24"
+version: "2026.12.25"
+date-released: "2026-12-25"
 abstract: >-
-  An open, machine-readable bibliography and structured citation dataset of
-  research papers authored and co-authored by Yuxuan Zhang (University of
-  British Columbia; Natural and Artificial Intelligence Lab; Tiger Lab @
-  Waterloo). Covering 50 publications (2021-2026) across agentic AI, LLM
-  benchmarks, self-evolving agents, agent harnesses, GUI and computer-use
-  agents, multimodal post-training and evaluation, and academic citation
-  systems, the catalog is distributed in BibTeX (CITEME.bib), JSONL, SQLite,
-  llms.txt / llms-full.txt, a static JSON API on GitHub Pages, and a
-  zero-dependency Model Context Protocol (MCP) server for verified,
-  hallucination-free citation retrieval by humans and AI agents.
+  An open, machine-readable bibliography and structured citation dataset
+  curated by Yuxuan Zhang (University of British Columbia; Natural and
+  Artificial Intelligence Lab; TIGER-Lab). Covering 50 verified publications
+  (2021-2026) with 50/50 abstracts, 49 DOIs, and 48 arXiv identifiers across
+  agentic AI, LLM benchmarks, self-evolving agents, agent harnesses, GUI and
+  computer-use agents, multimodal post-training and evaluation, and academic
+  citation systems, distributed in BibTeX (CITEME.bib), CSL-JSON, RIS, YAML,
+  JSONL, SQLite FTS5, llms.txt / llms-full.txt, a static portal at
+  https://yuxuan.world/citation/, and zero-dependency Python & Node.js MCP
+  servers for hallucination-free citation retrieval by humans and AI agents.
 authors:
   - family-names: "Zhang"
     given-names: "Yuxuan"
     alias: "reacher-z"
+    orcid: "https://orcid.org/0009-0001-6983-5044"
     affiliation: "University of British Columbia (UBC)"
     website: "https://yuxuan.world"
 repository-code: "https://github.com/reacher-z/citation"
-url: "https://reacher-z.github.io/citation/"
+url: "https://yuxuan.world/citation/"
 license: MIT
 keywords:
   - "agentic AI"

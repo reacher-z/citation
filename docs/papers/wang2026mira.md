@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2605.30288
 - **DOI:** https://doi.org/10.48550/arxiv.2605.30288
 - **PDF:** https://arxiv.org/pdf/2605.30288.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/wang2026mira.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/wang2026mira.html
 - **Topics:** Retrieval, Embeddings, Agent Memory & Data Curation, Post-Training, Reward Modeling & Reasoning
 
 ## Abstract

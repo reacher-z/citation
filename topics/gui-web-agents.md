@@ -1,4 +1,4 @@
-[← Back to Catalog](../README.md) · [Live Web Page](https://reacher-z.github.io/citation/topics/gui-web-agents.html) · [`llms.txt`](../llms.txt) · [`CITEME.bib`](../CITEME.bib)
+[← Back to Catalog](../README.md) · [Live Web Page](https://yuxuan.world/citation/topics/gui-web-agents.html) · [`llms.txt`](../llms.txt) · [`CITEME.bib`](../CITEME.bib)
 
 # GUI, Browser & Web Agent Environments
 
@@ -16,11 +16,11 @@ Key contributions include docking real websites into reproducible containerized 
 
 | # | Paper | Date / Year | Venue / arXiv | Links | Summary (TL;DR) |
 |---:|---|---|---|---|---|
-| 1 | **[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](#zhang2026websitebench)** (`zhang2026websitebench`) | 2026-12-23 | arXiv preprint arXiv:2612.39766 | [arXiv](https://arxiv.org/abs/2612.39766) · [PDF](https://arxiv.org/pdf/2612.39766.pdf) · [Project](https://website-bench.com/) · [Page](https://reacher-z.github.io/citation/papers/zhang2026websitebench.html) | Introduces WebsiteBench, a benchmark of 70 expert-built full-stack websites with 46,916 hidden tests evaluating whether AI agents can explore a website via a browser and rebuild a functional offline replica without source-code access. |
-| 2 | **[WebHarbor: Docking Real Websites for Evolving GUI Agent Environments](#wang2026webharbor)** (`wang2026webharbor`) | 2026-11-02 | arXiv preprint arXiv:2611.03634 | [arXiv](https://arxiv.org/abs/2611.03634) · [PDF](https://arxiv.org/pdf/2611.03634.pdf) · [Code](https://github.com/aiming-lab/WebHarbor) · [Page](https://reacher-z.github.io/citation/papers/wang2026webharbor.html) | Presents WebHarbor, a suite of 153 executable dockerized website environments with 3,518 multi-step and post-authentication tasks built via human-agent collaboration for deterministic GUI agent evaluation and RL training. |
-| 3 | **[WebWorld: The Browser as a World Model for Self-Improving Web Code](#wu2026webworld)** (`wu2026webworld`) | 2026-08-31 | EMNLP 2026 | [arXiv](https://arxiv.org/abs/2608.30530) · [PDF](https://arxiv.org/pdf/2608.30530.pdf) · [Page](https://reacher-z.github.io/citation/papers/wu2026webworld.html) | Presents WebWorld, a self-improvement interface that uses an executable browser as a deterministic world model to verify typed interaction contracts and admit only certified interactive HTML transitions into SFT supervision. |
-| 4 | **[Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields](#zhu2026workflow)** (`zhu2026workflow`) | 2026-06-09 | arXiv preprint arXiv:2606.11042 | [arXiv](https://arxiv.org/abs/2606.11042) · [PDF](https://arxiv.org/pdf/2606.11042.pdf) · [Page](https://reacher-z.github.io/citation/papers/zhu2026workflow.html) | Introduces Workflow-GYM, a benchmark for long-horizon computer-use GUI tasks in specialized professional software environments, revealing that even the strongest models only slightly exceed 30% end-to-end success. |
-| 5 | **[ClawBench: Can AI Agents Complete Everyday Online Tasks?](#zhang2026clawbench)** (`zhang2026clawbench`) | 2026-04-09 | Findings of EMNLP 2026 | [arXiv](https://arxiv.org/abs/2604.08523) · [PDF](https://arxiv.org/pdf/2604.08523.pdf) · [Project](https://claw-bench.com) · [Page](https://reacher-z.github.io/citation/papers/zhang2026clawbench.html) | Introduces ClawBench, an evaluation framework of 153 everyday online tasks across 144 live production platforms with a safe submission-interception layer, showing frontier AI agents still complete only a small fraction of tasks. |
+| 1 | **[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](#zhang2026websitebench)** (`zhang2026websitebench`) | 2026-12-23 | arXiv preprint arXiv:2612.39766 | [arXiv](https://arxiv.org/abs/2612.39766) · [PDF](https://arxiv.org/pdf/2612.39766.pdf) · [Project](https://website-bench.com/) · [Page](https://yuxuan.world/citation/papers/zhang2026websitebench.html) | Introduces WebsiteBench, a benchmark of 70 expert-built full-stack websites with 46,916 hidden tests evaluating whether AI agents can explore a website via a browser and rebuild a functional offline replica without source-code access. |
+| 2 | **[WebHarbor: Docking Real Websites for Evolving GUI Agent Environments](#wang2026webharbor)** (`wang2026webharbor`) | 2026-11-02 | arXiv preprint arXiv:2611.03634 | [arXiv](https://arxiv.org/abs/2611.03634) · [PDF](https://arxiv.org/pdf/2611.03634.pdf) · [Code](https://github.com/aiming-lab/WebHarbor) · [Page](https://yuxuan.world/citation/papers/wang2026webharbor.html) | Presents WebHarbor, a suite of 153 executable dockerized website environments with 3,518 multi-step and post-authentication tasks built via human-agent collaboration for deterministic GUI agent evaluation and RL training. |
+| 3 | **[WebWorld: The Browser as a World Model for Self-Improving Web Code](#wu2026webworld)** (`wu2026webworld`) | 2026-08-31 | EMNLP 2026 | [arXiv](https://arxiv.org/abs/2608.30530) · [PDF](https://arxiv.org/pdf/2608.30530.pdf) · [Page](https://yuxuan.world/citation/papers/wu2026webworld.html) | Presents WebWorld, a self-improvement interface that uses an executable browser as a deterministic world model to verify typed interaction contracts and admit only certified interactive HTML transitions into SFT supervision. |
+| 4 | **[Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields](#zhu2026workflow)** (`zhu2026workflow`) | 2026-06-09 | arXiv preprint arXiv:2606.11042 | [arXiv](https://arxiv.org/abs/2606.11042) · [PDF](https://arxiv.org/pdf/2606.11042.pdf) · [Page](https://yuxuan.world/citation/papers/zhu2026workflow.html) | Introduces Workflow-GYM, a benchmark for long-horizon computer-use GUI tasks in specialized professional software environments, revealing that even the strongest models only slightly exceed 30% end-to-end success. |
+| 5 | **[ClawBench: Can AI Agents Complete Everyday Online Tasks?](#zhang2026clawbench)** (`zhang2026clawbench`) | 2026-04-09 | Findings of EMNLP 2026 | [arXiv](https://arxiv.org/abs/2604.08523) · [PDF](https://arxiv.org/pdf/2604.08523.pdf) · [Project](https://claw-bench.com) · [Page](https://yuxuan.world/citation/papers/zhang2026clawbench.html) | Introduces ClawBench, an evaluation framework of 153 everyday online tasks across 144 live production platforms with a safe submission-interception layer, showing frontier AI agents still complete only a small fraction of tasks. |
 
 ## Annotated Bibliography
 
@@ -35,7 +35,7 @@ Key contributions include docking real websites into reproducible containerized 
 - **DOI:** [`10.48550/arXiv.2612.39766`](https://doi.org/10.48550/arXiv.2612.39766)
 - **Topics:** [Agent Benchmarks](./agent-benchmarks.md), [GUI & Web Agents](./gui-web-agents.md)
 - **Keywords:** `web agents`, `browser exploration`, `website reconstruction`, `full-stack benchmark`, `stateful workflows`
-- **Links:** [Static Paper Page](https://reacher-z.github.io/citation/papers/zhang2026websitebench.html) · [arXiv:2612.39766](https://arxiv.org/abs/2612.39766) · [PDF](https://arxiv.org/pdf/2612.39766.pdf) · [arXiv HTML](https://arxiv.org/html/2612.39766) · [Project Page](https://website-bench.com/)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026websitebench.html) · [arXiv:2612.39766](https://arxiv.org/abs/2612.39766) · [PDF](https://arxiv.org/pdf/2612.39766.pdf) · [arXiv HTML](https://arxiv.org/html/2612.39766) · [Project Page](https://website-bench.com/)
 
 **TL;DR:** Introduces WebsiteBench, a benchmark of 70 expert-built full-stack websites with 46,916 hidden tests evaluating whether AI agents can explore a website via a browser and rebuild a functional offline replica without source-code access.
 
@@ -70,7 +70,7 @@ Can AI agents rebuild a website simply by interacting with it? We introduce Webs
 - **DOI:** [`10.48550/arxiv.2611.03634`](https://doi.org/10.48550/arxiv.2611.03634)
 - **Topics:** [GUI & Web Agents](./gui-web-agents.md), [Agent Benchmarks](./agent-benchmarks.md)
 - **Keywords:** `GUI web agents`, `dockerized web environments`, `post-authentication workflows`, `reinforcement learning`, `interactive benchmarks`
-- **Links:** [Static Paper Page](https://reacher-z.github.io/citation/papers/wang2026webharbor.html) · [arXiv:2611.03634](https://arxiv.org/abs/2611.03634) · [PDF](https://arxiv.org/pdf/2611.03634.pdf) · [arXiv HTML](https://arxiv.org/html/2611.03634) · [Code Repository](https://github.com/aiming-lab/WebHarbor)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wang2026webharbor.html) · [arXiv:2611.03634](https://arxiv.org/abs/2611.03634) · [PDF](https://arxiv.org/pdf/2611.03634.pdf) · [arXiv HTML](https://arxiv.org/html/2611.03634) · [Code Repository](https://github.com/aiming-lab/WebHarbor)
 
 **TL;DR:** Presents WebHarbor, a suite of 153 executable dockerized website environments with 3,518 multi-step and post-authentication tasks built via human-agent collaboration for deterministic GUI agent evaluation and RL training.
 
@@ -105,7 +105,7 @@ GUI web agents require realistic and interactive environments that remain stable
 - **DOI:** [`10.18653/2026.emnlp-main.612`](https://doi.org/10.18653/2026.emnlp-main.612)
 - **Topics:** [GUI & Web Agents](./gui-web-agents.md), [Self-Evolving Agents](./self-evolving-agents.md), [Post-Training & Reasoning](./post-training-reasoning.md)
 - **Keywords:** `browser world model`, `web code generation`, `VLM self-improvement`, `interaction contracts`, `certified SFT`
-- **Links:** [Static Paper Page](https://reacher-z.github.io/citation/papers/wu2026webworld.html) · [arXiv:2608.30530](https://arxiv.org/abs/2608.30530) · [PDF](https://arxiv.org/pdf/2608.30530.pdf) · [arXiv HTML](https://arxiv.org/html/2608.30530)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wu2026webworld.html) · [arXiv:2608.30530](https://arxiv.org/abs/2608.30530) · [PDF](https://arxiv.org/pdf/2608.30530.pdf) · [arXiv HTML](https://arxiv.org/html/2608.30530)
 
 **TL;DR:** Presents WebWorld, a self-improvement interface that uses an executable browser as a deterministic world model to verify typed interaction contracts and admit only certified interactive HTML transitions into SFT supervision.
 
@@ -140,7 +140,7 @@ VLM-driven self-improvement of web code has a structural flaw: the model that pr
 - **DOI:** [`10.48550/arxiv.2606.11042`](https://doi.org/10.48550/arxiv.2606.11042)
 - **Topics:** [Agent Benchmarks](./agent-benchmarks.md), [GUI & Web Agents](./gui-web-agents.md)
 - **Keywords:** `computer-use agents`, `GUI benchmark`, `long-horizon workflows`, `professional software`, `error propagation`
-- **Links:** [Static Paper Page](https://reacher-z.github.io/citation/papers/zhu2026workflow.html) · [arXiv:2606.11042](https://arxiv.org/abs/2606.11042) · [PDF](https://arxiv.org/pdf/2606.11042.pdf) · [arXiv HTML](https://arxiv.org/html/2606.11042)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhu2026workflow.html) · [arXiv:2606.11042](https://arxiv.org/abs/2606.11042) · [PDF](https://arxiv.org/pdf/2606.11042.pdf) · [arXiv HTML](https://arxiv.org/html/2606.11042)
 
 **TL;DR:** Introduces Workflow-GYM, a benchmark for long-horizon computer-use GUI tasks in specialized professional software environments, revealing that even the strongest models only slightly exceed 30% end-to-end success.
 
@@ -175,7 +175,7 @@ Recent years have witnessed the rapid evolution of AI agents toward handling inc
 - **DOI:** [`10.18653/2026.findings-emnlp.447`](https://doi.org/10.18653/2026.findings-emnlp.447)
 - **Topics:** [Agent Benchmarks](./agent-benchmarks.md), [GUI & Web Agents](./gui-web-agents.md)
 - **Keywords:** `everyday online tasks`, `live production websites`, `web agents`, `form filling`, `submission interception`
-- **Links:** [Static Paper Page](https://reacher-z.github.io/citation/papers/zhang2026clawbench.html) · [arXiv:2604.08523](https://arxiv.org/abs/2604.08523) · [PDF](https://arxiv.org/pdf/2604.08523.pdf) · [arXiv HTML](https://arxiv.org/html/2604.08523) · [Project Page](https://claw-bench.com)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026clawbench.html) · [arXiv:2604.08523](https://arxiv.org/abs/2604.08523) · [PDF](https://arxiv.org/pdf/2604.08523.pdf) · [arXiv HTML](https://arxiv.org/html/2604.08523) · [Project Page](https://claw-bench.com)
 
 **TL;DR:** Introduces ClawBench, an evaluation framework of 153 everyday online tasks across 144 live production platforms with a safe submission-interception layer, showing frontier AI agents still complete only a small fraction of tasks.
 

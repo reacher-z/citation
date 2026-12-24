@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2609.35561
 - **DOI:** https://doi.org/10.48550/arxiv.2609.35561
 - **PDF:** https://arxiv.org/pdf/2609.35561.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/du2026rsi.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/du2026rsi.html
 - **Topics:** Self-Evolving Agents & Agent Harnesses, Post-Training, Reward Modeling & Reasoning, Scientific AI, Peer Review & Academic Workflows
 
 ## Abstract

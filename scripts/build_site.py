@@ -23,20 +23,26 @@ from typing import Any
 from urllib.parse import urlparse
 import xml.etree.ElementTree as ET
 
-SITE_URL = "https://reacher-z.github.io/citation"
+SITE_URL = "https://yuxuan.world/citation"
 REPO_URL = "https://github.com/reacher-z/citation"
 
 AUTHOR_PROFILE = {
     "name": "Yuxuan Zhang",
-    "alternate_name": ["reacher-z", "Julian Zhang"],
+    "alternate_name": ["reacher-z", "Reacher Zhang", "Julian Zhang"],
     "handle": "@ReacherZhang",
     "url": "https://yuxuan.world",
+    "orcid": "https://orcid.org/0009-0001-6983-5044",
     "github": "https://github.com/reacher-z",
     "twitter": "https://x.com/ReacherZhang",
     "same_as": [
+        "https://orcid.org/0009-0001-6983-5044",
+        "https://scholar.google.com/citations?user=CTY_8xgAAAAJ",
+        "https://www.semanticscholar.org/author/Yuxuan-Zhang/2191206519",
         "https://github.com/reacher-z",
         "https://yuxuan.world",
         "https://x.com/ReacherZhang",
+        "https://www.cs.ubc.ca/~reacher/",
+        "https://reacher-z.github.io/",
     ],
 }
 
@@ -3323,10 +3329,15 @@ def generate_sitemap_xml(
     # Machine-readable endpoints
     add_url(f"{base_url}/llms.txt", generated_date, "weekly", "0.9")
     add_url(f"{base_url}/.well-known/llms.txt", generated_date, "weekly", "0.8")
+    add_url(f"{base_url}/.well-known/ai-citation.json", generated_date, "weekly", "0.8")
     add_url(f"{base_url}/llms-full.txt", generated_date, "weekly", "0.9")
     add_url(f"{base_url}/CITEME.bib", generated_date, "weekly", "0.9")
     add_url(f"{base_url}/cleaned.bib", generated_date, "weekly", "0.8")
     add_url(f"{base_url}/papers.jsonl", generated_date, "weekly", "0.8")
+    add_url(f"{base_url}/codemeta.json", generated_date, "monthly", "0.7")
+    add_url(f"{base_url}/exports/papers.csl.json", generated_date, "weekly", "0.8")
+    add_url(f"{base_url}/exports/papers.ris", generated_date, "weekly", "0.7")
+    add_url(f"{base_url}/exports/papers.yaml", generated_date, "weekly", "0.7")
     add_url(f"{base_url}/api/v1/papers.json", generated_date, "weekly", "0.8")
     add_url(f"{base_url}/api/v1/topics.json", generated_date, "weekly", "0.7")
     add_url(f"{base_url}/feed.xml", generated_date, "weekly", "0.7")
@@ -3742,7 +3753,7 @@ def build_site(
     )
 
     copied_files: list[str] = []
-    for filename in ("CITEME.bib", "llms.txt", "llms-full.txt"):
+    for filename in ("CITEME.bib", "llms.txt", "llms-full.txt", "codemeta.json", "LICENSE", "LICENSE-DATA"):
         src = repo_root / filename
         if src.exists() and src.is_file():
             shutil.copyfile(src, output_dir / filename)
@@ -3750,11 +3761,23 @@ def build_site(
     if (repo_root / "llms.txt").exists():
         shutil.copyfile(repo_root / "llms.txt", well_known_dir / "llms.txt")
         copied_files.append(".well-known/llms.txt")
+    ai_cit_src = repo_root / ".well-known" / "ai-citation.json"
+    if ai_cit_src.exists():
+        shutil.copyfile(ai_cit_src, well_known_dir / "ai-citation.json")
+        copied_files.append(".well-known/ai-citation.json")
     for src_rel, dst_name in (("data/papers.jsonl", "papers.jsonl"), ("data/cleaned.bib", "cleaned.bib")):
         src = repo_root / src_rel
         if src.exists() and src.is_file():
             shutil.copyfile(src, output_dir / dst_name)
             copied_files.append(dst_name)
+    exports_src = repo_root / "exports"
+    if exports_src.is_dir():
+        exports_dst = output_dir / "exports"
+        exports_dst.mkdir(parents=True, exist_ok=True)
+        for f in sorted(exports_src.iterdir()):
+            if f.is_file():
+                shutil.copyfile(f, exports_dst / f.name)
+                copied_files.append(f"exports/{f.name}")
 
     return {
         "data_source": str(data_path),

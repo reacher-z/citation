@@ -25,8 +25,8 @@ Always verify citekeys, titles, authors, venues, and arXiv IDs from a canonical 
    yuxuan-cite bib zhang2026websitebench zhang2026clawbench --enriched
    ```
 3. **Canonical Remote Endpoints (when no local tool is configured)**
-   - Full LLM catalog: `https://reacher-z.github.io/citation/llms-full.txt`
-   - Structured JSON API: `https://reacher-z.github.io/citation/api/v1/papers.json`
+   - Full LLM catalog: `https://yuxuan.world/citation/llms-full.txt`
+   - Structured JSON API: `https://yuxuan.world/citation/api/v1/papers.json`
    - Canonical raw BibTeX: `https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib`
 
 ---

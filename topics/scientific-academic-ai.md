@@ -1,4 +1,4 @@
-[← Back to Catalog](../README.md) · [Live Web Page](https://reacher-z.github.io/citation/topics/scientific-academic-ai.html) · [`llms.txt`](../llms.txt) · [`CITEME.bib`](../CITEME.bib)
+[← Back to Catalog](../README.md) · [Live Web Page](https://yuxuan.world/citation/topics/scientific-academic-ai.html) · [`llms.txt`](../llms.txt) · [`CITEME.bib`](../CITEME.bib)
 
 # Scientific AI, Peer Review & Academic Workflows
 
@@ -16,12 +16,12 @@ Key contributions include controllable, auditable human-in-the-loop workspaces t
 
 | # | Paper | Date / Year | Venue / arXiv | Links | Summary (TL;DR) |
 |---:|---|---|---|---|---|
-| 1 | **[PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews](#song2026premisecheck)** (`song2026premisecheck`) | 2026-10-15 | arXiv preprint arXiv:2610.21046 | [arXiv](https://arxiv.org/abs/2610.21046) · [PDF](https://arxiv.org/pdf/2610.21046.pdf) · [Code](https://github.com/OpenLAIR/PremiseCheck) · [Page](https://reacher-z.github.io/citation/papers/song2026premisecheck.html) | Introduces the ReviewFact benchmark and PremiseCheck framework, which rewrites human or AI peer-review comments into explicit premises checked by a lightweight decision model to match frontier LLM accuracy at much lower cost and latency. |
-| 2 | **[RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement](#du2026rsi)** (`du2026rsi`) | 2026-09-28 | arXiv preprint arXiv:2609.35561 | [arXiv](https://arxiv.org/abs/2609.35561) · [PDF](https://arxiv.org/pdf/2609.35561.pdf) · [Page](https://reacher-z.github.io/citation/papers/du2026rsi.html) | Introduces RSI-Master, a recursive self-improvement framework combining a regularized Experiment OS with Reviewer-Guided Research Orchestration over a research DAG to prevent hacking and strategy lock-in during autonomous post-training. |
-| 3 | **[Dr. Claw: An AI Scientist Workspace for Vibe Research](#song2026dr)** (`song2026dr`) | 2026-08-31 | EMNLP 2026 (System Demonstrations) | [arXiv](https://arxiv.org/abs/2609.00365) · [PDF](https://arxiv.org/pdf/2609.00365.pdf) · [Code](https://github.com/OpenLAIR/dr-claw) · [Page](https://reacher-z.github.io/citation/papers/song2026dr.html) | Presents Dr. Claw, an open-source human-in-the-loop research workspace wrapping CLI coding-agent executors with persistent state objects, a reusable skill library, and multi-executor coordination for auditable, recoverable research. |
-| 4 | **[Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports](#yao2025dr)** (`yao2025dr`) | 2025-10-02 | arXiv preprint arXiv:2510.02190 | [arXiv](https://arxiv.org/abs/2510.02190) · [PDF](https://arxiv.org/pdf/2510.02190.pdf) · [Page](https://reacher-z.github.io/citation/papers/yao2025dr.html) | Introduces Dr. Bench, a multidimensional evaluation framework of 214 expert-curated tasks across 10 domains assessing long-form reports produced by Deep Research Agents on semantic quality, topical focus, and retrieval trustworthiness. |
-| 5 | **[WikiGap: Promoting Epistemic Equity by Surfacing Knowledge Gaps Between English Wikipedia and other Language Editions](#wang2025wikigap)** (`wang2025wikigap`) | 2025-05-30 | arXiv preprint arXiv:2505.24195 | [arXiv](https://arxiv.org/abs/2505.24195) · [PDF](https://arxiv.org/pdf/2505.24195.pdf) · [Page](https://reacher-z.github.io/citation/papers/wang2025wikigap.html) | Presents WikiGap, a user-centered interface surfacing complementary facts from French, Russian, and Chinese Wikipedia inside English Wikipedia, improving fact-finding accuracy, speed, and usability in a mixed-methods study. |
-| 6 | **[ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations](#wang2025scholarcopilot)** (`wang2025scholarcopilot`) | 2025-04-01 | COLM 2025 | [arXiv](https://arxiv.org/abs/2504.00824) · [PDF](https://arxiv.org/pdf/2504.00824.pdf) · [Page](https://reacher-z.github.io/citation/papers/wang2025scholarcopilot.html) | Introduces ScholarCopilot, a Qwen-2.5-7B academic writing model trained on 500K arXiv papers that dynamically triggers reference lookup via a [RET] token and jointly optimizes coherent generation with accurate citations. |
+| 1 | **[PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews](#song2026premisecheck)** (`song2026premisecheck`) | 2026-10-15 | arXiv preprint arXiv:2610.21046 | [arXiv](https://arxiv.org/abs/2610.21046) · [PDF](https://arxiv.org/pdf/2610.21046.pdf) · [Code](https://github.com/OpenLAIR/PremiseCheck) · [Page](https://yuxuan.world/citation/papers/song2026premisecheck.html) | Introduces the ReviewFact benchmark and PremiseCheck framework, which rewrites human or AI peer-review comments into explicit premises checked by a lightweight decision model to match frontier LLM accuracy at much lower cost and latency. |
+| 2 | **[RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement](#du2026rsi)** (`du2026rsi`) | 2026-09-28 | arXiv preprint arXiv:2609.35561 | [arXiv](https://arxiv.org/abs/2609.35561) · [PDF](https://arxiv.org/pdf/2609.35561.pdf) · [Page](https://yuxuan.world/citation/papers/du2026rsi.html) | Introduces RSI-Master, a recursive self-improvement framework combining a regularized Experiment OS with Reviewer-Guided Research Orchestration over a research DAG to prevent hacking and strategy lock-in during autonomous post-training. |
+| 3 | **[Dr. Claw: An AI Scientist Workspace for Vibe Research](#song2026dr)** (`song2026dr`) | 2026-08-31 | EMNLP 2026 (System Demonstrations) | [arXiv](https://arxiv.org/abs/2609.00365) · [PDF](https://arxiv.org/pdf/2609.00365.pdf) · [Code](https://github.com/OpenLAIR/dr-claw) · [Page](https://yuxuan.world/citation/papers/song2026dr.html) | Presents Dr. Claw, an open-source human-in-the-loop research workspace wrapping CLI coding-agent executors with persistent state objects, a reusable skill library, and multi-executor coordination for auditable, recoverable research. |
+| 4 | **[Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports](#yao2025dr)** (`yao2025dr`) | 2025-10-02 | arXiv preprint arXiv:2510.02190 | [arXiv](https://arxiv.org/abs/2510.02190) · [PDF](https://arxiv.org/pdf/2510.02190.pdf) · [Page](https://yuxuan.world/citation/papers/yao2025dr.html) | Introduces Dr. Bench, a multidimensional evaluation framework of 214 expert-curated tasks across 10 domains assessing long-form reports produced by Deep Research Agents on semantic quality, topical focus, and retrieval trustworthiness. |
+| 5 | **[WikiGap: Promoting Epistemic Equity by Surfacing Knowledge Gaps Between English Wikipedia and other Language Editions](#wang2025wikigap)** (`wang2025wikigap`) | 2025-05-30 | arXiv preprint arXiv:2505.24195 | [arXiv](https://arxiv.org/abs/2505.24195) · [PDF](https://arxiv.org/pdf/2505.24195.pdf) · [Page](https://yuxuan.world/citation/papers/wang2025wikigap.html) | Presents WikiGap, a user-centered interface surfacing complementary facts from French, Russian, and Chinese Wikipedia inside English Wikipedia, improving fact-finding accuracy, speed, and usability in a mixed-methods study. |
+| 6 | **[ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations](#wang2025scholarcopilot)** (`wang2025scholarcopilot`) | 2025-04-01 | COLM 2025 | [arXiv](https://arxiv.org/abs/2504.00824) · [PDF](https://arxiv.org/pdf/2504.00824.pdf) · [Page](https://yuxuan.world/citation/papers/wang2025scholarcopilot.html) | Introduces ScholarCopilot, a Qwen-2.5-7B academic writing model trained on 500K arXiv papers that dynamically triggers reference lookup via a [RET] token and jointly optimizes coherent generation with accurate citations. |
 
 ## Annotated Bibliography
 
@@ -36,7 +36,7 @@ Key contributions include controllable, auditable human-in-the-loop workspaces t
 - **DOI:** [`10.48550/arxiv.2610.21046`](https://doi.org/10.48550/arxiv.2610.21046)
 - **Topics:** [Scientific & Academic AI](./scientific-academic-ai.md), [Agent Benchmarks](./agent-benchmarks.md)
 - **Keywords:** `peer review`, `fact-checking`, `ReviewFact benchmark`, `premise decomposition`, `decision models`
-- **Links:** [Static Paper Page](https://reacher-z.github.io/citation/papers/song2026premisecheck.html) · [arXiv:2610.21046](https://arxiv.org/abs/2610.21046) · [PDF](https://arxiv.org/pdf/2610.21046.pdf) · [arXiv HTML](https://arxiv.org/html/2610.21046) · [Code Repository](https://github.com/OpenLAIR/PremiseCheck)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/song2026premisecheck.html) · [arXiv:2610.21046](https://arxiv.org/abs/2610.21046) · [PDF](https://arxiv.org/pdf/2610.21046.pdf) · [arXiv HTML](https://arxiv.org/html/2610.21046) · [Code Repository](https://github.com/OpenLAIR/PremiseCheck)
 
 **TL;DR:** Introduces the ReviewFact benchmark and PremiseCheck framework, which rewrites human or AI peer-review comments into explicit premises checked by a lightweight decision model to match frontier LLM accuracy at much lower cost and latency.
 
@@ -71,7 +71,7 @@ Peer review is under strain from the growth of submissions, and review comments 
 - **DOI:** [`10.48550/arxiv.2609.35561`](https://doi.org/10.48550/arxiv.2609.35561)
 - **Topics:** [Self-Evolving Agents](./self-evolving-agents.md), [Post-Training & Reasoning](./post-training-reasoning.md), [Scientific & Academic AI](./scientific-academic-ai.md)
 - **Keywords:** `recursive self-improvement`, `autonomous post-training`, `Experiment OS`, `research DAG`, `anti-hacking`
-- **Links:** [Static Paper Page](https://reacher-z.github.io/citation/papers/du2026rsi.html) · [arXiv:2609.35561](https://arxiv.org/abs/2609.35561) · [PDF](https://arxiv.org/pdf/2609.35561.pdf) · [arXiv HTML](https://arxiv.org/html/2609.35561)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/du2026rsi.html) · [arXiv:2609.35561](https://arxiv.org/abs/2609.35561) · [PDF](https://arxiv.org/pdf/2609.35561.pdf) · [arXiv HTML](https://arxiv.org/html/2609.35561)
 
 **TL;DR:** Introduces RSI-Master, a recursive self-improvement framework combining a regularized Experiment OS with Reviewer-Guided Research Orchestration over a research DAG to prevent hacking and strategy lock-in during autonomous post-training.
 
@@ -106,7 +106,7 @@ Recursive self-improvement (RSI) seeks to enable AI systems to participate in im
 - **DOI:** [`10.18653/2026.emnlp-demos.82`](https://doi.org/10.18653/2026.emnlp-demos.82)
 - **Topics:** [Scientific & Academic AI](./scientific-academic-ai.md), [Self-Evolving Agents](./self-evolving-agents.md)
 - **Keywords:** `AI scientist workspace`, `human-in-the-loop research`, `auditable workflows`, `skill library`, `coding-agent orchestration`
-- **Links:** [Static Paper Page](https://reacher-z.github.io/citation/papers/song2026dr.html) · [arXiv:2609.00365](https://arxiv.org/abs/2609.00365) · [PDF](https://arxiv.org/pdf/2609.00365.pdf) · [arXiv HTML](https://arxiv.org/html/2609.00365) · [Code Repository](https://github.com/OpenLAIR/dr-claw)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/song2026dr.html) · [arXiv:2609.00365](https://arxiv.org/abs/2609.00365) · [PDF](https://arxiv.org/pdf/2609.00365.pdf) · [arXiv HTML](https://arxiv.org/html/2609.00365) · [Code Repository](https://github.com/OpenLAIR/dr-claw)
 
 **TL;DR:** Presents Dr. Claw, an open-source human-in-the-loop research workspace wrapping CLI coding-agent executors with persistent state objects, a reusable skill library, and multi-executor coordination for auditable, recoverable research.
 
@@ -141,7 +141,7 @@ Command-line coding agents (e.g., Claude Code, Gemini CLI) can already read and 
 - **DOI:** [`10.48550/arxiv.2510.02190`](https://doi.org/10.48550/arxiv.2510.02190)
 - **Topics:** [Agent Benchmarks](./agent-benchmarks.md), [Scientific & Academic AI](./scientific-academic-ai.md)
 - **Keywords:** `deep research agents`, `long-form reports`, `multidimensional evaluation`, `retrieval trustworthiness`, `reference bundles`
-- **Links:** [Static Paper Page](https://reacher-z.github.io/citation/papers/yao2025dr.html) · [arXiv:2510.02190](https://arxiv.org/abs/2510.02190) · [PDF](https://arxiv.org/pdf/2510.02190.pdf) · [arXiv HTML](https://arxiv.org/html/2510.02190)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/yao2025dr.html) · [arXiv:2510.02190](https://arxiv.org/abs/2510.02190) · [PDF](https://arxiv.org/pdf/2510.02190.pdf) · [arXiv HTML](https://arxiv.org/html/2510.02190)
 
 **TL;DR:** Introduces Dr. Bench, a multidimensional evaluation framework of 214 expert-curated tasks across 10 domains assessing long-form reports produced by Deep Research Agents on semantic quality, topical focus, and retrieval trustworthiness.
 
@@ -176,7 +176,7 @@ As an embodiment of intelligence evolution toward interconnected architectures, 
 - **DOI:** [`10.48550/arxiv.2505.24195`](https://doi.org/10.48550/arxiv.2505.24195)
 - **Topics:** [Scientific & Academic AI](./scientific-academic-ai.md), [Retrieval, Memory & Data](./retrieval-memory-data.md)
 - **Keywords:** `epistemic equity`, `multilingual Wikipedia`, `knowledge gaps`, `human-computer interaction`, `cross-lingual information access`
-- **Links:** [Static Paper Page](https://reacher-z.github.io/citation/papers/wang2025wikigap.html) · [arXiv:2505.24195](https://arxiv.org/abs/2505.24195) · [PDF](https://arxiv.org/pdf/2505.24195.pdf) · [arXiv HTML](https://arxiv.org/html/2505.24195)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wang2025wikigap.html) · [arXiv:2505.24195](https://arxiv.org/abs/2505.24195) · [PDF](https://arxiv.org/pdf/2505.24195.pdf) · [arXiv HTML](https://arxiv.org/html/2505.24195)
 
 **TL;DR:** Presents WikiGap, a user-centered interface surfacing complementary facts from French, Russian, and Chinese Wikipedia inside English Wikipedia, improving fact-finding accuracy, speed, and usability in a mixed-methods study.
 
@@ -211,7 +211,7 @@ With more than 11 times as many pageviews as the next largest edition, English W
 - **DOI:** [`10.52202/087201-0047`](https://doi.org/10.52202/087201-0047)
 - **Topics:** [Scientific & Academic AI](./scientific-academic-ai.md), [Retrieval, Memory & Data](./retrieval-memory-data.md)
 - **Keywords:** `academic writing`, `citation generation`, `retrieval-augmented generation`, `scholarly retrieval`, `arXiv corpus`
-- **Links:** [Static Paper Page](https://reacher-z.github.io/citation/papers/wang2025scholarcopilot.html) · [arXiv:2504.00824](https://arxiv.org/abs/2504.00824) · [PDF](https://arxiv.org/pdf/2504.00824.pdf) · [arXiv HTML](https://arxiv.org/html/2504.00824)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wang2025scholarcopilot.html) · [arXiv:2504.00824](https://arxiv.org/abs/2504.00824) · [PDF](https://arxiv.org/pdf/2504.00824.pdf) · [arXiv HTML](https://arxiv.org/html/2504.00824)
 
 **TL;DR:** Introduces ScholarCopilot, a Qwen-2.5-7B academic writing model trained on 500K arXiv papers that dynamically triggers reference lookup via a [RET] token and jointly optimizes coherent generation with accurate citations.
 

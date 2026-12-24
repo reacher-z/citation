@@ -192,7 +192,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--remote",
         action="store_true",
-        help="Prefer fetching the latest corpus from reacher-z.github.io/citation.",
+        help="Prefer fetching the latest corpus from yuxuan.world/citation.",
     )
     parser.add_argument(
         "--version",

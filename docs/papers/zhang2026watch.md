@@ -8,7 +8,7 @@
 - **DOI:** https://doi.org/10.48550/arxiv.2604.05117
 - **PDF:** https://arxiv.org/pdf/2604.05117.pdf
 - **Project Page:** http://vidground.etuagi.com
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/zhang2026watch.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/zhang2026watch.html
 - **Topics:** Multimodal Video, Image Synthesis & Visual Evaluation, Post-Training, Reward Modeling & Reasoning, Retrieval, Embeddings, Agent Memory & Data Curation
 
 ## Abstract

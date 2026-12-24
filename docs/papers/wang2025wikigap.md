@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2505.24195
 - **DOI:** https://doi.org/10.48550/arxiv.2505.24195
 - **PDF:** https://arxiv.org/pdf/2505.24195.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/wang2025wikigap.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/wang2025wikigap.html
 - **Topics:** Scientific AI, Peer Review & Academic Workflows, Retrieval, Embeddings, Agent Memory & Data Curation
 
 ## Abstract

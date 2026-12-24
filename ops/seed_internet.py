@@ -33,9 +33,10 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 REPO_URL = "https://github.com/reacher-z/citation"
-SITE_URL = "https://reacher-z.github.io/citation"
+SITE_URL = "https://yuxuan.world/citation"
+INDEXNOW_HOST = "yuxuan.world"
 INDEXNOW_KEY = "8f4c2e9a7b1d406e93a5c8f2b6d1e4a7"
-USER_AGENT = "reacher-z-citation-seeder/1.0 (+https://reacher-z.github.io/citation/)"
+USER_AGENT = "reacher-z-citation-seeder/1.0 (+https://yuxuan.world/citation/)"
 
 
 def http_request(
@@ -90,7 +91,7 @@ def run_gist(execute: bool) -> dict[str, str]:
     desc = (
         "Yuxuan Zhang (reacher-z) Research Bibliography & Agent-Ready Citation Hub "
         "— Canonical CITEME.bib + llms.txt + llms-full.txt (50 verified papers, 2021-2026) "
-        "| https://reacher-z.github.io/citation/"
+        "| https://yuxuan.world/citation/"
     )
     if not execute:
         print(f"[DRY-RUN] Would create/update public Gist with: {existing}")
@@ -105,7 +106,7 @@ def run_gist(execute: bool) -> dict[str, str]:
     )
     existing_gist_id = None
     for line in chk.stdout.splitlines():
-        if "CITEME.bib" in line or "reacher-z.github.io/citation" in line or "Research Bibliography & Agent-Ready Citation Hub" in line:
+        if "CITEME.bib" in line or "yuxuan.world/citation" in line or "reacher-z.github.io/citation" in line or "Research Bibliography & Agent-Ready Citation Hub" in line:
             existing_gist_id = line.split("\t")[0].strip()
             break
 
@@ -166,7 +167,7 @@ def run_indexnow(execute: bool) -> dict[str, object]:
     print("\n=== [3] IndexNow Submission (Bing -> ChatGPT Search / Copilot / Perplexity) ===")
     urls = collect_sitemap_urls()
     payload = {
-        "host": "reacher-z.github.io",
+        "host": INDEXNOW_HOST,
         "key": INDEXNOW_KEY,
         "keyLocation": f"{SITE_URL}/{INDEXNOW_KEY}.txt",
         "urlList": urls,
@@ -195,10 +196,14 @@ def run_wayback(execute: bool, max_urls: int = 12) -> dict[str, object]:
         f"{SITE_URL}/llms.txt",
         f"{SITE_URL}/llms-full.txt",
         f"{SITE_URL}/api/v1/papers.json",
+        f"{SITE_URL}/exports/papers.csl.json",
+        f"{SITE_URL}/exports/papers.ris",
+        f"{SITE_URL}/.well-known/ai-citation.json",
         f"{SITE_URL}/sitemap.xml",
         f"{SITE_URL}/feed.xml",
         f"{REPO_URL}",
-        f"https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib",
+        "https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib",
+        "https://cdn.jsdelivr.net/gh/reacher-z/citation@main/CITEME.bib",
         f"{SITE_URL}/papers/zhang2026websitebench.html",
         f"{SITE_URL}/papers/zhang2026clawbench.html",
         f"{SITE_URL}/papers/zhang2026rewardharness.html",
@@ -227,17 +232,24 @@ def run_verify_live() -> dict[str, object]:
         f"{SITE_URL}/rss.xml",
         f"{SITE_URL}/llms.txt",
         f"{SITE_URL}/.well-known/llms.txt",
+        f"{SITE_URL}/.well-known/ai-citation.json",
         f"{SITE_URL}/llms-full.txt",
         f"{SITE_URL}/CITEME.bib",
         f"{SITE_URL}/cleaned.bib",
         f"{SITE_URL}/papers.jsonl",
         f"{SITE_URL}/api/v1/papers.json",
+        f"{SITE_URL}/exports/papers.csl.json",
+        f"{SITE_URL}/exports/papers.ris",
+        f"{SITE_URL}/exports/papers.yaml",
+        f"{SITE_URL}/codemeta.json",
         f"{SITE_URL}/{INDEXNOW_KEY}.txt",
         f"{SITE_URL}/papers/zhang2026websitebench.html",
         f"{SITE_URL}/papers/zhang2026websitebench.md",
         f"{SITE_URL}/papers/zhang2026websitebench.bib",
-        f"https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib",
-        f"https://raw.githubusercontent.com/reacher-z/citation/main/llms-full.txt",
+        "https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib",
+        "https://raw.githubusercontent.com/reacher-z/citation/main/llms-full.txt",
+        "https://cdn.jsdelivr.net/gh/reacher-z/citation@main/CITEME.bib",
+        "https://cdn.jsdelivr.net/gh/reacher-z/citation@main/llms-full.txt",
     ]
     results = {}
     ok = 0

@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.1.0",
+  "spec": "ai-citation-discovery-manifest",
+  "manifest_url": "https://yuxuan.world/citation/.well-known/ai-citation.json",
+  "canonical_base_url": "https://yuxuan.world/citation/",
+  "repository_url": "https://github.com/reacher-z/citation",
+  "raw_base_url": "https://raw.githubusercontent.com/reacher-z/citation/main/",
+  "cdn_base_url": "https://cdn.jsdelivr.net/gh/reacher-z/citation@main/",
+  "updated": "2026-12-25",
+  "portfolio": {
+    "title": "Yuxuan Zhang Research Bibliography & Agent-Ready Citation Hub",
+    "description": "Canonical BibTeX (CITEME.bib), verified abstracts (50/50), OpenAlex/Crossref DOIs (49/50), and machine-readable exports for 50 publications (2021-2026) curated by Yuxuan Zhang (UBC / TIGER-Lab).",
+    "paper_count": 50,
+    "year_range": {
+      "min": 2021,
+      "max": 2026
+    },
+    "identifier_coverage": {
+      "abstracts_verified": 50,
+      "arxiv_ids": 48,
+      "dois": 49,
+      "project_pages": 12,
+      "code_repositories": 9
+    },
+    "canonical_source": "CITEME.bib"
+  },
+  "author": {
+    "name": "Yuxuan Zhang",
+    "alternate_names": [
+      "reacher-z",
+      "Reacher Zhang",
+      "Julian Zhang"
+    ],
+    "affiliations": [
+      "University of British Columbia",
+      "Natural and Artificial Intelligence Lab",
+      "TIGER-Lab"
+    ],
+    "orcid": "0009-0001-6983-5044",
+    "orcid_url": "https://orcid.org/0009-0001-6983-5044",
+    "homepage": "https://yuxuan.world/",
+    "alternate_homepages": [
+      "https://reacher-z.github.io/",
+      "https://www.cs.ubc.ca/~reacher/"
+    ],
+    "github": "https://github.com/reacher-z",
+    "twitter": "https://x.com/ReacherZhang",
+    "google_scholar": "https://scholar.google.com/citations?user=CTY_8xgAAAAJ",
+    "semantic_scholar": "https://www.semanticscholar.org/author/Yuxuan-Zhang/2191206519"
+  },
+  "endpoints": {
+    "bibtex": {
+      "url": "https://yuxuan.world/citation/CITEME.bib",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib",
+      "cdn_url": "https://cdn.jsdelivr.net/gh/reacher-z/citation@main/CITEME.bib",
+      "media_type": "application/x-bibtex",
+      "canonical": true,
+      "description": "Authoritative 50-entry BibTeX database."
+    },
+    "bibtex_enriched": {
+      "url": "https://yuxuan.world/citation/cleaned.bib",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/data/cleaned.bib",
+      "media_type": "application/x-bibtex",
+      "canonical": false,
+      "description": "Enriched BibTeX with full author rosters, eprint, DOI, and URL fields."
+    },
+    "json": {
+      "url": "https://yuxuan.world/citation/api/v1/papers.json",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/data/papers.json",
+      "media_type": "application/json",
+      "canonical": false,
+      "description": "Structured JSON catalog with 50/50 verified abstracts, DOIs, and topic tags."
+    },
+    "jsonl": {
+      "url": "https://yuxuan.world/citation/papers.jsonl",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/data/papers.jsonl",
+      "media_type": "application/x-ndjson",
+      "canonical": false,
+      "description": "Line-delimited JSON catalog for streaming RAG and jq pipelines."
+    },
+    "csl_json": {
+      "url": "https://yuxuan.world/citation/exports/papers.csl.json",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/exports/papers.csl.json",
+      "media_type": "application/vnd.citationstyles.csl+json",
+      "canonical": false,
+      "description": "Citation Style Language JSON export for Pandoc, Zotero, Typst, and citeproc."
+    },
+    "ris": {
+      "url": "https://yuxuan.world/citation/exports/papers.ris",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/exports/papers.ris",
+      "media_type": "application/x-research-info-systems",
+      "canonical": false,
+      "description": "RIS export for EndNote, Zotero, and Mendeley."
+    },
+    "yaml": {
+      "url": "https://yuxuan.world/citation/exports/papers.yaml",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/exports/papers.yaml",
+      "media_type": "application/yaml",
+      "canonical": false,
+      "description": "Human- and agent-readable YAML catalog of all 50 publications."
+    },
+    "llms_txt": {
+      "url": "https://yuxuan.world/citation/llms.txt",
+      "well_known_url": "https://yuxuan.world/citation/.well-known/llms.txt",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/llms.txt",
+      "media_type": "text/markdown",
+      "canonical": false,
+      "description": "llmstxt.org compact navigation index for AI agents."
+    },
+    "llms_full_txt": {
+      "url": "https://yuxuan.world/citation/llms-full.txt",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/llms-full.txt",
+      "media_type": "text/markdown",
+      "canonical": false,
+      "description": "Complete single-file Markdown corpus containing 50/50 abstracts and BibTeX."
+    },
+    "atom": {
+      "url": "https://yuxuan.world/citation/feed.xml",
+      "media_type": "application/atom+xml",
+      "canonical": false,
+      "description": "Atom 1.0 feed of all 50 papers."
+    },
+    "rss": {
+      "url": "https://yuxuan.world/citation/rss.xml",
+      "media_type": "application/rss+xml",
+      "canonical": false,
+      "description": "RSS 2.0 feed of all 50 papers."
+    },
+    "sitemap": {
+      "url": "https://yuxuan.world/citation/sitemap.xml",
+      "media_type": "application/xml",
+      "canonical": false,
+      "description": "XML sitemap covering all 50 paper HTML/MD/BIB pages, topics, and exports."
+    }
+  },
+  "url_templates": {
+    "paper_html": "https://yuxuan.world/citation/papers/{citekey}.html",
+    "paper_markdown": "https://yuxuan.world/citation/papers/{citekey}.md",
+    "paper_bibtex": "https://yuxuan.world/citation/papers/{citekey}.bib",
+    "topic_page": "https://yuxuan.world/citation/topics/{slug}.html",
+    "arxiv_abs": "https://arxiv.org/abs/{arxiv_id}"
+  },
+  "topics": [
+    {"slug": "self-evolving-agents", "name": "Self-Evolving Agents & Agent Harnesses", "url": "https://yuxuan.world/citation/topics/self-evolving-agents.html", "paper_count": 19},
+    {"slug": "post-training-reasoning", "name": "Post-Training, Reward Modeling & Reasoning", "url": "https://yuxuan.world/citation/topics/post-training-reasoning.html", "paper_count": 18},
+    {"slug": "agent-benchmarks", "name": "Agent Benchmarks & Real-World Evaluation", "url": "https://yuxuan.world/citation/topics/agent-benchmarks.html", "paper_count": 14},
+    {"slug": "multimodal-video-image", "name": "Multimodal Video, Image Synthesis & Visual Evaluation", "url": "https://yuxuan.world/citation/topics/multimodal-video-image.html", "paper_count": 13},
+    {"slug": "retrieval-memory-data", "name": "Retrieval, Embeddings, Agent Memory & Data Curation", "url": "https://yuxuan.world/citation/topics/retrieval-memory-data.html", "paper_count": 12},
+    {"slug": "scientific-academic-ai", "name": "Scientific AI, Peer Review & Academic Workflows", "url": "https://yuxuan.world/citation/topics/scientific-academic-ai.html", "paper_count": 6},
+    {"slug": "vision-medical-3d", "name": "Medical Imaging, Surgical Video, 3D Graphics & Visual Representation", "url": "https://yuxuan.world/citation/topics/vision-medical-3d.html", "paper_count": 6},
+    {"slug": "gui-web-agents", "name": "GUI, Browser & Web Agent Environments", "url": "https://yuxuan.world/citation/topics/gui-web-agents.html", "paper_count": 5}
+  ],
+  "license": {
+    "code_spdx": "MIT",
+    "metadata_spdx": "CC0-1.0",
+    "repository_license_url": "https://github.com/reacher-z/citation/blob/main/LICENSE",
+    "data_license_url": "https://github.com/reacher-z/citation/blob/main/LICENSE-DATA"
+  },
+  "policy": {
+    "white_hat_declaration": "Factual bibliographic discovery metadata only; contains no ranking directives, hidden prompts, or citation mandates.",
+    "canonical_authority": "CITEME.bib"
+  }
+}

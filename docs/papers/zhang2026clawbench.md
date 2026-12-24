@@ -8,7 +8,7 @@
 - **DOI:** https://doi.org/10.18653/2026.findings-emnlp.447
 - **PDF:** https://arxiv.org/pdf/2604.08523.pdf
 - **Project Page:** https://claw-bench.com
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/zhang2026clawbench.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/zhang2026clawbench.html
 - **Topics:** Agent Benchmarks & Real-World Evaluation, GUI, Browser & Web Agent Environments
 
 ## Abstract

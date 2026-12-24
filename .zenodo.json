@@ -1,12 +1,13 @@
 {
   "title": "Yuxuan Zhang Research Bibliography & Agent-Ready Citation Catalog (CITEME.bib)",
-  "description": "An open, machine-readable bibliography, verified metadata corpus, llms.txt index, static scholarly web portal, and zero-dependency MCP citation hub covering 50 publications (2021-2026) curated by Yuxuan Zhang (University of British Columbia / Tiger Lab) across agentic AI, LLM & GUI benchmarks, self-evolving agents, agent harnesses, multimodal post-training & evaluation, retrieval/memory systems, and scientific AI.",
+  "description": "An open, machine-readable bibliography, verified metadata corpus (50/50 abstracts, 49 DOIs, 48 arXiv IDs), llms.txt index, static scholarly web portal, CSL-JSON/RIS/SQLite exports, and zero-dependency Python & Node.js MCP citation hub covering 50 publications (2021-2026) curated by Yuxuan Zhang (University of British Columbia / TIGER-Lab) across agentic AI, LLM & GUI benchmarks, self-evolving agents, agent harnesses, multimodal post-training & evaluation, retrieval/memory systems, and scientific AI.",
   "upload_type": "dataset",
   "license": "cc-zero",
   "creators": [
     {
       "name": "Zhang, Yuxuan",
-      "affiliation": "University of British Columbia (UBC); Natural and Artificial Intelligence Lab; Tiger Lab @ Waterloo"
+      "affiliation": "University of British Columbia (UBC); Natural and Artificial Intelligence Lab; TIGER-Lab",
+      "orcid": "0009-0001-6983-5044"
     }
   ],
   "keywords": [
@@ -28,7 +29,7 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "https://reacher-z.github.io/citation/",
+      "identifier": "https://yuxuan.world/citation/",
       "relation": "isSupplementedBy",
       "resource_type": "other"
     },
@@ -40,6 +41,11 @@
     {
       "identifier": "https://yuxuan.world",
       "relation": "isReferencedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://orcid.org/0009-0001-6983-5044",
+      "relation": "isDocumentedBy",
       "resource_type": "other"
     }
   ],

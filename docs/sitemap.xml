@@ -1,1021 +1,1051 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://reacher-z.github.io/citation/</loc>
+    <loc>https://yuxuan.world/citation/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/topics/</loc>
+    <loc>https://yuxuan.world/citation/topics/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/topics/agent-benchmarks.html</loc>
+    <loc>https://yuxuan.world/citation/topics/agent-benchmarks.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/topics/self-evolving-agents.html</loc>
+    <loc>https://yuxuan.world/citation/topics/self-evolving-agents.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/topics/gui-web-agents.html</loc>
+    <loc>https://yuxuan.world/citation/topics/gui-web-agents.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/topics/post-training-reasoning.html</loc>
+    <loc>https://yuxuan.world/citation/topics/post-training-reasoning.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/topics/multimodal-video-image.html</loc>
+    <loc>https://yuxuan.world/citation/topics/multimodal-video-image.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/topics/retrieval-memory-data.html</loc>
+    <loc>https://yuxuan.world/citation/topics/retrieval-memory-data.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/topics/scientific-academic-ai.html</loc>
+    <loc>https://yuxuan.world/citation/topics/scientific-academic-ai.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/topics/vision-medical-3d.html</loc>
+    <loc>https://yuxuan.world/citation/topics/vision-medical-3d.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhang2026websitebench.html</loc>
+    <loc>https://yuxuan.world/citation/papers/zhang2026websitebench.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhang2026websitebench.md</loc>
+    <loc>https://yuxuan.world/citation/papers/zhang2026websitebench.md</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhang2026websitebench.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/zhang2026websitebench.bib</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/lu2026omni2vec.html</loc>
+    <loc>https://yuxuan.world/citation/papers/lu2026omni2vec.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/lu2026omni2vec.md</loc>
+    <loc>https://yuxuan.world/citation/papers/lu2026omni2vec.md</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/lu2026omni2vec.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/lu2026omni2vec.bib</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/cao2026longbanana.html</loc>
+    <loc>https://yuxuan.world/citation/papers/cao2026longbanana.html</loc>
     <lastmod>2026-11-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/cao2026longbanana.md</loc>
+    <loc>https://yuxuan.world/citation/papers/cao2026longbanana.md</loc>
     <lastmod>2026-11-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/cao2026longbanana.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/cao2026longbanana.bib</loc>
     <lastmod>2026-11-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zheng2026emoreward.html</loc>
+    <loc>https://yuxuan.world/citation/papers/zheng2026emoreward.html</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zheng2026emoreward.md</loc>
+    <loc>https://yuxuan.world/citation/papers/zheng2026emoreward.md</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zheng2026emoreward.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/zheng2026emoreward.bib</loc>
     <lastmod>2026-11-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/xiang2026evomemstate.html</loc>
+    <loc>https://yuxuan.world/citation/papers/xiang2026evomemstate.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/xiang2026evomemstate.md</loc>
+    <loc>https://yuxuan.world/citation/papers/xiang2026evomemstate.md</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/xiang2026evomemstate.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/xiang2026evomemstate.bib</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wang2026webharbor.html</loc>
+    <loc>https://yuxuan.world/citation/papers/wang2026webharbor.html</loc>
     <lastmod>2026-11-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wang2026webharbor.md</loc>
+    <loc>https://yuxuan.world/citation/papers/wang2026webharbor.md</loc>
     <lastmod>2026-11-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wang2026webharbor.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/wang2026webharbor.bib</loc>
     <lastmod>2026-11-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/liang2026rege.html</loc>
+    <loc>https://yuxuan.world/citation/papers/liang2026rege.html</loc>
     <lastmod>2026-10-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/liang2026rege.md</loc>
+    <loc>https://yuxuan.world/citation/papers/liang2026rege.md</loc>
     <lastmod>2026-10-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/liang2026rege.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/liang2026rege.bib</loc>
     <lastmod>2026-10-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/yang2026iquest.html</loc>
+    <loc>https://yuxuan.world/citation/papers/yang2026iquest.html</loc>
     <lastmod>2026-10-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/yang2026iquest.md</loc>
+    <loc>https://yuxuan.world/citation/papers/yang2026iquest.md</loc>
     <lastmod>2026-10-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/yang2026iquest.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/yang2026iquest.bib</loc>
     <lastmod>2026-10-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/liang2026stoploss.html</loc>
+    <loc>https://yuxuan.world/citation/papers/liang2026stoploss.html</loc>
     <lastmod>2026-10-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/liang2026stoploss.md</loc>
+    <loc>https://yuxuan.world/citation/papers/liang2026stoploss.md</loc>
     <lastmod>2026-10-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/liang2026stoploss.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/liang2026stoploss.bib</loc>
     <lastmod>2026-10-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/song2026premisecheck.html</loc>
+    <loc>https://yuxuan.world/citation/papers/song2026premisecheck.html</loc>
     <lastmod>2026-10-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/song2026premisecheck.md</loc>
+    <loc>https://yuxuan.world/citation/papers/song2026premisecheck.md</loc>
     <lastmod>2026-10-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/song2026premisecheck.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/song2026premisecheck.bib</loc>
     <lastmod>2026-10-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/song2026lev.html</loc>
+    <loc>https://yuxuan.world/citation/papers/song2026lev.html</loc>
     <lastmod>2026-10-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/song2026lev.md</loc>
+    <loc>https://yuxuan.world/citation/papers/song2026lev.md</loc>
     <lastmod>2026-10-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/song2026lev.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/song2026lev.bib</loc>
     <lastmod>2026-10-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhao2026harnessing.html</loc>
+    <loc>https://yuxuan.world/citation/papers/zhao2026harnessing.html</loc>
     <lastmod>2026-10-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhao2026harnessing.md</loc>
+    <loc>https://yuxuan.world/citation/papers/zhao2026harnessing.md</loc>
     <lastmod>2026-10-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhao2026harnessing.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/zhao2026harnessing.bib</loc>
     <lastmod>2026-10-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/jin2026persona.html</loc>
+    <loc>https://yuxuan.world/citation/papers/jin2026persona.html</loc>
     <lastmod>2026-09-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/jin2026persona.md</loc>
+    <loc>https://yuxuan.world/citation/papers/jin2026persona.md</loc>
     <lastmod>2026-09-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/jin2026persona.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/jin2026persona.bib</loc>
     <lastmod>2026-09-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/du2026rsi.html</loc>
+    <loc>https://yuxuan.world/citation/papers/du2026rsi.html</loc>
     <lastmod>2026-09-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/du2026rsi.md</loc>
+    <loc>https://yuxuan.world/citation/papers/du2026rsi.md</loc>
     <lastmod>2026-09-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/du2026rsi.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/du2026rsi.bib</loc>
     <lastmod>2026-09-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhang2026self.html</loc>
+    <loc>https://yuxuan.world/citation/papers/zhang2026self.html</loc>
     <lastmod>2026-09-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhang2026self.md</loc>
+    <loc>https://yuxuan.world/citation/papers/zhang2026self.md</loc>
     <lastmod>2026-09-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhang2026self.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/zhang2026self.bib</loc>
     <lastmod>2026-09-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wu2026modularrsi.html</loc>
+    <loc>https://yuxuan.world/citation/papers/wu2026modularrsi.html</loc>
     <lastmod>2026-10-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wu2026modularrsi.md</loc>
+    <loc>https://yuxuan.world/citation/papers/wu2026modularrsi.md</loc>
     <lastmod>2026-10-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wu2026modularrsi.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/wu2026modularrsi.bib</loc>
     <lastmod>2026-10-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/peng2026xdailybench.html</loc>
+    <loc>https://yuxuan.world/citation/papers/peng2026xdailybench.html</loc>
     <lastmod>2026-09-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/peng2026xdailybench.md</loc>
+    <loc>https://yuxuan.world/citation/papers/peng2026xdailybench.md</loc>
     <lastmod>2026-09-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/peng2026xdailybench.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/peng2026xdailybench.bib</loc>
     <lastmod>2026-09-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wu2026harnessdev.html</loc>
+    <loc>https://yuxuan.world/citation/papers/wu2026harnessdev.html</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wu2026harnessdev.md</loc>
+    <loc>https://yuxuan.world/citation/papers/wu2026harnessdev.md</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wu2026harnessdev.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/wu2026harnessdev.bib</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/song2026dr.html</loc>
+    <loc>https://yuxuan.world/citation/papers/song2026dr.html</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/song2026dr.md</loc>
+    <loc>https://yuxuan.world/citation/papers/song2026dr.md</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/song2026dr.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/song2026dr.bib</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wu2026aspire.html</loc>
+    <loc>https://yuxuan.world/citation/papers/wu2026aspire.html</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wu2026aspire.md</loc>
+    <loc>https://yuxuan.world/citation/papers/wu2026aspire.md</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wu2026aspire.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/wu2026aspire.bib</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/shi2026s3gym.html</loc>
+    <loc>https://yuxuan.world/citation/papers/shi2026s3gym.html</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/shi2026s3gym.md</loc>
+    <loc>https://yuxuan.world/citation/papers/shi2026s3gym.md</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/shi2026s3gym.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/shi2026s3gym.bib</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wu2026webworld.html</loc>
+    <loc>https://yuxuan.world/citation/papers/wu2026webworld.html</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wu2026webworld.md</loc>
+    <loc>https://yuxuan.world/citation/papers/wu2026webworld.md</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wu2026webworld.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/wu2026webworld.bib</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/he2026vgi.html</loc>
+    <loc>https://yuxuan.world/citation/papers/he2026vgi.html</loc>
     <lastmod>2026-08-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/he2026vgi.md</loc>
+    <loc>https://yuxuan.world/citation/papers/he2026vgi.md</loc>
     <lastmod>2026-08-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/he2026vgi.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/he2026vgi.bib</loc>
     <lastmod>2026-08-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhu2026startupbench.html</loc>
+    <loc>https://yuxuan.world/citation/papers/zhu2026startupbench.html</loc>
     <lastmod>2026-08-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhu2026startupbench.md</loc>
+    <loc>https://yuxuan.world/citation/papers/zhu2026startupbench.md</loc>
     <lastmod>2026-08-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhu2026startupbench.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/zhu2026startupbench.bib</loc>
     <lastmod>2026-08-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/fan2026medclaw.html</loc>
+    <loc>https://yuxuan.world/citation/papers/fan2026medclaw.html</loc>
     <lastmod>2026-08-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/fan2026medclaw.md</loc>
+    <loc>https://yuxuan.world/citation/papers/fan2026medclaw.md</loc>
     <lastmod>2026-08-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/fan2026medclaw.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/fan2026medclaw.bib</loc>
     <lastmod>2026-08-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/fang2026distributional.html</loc>
+    <loc>https://yuxuan.world/citation/papers/fang2026distributional.html</loc>
     <lastmod>2026-07-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/fang2026distributional.md</loc>
+    <loc>https://yuxuan.world/citation/papers/fang2026distributional.md</loc>
     <lastmod>2026-07-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/fang2026distributional.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/fang2026distributional.bib</loc>
     <lastmod>2026-07-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wang2026function.html</loc>
+    <loc>https://yuxuan.world/citation/papers/wang2026function.html</loc>
     <lastmod>2026-07-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wang2026function.md</loc>
+    <loc>https://yuxuan.world/citation/papers/wang2026function.md</loc>
     <lastmod>2026-07-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wang2026function.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/wang2026function.bib</loc>
     <lastmod>2026-07-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhangrewardharness.html</loc>
+    <loc>https://yuxuan.world/citation/papers/zhangrewardharness.html</loc>
     <lastmod>2026-07-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhangrewardharness.md</loc>
+    <loc>https://yuxuan.world/citation/papers/zhangrewardharness.md</loc>
     <lastmod>2026-07-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhangrewardharness.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/zhangrewardharness.bib</loc>
     <lastmod>2026-07-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wang2026lp.html</loc>
+    <loc>https://yuxuan.world/citation/papers/wang2026lp.html</loc>
     <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wang2026lp.md</loc>
+    <loc>https://yuxuan.world/citation/papers/wang2026lp.md</loc>
     <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wang2026lp.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/wang2026lp.bib</loc>
     <lastmod>2026-10-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/luo2026learning.html</loc>
+    <loc>https://yuxuan.world/citation/papers/luo2026learning.html</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/luo2026learning.md</loc>
+    <loc>https://yuxuan.world/citation/papers/luo2026learning.md</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/luo2026learning.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/luo2026learning.bib</loc>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/lu2026comprank.html</loc>
+    <loc>https://yuxuan.world/citation/papers/lu2026comprank.html</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/lu2026comprank.md</loc>
+    <loc>https://yuxuan.world/citation/papers/lu2026comprank.md</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/lu2026comprank.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/lu2026comprank.bib</loc>
     <lastmod>2026-06-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhu2026workflow.html</loc>
+    <loc>https://yuxuan.world/citation/papers/zhu2026workflow.html</loc>
     <lastmod>2026-07-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhu2026workflow.md</loc>
+    <loc>https://yuxuan.world/citation/papers/zhu2026workflow.md</loc>
     <lastmod>2026-07-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhu2026workflow.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/zhu2026workflow.bib</loc>
     <lastmod>2026-07-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/yan2026openskill.html</loc>
+    <loc>https://yuxuan.world/citation/papers/yan2026openskill.html</loc>
     <lastmod>2026-06-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/yan2026openskill.md</loc>
+    <loc>https://yuxuan.world/citation/papers/yan2026openskill.md</loc>
     <lastmod>2026-06-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/yan2026openskill.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/yan2026openskill.bib</loc>
     <lastmod>2026-06-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhang2026and.html</loc>
+    <loc>https://yuxuan.world/citation/papers/zhang2026and.html</loc>
     <lastmod>2026-11-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhang2026and.md</loc>
+    <loc>https://yuxuan.world/citation/papers/zhang2026and.md</loc>
     <lastmod>2026-11-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhang2026and.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/zhang2026and.bib</loc>
     <lastmod>2026-11-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wang2026mira.html</loc>
+    <loc>https://yuxuan.world/citation/papers/wang2026mira.html</loc>
     <lastmod>2026-05-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wang2026mira.md</loc>
+    <loc>https://yuxuan.world/citation/papers/wang2026mira.md</loc>
     <lastmod>2026-05-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wang2026mira.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/wang2026mira.bib</loc>
     <lastmod>2026-05-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhang2026rewardharness.html</loc>
+    <loc>https://yuxuan.world/citation/papers/zhang2026rewardharness.html</loc>
     <lastmod>2026-10-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhang2026rewardharness.md</loc>
+    <loc>https://yuxuan.world/citation/papers/zhang2026rewardharness.md</loc>
     <lastmod>2026-10-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhang2026rewardharness.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/zhang2026rewardharness.bib</loc>
     <lastmod>2026-10-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhang2026clawbench.html</loc>
+    <loc>https://yuxuan.world/citation/papers/zhang2026clawbench.html</loc>
     <lastmod>2026-07-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhang2026clawbench.md</loc>
+    <loc>https://yuxuan.world/citation/papers/zhang2026clawbench.md</loc>
     <lastmod>2026-07-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhang2026clawbench.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/zhang2026clawbench.bib</loc>
     <lastmod>2026-07-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhang2026watch.html</loc>
+    <loc>https://yuxuan.world/citation/papers/zhang2026watch.html</loc>
     <lastmod>2026-04-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhang2026watch.md</loc>
+    <loc>https://yuxuan.world/citation/papers/zhang2026watch.md</loc>
     <lastmod>2026-04-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhang2026watch.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/zhang2026watch.bib</loc>
     <lastmod>2026-04-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/yao2025dr.html</loc>
+    <loc>https://yuxuan.world/citation/papers/yao2025dr.html</loc>
     <lastmod>2026-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/yao2025dr.md</loc>
+    <loc>https://yuxuan.world/citation/papers/yao2025dr.md</loc>
     <lastmod>2026-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/yao2025dr.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/yao2025dr.bib</loc>
     <lastmod>2026-01-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/he2025videoscore2.html</loc>
+    <loc>https://yuxuan.world/citation/papers/he2025videoscore2.html</loc>
     <lastmod>2025-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/he2025videoscore2.md</loc>
+    <loc>https://yuxuan.world/citation/papers/he2025videoscore2.md</loc>
     <lastmod>2025-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/he2025videoscore2.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/he2025videoscore2.bib</loc>
     <lastmod>2025-09-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/shen2025intentionreasoner.html</loc>
+    <loc>https://yuxuan.world/citation/papers/shen2025intentionreasoner.html</loc>
     <lastmod>2025-08-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/shen2025intentionreasoner.md</loc>
+    <loc>https://yuxuan.world/citation/papers/shen2025intentionreasoner.md</loc>
     <lastmod>2025-08-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/shen2025intentionreasoner.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/shen2025intentionreasoner.bib</loc>
     <lastmod>2025-08-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/fang2025enhancing.html</loc>
+    <loc>https://yuxuan.world/citation/papers/fang2025enhancing.html</loc>
     <lastmod>2025-06-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/fang2025enhancing.md</loc>
+    <loc>https://yuxuan.world/citation/papers/fang2025enhancing.md</loc>
     <lastmod>2025-06-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/fang2025enhancing.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/fang2025enhancing.bib</loc>
     <lastmod>2025-06-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wang2025wikigap.html</loc>
+    <loc>https://yuxuan.world/citation/papers/wang2025wikigap.html</loc>
     <lastmod>2026-01-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wang2025wikigap.md</loc>
+    <loc>https://yuxuan.world/citation/papers/wang2025wikigap.md</loc>
     <lastmod>2026-01-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wang2025wikigap.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/wang2025wikigap.bib</loc>
     <lastmod>2026-01-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/yang2025structeval.html</loc>
+    <loc>https://yuxuan.world/citation/papers/yang2025structeval.html</loc>
     <lastmod>2026-04-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/yang2025structeval.md</loc>
+    <loc>https://yuxuan.world/citation/papers/yang2025structeval.md</loc>
     <lastmod>2026-04-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/yang2025structeval.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/yang2025structeval.bib</loc>
     <lastmod>2026-04-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/he2025plaicraft.html</loc>
+    <loc>https://yuxuan.world/citation/papers/he2025plaicraft.html</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/he2025plaicraft.md</loc>
+    <loc>https://yuxuan.world/citation/papers/he2025plaicraft.md</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/he2025plaicraft.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/he2025plaicraft.bib</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/guan2025retri3d.html</loc>
+    <loc>https://yuxuan.world/citation/papers/guan2025retri3d.html</loc>
     <lastmod>2025-05-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/guan2025retri3d.md</loc>
+    <loc>https://yuxuan.world/citation/papers/guan2025retri3d.md</loc>
     <lastmod>2025-05-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/guan2025retri3d.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/guan2025retri3d.bib</loc>
     <lastmod>2025-05-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wang2025scholarcopilot.html</loc>
+    <loc>https://yuxuan.world/citation/papers/wang2025scholarcopilot.html</loc>
     <lastmod>2025-04-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wang2025scholarcopilot.md</loc>
+    <loc>https://yuxuan.world/citation/papers/wang2025scholarcopilot.md</loc>
     <lastmod>2025-04-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/wang2025scholarcopilot.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/wang2025scholarcopilot.bib</loc>
     <lastmod>2025-04-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhou2024edge.html</loc>
+    <loc>https://yuxuan.world/citation/papers/zhou2024edge.html</loc>
     <lastmod>2024-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhou2024edge.md</loc>
+    <loc>https://yuxuan.world/citation/papers/zhou2024edge.md</loc>
     <lastmod>2024-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhou2024edge.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/zhou2024edge.bib</loc>
     <lastmod>2024-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhou2022attention.html</loc>
+    <loc>https://yuxuan.world/citation/papers/zhou2022attention.html</loc>
     <lastmod>2022-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhou2022attention.md</loc>
+    <loc>https://yuxuan.world/citation/papers/zhou2022attention.md</loc>
     <lastmod>2022-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/zhou2022attention.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/zhou2022attention.bib</loc>
     <lastmod>2022-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/chen2021celebhair.html</loc>
+    <loc>https://yuxuan.world/citation/papers/chen2021celebhair.html</loc>
     <lastmod>2021-08-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/chen2021celebhair.md</loc>
+    <loc>https://yuxuan.world/citation/papers/chen2021celebhair.md</loc>
     <lastmod>2021-08-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers/chen2021celebhair.bib</loc>
+    <loc>https://yuxuan.world/citation/papers/chen2021celebhair.bib</loc>
     <lastmod>2021-08-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/llms.txt</loc>
+    <loc>https://yuxuan.world/citation/llms.txt</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/.well-known/llms.txt</loc>
+    <loc>https://yuxuan.world/citation/.well-known/llms.txt</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/llms-full.txt</loc>
+    <loc>https://yuxuan.world/citation/.well-known/ai-citation.json</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://yuxuan.world/citation/llms-full.txt</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/CITEME.bib</loc>
+    <loc>https://yuxuan.world/citation/CITEME.bib</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/cleaned.bib</loc>
+    <loc>https://yuxuan.world/citation/cleaned.bib</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/papers.jsonl</loc>
+    <loc>https://yuxuan.world/citation/papers.jsonl</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/api/v1/papers.json</loc>
+    <loc>https://yuxuan.world/citation/codemeta.json</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yuxuan.world/citation/exports/papers.csl.json</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/api/v1/topics.json</loc>
+    <loc>https://yuxuan.world/citation/exports/papers.ris</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/feed.xml</loc>
+    <loc>https://yuxuan.world/citation/exports/papers.yaml</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://reacher-z.github.io/citation/rss.xml</loc>
+    <loc>https://yuxuan.world/citation/api/v1/papers.json</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://yuxuan.world/citation/api/v1/topics.json</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yuxuan.world/citation/feed.xml</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yuxuan.world/citation/rss.xml</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>

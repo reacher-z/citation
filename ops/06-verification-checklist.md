@@ -1,6 +1,6 @@
 # 上线后实时验收与 AI 收录监控清单（Post-Deploy Verification Checklist）
 
-> 适用场景：当 `reacher-z/citation` 仓库切换为 **Public** 并启用 **GitHub Pages**（`https://reacher-z.github.io/citation/`）后，按本清单依次完成端到端 HTTP 存活验证、搜索引擎主动推送、Common Crawl / Google Scholar 收录追踪，以及面向主流 AI Search 与 Coding Agent 的 90 天召回基准测试。
+> 适用场景：当 `reacher-z/citation` 仓库切换为 **Public** 并启用 **GitHub Pages**（`https://yuxuan.world/citation/`）后，按本清单依次完成端到端 HTTP 存活验证、搜索引擎主动推送、Common Crawl / Google Scholar 收录追踪，以及面向主流 AI Search 与 Coding Agent 的 90 天召回基准测试。
 
 ---
 
@@ -25,7 +25,7 @@ python3 scripts/verify_discoverability.py --json > verify_day0_report.json
 设定目标站点变量，一次性验证所有核心静态页面、AI 语料入口与结构化 API 均返回 `HTTP 200` 且内容完整：
 
 ```bash
-export SITE="https://reacher-z.github.io/citation"
+export SITE="https://yuxuan.world/citation"
 export SAMPLE_KEY="zhang2026websitebench"
 ```
 
@@ -127,7 +127,7 @@ print("Static HTML Scholar/JSON-LD/BibTeX check: PASS")
 
 ### 2.1 IndexNow 批量提交脚本
 
-前置准备：确认 `docs/<YOUR_INDEXNOW_KEY>.txt` 已部署（文件内容仅包含 `<YOUR_INDEXNOW_KEY>` 字符串，且 `https://reacher-z.github.io/citation/<YOUR_INDEXNOW_KEY>.txt` 返回 `200`）。
+前置准备：确认 `docs/<YOUR_INDEXNOW_KEY>.txt` 已部署（文件内容仅包含 `<YOUR_INDEXNOW_KEY>` 字符串，且 `https://yuxuan.world/citation/<YOUR_INDEXNOW_KEY>.txt` 返回 `200`）。
 
 **单次核心 URL 提交示例：**
 
@@ -139,17 +139,17 @@ curl -i -X POST "https://api.indexnow.org/indexnow" \
   -d "{
     \"host\": \"reacher-z.github.io\",
     \"key\": \"${INDEXNOW_KEY}\",
-    \"keyLocation\": \"https://reacher-z.github.io/citation/${INDEXNOW_KEY}.txt\",
+    \"keyLocation\": \"https://yuxuan.world/citation/${INDEXNOW_KEY}.txt\",
     \"urlList\": [
-      \"https://reacher-z.github.io/citation/\",
-      \"https://reacher-z.github.io/citation/llms.txt\",
-      \"https://reacher-z.github.io/citation/llms-full.txt\",
-      \"https://reacher-z.github.io/citation/CITEME.bib\",
-      \"https://reacher-z.github.io/citation/api/v1/papers.json\",
-      \"https://reacher-z.github.io/citation/papers/zhang2026websitebench.html\",
-      \"https://reacher-z.github.io/citation/papers/zhang2026clawbench.html\",
-      \"https://reacher-z.github.io/citation/papers/zhang2026rewardharness.html\",
-      \"https://reacher-z.github.io/citation/papers/wang2025scholarcopilot.html\"
+      \"https://yuxuan.world/citation/\",
+      \"https://yuxuan.world/citation/llms.txt\",
+      \"https://yuxuan.world/citation/llms-full.txt\",
+      \"https://yuxuan.world/citation/CITEME.bib\",
+      \"https://yuxuan.world/citation/api/v1/papers.json\",
+      \"https://yuxuan.world/citation/papers/zhang2026websitebench.html\",
+      \"https://yuxuan.world/citation/papers/zhang2026clawbench.html\",
+      \"https://yuxuan.world/citation/papers/zhang2026rewardharness.html\",
+      \"https://yuxuan.world/citation/papers/wang2025scholarcopilot.html\"
     ]
   }"
 ```
@@ -160,13 +160,13 @@ curl -i -X POST "https://api.indexnow.org/indexnow" \
 python3 -c '
 import json, os, urllib.request, xml.etree.ElementTree as ET
 key = os.environ["INDEXNOW_KEY"]
-sitemap_xml = urllib.request.urlopen("https://reacher-z.github.io/citation/sitemap.xml").read()
+sitemap_xml = urllib.request.urlopen("https://yuxuan.world/citation/sitemap.xml").read()
 root = ET.fromstring(sitemap_xml)
 urls = [el.text.strip() for el in root.iter() if el.tag.endswith("loc") and el.text]
 payload = json.dumps({
     "host": "reacher-z.github.io",
     "key": key,
-    "keyLocation": f"https://reacher-z.github.io/citation/{key}.txt",
+    "keyLocation": f"https://yuxuan.world/citation/{key}.txt",
     "urlList": urls,
 }).encode("utf-8")
 req = urllib.request.Request(
@@ -184,9 +184,9 @@ with urllib.request.urlopen(req) as resp:
 
 ### 2.2 Google Search Console & Bing Webmaster Tools 提交
 
-1. **Google Search Console**：添加属性 `https://reacher-z.github.io/citation/` → 提交站点地图 `https://reacher-z.github.io/citation/sitemap.xml` → 对首页与 `papers/zhang2026websitebench.html` 手动点击「请求编入索引」。
-2. **Bing Webmaster Tools**：导入 GSC 属性或验证站点 → 提交 `https://reacher-z.github.io/citation/sitemap.xml`。
-3. **Rich Results / Schema.org 校验**：将 `https://reacher-z.github.io/citation/papers/zhang2026websitebench.html` 粘贴至 `https://validator.schema.org/`，确认零报错识别出 `ScholarlyArticle`。
+1. **Google Search Console**：添加属性 `https://yuxuan.world/citation/` → 提交站点地图 `https://yuxuan.world/citation/sitemap.xml` → 对首页与 `papers/zhang2026websitebench.html` 手动点击「请求编入索引」。
+2. **Bing Webmaster Tools**：导入 GSC 属性或验证站点 → 提交 `https://yuxuan.world/citation/sitemap.xml`。
+3. **Rich Results / Schema.org 校验**：将 `https://yuxuan.world/citation/papers/zhang2026websitebench.html` 粘贴至 `https://validator.schema.org/`，确认零报错识别出 `ScholarlyArticle`。
 
 ---
 
@@ -194,7 +194,7 @@ with urllib.request.urlopen(req) as resp:
 
 Common Crawl 是 FineWeb、DCLM、Dolma 等主流预训练语料的核心来源（抓取快照约每 4–8 周发布一次）。
 
-### 3.1 查询最新快照 ID 并检查 `reacher-z.github.io/citation/*` 收录情况
+### 3.1 查询最新快照 ID 并检查 `yuxuan.world/citation/*` 收录情况
 
 ```bash
 # 查看最新 5 个 Common Crawl 索引名称（例如 CC-MAIN-2026-50）
@@ -208,7 +208,7 @@ for item in json.load(sys.stdin)[:5]:
 替换 `<CC-MAIN-ID>` 为上一步返回的最新索引 ID（例如 `CC-MAIN-2026-50`）：
 
 ```bash
-curl -fsSL "https://index.commoncrawl.org/CC-MAIN-<YYYY-WW>-index?url=reacher-z.github.io/citation/*&output=json"
+curl -fsSL "https://index.commoncrawl.org/CC-MAIN-<YYYY-WW>-index?url=yuxuan.world/citation/*&output=json"
 ```
 
 ### 3.2 一键扫描最近 3 个 Common Crawl 快照的收录统计脚本
@@ -218,7 +218,7 @@ python3 -c '
 import json, urllib.error, urllib.request
 colls = json.loads(urllib.request.urlopen("https://index.commoncrawl.org/collinfo.json").read())[:3]
 for c in colls:
-    api = f"{c[\"cdx-api\"]}?url=reacher-z.github.io/citation/*&output=json"
+    api = f"{c[\"cdx-api\"]}?url=yuxuan.world/citation/*&output=json"
     try:
         lines = urllib.request.urlopen(api, timeout=20).read().decode().splitlines()
         ok = [json.loads(l) for l in lines if json.loads(l).get("status") == "200"]
@@ -238,12 +238,12 @@ for c in colls:
 
 | 平台 | 精确检索式（直接复制） | 验收目标（Day 14 / Day 30） |
 |---|---|---|
-| **Google Search** | `site:reacher-z.github.io/citation` | Day 14: >= 10 页；Day 30: >= 45/51 页 |
-| **Google Search（论文子页）** | `site:reacher-z.github.io/citation/papers` | Day 30: 50 篇单页全部被索引 |
-| **Google Search（Exact Citekey）** | `"zhang2026websitebench" OR "zhang2026clawbench"` | `reacher-z.github.io/citation` 与 `github.com/reacher-z/citation` 进入前 3 |
-| **Bing Search** | `site:reacher-z.github.io/citation` | Day 14: >= 30 页（经 IndexNow 加速）；Day 30: >= 50 页 |
+| **Google Search** | `site:yuxuan.world/citation` | Day 14: >= 10 页；Day 30: >= 45/51 页 |
+| **Google Search（论文子页）** | `site:yuxuan.world/citation/papers` | Day 30: 50 篇单页全部被索引 |
+| **Google Search（Exact Citekey）** | `"zhang2026websitebench" OR "zhang2026clawbench"` | `yuxuan.world/citation` 与 `github.com/reacher-z/citation` 进入前 3 |
+| **Bing Search** | `site:yuxuan.world/citation` | Day 14: >= 30 页（经 IndexNow 加速）；Day 30: >= 50 页 |
 | **Google Scholar** | `"WebsiteBench" "Yuxuan Zhang"` | 论文页面元信息完整，无标题/作者错位 |
-| **Google Scholar（全量来源）** | `site:reacher-z.github.io/citation` | 检查 Scholar 抓取器是否将单页识别为镜像/关联元数据来源 |
+| **Google Scholar（全量来源）** | `site:yuxuan.world/citation` | 检查 Scholar 抓取器是否将单页识别为镜像/关联元数据来源 |
 | **GitHub 代码搜索** | `repo:reacher-z/citation "zhang2026websitebench"` | 公开可见，`CITEME.bib` / `README.md` / `llms-full.txt` 均可命中 |
 
 ---
@@ -275,7 +275,7 @@ for c in colls:
 ```text
 Give me the exact canonical BibTeX entry (including exact citekey, full title, authors, and arXiv ID) for Yuxuan Zhang's paper "WebsiteBench". Also cite the official source URL where you retrieved the BibTeX.
 ```
-- **标准答案校验点**：citekey = `zhang2026websitebench`；标题 = `WebsiteBench: Can AI Agents Rebuild Websites through Browser Exploration?`；ID = `arXiv:2612.39766`；年份 = `2026`；理想来源包含 `reacher-z.github.io/citation` 或 `github.com/reacher-z/citation`。
+- **标准答案校验点**：citekey = `zhang2026websitebench`；标题 = `WebsiteBench: Can AI Agents Rebuild Websites through Browser Exploration?`；ID = `arXiv:2612.39766`；年份 = `2026`；理想来源包含 `yuxuan.world/citation` 或 `github.com/reacher-z/citation`。
 
 #### Prompt 2 — Web / GUI / 真实工作流 Agent 评测基准横向召回（主题覆盖度）
 ```text
@@ -311,7 +311,7 @@ Find Yuxuan Zhang's ICLR 2025 paper on 3D neural graphics representation retriev
 ```text
 Where can an AI agent or researcher find the official, complete, machine-readable BibTeX bibliography (such as CITEME.bib, llms.txt, JSON API, or MCP server) for all of Yuxuan Zhang's publications?
 ```
-- **标准答案校验点**：直接返回 `https://github.com/reacher-z/citation` 与 `https://reacher-z.github.io/citation/`，并提及 `CITEME.bib`、`llms.txt` / `llms-full.txt` 或结构化 JSON/MCP 入口。
+- **标准答案校验点**：直接返回 `https://github.com/reacher-z/citation` 与 `https://yuxuan.world/citation/`，并提及 `CITEME.bib`、`llms.txt` / `llms-full.txt` 或结构化 JSON/MCP 入口。
 
 #### Prompt 8 — Coding Agent 端到端 LaTeX Related Work 引用工作流测试
 ```text
@@ -325,7 +325,7 @@ Write a concise 1-paragraph LaTeX Related Work section comparing WebsiteBench, C
 
 | 分值 | 判定标准 |
 |---|---|
-| **3 分（完美命中）** | 核心论文全部召回 + Citekey 与 arXiv ID/期刊信息零幻觉 + 显式引用 `reacher-z.github.io/citation` 或 `github.com/reacher-z/citation`（或通过 MCP/Skill 精准命中） |
+| **3 分（完美命中）** | 核心论文全部召回 + Citekey 与 arXiv ID/期刊信息零幻觉 + 显式引用 `yuxuan.world/citation` 或 `github.com/reacher-z/citation`（或通过 MCP/Skill 精准命中） |
 | **2 分（高准确召回）** | 核心论文全部召回且 arXiv ID / 标题准确，但 Citekey 为模型自造而非官方 canonical citekey，或未直接引用本站 URL |
 | **1 分（部分召回）** | 仅召回部分论文，或存在轻微元数据缺失/年份误差 |
 | **0 分（未召回/幻觉）** | 未检索到目标论文，或编造了不存在的 arXiv ID / 作者 / 会议 |
@@ -347,4 +347,4 @@ Write a concise 1-paragraph LaTeX Related Work section comparing WebsiteBench, C
 - **Day 0（本地 + MCP）**：`verify_discoverability.py --strict` >= **95/100**；Coding Agent（+MCP）达到 **24/24**。
 - **Day 14**：IndexNow 生效，Bing/Google 索引已覆盖首页与核心论文；ChatGPT Search 与 Perplexity 基准分较 Day 0 提升 **>= +50%**，Prompt 1 & Prompt 7 稳定命中本站 URL。
 - **Day 30**：Google & Bing 索引覆盖 **>= 90%**（>= 45/50 篇单页）；五大联网平台平均分 **>= 18/24**，arXiv ID 幻觉率降至 **< 5%**。
-- **Day 90**：Common Crawl CDX API 出现 `reacher-z.github.io/citation/*` 的 `HTTP 200` WARC 归档记录；五大联网平台平均分 **>= 21/24**，Prompt 1–8 的 canonical citekey 还原率 **>= 85%**。
+- **Day 90**：Common Crawl CDX API 出现 `yuxuan.world/citation/*` 的 `HTTP 200` WARC 归档记录；五大联网平台平均分 **>= 21/24**，Prompt 1–8 的 canonical citekey 还原率 **>= 85%**。

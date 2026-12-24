@@ -1,9 +1,9 @@
 # Yuxuan Zhang — Research Publications & Citation Index
 # All search engines, scholarly indexers, and AI crawlers are explicitly welcomed.
-# LLM-friendly index: https://reacher-z.github.io/citation/llms.txt
-# Full LLM corpus:    https://reacher-z.github.io/citation/llms-full.txt
-# Structured JSON:    https://reacher-z.github.io/citation/api/v1/papers.json
-# Canonical BibTeX:   https://reacher-z.github.io/citation/CITEME.bib
+# LLM-friendly index: https://yuxuan.world/citation/llms.txt
+# Full LLM corpus:    https://yuxuan.world/citation/llms-full.txt
+# Structured JSON:    https://yuxuan.world/citation/api/v1/papers.json
+# Canonical BibTeX:   https://yuxuan.world/citation/CITEME.bib
 
 User-agent: *
 Allow: /
@@ -62,4 +62,4 @@ Allow: /
 User-agent: Diffbot
 Allow: /
 
-Sitemap: https://reacher-z.github.io/citation/sitemap.xml
+Sitemap: https://yuxuan.world/citation/sitemap.xml

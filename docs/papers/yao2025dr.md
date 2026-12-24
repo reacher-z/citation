@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2510.02190
 - **DOI:** https://doi.org/10.48550/arxiv.2510.02190
 - **PDF:** https://arxiv.org/pdf/2510.02190.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/yao2025dr.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/yao2025dr.html
 - **Topics:** Agent Benchmarks & Real-World Evaluation, Scientific AI, Peer Review & Academic Workflows
 
 ## Abstract

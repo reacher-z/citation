@@ -20,7 +20,7 @@
 set -euo pipefail
 
 REPO="reacher-z/citation"
-HOMEPAGE="https://reacher-z.github.io/citation/"
+HOMEPAGE="https://yuxuan.world/citation/"
 RELEASE_TAG="v1.0.0"
 RELEASE_TITLE="v1.0.0 - Agent-Ready Research Bibliography & Citation Catalog"
 WORKFLOW_FILE="build-and-publish.yml"
@@ -127,8 +127,8 @@ benchmarks** (including *RewardHarness*, *HarnessDev*, *Aspire*, *ModularRSI*,
 *OpenSkill*, *WebsiteBench*, and *ClawBench*)?
 
 - **GitHub Repo:** [reacher-z/citation](https://github.com/reacher-z/citation)
-- **Live Catalog & Search:** [reacher-z.github.io/citation](https://reacher-z.github.io/citation/)
-- **AI Agent Index:** [`llms.txt`](https://reacher-z.github.io/citation/llms.txt) | [`llms-full.txt`](https://reacher-z.github.io/citation/llms-full.txt) | [`CITEME.bib`](https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib)
+- **Live Catalog & Search:** [yuxuan.world/citation](https://yuxuan.world/citation/)
+- **AI Agent Index:** [`llms.txt`](https://yuxuan.world/citation/llms.txt) | [`llms-full.txt`](https://yuxuan.world/citation/llms-full.txt) | [`CITEME.bib`](https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib)
 
 --------------------------------------------------------------------------------
 2) Awesome-CUA (https://github.com/reacher-z/Awesome-CUA)
@@ -139,7 +139,7 @@ benchmark** papers (*WebsiteBench*, *ClawBench*, *WebHarbor*, *WebWorld*,
 *Workflow-gym*, *Watch Before You Answer*) in BibTeX, JSONL, SQLite, `llms.txt`,
 and MCP formats:
 
-- **Citation Hub:** [reacher-z/citation](https://github.com/reacher-z/citation) · [Live Web Catalog](https://reacher-z.github.io/citation/) · [`llms-full.txt`](https://reacher-z.github.io/citation/llms-full.txt)
+- **Citation Hub:** [reacher-z/citation](https://github.com/reacher-z/citation) · [Live Web Catalog](https://yuxuan.world/citation/) · [`llms-full.txt`](https://yuxuan.world/citation/llms-full.txt)
 
 --------------------------------------------------------------------------------
 3) HarnessBench (https://github.com/reacher-z/HarnessBench)
@@ -149,7 +149,7 @@ All related papers on **agent harnesses, self-evolving post-training, and
 agentic benchmarks** (*RewardHarness*, *HarnessDev*, *ModularRSI*, *Harnessing
 LLMs as Agents*, *WebsiteBench*, *ClawBench*) are indexed with verified BibTeX,
 JSONL/SQLite datasets, and an MCP server at:
-👉 **[reacher-z/citation](https://github.com/reacher-z/citation)** ([Catalog](https://reacher-z.github.io/citation/) | [`CITEME.bib`](https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib) | [`llms.txt`](https://reacher-z.github.io/citation/llms.txt))
+👉 **[reacher-z/citation](https://github.com/reacher-z/citation)** ([Catalog](https://yuxuan.world/citation/) | [`CITEME.bib`](https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib) | [`llms.txt`](https://yuxuan.world/citation/llms.txt))
 
 --------------------------------------------------------------------------------
 4) vidground (https://github.com/reacher-z/vidground)
@@ -159,28 +159,28 @@ Browse verified BibTeX citations for **visually grounded post-training, video &
 multimodal evaluation, and agentic AI** (*Watch Before You Answer*,
 *VideoScore2*, *VGI-BENCH*, *MedClaw*, *LongBanana*, *EmoReward*, and 40+ more
 papers):
-👉 **[reacher-z/citation](https://github.com/reacher-z/citation)** · [Web Catalog](https://reacher-z.github.io/citation/) · [`llms.txt`](https://reacher-z.github.io/citation/llms.txt)
+👉 **[reacher-z/citation](https://github.com/reacher-z/citation)** · [Web Catalog](https://yuxuan.world/citation/) · [`llms.txt`](https://yuxuan.world/citation/llms.txt)
 
 --------------------------------------------------------------------------------
 5) GitHub Profile README (https://github.com/reacher-z/reacher-z)
 --------------------------------------------------------------------------------
 ### 📖 Research Bibliography & Agent-Ready Citation Hub
 - **[reacher-z/citation](https://github.com/reacher-z/citation)** — Machine-readable catalog of my 50+ publications on agentic AI, self-evolving agents, GUI/web benchmarks, and multimodal LLMs.
-  - 🌐 **Searchable Catalog:** [reacher-z.github.io/citation](https://reacher-z.github.io/citation/)
-  - 🤖 **For AI Agents:** [`llms.txt`](https://reacher-z.github.io/citation/llms.txt) · [`llms-full.txt`](https://reacher-z.github.io/citation/llms-full.txt) · [JSON API](https://reacher-z.github.io/citation/api/v1/papers.json) · Zero-dep MCP Server (`mcp_server/server.py`)
+  - 🌐 **Searchable Catalog:** [yuxuan.world/citation](https://yuxuan.world/citation/)
+  - 🤖 **For AI Agents:** [`llms.txt`](https://yuxuan.world/citation/llms.txt) · [`llms-full.txt`](https://yuxuan.world/citation/llms-full.txt) · [JSON API](https://yuxuan.world/citation/api/v1/papers.json) · Zero-dep MCP Server (`mcp_server/server.py`)
   - 📝 **Direct BibTeX:** [`CITEME.bib`](https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib)
 
 --------------------------------------------------------------------------------
 6) Personal Website (https://yuxuan.world)
 --------------------------------------------------------------------------------
 <!-- Add inside <head> of https://yuxuan.world for crawlers & research agents -->
-<link rel="alternate" type="text/plain" title="Yuxuan Zhang Research (llms.txt)" href="https://reacher-z.github.io/citation/llms.txt" />
-<link rel="alternate" type="application/json" title="Yuxuan Zhang Publications JSON API" href="https://reacher-z.github.io/citation/api/v1/papers.json" />
+<link rel="alternate" type="text/plain" title="Yuxuan Zhang Research (llms.txt)" href="https://yuxuan.world/citation/llms.txt" />
+<link rel="alternate" type="application/json" title="Yuxuan Zhang Publications JSON API" href="https://yuxuan.world/citation/api/v1/papers.json" />
 <link rel="alternate" type="application/x-bibtex" title="Yuxuan Zhang BibTeX (CITEME.bib)" href="https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib" />
 
 <!-- Visible link / Markdown snippet for Publications section -->
 Full machine-readable publications index (BibTeX, JSONL, SQLite, `llms.txt`, and MCP server):
-[reacher-z.github.io/citation](https://reacher-z.github.io/citation/) · [GitHub](https://github.com/reacher-z/citation)
+[yuxuan.world/citation](https://yuxuan.world/citation/) · [GitHub](https://github.com/reacher-z/citation)
 EOF
 }
 
@@ -301,7 +301,7 @@ Initial public release of **Yuxuan Zhang's Agent-Ready Research Bibliography & C
 - **Agent-First Indexes (`llms.txt`, `llms-full.txt`, `AGENTS.md`)**: Ready for Claude Code, Codex, Cursor, Antigravity, OpenClaw, and Deep Research agents.
 - **Structured Datasets (`data/papers.jsonl`, `data/papers.sqlite`)**: Programmatic JSONL and FTS5-searchable SQLite databases.
 - **Zero-Dependency MCP Server (`mcp_server/server.py`) & Agent Skill (`skills/yuxuan-citations/SKILL.md`)**: Hallucination-free citation lookup and verification.
-- **GitHub Pages Catalog & JSON API**: Published at https://reacher-z.github.io/citation/.
+- **GitHub Pages Catalog & JSON API**: Published at https://yuxuan.world/citation/.
 - **Open Licensing (`LICENSE`, `CITATION.cff`)**: MIT for code/workflows + CC0 1.0 / CC-BY-4.0 dedication for bibliographic metadata and structured datasets.
 EOF
 )"

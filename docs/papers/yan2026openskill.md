@@ -8,7 +8,7 @@
 - **DOI:** https://doi.org/10.18653/2026.emnlp-main.1118
 - **PDF:** https://arxiv.org/pdf/2606.06741.pdf
 - **Source Code:** https://github.com/OpenLAIR/OpenSkill
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/yan2026openskill.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/yan2026openskill.html
 - **Topics:** Self-Evolving Agents & Agent Harnesses
 
 ## Abstract

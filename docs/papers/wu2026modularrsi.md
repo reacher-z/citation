@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2609.14857
 - **DOI:** https://doi.org/10.48550/arxiv.2609.14857
 - **PDF:** https://arxiv.org/pdf/2609.14857.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/wu2026modularrsi.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/wu2026modularrsi.html
 - **Topics:** Self-Evolving Agents & Agent Harnesses
 
 ## Abstract

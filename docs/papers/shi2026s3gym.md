@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2608.31100
 - **DOI:** https://doi.org/10.48550/arxiv.2608.31100
 - **PDF:** https://arxiv.org/pdf/2608.31100.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/shi2026s3gym.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/shi2026s3gym.html
 - **Topics:** Agent Benchmarks & Real-World Evaluation, Self-Evolving Agents & Agent Harnesses
 
 ## Abstract

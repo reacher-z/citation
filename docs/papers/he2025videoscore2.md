@@ -8,7 +8,7 @@
 - **DOI:** https://doi.org/10.48550/arxiv.2509.22799
 - **PDF:** https://arxiv.org/pdf/2509.22799.pdf
 - **Project Page:** https://tiger-ai-lab.github.io/VideoScore2/
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/he2025videoscore2.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/he2025videoscore2.html
 - **Topics:** Multimodal Video, Image Synthesis & Visual Evaluation, Post-Training, Reward Modeling & Reasoning
 
 ## Abstract

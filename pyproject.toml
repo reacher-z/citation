@@ -51,10 +51,10 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://reacher-z.github.io/citation/"
+Homepage = "https://yuxuan.world/citation/"
 Repository = "https://github.com/reacher-z/citation"
-Documentation = "https://reacher-z.github.io/citation/llms-full.txt"
-API = "https://reacher-z.github.io/citation/api/v1/papers.json"
+Documentation = "https://yuxuan.world/citation/llms-full.txt"
+API = "https://yuxuan.world/citation/api/v1/papers.json"
 Issues = "https://github.com/reacher-z/citation/issues"
 
 [project.scripts]

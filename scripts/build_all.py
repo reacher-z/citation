@@ -50,7 +50,7 @@ REPO_NAME = "citation"
 REPO_URL = f"https://github.com/{REPO_OWNER}/{REPO_NAME}"
 BLOB_BASE_URL = f"{REPO_URL}/blob/main"
 RAW_BASE_URL = f"https://raw.githubusercontent.com/{REPO_OWNER}/{REPO_NAME}/main"
-SITE_URL = f"https://{REPO_OWNER}.github.io/{REPO_NAME}"
+SITE_URL = "https://yuxuan.world/citation"
 
 AUTHOR_NAME = "Yuxuan Zhang"
 AUTHOR_HANDLE = "reacher-z"
@@ -2205,9 +2205,9 @@ def write_readme(root: Path, dataset: dict[str, Any]) -> None:
             "",
             "Several closely related papers share title prefixes. Always verify the exact BibTeX citekey before citing:",
             "",
-            "- **`RewardHarness`:** [`zhang2026rewardharness`](https://reacher-z.github.io/citation/papers/zhang2026rewardharness.html) (*RewardHarness: Self-Evolving Agentic Post-Training*, `arXiv:2605.08703`, 2026) vs. [`zhangrewardharness`](https://reacher-z.github.io/citation/papers/zhangrewardharness.html) (*RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations*, Third Conference on Language Modeling).",
-            "- **Distributional Matching for Vector Quantization:** [`fang2026distributional`](https://reacher-z.github.io/citation/papers/fang2026distributional.html) (*A Unified Theoretical and Empirical Framework*, `arXiv:2607.15933`, 2026) vs. [`fang2025enhancing`](https://reacher-z.github.io/citation/papers/fang2025enhancing.html) (*Enhancing Vector Quantization with Distributional Matching*, `arXiv:2506.15078`, 2025).",
-            "- **`Dr.*` Series:** [`song2026dr`](https://reacher-z.github.io/citation/papers/song2026dr.html) (*Dr. Claw: An AI Scientist Workspace for Vibe Research*, `arXiv:2609.00365`, 2026) vs. [`yao2025dr`](https://reacher-z.github.io/citation/papers/yao2025dr.html) (*Dr. Bench: A Multidimensional Evaluation for Deep Research Agents*, `arXiv:2510.02190`, 2025).",
+            f"- **`RewardHarness`:** [`zhang2026rewardharness`]({SITE_URL}/papers/zhang2026rewardharness.html) (*RewardHarness: Self-Evolving Agentic Post-Training*, `arXiv:2605.08703`, 2026) vs. [`zhangrewardharness`]({SITE_URL}/papers/zhangrewardharness.html) (*RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations*, COLM 2026).",
+            f"- **Distributional Matching for Vector Quantization:** [`fang2026distributional`]({SITE_URL}/papers/fang2026distributional.html) (*A Unified Theoretical and Empirical Framework*, `arXiv:2607.15933`, 2026) vs. [`fang2025enhancing`]({SITE_URL}/papers/fang2025enhancing.html) (*Enhancing Vector Quantization with Distributional Matching*, `arXiv:2506.15078`, 2025).",
+            f"- **`Dr.*` Series:** [`song2026dr`]({SITE_URL}/papers/song2026dr.html) (*Dr. Claw: An AI Scientist Workspace for Vibe Research*, `arXiv:2609.00365`, EMNLP 2026 Demos) vs. [`yao2025dr`]({SITE_URL}/papers/yao2025dr.html) (*Dr. Bench: A Multidimensional Evaluation for Deep Research Agents*, `arXiv:2510.02190`, 2025).",
             "",
             "---",
             "",
@@ -2554,6 +2554,92 @@ def main(argv: list[str] | None = None) -> int:
     write_readme(root, dataset)
     write_llms_txt(root, dataset)
     write_llms_full_txt(root, dataset)
+
+    # Emit enriched scholarly interchange exports (CSL-JSON, RIS, YAML, JSON, JSONL, CSV)
+    exports_dir = root / "exports"
+    exports_dir.mkdir(parents=True, exist_ok=True)
+    for src_rel, dst_name in (
+        ("data/papers.json", "papers.json"),
+        ("data/papers.jsonl", "papers.jsonl"),
+        ("data/papers.csv", "papers.csv"),
+    ):
+        src_p = root / src_rel
+        if src_p.is_file():
+            (exports_dir / dst_name).write_bytes(src_p.read_bytes())
+
+    csl_items = []
+    ris_blocks = []
+    yaml_lines = [
+        f"generated_at: {json.dumps(dataset['generated_at'])}",
+        f"site_url: {json.dumps(dataset['site_url'])}",
+        f"repository: {json.dumps(dataset['repository'])}",
+        f"count: {dataset['count']}",
+        "papers:",
+    ]
+    for p in dataset["papers"]:
+        csl_authors = []
+        for a in p.get("authors") or []:
+            parts = a.strip().split()
+            if len(parts) >= 2:
+                csl_authors.append({"given": " ".join(parts[:-1]), "family": parts[-1]})
+            elif parts:
+                csl_authors.append({"literal": parts[0]})
+        csl_type = "paper-conference" if p.get("entry_type") == "inproceedings" else "article-journal"
+        csl_entry: dict[str, Any] = {
+            "id": p["citekey"],
+            "type": csl_type,
+            "title": p["title"],
+            "author": csl_authors,
+            "URL": p.get("abs_url") or p.get("page_url") or f"{SITE_URL}/papers/{p['citekey']}.html",
+        }
+        if p.get("year"):
+            csl_entry["issued"] = {"date-parts": [[int(p["year"])]]}
+        if p.get("venue"):
+            csl_entry["container-title"] = p["venue"]
+        if p.get("doi"):
+            csl_entry["DOI"] = p["doi"]
+        if p.get("abstract"):
+            csl_entry["abstract"] = p["abstract"]
+        csl_items.append(csl_entry)
+
+        ris = [
+            f"TY  - {'CONF' if p.get('entry_type') == 'inproceedings' else 'JOUR'}",
+            f"ID  - {p['citekey']}",
+            f"TI  - {p['title']}",
+        ]
+        for a in p.get("authors") or []:
+            ris.append(f"AU  - {a}")
+        if p.get("year"):
+            ris.append(f"PY  - {p['year']}")
+        if p.get("venue"):
+            ris.append(f"JO  - {p['venue']}")
+        if p.get("doi"):
+            ris.append(f"DO  - {p['doi']}")
+        if p.get("abs_url") or p.get("page_url"):
+            ris.append(f"UR  - {p.get('abs_url') or p.get('page_url')}")
+        if p.get("abstract"):
+            ris.append(f"AB  - {p['abstract']}")
+        for kw in p.get("keywords") or []:
+            ris.append(f"KW  - {kw}")
+        ris.append("ER  - ")
+        ris_blocks.append("\n".join(ris))
+
+        yaml_lines.append(f"  - citekey: {json.dumps(p['citekey'])}")
+        yaml_lines.append(f"    title: {json.dumps(p['title'], ensure_ascii=False)}")
+        yaml_lines.append(f"    year: {p.get('year') or 'null'}")
+        yaml_lines.append(f"    venue: {json.dumps(p.get('venue') or '', ensure_ascii=False)}")
+        yaml_lines.append(f"    arxiv_id: {json.dumps(p.get('arxiv_id') or '')}")
+        yaml_lines.append(f"    doi: {json.dumps(p.get('doi') or '')}")
+        yaml_lines.append(f"    url: {json.dumps(p.get('abs_url') or p.get('page_url') or '')}")
+        yaml_lines.append(f"    authors: {json.dumps(p.get('authors') or [], ensure_ascii=False)}")
+        yaml_lines.append(f"    topics: {json.dumps(p.get('topics') or [])}")
+        yaml_lines.append(f"    tldr: {json.dumps(p.get('tldr') or '', ensure_ascii=False)}")
+
+    (exports_dir / "papers.csl.json").write_text(
+        json.dumps(csl_items, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+    (exports_dir / "papers.ris").write_text("\n\n".join(ris_blocks) + "\n", encoding="utf-8")
+    (exports_dir / "papers.yaml").write_text("\n".join(yaml_lines) + "\n", encoding="utf-8")
 
     # Sync canonical corpus files into npm_package/data/ when npm_package exists
     npm_pkg_dir = root / "npm_package"

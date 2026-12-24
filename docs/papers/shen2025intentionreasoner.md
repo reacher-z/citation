@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2508.20151
 - **DOI:** https://doi.org/10.48550/arxiv.2508.20151
 - **PDF:** https://arxiv.org/pdf/2508.20151.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/shen2025intentionreasoner.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/shen2025intentionreasoner.html
 - **Topics:** Post-Training, Reward Modeling & Reasoning
 
 ## Abstract

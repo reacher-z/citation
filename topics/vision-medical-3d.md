@@ -1,4 +1,4 @@
-[← Back to Catalog](../README.md) · [Live Web Page](https://reacher-z.github.io/citation/topics/vision-medical-3d.html) · [`llms.txt`](../llms.txt) · [`CITEME.bib`](../CITEME.bib)
+[← Back to Catalog](../README.md) · [Live Web Page](https://yuxuan.world/citation/topics/vision-medical-3d.html) · [`llms.txt`](../llms.txt) · [`CITEME.bib`](../CITEME.bib)
 
 # Medical Imaging, Surgical Video, 3D Graphics & Visual Representation
 
@@ -16,12 +16,12 @@ Papers span heuristic agent harnesses for tens-of-minutes surgical video tempora
 
 | # | Paper | Date / Year | Venue / arXiv | Links | Summary (TL;DR) |
 |---:|---|---|---|---|---|
-| 1 | **[MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning](#fan2026medclaw)** (`fan2026medclaw`) | 2026-08-14 | arXiv preprint arXiv:2608.14015 | [arXiv](https://arxiv.org/abs/2608.14015) · [PDF](https://arxiv.org/pdf/2608.14015.pdf) · [Project](https://fyycs.github.io/medclaw/) · [Page](https://reacher-z.github.io/citation/papers/fan2026medclaw.html) | Presents MedClaw, a context-evolving agent harness using reward-gated Heuristic Skill Distillation for long-horizon surgical video reasoning, together with MedClawBench featuring 1,123 doctor-grounded neurosurgery and lecture video questions. |
-| 2 | **[PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI](#he2025plaicraft)** (`he2025plaicraft`) | 2025-05-19 | arXiv preprint arXiv:2505.12707 | [arXiv](https://arxiv.org/abs/2505.12707) · [PDF](https://arxiv.org/pdf/2505.12707.pdf) · [Page](https://reacher-z.github.io/citation/papers/he2025plaicraft.html) | Presents PLAICraft, a 5,525-hour multiplayer Minecraft dataset from over 232 participants capturing millisecond-aligned video, game audio, speech, mouse, and keyboard actions with an embodied-AI evaluation suite. |
-| 3 | **[Retri3D: 3D Neural Graphics Representation Retrieval](#guan2025retri3d)** (`guan2025retri3d`) | 2025-05-01 | ICLR 2025 (Spotlight) | [Proceedings](https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html) · [PDF](https://proceedings.iclr.cc/paper_files/paper/2025/file/4ec3ddc465c6d650c9c419fb91f1c00a-Paper-Conference.pdf) · [Page](https://reacher-z.github.io/citation/papers/guan2025retri3d.html) | Proposes Retri3D, a representation-agnostic text-to-3D retrieval framework for NeRF and 3D Gaussian Splatting data stores using Neural Field Artifact Analysis and a Smart Camera Movement Module to extract clean multi-view embeddings. |
-| 4 | **[Edge-enhanced dilated residual attention network for multimodal medical image fusion](#zhou2024edge)** (`zhou2024edge`) | 2024-12-03 | IEEE BIBM 2024 | [arXiv](https://arxiv.org/abs/2411.11799) · [PDF](https://arxiv.org/pdf/2411.11799.pdf) · [Code](https://github.com/simonZhou86/en_dran) · [Page](https://reacher-z.github.io/citation/papers/zhou2024edge.html) | Proposes an edge-enhanced Dilated Residual Attention Network with a gradient operator and parameter-free softmax weighted nuclear-norm fusion strategy for fast multimodal medical image fusion evaluated on brain tumor classification. |
-| 5 | **[An Attention-based Multi-Scale Feature Learning Network for Multimodal Medical Image Fusion](#zhou2022attention)** (`zhou2022attention`) | 2022-12-09 | arXiv preprint arXiv:2212.04661 | [arXiv](https://arxiv.org/abs/2212.04661) · [PDF](https://arxiv.org/pdf/2212.04661.pdf) · [Page](https://reacher-z.github.io/citation/papers/zhou2022attention.html) | Introduces a Dilated Residual Attention Network for multi-scale deep semantic feature extraction paired with a softmax and matrix nuclear-norm weighted fusion strategy for multimodal medical image fusion. |
-| 6 | **[Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba](#chen2021celebhair)** (`chen2021celebhair`) | 2021-08-07 | KSEM 2021 (Springer LNCS) | [arXiv](https://arxiv.org/abs/2104.06885) · [PDF](https://arxiv.org/pdf/2104.06885.pdf) · [Page](https://reacher-z.github.io/citation/papers/chen2021celebhair.html) | Presents CelebHair, a large-scale CelebA-derived hairstyle recommendation dataset enriched with facial landmark features and deep CNN face-shape and hairstyle classifications. |
+| 1 | **[MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning](#fan2026medclaw)** (`fan2026medclaw`) | 2026-08-14 | arXiv preprint arXiv:2608.14015 | [arXiv](https://arxiv.org/abs/2608.14015) · [PDF](https://arxiv.org/pdf/2608.14015.pdf) · [Project](https://fyycs.github.io/medclaw/) · [Page](https://yuxuan.world/citation/papers/fan2026medclaw.html) | Presents MedClaw, a context-evolving agent harness using reward-gated Heuristic Skill Distillation for long-horizon surgical video reasoning, together with MedClawBench featuring 1,123 doctor-grounded neurosurgery and lecture video questions. |
+| 2 | **[PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI](#he2025plaicraft)** (`he2025plaicraft`) | 2025-05-19 | arXiv preprint arXiv:2505.12707 | [arXiv](https://arxiv.org/abs/2505.12707) · [PDF](https://arxiv.org/pdf/2505.12707.pdf) · [Page](https://yuxuan.world/citation/papers/he2025plaicraft.html) | Presents PLAICraft, a 5,525-hour multiplayer Minecraft dataset from over 232 participants capturing millisecond-aligned video, game audio, speech, mouse, and keyboard actions with an embodied-AI evaluation suite. |
+| 3 | **[Retri3D: 3D Neural Graphics Representation Retrieval](#guan2025retri3d)** (`guan2025retri3d`) | 2025-05-01 | ICLR 2025 (Spotlight) | [Proceedings](https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html) · [PDF](https://proceedings.iclr.cc/paper_files/paper/2025/file/4ec3ddc465c6d650c9c419fb91f1c00a-Paper-Conference.pdf) · [Page](https://yuxuan.world/citation/papers/guan2025retri3d.html) | Proposes Retri3D, a representation-agnostic text-to-3D retrieval framework for NeRF and 3D Gaussian Splatting data stores using Neural Field Artifact Analysis and a Smart Camera Movement Module to extract clean multi-view embeddings. |
+| 4 | **[Edge-enhanced dilated residual attention network for multimodal medical image fusion](#zhou2024edge)** (`zhou2024edge`) | 2024-12-03 | IEEE BIBM 2024 | [arXiv](https://arxiv.org/abs/2411.11799) · [PDF](https://arxiv.org/pdf/2411.11799.pdf) · [Code](https://github.com/simonZhou86/en_dran) · [Page](https://yuxuan.world/citation/papers/zhou2024edge.html) | Proposes an edge-enhanced Dilated Residual Attention Network with a gradient operator and parameter-free softmax weighted nuclear-norm fusion strategy for fast multimodal medical image fusion evaluated on brain tumor classification. |
+| 5 | **[An Attention-based Multi-Scale Feature Learning Network for Multimodal Medical Image Fusion](#zhou2022attention)** (`zhou2022attention`) | 2022-12-09 | arXiv preprint arXiv:2212.04661 | [arXiv](https://arxiv.org/abs/2212.04661) · [PDF](https://arxiv.org/pdf/2212.04661.pdf) · [Page](https://yuxuan.world/citation/papers/zhou2022attention.html) | Introduces a Dilated Residual Attention Network for multi-scale deep semantic feature extraction paired with a softmax and matrix nuclear-norm weighted fusion strategy for multimodal medical image fusion. |
+| 6 | **[Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba](#chen2021celebhair)** (`chen2021celebhair`) | 2021-08-07 | KSEM 2021 (Springer LNCS) | [arXiv](https://arxiv.org/abs/2104.06885) · [PDF](https://arxiv.org/pdf/2104.06885.pdf) · [Page](https://yuxuan.world/citation/papers/chen2021celebhair.html) | Presents CelebHair, a large-scale CelebA-derived hairstyle recommendation dataset enriched with facial landmark features and deep CNN face-shape and hairstyle classifications. |
 
 ## Annotated Bibliography
 
@@ -36,7 +36,7 @@ Papers span heuristic agent harnesses for tens-of-minutes surgical video tempora
 - **DOI:** [`10.48550/arxiv.2608.14015`](https://doi.org/10.48550/arxiv.2608.14015)
 - **Topics:** [Medical, 3D & Vision](./vision-medical-3d.md), [Self-Evolving Agents](./self-evolving-agents.md), [Multimodal Video & Image](./multimodal-video-image.md)
 - **Keywords:** `surgical video reasoning`, `agent harness`, `heuristic skill distillation`, `long-horizon video`, `MedClawBench`
-- **Links:** [Static Paper Page](https://reacher-z.github.io/citation/papers/fan2026medclaw.html) · [arXiv:2608.14015](https://arxiv.org/abs/2608.14015) · [PDF](https://arxiv.org/pdf/2608.14015.pdf) · [arXiv HTML](https://arxiv.org/html/2608.14015) · [Project Page](https://fyycs.github.io/medclaw/)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/fan2026medclaw.html) · [arXiv:2608.14015](https://arxiv.org/abs/2608.14015) · [PDF](https://arxiv.org/pdf/2608.14015.pdf) · [arXiv HTML](https://arxiv.org/html/2608.14015) · [Project Page](https://fyycs.github.io/medclaw/)
 
 **TL;DR:** Presents MedClaw, a context-evolving agent harness using reward-gated Heuristic Skill Distillation for long-horizon surgical video reasoning, together with MedClawBench featuring 1,123 doctor-grounded neurosurgery and lecture video questions.
 
@@ -71,7 +71,7 @@ Understanding tens-of-minutes surgical videos requires long-horizon temporal rea
 - **DOI:** [`10.48550/arxiv.2505.12707`](https://doi.org/10.48550/arxiv.2505.12707)
 - **Topics:** [Medical, 3D & Vision](./vision-medical-3d.md), [Multimodal Video & Image](./multimodal-video-image.md), [Retrieval, Memory & Data](./retrieval-memory-data.md)
 - **Keywords:** `embodied AI`, `multimodal dataset`, `Minecraft gameplay`, `vision-speech-action`, `millisecond alignment`
-- **Links:** [Static Paper Page](https://reacher-z.github.io/citation/papers/he2025plaicraft.html) · [arXiv:2505.12707](https://arxiv.org/abs/2505.12707) · [PDF](https://arxiv.org/pdf/2505.12707.pdf) · [arXiv HTML](https://arxiv.org/html/2505.12707)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/he2025plaicraft.html) · [arXiv:2505.12707](https://arxiv.org/abs/2505.12707) · [PDF](https://arxiv.org/pdf/2505.12707.pdf) · [arXiv HTML](https://arxiv.org/html/2505.12707)
 
 **TL;DR:** Presents PLAICraft, a 5,525-hour multiplayer Minecraft dataset from over 232 participants capturing millisecond-aligned video, game audio, speech, mouse, and keyboard actions with an embodied-AI evaluation suite.
 
@@ -104,7 +104,7 @@ Advances in deep generative modeling have made it increasingly plausible to trai
 - **Venue:** ICLR 2025 (Spotlight)
 - **Topics:** [Medical, 3D & Vision](./vision-medical-3d.md), [Retrieval, Memory & Data](./retrieval-memory-data.md)
 - **Keywords:** `3D retrieval`, `neural graphics representations`, `NeRF`, `3D Gaussian Splatting`, `view selection`
-- **Links:** [Static Paper Page](https://reacher-z.github.io/citation/papers/guan2025retri3d.html) · [Proceedings](https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html) · [PDF](https://proceedings.iclr.cc/paper_files/paper/2025/file/4ec3ddc465c6d650c9c419fb91f1c00a-Paper-Conference.pdf)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/guan2025retri3d.html) · [Proceedings](https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html) · [PDF](https://proceedings.iclr.cc/paper_files/paper/2025/file/4ec3ddc465c6d650c9c419fb91f1c00a-Paper-Conference.pdf)
 
 **TL;DR:** Proposes Retri3D, a representation-agnostic text-to-3D retrieval framework for NeRF and 3D Gaussian Splatting data stores using Neural Field Artifact Analysis and a Smart Camera Movement Module to extract clean multi-view embeddings.
 
@@ -136,7 +136,7 @@ Learnable 3D Neural Graphics Representations (3DNGR) have emerged as promising 3
 - **DOI:** [`10.1109/bibm62325.2024.10821967`](https://doi.org/10.1109/bibm62325.2024.10821967)
 - **Topics:** [Medical, 3D & Vision](./vision-medical-3d.md)
 - **Keywords:** `medical image fusion`, `dilated residual attention`, `edge enhancement`, `weighted nuclear norm`, `brain tumor classification`
-- **Links:** [Static Paper Page](https://reacher-z.github.io/citation/papers/zhou2024edge.html) · [arXiv:2411.11799](https://arxiv.org/abs/2411.11799) · [PDF](https://arxiv.org/pdf/2411.11799.pdf) · [arXiv HTML](https://arxiv.org/html/2411.11799) · [Code Repository](https://github.com/simonZhou86/en_dran)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhou2024edge.html) · [arXiv:2411.11799](https://arxiv.org/abs/2411.11799) · [PDF](https://arxiv.org/pdf/2411.11799.pdf) · [arXiv HTML](https://arxiv.org/html/2411.11799) · [Code Repository](https://github.com/simonZhou86/en_dran)
 
 **TL;DR:** Proposes an edge-enhanced Dilated Residual Attention Network with a gradient operator and parameter-free softmax weighted nuclear-norm fusion strategy for fast multimodal medical image fusion evaluated on brain tumor classification.
 
@@ -172,7 +172,7 @@ Multimodal medical image fusion is a crucial task that combines complementary in
 - **DOI:** [`10.48550/arxiv.2212.04661`](https://doi.org/10.48550/arxiv.2212.04661)
 - **Topics:** [Medical, 3D & Vision](./vision-medical-3d.md)
 - **Keywords:** `medical image fusion`, `multi-scale feature learning`, `dilated residual attention`, `softmax nuclear norm`, `clinical imaging`
-- **Links:** [Static Paper Page](https://reacher-z.github.io/citation/papers/zhou2022attention.html) · [arXiv:2212.04661](https://arxiv.org/abs/2212.04661) · [PDF](https://arxiv.org/pdf/2212.04661.pdf) · [arXiv HTML](https://arxiv.org/html/2212.04661)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhou2022attention.html) · [arXiv:2212.04661](https://arxiv.org/abs/2212.04661) · [PDF](https://arxiv.org/pdf/2212.04661.pdf) · [arXiv HTML](https://arxiv.org/html/2212.04661)
 
 **TL;DR:** Introduces a Dilated Residual Attention Network for multi-scale deep semantic feature extraction paired with a softmax and matrix nuclear-norm weighted fusion strategy for multimodal medical image fusion.
 
@@ -206,7 +206,7 @@ Medical images play an important role in clinical applications. Multimodal medic
 - **DOI:** [`10.1007/978-3-030-82153-1_27`](https://doi.org/10.1007/978-3-030-82153-1_27)
 - **Topics:** [Medical, 3D & Vision](./vision-medical-3d.md), [Retrieval, Memory & Data](./retrieval-memory-data.md)
 - **Keywords:** `CelebHair`, `hairstyle recommendation`, `CelebA`, `facial landmarks`, `vision dataset`
-- **Links:** [Static Paper Page](https://reacher-z.github.io/citation/papers/chen2021celebhair.html) · [arXiv:2104.06885](https://arxiv.org/abs/2104.06885) · [PDF](https://arxiv.org/pdf/2104.06885.pdf) · [arXiv HTML](https://arxiv.org/html/2104.06885)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/chen2021celebhair.html) · [arXiv:2104.06885](https://arxiv.org/abs/2104.06885) · [PDF](https://arxiv.org/pdf/2104.06885.pdf) · [arXiv HTML](https://arxiv.org/html/2104.06885)
 
 **TL;DR:** Presents CelebHair, a large-scale CelebA-derived hairstyle recommendation dataset enriched with facial landmark features and deep CNN face-shape and hairstyle classifications.
 

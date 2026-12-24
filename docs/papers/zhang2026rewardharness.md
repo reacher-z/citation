@@ -8,7 +8,7 @@
 - **DOI:** https://doi.org/10.48550/arxiv.2605.08703
 - **PDF:** https://arxiv.org/pdf/2605.08703.pdf
 - **Project Page:** https://rewardharness.com
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/zhang2026rewardharness.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/zhang2026rewardharness.html
 - **Topics:** Self-Evolving Agents & Agent Harnesses, Post-Training, Reward Modeling & Reasoning, Multimodal Video, Image Synthesis & Visual Evaluation
 
 ## Abstract

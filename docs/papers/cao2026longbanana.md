@@ -8,7 +8,7 @@
 - **DOI:** https://doi.org/10.48550/arxiv.2611.06856
 - **PDF:** https://arxiv.org/pdf/2611.06856.pdf
 - **Project Page:** https://long-banana.com/
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/cao2026longbanana.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/cao2026longbanana.html
 - **Topics:** Agent Benchmarks & Real-World Evaluation, Multimodal Video, Image Synthesis & Visual Evaluation
 
 ## Abstract

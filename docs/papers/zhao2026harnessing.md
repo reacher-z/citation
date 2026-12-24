@@ -7,7 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2610.02488
 - **DOI:** https://doi.org/10.48550/arxiv.2610.02488
 - **PDF:** https://arxiv.org/pdf/2610.02488.pdf
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/zhao2026harnessing.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/zhao2026harnessing.html
 - **Topics:** Self-Evolving Agents & Agent Harnesses, Post-Training, Reward Modeling & Reasoning
 
 ## Abstract

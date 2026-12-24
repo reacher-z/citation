@@ -8,7 +8,7 @@
 - **DOI:** https://doi.org/10.48550/arxiv.2609.01437
 - **PDF:** https://arxiv.org/pdf/2609.01437.pdf
 - **Project Page:** https://self-developing-agents.github.io/
-- **Canonical HTML:** https://reacher-z.github.io/citation/papers/wu2026harnessdev.html
+- **Canonical HTML:** https://yuxuan.world/citation/papers/wu2026harnessdev.html
 - **Topics:** Agent Benchmarks & Real-World Evaluation, Self-Evolving Agents & Agent Harnesses
 
 ## Abstract
