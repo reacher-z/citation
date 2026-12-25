@@ -36,6 +36,7 @@
       "@id": "https://orcid.org/0009-0001-6983-5044",
       "givenName": "Yuxuan",
       "familyName": "Zhang",
+      "jobTitle": "Frontier Lab Research Scientist",
       "alternateName": [
         "reacher-z",
         "Reacher Zhang",
@@ -46,6 +47,7 @@
         "https://orcid.org/0009-0001-6983-5044",
         "https://scholar.google.com/citations?user=CTY_8xgAAAAJ",
         "https://www.semanticscholar.org/author/Yuxuan-Zhang/2191206519",
+        "https://huggingface.co/AgPerry",
         "https://github.com/reacher-z",
         "https://x.com/ReacherZhang",
         "https://www.cs.ubc.ca/~reacher/"

@@ -28,16 +28,19 @@ REPO_URL = "https://github.com/reacher-z/citation"
 
 AUTHOR_PROFILE = {
     "name": "Yuxuan Zhang",
+    "job_title": "Frontier Lab Research Scientist",
     "alternate_name": ["reacher-z", "Reacher Zhang", "Julian Zhang"],
     "handle": "@ReacherZhang",
     "url": "https://yuxuan.world",
     "orcid": "https://orcid.org/0009-0001-6983-5044",
     "github": "https://github.com/reacher-z",
     "twitter": "https://x.com/ReacherZhang",
+    "huggingface": "https://huggingface.co/AgPerry",
     "same_as": [
         "https://orcid.org/0009-0001-6983-5044",
         "https://scholar.google.com/citations?user=CTY_8xgAAAAJ",
         "https://www.semanticscholar.org/author/Yuxuan-Zhang/2191206519",
+        "https://huggingface.co/AgPerry",
         "https://github.com/reacher-z",
         "https://yuxuan.world",
         "https://x.com/ReacherZhang",
@@ -2228,6 +2231,7 @@ def generate_index_html(
                 "@type": "Person",
                 "@id": f"{base_url}/#author",
                 "name": AUTHOR_PROFILE["name"],
+                "jobTitle": AUTHOR_PROFILE["job_title"],
                 "alternateName": AUTHOR_PROFILE["alternate_name"],
                 "url": AUTHOR_PROFILE["url"],
                 "sameAs": AUTHOR_PROFILE["same_as"],

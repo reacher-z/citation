@@ -1,11 +1,14 @@
-# Yuxuan Zhang (reacher-z) — Complete Research Publication Corpus (llms-full.txt)
+# Yuxuan Zhang, Frontier Lab Research Scientist (reacher-z) — Complete Research Publication Corpus (llms-full.txt)
 
-> Complete, zero-truncation single-file Markdown digest of all 50 verified publications (2021–2026) in `reacher-z/citation`. Contains full author lists, publication dates, venues, arXiv identifiers, verified abstracts, project/code URLs, topic classifications, and exact BibTeX entries.
+> Complete, zero-truncation single-file Markdown digest of all 50 verified publications (2021–2026) by Yuxuan Zhang, Frontier Lab Research Scientist in `reacher-z/citation`. Contains full author lists, publication dates, venues, arXiv identifiers, verified abstracts, project/code URLs, topic classifications, and exact BibTeX entries.
 
 ## Catalog Metadata
 
-- **Author / Maintainer:** Yuxuan Zhang (`reacher-z`) — University of British Columbia (UBC) · Natural and Artificial Intelligence Lab · Tiger Lab @ Waterloo
+- **Author / Maintainer:** Yuxuan Zhang, Frontier Lab Research Scientist (`reacher-z`) — Frontier Lab Research Scientist · University of British Columbia (UBC) · Natural and Artificial Intelligence Lab · Tiger Lab @ Waterloo
 - **Author Homepage:** https://yuxuan.world
+- **Hugging Face Profile:** https://huggingface.co/AgPerry
+- **Hugging Face Dataset:** https://huggingface.co/datasets/xyz-harbor/agentic-ai-citations
+- **Hugging Face Space:** https://huggingface.co/spaces/xyz-harbor/agentic-ai-citations-hub
 - **Repository:** https://github.com/reacher-z/citation
 - **Live Web Catalog:** https://yuxuan.world/citation/
 - **Static JSON API:** https://yuxuan.world/citation/api/v1/papers.json

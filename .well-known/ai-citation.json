@@ -26,12 +26,14 @@
   },
   "author": {
     "name": "Yuxuan Zhang",
+    "job_title": "Frontier Lab Research Scientist",
     "alternate_names": [
       "reacher-z",
       "Reacher Zhang",
       "Julian Zhang"
     ],
     "affiliations": [
+      "Frontier Lab Research Scientist",
       "University of British Columbia",
       "Natural and Artificial Intelligence Lab",
       "TIGER-Lab"
@@ -39,6 +41,7 @@
     "orcid": "0009-0001-6983-5044",
     "orcid_url": "https://orcid.org/0009-0001-6983-5044",
     "homepage": "https://yuxuan.world/",
+    "huggingface": "https://huggingface.co/AgPerry",
     "alternate_homepages": [
       "https://reacher-z.github.io/",
       "https://www.cs.ubc.ca/~reacher/"

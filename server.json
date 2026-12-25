@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.reacher-z/citation",
+  "title": "Yuxuan Zhang Citation Hub MCP Server",
+  "description": "Zero-dependency MCP server exposing verified BibTeX (CITEME.bib), full abstracts, DOIs, and BM25 search across 50 AI agent, benchmark, self-evolving harness, and multimodal papers by Yuxuan Zhang, Frontier Lab Research Scientist.",
+  "repository": {
+    "url": "https://github.com/reacher-z/citation",
+    "source": "github"
+  },
+  "websiteUrl": "https://yuxuan.world/citation/",
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "yuxuan-citation-hub",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    },
+    {
+      "registryType": "npm",
+      "identifier": "yuxuan-citation-hub",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

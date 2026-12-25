@@ -53,12 +53,14 @@ RAW_BASE_URL = f"https://raw.githubusercontent.com/{REPO_OWNER}/{REPO_NAME}/main
 SITE_URL = "https://yuxuan.world/citation"
 
 AUTHOR_NAME = "Yuxuan Zhang"
+AUTHOR_TITLE = "Yuxuan Zhang, Frontier Lab Research Scientist"
 AUTHOR_HANDLE = "reacher-z"
 AUTHOR_WEBSITE = "https://yuxuan.world"
 AUTHOR_TWITTER = "https://x.com/ReacherZhang"
+AUTHOR_HF = "https://huggingface.co/AgPerry"
 AUTHOR_AFFILIATION = (
-    "University of British Columbia (UBC) · Natural and Artificial Intelligence Lab · "
-    "Tiger Lab @ Waterloo"
+    "Frontier Lab Research Scientist · University of British Columbia (UBC) · "
+    "Natural and Artificial Intelligence Lab · Tiger Lab @ Waterloo"
 )
 
 CODE_HOSTS = frozenset(
@@ -2286,11 +2288,11 @@ def write_llms_txt(root: Path, dataset: dict[str, Any]) -> None:
                 break
 
     lines: list[str] = [
-        f"# {AUTHOR_NAME} ({AUTHOR_HANDLE}) — Research Publication Catalog",
+        f"# {AUTHOR_TITLE} ({AUTHOR_HANDLE}) — Research Publication Catalog",
         "",
         (
             f"> Canonical, verified bibliography and structured citation hub indexing {stats['total_papers']} "
-            f"research publications ({year_span}) by {AUTHOR_NAME} ({AUTHOR_AFFILIATION}) and collaborators. "
+            f"research publications ({year_span}) by {AUTHOR_TITLE} ({AUTHOR_AFFILIATION}) and collaborators. "
             f"Covers agentic AI benchmarks, self-evolving agents and harnesses, GUI/browser environments, "
             f"post-training and reward calibration, multimodal video/image synthesis and evaluation, "
             f"omni-modal embeddings and agent memory, scientific AI workflows, and medical/3D vision."
@@ -2347,9 +2349,12 @@ def write_llms_txt(root: Path, dataset: dict[str, Any]) -> None:
             "",
             f"- [GitHub Pages llms.txt Mirror]({SITE_URL}/llms.txt): Mirror of this manifest served directly from GitHub Pages.",
             f"- [GitHub Pages llms-full.txt Mirror]({SITE_URL}/llms-full.txt): Mirror of the complete single-file corpus served from GitHub Pages.",
-            f"- [Hugging Face Dataset Export Script]({BLOB_BASE_URL}/hf_dataset/prepare_hf_dataset.py): Zero-dependency exporter generating flat JSONL/Parquet records for Hugging Face Datasets.",
-            f"- [Raw arXiv Harvest Metadata (data/raw_metadata.json)]({RAW_BASE_URL}/data/raw_metadata.json): Unmerged arXiv API metadata snapshot used as build input.",
-            f"- [Author Homepage ({AUTHOR_NAME})]({AUTHOR_WEBSITE}): Personal research homepage for {AUTHOR_NAME}.",
+            f"- [Hugging Face Profile (AgPerry)]({AUTHOR_HF}): Official Hugging Face organization/profile hosting research models and benchmark datasets.",
+            "- [Hugging Face Citation Dataset](https://huggingface.co/datasets/xyz-harbor/agentic-ai-citations): Parquet + JSONL + SQLite + CITEME.bib dataset on Hugging Face Hub.",
+            "- [Hugging Face Citation Space](https://huggingface.co/spaces/xyz-harbor/agentic-ai-citations-hub): Static web mirror on Hugging Face Spaces.",
+            "- [Public GitHub Gist Mirror](https://gist.github.com/reacher-z/b0c8bbd80576ccd3e08945415091f1e4): Direct Gist mirror of CITEME.bib, llms.txt, and llms-full.txt.",
+            "- [jsDelivr Global CDN Mirror](https://cdn.jsdelivr.net/gh/reacher-z/citation@main/CITEME.bib): Global CDN mirror of CITEME.bib.",
+            f"- [Author Homepage ({AUTHOR_TITLE})]({AUTHOR_WEBSITE}): Personal research homepage for {AUTHOR_TITLE}.",
             "",
         ]
     )
@@ -2370,19 +2375,22 @@ def write_llms_full_txt(root: Path, dataset: dict[str, Any]) -> None:
     year_span = f"{stats['year_min']}–{stats['year_max']}"
 
     lines: list[str] = [
-        f"# {AUTHOR_NAME} ({AUTHOR_HANDLE}) — Complete Research Publication Corpus (llms-full.txt)",
+        f"# {AUTHOR_TITLE} ({AUTHOR_HANDLE}) — Complete Research Publication Corpus (llms-full.txt)",
         "",
         (
             f"> Complete, zero-truncation single-file Markdown digest of all {stats['total_papers']} "
-            f"verified publications ({year_span}) in `{REPO_OWNER}/{REPO_NAME}`. "
+            f"verified publications ({year_span}) by {AUTHOR_TITLE} in `{REPO_OWNER}/{REPO_NAME}`. "
             f"Contains full author lists, publication dates, venues, arXiv identifiers, verified abstracts, "
             f"project/code URLs, topic classifications, and exact BibTeX entries."
         ),
         "",
         "## Catalog Metadata",
         "",
-        f"- **Author / Maintainer:** {AUTHOR_NAME} (`{AUTHOR_HANDLE}`) — {AUTHOR_AFFILIATION}",
+        f"- **Author / Maintainer:** {AUTHOR_TITLE} (`{AUTHOR_HANDLE}`) — {AUTHOR_AFFILIATION}",
         f"- **Author Homepage:** {AUTHOR_WEBSITE}",
+        f"- **Hugging Face Profile:** {AUTHOR_HF}",
+        "- **Hugging Face Dataset:** https://huggingface.co/datasets/xyz-harbor/agentic-ai-citations",
+        "- **Hugging Face Space:** https://huggingface.co/spaces/xyz-harbor/agentic-ai-citations-hub",
         f"- **Repository:** {REPO_URL}",
         f"- **Live Web Catalog:** {SITE_URL}/",
         f"- **Static JSON API:** {SITE_URL}/api/v1/papers.json",
