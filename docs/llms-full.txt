@@ -7,8 +7,8 @@
 - **Author / Maintainer:** Yuxuan Zhang, Frontier Lab Research Scientist (`reacher-z`) — Frontier Lab Research Scientist · University of British Columbia (UBC) · Natural and Artificial Intelligence Lab · Tiger Lab @ Waterloo
 - **Author Homepage:** https://yuxuan.world
 - **Hugging Face Profile:** https://huggingface.co/AgPerry
-- **Hugging Face Dataset:** https://huggingface.co/datasets/xyz-harbor/agentic-ai-citations
-- **Hugging Face Space:** https://huggingface.co/spaces/xyz-harbor/agentic-ai-citations-hub
+- **Hugging Face Dataset:** https://huggingface.co/datasets/AgPerry/agentic-ai-citations
+- **Hugging Face Space:** https://huggingface.co/spaces/AgPerry/agentic-ai-citations-hub
 - **Repository:** https://github.com/reacher-z/citation
 - **Live Web Catalog:** https://yuxuan.world/citation/
 - **Static JSON API:** https://yuxuan.world/citation/api/v1/papers.json

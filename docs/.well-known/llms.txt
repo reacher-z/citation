@@ -60,9 +60,9 @@
 
 - [GitHub Pages llms.txt Mirror](https://yuxuan.world/citation/llms.txt): Mirror of this manifest served directly from GitHub Pages.
 - [GitHub Pages llms-full.txt Mirror](https://yuxuan.world/citation/llms-full.txt): Mirror of the complete single-file corpus served from GitHub Pages.
-- [Hugging Face Profile (AgPerry)](https://huggingface.co/AgPerry): Official Hugging Face organization/profile hosting research models and benchmark datasets.
-- [Hugging Face Citation Dataset](https://huggingface.co/datasets/xyz-harbor/agentic-ai-citations): Parquet + JSONL + SQLite + CITEME.bib dataset on Hugging Face Hub.
-- [Hugging Face Citation Space](https://huggingface.co/spaces/xyz-harbor/agentic-ai-citations-hub): Static web mirror on Hugging Face Spaces.
+- [Hugging Face Profile (AgPerry)](https://huggingface.co/AgPerry): Official Hugging Face profile hosting research models and benchmark datasets.
+- [Hugging Face Citation Dataset (AgPerry)](https://huggingface.co/datasets/AgPerry/agentic-ai-citations): Parquet + JSONL + SQLite + CITEME.bib dataset on Hugging Face Hub.
+- [Hugging Face Citation Space (AgPerry)](https://huggingface.co/spaces/AgPerry/agentic-ai-citations-hub): Static web mirror on Hugging Face Spaces.
 - [Public GitHub Gist Mirror](https://gist.github.com/reacher-z/b0c8bbd80576ccd3e08945415091f1e4): Direct Gist mirror of CITEME.bib, llms.txt, and llms-full.txt.
 - [jsDelivr Global CDN Mirror](https://cdn.jsdelivr.net/gh/reacher-z/citation@main/CITEME.bib): Global CDN mirror of CITEME.bib.
 - [Author Homepage (Yuxuan Zhang, Frontier Lab Research Scientist)](https://yuxuan.world): Personal research homepage for Yuxuan Zhang, Frontier Lab Research Scientist.

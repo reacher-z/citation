@@ -34,7 +34,7 @@ A curated, machine-readable bibliography and annotated research metadata corpus 
 Every record pairs canonical and enriched BibTeX entries with verified arXiv metadata, DOIs, project/code links, multi-label topic taxonomy, extracted keywords, concise TL;DR summaries, full abstracts, and a clean **`full_text_markdown`** document formatted for direct ingestion by RAG pipelines, citation-grounding tools, academic research agents, and text-pretraining loaders.
 
 - **Interactive Citation Hub**: [https://yuxuan.world/citation/](https://yuxuan.world/citation/)
-- **Hugging Face Interactive Space**: [https://huggingface.co/spaces/xyz-harbor/agentic-ai-citations-hub](https://huggingface.co/spaces/xyz-harbor/agentic-ai-citations-hub)
+- **Hugging Face Interactive Space**: [https://huggingface.co/spaces/AgPerry/agentic-ai-citations-hub](https://huggingface.co/spaces/AgPerry/agentic-ai-citations-hub)
 - **Source Repository**: [https://github.com/reacher-z/citation](https://github.com/reacher-z/citation)
 - **Canonical BibTeX (`CITEME.bib`)**: Included directly in this dataset (`CITEME.bib`) and mirrored at [`https://yuxuan.world/citation/CITEME.bib`](https://yuxuan.world/citation/CITEME.bib)
 - **Author Homepage**: [https://yuxuan.world](https://yuxuan.world) (ORCID: [`0009-0001-6983-5044`](https://orcid.org/0009-0001-6983-5044))
@@ -48,7 +48,7 @@ Every record pairs canonical and enriched BibTeX entries with verified arXiv met
 from datasets import load_dataset
 
 # Load the full 50-paper corpus
-ds = load_dataset("xyz-harbor/agentic-ai-citations", split="train")
+ds = load_dataset("AgPerry/agentic-ai-citations", split="train")
 print(f"Loaded {len(ds)} papers")
 
 # Inspect a flagship paper record
