@@ -1,0 +1,66 @@
+{
+  "citekey": "song2026premisecheck",
+  "title": "PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews",
+  "authors": [
+    "Dingjie Song",
+    "Zhiling Yan",
+    "Ziqian Zhang",
+    "Yuxuan Zhang",
+    "Lichao Sun"
+  ],
+  "has_et_al": false,
+  "year": 2026,
+  "published": "2026-10-15",
+  "updated": "2026-10-15",
+  "entry_type": "article",
+  "publication_type": "article",
+  "title_bib": "PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews",
+  "pages": null,
+  "publisher": null,
+  "conference": null,
+  "arxiv_version": "v1",
+  "related_doi": null,
+  "venue": "arXiv preprint arXiv:2610.21046",
+  "venue_bib": "arXiv preprint arXiv:2610.21046",
+  "accepted_venue": null,
+  "arxiv_id": "2610.21046",
+  "doi": "10.48550/arxiv.2610.21046",
+  "primary_category": "cs.CL",
+  "categories": [
+    "cs.CL",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "topics": [
+    {
+      "slug": "scientific-academic-ai",
+      "name": "Scientific AI, Peer Review & Academic Workflows",
+      "url": "https://yuxuan.world/citation/topics/scientific-academic-ai.html"
+    },
+    {
+      "slug": "agent-benchmarks",
+      "name": "Agent Benchmarks & Real-World Evaluation",
+      "url": "https://yuxuan.world/citation/topics/agent-benchmarks.html"
+    }
+  ],
+  "abstract": "Peer review is under strain from the growth of submissions, and review comments written by humans or AI can misstate what a paper says. We introduce ReviewFact, a benchmark that labels such factual errors in review comments under one definition across NLP, machine learning, and the natural sciences, and that measures cost and latency alongside accuracy. A frontier LLM checks comments well but must read the whole paper for each check, while cheap decision models, which score whether a statement holds in a text, fall far short on whole comments that mix several implicit assertions. PremiseCheck is a framework that combines the two. An LLM rewrites each comment as explicit premises without reading the paper, and a decision model checks each premise against the paper. When each comment is checked on its own, PremiseCheck reaches accuracy comparable to GPT-5.5 across all three fields at about half its cost, and on NLP reviews at a quarter of its cost and less than half its latency.",
+  "urls": {
+    "portal": "https://yuxuan.world/citation/papers/song2026premisecheck.html",
+    "json": "https://yuxuan.world/citation/api/v1/papers/song2026premisecheck.json",
+    "markdown": "https://yuxuan.world/citation/papers/song2026premisecheck.md",
+    "bibtex": "https://yuxuan.world/citation/papers/song2026premisecheck.bib",
+    "publication": "https://arxiv.org/abs/2610.21046",
+    "metadata_source": "https://arxiv.org/abs/2610.21046",
+    "abstract": "https://arxiv.org/abs/2610.21046",
+    "pdf": "https://arxiv.org/pdf/2610.21046.pdf",
+    "arxiv_abs": "https://arxiv.org/abs/2610.21046",
+    "arxiv_pdf": "https://arxiv.org/pdf/2610.21046.pdf",
+    "arxiv_html": "https://arxiv.org/html/2610.21046",
+    "project": "https://openlair.github.io/premisecheck/",
+    "code": "https://github.com/OpenLAIR/PremiseCheck",
+    "huggingface": null,
+    "extra": []
+  },
+  "bibtex": "@article{song2026premisecheck,\n  title={PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews},\n  author={Song, Dingjie and Yan, Zhiling and Zhang, Ziqian and Zhang, Yuxuan and Sun, Lichao},\n  journal={arXiv preprint arXiv:2610.21046},\n  year={2026}\n}",
+  "bibtex_enriched": "@article{song2026premisecheck,\n  title={PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews},\n  author={Dingjie Song and Zhiling Yan and Ziqian Zhang and Yuxuan Zhang and Lichao Sun},\n  journal={arXiv preprint arXiv:2610.21046},\n  year={2026},\n  eprint={2610.21046},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.48550/arxiv.2610.21046},\n  url={https://arxiv.org/abs/2610.21046}\n}"
+}

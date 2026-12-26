@@ -16,20 +16,20 @@ Across these evaluations, a recurring empirical finding emerges: frontier models
 
 | # | Paper | Date / Year | Venue / arXiv | Links | Summary (TL;DR) |
 |---:|---|---|---|---|---|
-| 1 | **[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](#zhang2026websitebench)** (`zhang2026websitebench`) | 2026-12-23 | arXiv preprint arXiv:2612.39766 | [arXiv](https://arxiv.org/abs/2612.39766) · [PDF](https://arxiv.org/pdf/2612.39766.pdf) · [Project](https://website-bench.com/) · [Page](https://yuxuan.world/citation/papers/zhang2026websitebench.html) | Introduces WebsiteBench, a benchmark of 70 expert-built full-stack websites with 46,916 hidden tests evaluating whether AI agents can explore a website via a browser and rebuild a functional offline replica without source-code access. |
-| 2 | **[LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis](#cao2026longbanana)** (`cao2026longbanana`) | 2026-11-04 | NeurIPS 2026 (Evaluations and Datasets Track) | [arXiv](https://arxiv.org/abs/2611.06856) · [PDF](https://arxiv.org/pdf/2611.06856.pdf) · [Project](https://long-banana.com/) · [Page](https://yuxuan.world/citation/papers/cao2026longbanana.html) | Introduces LongBanana, an expert-verified benchmark of 90 tasks and 4,670 atomic checklist items evaluating long-context multi-reference image synthesis, alongside the LongBanana-Gen agent-harness framework. |
-| 3 | **[WebHarbor: Docking Real Websites for Evolving GUI Agent Environments](#wang2026webharbor)** (`wang2026webharbor`) | 2026-11-02 | arXiv preprint arXiv:2611.03634 | [arXiv](https://arxiv.org/abs/2611.03634) · [PDF](https://arxiv.org/pdf/2611.03634.pdf) · [Code](https://github.com/aiming-lab/WebHarbor) · [Page](https://yuxuan.world/citation/papers/wang2026webharbor.html) | Presents WebHarbor, a suite of 153 executable dockerized website environments with 3,518 multi-step and post-authentication tasks built via human-agent collaboration for deterministic GUI agent evaluation and RL training. |
-| 4 | **[PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews](#song2026premisecheck)** (`song2026premisecheck`) | 2026-10-15 | arXiv preprint arXiv:2610.21046 | [arXiv](https://arxiv.org/abs/2610.21046) · [PDF](https://arxiv.org/pdf/2610.21046.pdf) · [Code](https://github.com/OpenLAIR/PremiseCheck) · [Page](https://yuxuan.world/citation/papers/song2026premisecheck.html) | Introduces the ReviewFact benchmark and PremiseCheck framework, which rewrites human or AI peer-review comments into explicit premises checked by a lightweight decision model to match frontier LLM accuracy at much lower cost and latency. |
-| 5 | **[xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems](#peng2026xdailybench)** (`peng2026xdailybench`) | 2026-09-07 | arXiv preprint arXiv:2609.07784 | [arXiv](https://arxiv.org/abs/2609.07784) · [PDF](https://arxiv.org/pdf/2609.07784.pdf) · [Page](https://yuxuan.world/citation/papers/peng2026xdailybench.html) | Introduces xDailyBench, a 248-task benchmark across 51 real-life consultation scenarios graded with binary rubrics that exposes implicit-requirement inference as a persistent bottleneck for frontier LLMs. |
+| 1 | **[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](#zhang2026websitebench)** (`zhang2026websitebench`) | 2026-12-23 | arXiv preprint arXiv:2612.39766 | [arXiv](https://arxiv.org/abs/2612.39766) · [PDF](https://arxiv.org/pdf/2612.39766.pdf) · [Code](https://github.com/TIGER-AI-Lab/WebsiteBench) · [Project](https://website-bench.com/) · [Page](https://yuxuan.world/citation/papers/zhang2026websitebench.html) | Introduces WebsiteBench, a benchmark of 70 expert-built full-stack websites with 46,916 hidden tests evaluating whether AI agents can explore a website via a browser and rebuild a functional offline replica without source-code access. |
+| 2 | **[LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis](#cao2026longbanana)** (`cao2026longbanana`) | 2026-11-04 | NeurIPS 2026 (Evaluations and Datasets Track) | [arXiv](https://arxiv.org/abs/2611.06856) · [PDF](https://arxiv.org/pdf/2611.06856.pdf) · [Code](https://github.com/TIGER-AI-Lab/LongBanana) · [Project](https://long-banana.com/) · [Page](https://yuxuan.world/citation/papers/cao2026longbanana.html) | Introduces LongBanana, an expert-verified benchmark of 90 tasks and 4,670 atomic checklist items evaluating long-context multi-reference image synthesis, alongside the LongBanana-Gen agent-harness framework. |
+| 3 | **[WebHarbor: Docking Real Websites for Evolving GUI Agent Environments](#wang2026webharbor)** (`wang2026webharbor`) | 2026-11-02 | arXiv preprint arXiv:2611.03634 | [arXiv](https://arxiv.org/abs/2611.03634) · [PDF](https://arxiv.org/pdf/2611.03634.pdf) · [Code](https://github.com/aiming-lab/WebHarbor) · [Project](https://aiming-lab.github.io/WebHarbor/) · [Page](https://yuxuan.world/citation/papers/wang2026webharbor.html) | Presents WebHarbor, a suite of 153 executable dockerized website environments with 3,518 multi-step and post-authentication tasks built via human-agent collaboration for deterministic GUI agent evaluation and RL training. |
+| 4 | **[PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews](#song2026premisecheck)** (`song2026premisecheck`) | 2026-10-15 | arXiv preprint arXiv:2610.21046 | [arXiv](https://arxiv.org/abs/2610.21046) · [PDF](https://arxiv.org/pdf/2610.21046.pdf) · [Code](https://github.com/OpenLAIR/PremiseCheck) · [Project](https://openlair.github.io/premisecheck/) · [Page](https://yuxuan.world/citation/papers/song2026premisecheck.html) | Introduces the ReviewFact benchmark and PremiseCheck framework, which rewrites human or AI peer-review comments into explicit premises checked by a lightweight decision model to match frontier LLM accuracy at much lower cost and latency. |
+| 5 | **[xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems](#peng2026xdailybench)** (`peng2026xdailybench`) | 2026-09-07 | arXiv preprint arXiv:2609.07784 | [arXiv](https://arxiv.org/abs/2609.07784) · [PDF](https://arxiv.org/pdf/2609.07784.pdf) · [Project](https://susan0803.github.io/xdaily/) · [Page](https://yuxuan.world/citation/papers/peng2026xdailybench.html) | Introduces xDailyBench, a 248-task benchmark across 51 real-life consultation scenarios graded with binary rubrics that exposes implicit-requirement inference as a persistent bottleneck for frontier LLMs. |
 | 6 | **[HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?](#wu2026harnessdev)** (`wu2026harnessdev`) | 2026-09-01 | arXiv preprint arXiv:2609.01437 | [arXiv](https://arxiv.org/abs/2609.01437) · [PDF](https://arxiv.org/pdf/2609.01437.pdf) · [Project](https://self-developing-agents.github.io/) · [Page](https://yuxuan.world/citation/papers/wu2026harnessdev.html) | Introduces HarnessDev, a benchmark shifting evaluation from task outputs to runnable infrastructure by testing whether LLMs can create and iteratively evolve agent harnesses across four domains and 2,207 downstream instances. |
 | 7 | **[Aspire: Can Models Self-Evolve from Vague Goals?](#wu2026aspire)** (`wu2026aspire`) | 2026-08-31 | arXiv preprint arXiv:2608.31111 | [arXiv](https://arxiv.org/abs/2608.31111) · [PDF](https://arxiv.org/pdf/2608.31111.pdf) · [Project](https://self-developing-agents.github.io/) · [Page](https://yuxuan.world/citation/papers/wu2026aspire.html) | Introduces ASPIRE, an interactive benchmark of 520 hidden expert-authored items across six natural-language capability goals testing whether models can self-evolve weights and harnesses from vague goals alone. |
-| 8 | **[S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?](#shi2026s3gym)** (`shi2026s3gym`) | 2026-08-31 | arXiv preprint arXiv:2608.31100 | [arXiv](https://arxiv.org/abs/2608.31100) · [PDF](https://arxiv.org/pdf/2608.31100.pdf) · [Page](https://yuxuan.world/citation/papers/shi2026s3gym.html) | Introduces S3Gym, an interactive benchmark across seven text-based games with executable verifiers diagnosing how effectively LLMs convert self-testing and self-judging into held-out self-improvement via ICL, memory, or training. |
-| 9 | **[VGI-Bench: Probing Visual Intelligence in Video Generation Models](#he2026vgi)** (`he2026vgi`) | 2026-08-20 | EMNLP 2026 | [arXiv](https://arxiv.org/abs/2608.19583) · [PDF](https://arxiv.org/pdf/2608.19583.pdf) · [Project](https://hexuan21.github.io/VGI-Bench/) · [Page](https://yuxuan.world/citation/papers/he2026vgi.html) | Introduces VGI-Bench, a 27-task, 810-instance benchmark organized by task domains and skill tags probing zero-shot visually grounded reasoning and evolving-process validity in video generation models. |
-| 10 | **[StartupBench: Benchmarking General-Purpose Agents on Market-Validated End-to-End Workflows](#zhu2026startupbench)** (`zhu2026startupbench`) | 2026-08-18 | arXiv preprint arXiv:2608.17800 | [arXiv](https://arxiv.org/abs/2608.17800) · [PDF](https://arxiv.org/pdf/2608.17800.pdf) · [Page](https://yuxuan.world/citation/papers/zhu2026startupbench.html) | Introduces StartupBench, an end-to-end general-purpose agent benchmark grounded in market-validated AI startup product workflows and fine-grained deliverable rubrics, where even top models complete only about 30% of tasks. |
-| 11 | **[Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields](#zhu2026workflow)** (`zhu2026workflow`) | 2026-06-09 | arXiv preprint arXiv:2606.11042 | [arXiv](https://arxiv.org/abs/2606.11042) · [PDF](https://arxiv.org/pdf/2606.11042.pdf) · [Page](https://yuxuan.world/citation/papers/zhu2026workflow.html) | Introduces Workflow-GYM, a benchmark for long-horizon computer-use GUI tasks in specialized professional software environments, revealing that even the strongest models only slightly exceed 30% end-to-end success. |
-| 12 | **[ClawBench: Can AI Agents Complete Everyday Online Tasks?](#zhang2026clawbench)** (`zhang2026clawbench`) | 2026-04-09 | Findings of EMNLP 2026 | [arXiv](https://arxiv.org/abs/2604.08523) · [PDF](https://arxiv.org/pdf/2604.08523.pdf) · [Project](https://claw-bench.com) · [Page](https://yuxuan.world/citation/papers/zhang2026clawbench.html) | Introduces ClawBench, an evaluation framework of 153 everyday online tasks across 144 live production platforms with a safe submission-interception layer, showing frontier AI agents still complete only a small fraction of tasks. |
-| 13 | **[Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports](#yao2025dr)** (`yao2025dr`) | 2025-10-02 | arXiv preprint arXiv:2510.02190 | [arXiv](https://arxiv.org/abs/2510.02190) · [PDF](https://arxiv.org/pdf/2510.02190.pdf) · [Page](https://yuxuan.world/citation/papers/yao2025dr.html) | Introduces Dr. Bench, a multidimensional evaluation framework of 214 expert-curated tasks across 10 domains assessing long-form reports produced by Deep Research Agents on semantic quality, topical focus, and retrieval trustworthiness. |
-| 14 | **[StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs](#yang2025structeval)** (`yang2025structeval`) | 2025-05-26 | TMLR 2026 | [arXiv](https://arxiv.org/abs/2505.20139) · [PDF](https://arxiv.org/pdf/2505.20139.pdf) · [Page](https://yuxuan.world/citation/papers/yang2025structeval.html) | Introduces StructEval, a benchmark spanning 18 non-renderable and renderable structured formats across 44 generation and conversion task types with fidelity metrics exposing persistent gaps in structured output generation. |
+| 8 | **[S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?](#shi2026s3gym)** (`shi2026s3gym`) | 2026-08-31 | arXiv preprint arXiv:2608.31100 | [arXiv](https://arxiv.org/abs/2608.31100) · [PDF](https://arxiv.org/pdf/2608.31100.pdf) · [Project](https://self-developing-agents.github.io/) · [Page](https://yuxuan.world/citation/papers/shi2026s3gym.html) | Introduces S3Gym, an interactive benchmark across seven text-based games with executable verifiers diagnosing how effectively LLMs convert self-testing and self-judging into held-out self-improvement via ICL, memory, or training. |
+| 9 | **[VGI-Bench: Probing Visual Intelligence in Video Generation Models](#he2026vgi)** (`he2026vgi`) | 2026-08-20 | EMNLP 2026 | [arXiv](https://arxiv.org/abs/2608.19583) · [PDF](https://arxiv.org/pdf/2608.19583.pdf) · [Code](https://github.com/hexuan21/VGI-Bench) · [Project](https://hexuan21.github.io/VGI-Bench/) · [Page](https://yuxuan.world/citation/papers/he2026vgi.html) | Introduces VGI-Bench, a 27-task, 810-instance benchmark organized by task domains and skill tags probing zero-shot visually grounded reasoning and evolving-process validity in video generation models. |
+| 10 | **[StartupBench: Benchmarking General-Purpose Agents on Market-Validated End-to-End Workflows](#zhu2026startupbench)** (`zhu2026startupbench`) | 2026-08-18 | arXiv preprint arXiv:2608.17800 | [arXiv](https://arxiv.org/abs/2608.17800) · [PDF](https://arxiv.org/pdf/2608.17800.pdf) · [Project](https://startupbench.github.io/) · [Page](https://yuxuan.world/citation/papers/zhu2026startupbench.html) | Introduces StartupBench, an end-to-end general-purpose agent benchmark grounded in market-validated AI startup product workflows and fine-grained deliverable rubrics, where even top models complete only about 30% of tasks. |
+| 11 | **[Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields](#zhu2026workflow)** (`zhu2026workflow`) | 2026-06-09 | arXiv preprint arXiv:2606.11042 | [arXiv](https://arxiv.org/abs/2606.11042) · [PDF](https://arxiv.org/pdf/2606.11042.pdf) · [Project](https://workflow-gym.github.io/) · [Page](https://yuxuan.world/citation/papers/zhu2026workflow.html) | Introduces Workflow-GYM, a benchmark for long-horizon computer-use GUI tasks in specialized professional software environments, revealing that even the strongest models only slightly exceed 30% end-to-end success. |
+| 12 | **[ClawBench: Can AI Agents Complete Everyday Online Tasks?](#zhang2026clawbench)** (`zhang2026clawbench`) | 2026-04-09 | Findings of EMNLP 2026 | [arXiv](https://arxiv.org/abs/2604.08523) · [PDF](https://arxiv.org/pdf/2604.08523.pdf) · [Code](https://github.com/TIGER-AI-Lab/ClawBench) · [Project](https://claw-bench.com) · [Page](https://yuxuan.world/citation/papers/zhang2026clawbench.html) | Introduces ClawBench, an evaluation framework of 153 everyday online tasks across 144 live production platforms with a safe submission-interception layer, showing frontier AI agents still complete only a small fraction of tasks. |
+| 13 | **[Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports](#yao2025dr)** (`yao2025dr`) | 2025-10-02 | arXiv preprint arXiv:2510.02190 | [arXiv](https://arxiv.org/abs/2510.02190) · [PDF](https://arxiv.org/pdf/2510.02190.pdf) · [Code](https://github.com/EVIGBYEN/DrBench) · [Page](https://yuxuan.world/citation/papers/yao2025dr.html) | Introduces Dr. Bench, a multidimensional evaluation framework of 214 expert-curated tasks across 10 domains assessing long-form reports produced by Deep Research Agents on semantic quality, topical focus, and retrieval trustworthiness. |
+| 14 | **[StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs](#yang2025structeval)** (`yang2025structeval`) | 2025-05-26 | TMLR 2026 | [arXiv](https://arxiv.org/abs/2505.20139) · [PDF](https://arxiv.org/pdf/2505.20139.pdf) · [Code](https://github.com/TIGER-AI-Lab/StructEval) · [Project](https://tiger-ai-lab.github.io/StructEval/) · [Page](https://yuxuan.world/citation/papers/yang2025structeval.html) | Introduces StructEval, a benchmark spanning 18 non-renderable and renderable structured formats across 44 generation and conversion task types with fidelity metrics exposing persistent gaps in structured output generation. |
 
 ## Annotated Bibliography
 
@@ -44,7 +44,7 @@ Across these evaluations, a recurring empirical finding emerges: frontier models
 - **DOI:** [`10.48550/arXiv.2612.39766`](https://doi.org/10.48550/arXiv.2612.39766)
 - **Topics:** [Agent Benchmarks](./agent-benchmarks.md), [GUI & Web Agents](./gui-web-agents.md)
 - **Keywords:** `web agents`, `browser exploration`, `website reconstruction`, `full-stack benchmark`, `stateful workflows`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026websitebench.html) · [arXiv:2612.39766](https://arxiv.org/abs/2612.39766) · [PDF](https://arxiv.org/pdf/2612.39766.pdf) · [arXiv HTML](https://arxiv.org/html/2612.39766) · [Project Page](https://website-bench.com/)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026websitebench.html) · [arXiv:2612.39766](https://arxiv.org/abs/2612.39766) · [PDF](https://arxiv.org/pdf/2612.39766.pdf) · [arXiv HTML](https://arxiv.org/html/2612.39766) · [Code Repository](https://github.com/TIGER-AI-Lab/WebsiteBench) · [Project Page](https://website-bench.com/)
 
 **TL;DR:** Introduces WebsiteBench, a benchmark of 70 expert-built full-stack websites with 46,916 hidden tests evaluating whether AI agents can explore a website via a browser and rebuild a functional offline replica without source-code access.
 
@@ -79,7 +79,7 @@ Can AI agents rebuild a website simply by interacting with it? We introduce Webs
 - **DOI:** [`10.48550/arxiv.2611.06856`](https://doi.org/10.48550/arxiv.2611.06856)
 - **Topics:** [Agent Benchmarks](./agent-benchmarks.md), [Multimodal Video & Image](./multimodal-video-image.md)
 - **Keywords:** `image synthesis`, `multi-reference generation`, `long-context visual benchmark`, `entity-relation graph`, `agent harness`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/cao2026longbanana.html) · [arXiv:2611.06856](https://arxiv.org/abs/2611.06856) · [PDF](https://arxiv.org/pdf/2611.06856.pdf) · [arXiv HTML](https://arxiv.org/html/2611.06856) · [Project Page](https://long-banana.com/)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/cao2026longbanana.html) · [arXiv:2611.06856](https://arxiv.org/abs/2611.06856) · [PDF](https://arxiv.org/pdf/2611.06856.pdf) · [arXiv HTML](https://arxiv.org/html/2611.06856) · [Code Repository](https://github.com/TIGER-AI-Lab/LongBanana) · [Project Page](https://long-banana.com/)
 
 **TL;DR:** Introduces LongBanana, an expert-verified benchmark of 90 tasks and 4,670 atomic checklist items evaluating long-context multi-reference image synthesis, alongside the LongBanana-Gen agent-harness framework.
 
@@ -114,7 +114,7 @@ We introduce LongBanana, to our knowledge the first expert-designed and expert-v
 - **DOI:** [`10.48550/arxiv.2611.03634`](https://doi.org/10.48550/arxiv.2611.03634)
 - **Topics:** [GUI & Web Agents](./gui-web-agents.md), [Agent Benchmarks](./agent-benchmarks.md)
 - **Keywords:** `GUI web agents`, `dockerized web environments`, `post-authentication workflows`, `reinforcement learning`, `interactive benchmarks`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wang2026webharbor.html) · [arXiv:2611.03634](https://arxiv.org/abs/2611.03634) · [PDF](https://arxiv.org/pdf/2611.03634.pdf) · [arXiv HTML](https://arxiv.org/html/2611.03634) · [Code Repository](https://github.com/aiming-lab/WebHarbor)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wang2026webharbor.html) · [arXiv:2611.03634](https://arxiv.org/abs/2611.03634) · [PDF](https://arxiv.org/pdf/2611.03634.pdf) · [arXiv HTML](https://arxiv.org/html/2611.03634) · [Code Repository](https://github.com/aiming-lab/WebHarbor) · [Project Page](https://aiming-lab.github.io/WebHarbor/)
 
 **TL;DR:** Presents WebHarbor, a suite of 153 executable dockerized website environments with 3,518 multi-step and post-authentication tasks built via human-agent collaboration for deterministic GUI agent evaluation and RL training.
 
@@ -149,7 +149,7 @@ GUI web agents require realistic and interactive environments that remain stable
 - **DOI:** [`10.48550/arxiv.2610.21046`](https://doi.org/10.48550/arxiv.2610.21046)
 - **Topics:** [Scientific & Academic AI](./scientific-academic-ai.md), [Agent Benchmarks](./agent-benchmarks.md)
 - **Keywords:** `peer review`, `fact-checking`, `ReviewFact benchmark`, `premise decomposition`, `decision models`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/song2026premisecheck.html) · [arXiv:2610.21046](https://arxiv.org/abs/2610.21046) · [PDF](https://arxiv.org/pdf/2610.21046.pdf) · [arXiv HTML](https://arxiv.org/html/2610.21046) · [Code Repository](https://github.com/OpenLAIR/PremiseCheck)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/song2026premisecheck.html) · [arXiv:2610.21046](https://arxiv.org/abs/2610.21046) · [PDF](https://arxiv.org/pdf/2610.21046.pdf) · [arXiv HTML](https://arxiv.org/html/2610.21046) · [Code Repository](https://github.com/OpenLAIR/PremiseCheck) · [Project Page](https://openlair.github.io/premisecheck/)
 
 **TL;DR:** Introduces the ReviewFact benchmark and PremiseCheck framework, which rewrites human or AI peer-review comments into explicit premises checked by a lightweight decision model to match frontier LLM accuracy at much lower cost and latency.
 
@@ -184,7 +184,7 @@ Peer review is under strain from the growth of submissions, and review comments 
 - **DOI:** [`10.48550/arxiv.2609.07784`](https://doi.org/10.48550/arxiv.2609.07784)
 - **Topics:** [Agent Benchmarks](./agent-benchmarks.md)
 - **Keywords:** `everyday assistance`, `professional consultation`, `implicit requirements`, `rubric evaluation`, `LLM benchmark`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/peng2026xdailybench.html) · [arXiv:2609.07784](https://arxiv.org/abs/2609.07784) · [PDF](https://arxiv.org/pdf/2609.07784.pdf) · [arXiv HTML](https://arxiv.org/html/2609.07784)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/peng2026xdailybench.html) · [arXiv:2609.07784](https://arxiv.org/abs/2609.07784) · [PDF](https://arxiv.org/pdf/2609.07784.pdf) · [arXiv HTML](https://arxiv.org/html/2609.07784) · [Project Page](https://susan0803.github.io/xdaily/)
 
 **TL;DR:** Introduces xDailyBench, a 248-task benchmark across 51 real-life consultation scenarios graded with binary rubrics that exposes implicit-requirement inference as a persistent bottleneck for frontier LLMs.
 
@@ -289,7 +289,7 @@ Many important forms of human learning begin with a vague goal, such as "become 
 - **DOI:** [`10.48550/arxiv.2608.31100`](https://doi.org/10.48550/arxiv.2608.31100)
 - **Topics:** [Agent Benchmarks](./agent-benchmarks.md), [Self-Evolving Agents](./self-evolving-agents.md)
 - **Keywords:** `self-testing`, `self-judging`, `self-improvement`, `interactive text games`, `experience utilization`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/shi2026s3gym.html) · [arXiv:2608.31100](https://arxiv.org/abs/2608.31100) · [PDF](https://arxiv.org/pdf/2608.31100.pdf) · [arXiv HTML](https://arxiv.org/html/2608.31100)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/shi2026s3gym.html) · [arXiv:2608.31100](https://arxiv.org/abs/2608.31100) · [PDF](https://arxiv.org/pdf/2608.31100.pdf) · [arXiv HTML](https://arxiv.org/html/2608.31100) · [Project Page](https://self-developing-agents.github.io/)
 
 **TL;DR:** Introduces S3Gym, an interactive benchmark across seven text-based games with executable verifiers diagnosing how effectively LLMs convert self-testing and self-judging into held-out self-improvement via ICL, memory, or training.
 
@@ -324,7 +324,7 @@ Large language models (LLMs) increasingly interact with external environments an
 - **DOI:** [`10.18653/2026.emnlp-main.1770`](https://doi.org/10.18653/2026.emnlp-main.1770)
 - **Topics:** [Agent Benchmarks](./agent-benchmarks.md), [Multimodal Video & Image](./multimodal-video-image.md)
 - **Keywords:** `video generation`, `visual reasoning`, `visual intelligence benchmark`, `failure analysis`, `denoising dynamics`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/he2026vgi.html) · [arXiv:2608.19583](https://arxiv.org/abs/2608.19583) · [PDF](https://arxiv.org/pdf/2608.19583.pdf) · [arXiv HTML](https://arxiv.org/html/2608.19583) · [Project Page](https://hexuan21.github.io/VGI-Bench/)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/he2026vgi.html) · [arXiv:2608.19583](https://arxiv.org/abs/2608.19583) · [PDF](https://arxiv.org/pdf/2608.19583.pdf) · [arXiv HTML](https://arxiv.org/html/2608.19583) · [Code Repository](https://github.com/hexuan21/VGI-Bench) · [Project Page](https://hexuan21.github.io/VGI-Bench/)
 
 **TL;DR:** Introduces VGI-Bench, a 27-task, 810-instance benchmark organized by task domains and skill tags probing zero-shot visually grounded reasoning and evolving-process validity in video generation models.
 
@@ -333,16 +333,19 @@ Large language models (LLMs) increasingly interact with external environments an
 Recent studies suggest that video generation models can exhibit certain forms of zero-shot visual reasoning through generated frames. Yet reliable evaluation remains challenging: benchmarks should adopt inputs aligned with the visual priors of current video models, require valid evolving processes rather than only plausible final states, and calibrate task difficulty to remain challenging yet partly feasible. To this end, we introduce VGI-bench, containing 27 tasks and 810 instances, organized by a two-level taxonomy of task domains and skill tags for fine-grained evaluation of visual reasoning capabilities of video generation models. Our evaluations show that current generative systems can solve a subset of visually grounded reasoning tasks, but remain far from reliable, with even the strongest model, Seedance 2.0, achieving only 51.0% under our evaluation criteria. Our analysis further explore the output failure modes, input condition sensitivity, performance transfer boundary from synthetic fine-tuning, and internal denoising perspective revealing limited self-correction, where later steps mainly refine early hypotheses rather than correct reasoning errors. We hope VGI-bench will help stimulate the development of next-generation video generation models. Website: https://hexuan21.github.io/VGI-Bench/
 
 ```bibtex
-@article{he2026vgi,
+@inproceedings{he2026vgi,
   title={VGI-Bench: Probing Visual Intelligence in Video Generation Models},
   author={Xuan He and Cong Wei and Yuhao Cheng and Linrui Ma and Yuxuan Zhang and Zuojun Li and Yuhao Wen and Jize Jiang and Zeyi Liu and Yuren Hao and Songcheng Cai and Keming Wu and Penghui Du and Kai Zou and Rui Yang and Chenkai Sun and Ke Yang and Ping Nie and Kelsey R Allen and Chenglong Wang and Michel Galley and Jianfeng Gao and ChengXiang Zhai},
-  journal={arXiv preprint arXiv:2608.19583},
+  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
+  pages={40335--40371},
   year={2026},
   eprint={2608.19583},
   archivePrefix={arXiv},
   primaryClass={cs.CV},
   doi={10.18653/2026.emnlp-main.1770},
-  url={https://arxiv.org/abs/2608.19583}
+  url={https://aclanthology.org/2026.emnlp-main.1770/},
+  address={Budapest, Hungary},
+  publisher={Association for Computational Linguistics}
 }
 ```
 
@@ -359,7 +362,7 @@ Recent studies suggest that video generation models can exhibit certain forms of
 - **DOI:** [`10.48550/arxiv.2608.17800`](https://doi.org/10.48550/arxiv.2608.17800)
 - **Topics:** [Agent Benchmarks](./agent-benchmarks.md)
 - **Keywords:** `end-to-end workflows`, `AI startup tasks`, `deliverable evaluation`, `general-purpose agents`, `real-world benchmark`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhu2026startupbench.html) · [arXiv:2608.17800](https://arxiv.org/abs/2608.17800) · [PDF](https://arxiv.org/pdf/2608.17800.pdf) · [arXiv HTML](https://arxiv.org/html/2608.17800)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhu2026startupbench.html) · [arXiv:2608.17800](https://arxiv.org/abs/2608.17800) · [PDF](https://arxiv.org/pdf/2608.17800.pdf) · [arXiv HTML](https://arxiv.org/html/2608.17800) · [Project Page](https://startupbench.github.io/)
 
 **TL;DR:** Introduces StartupBench, an end-to-end general-purpose agent benchmark grounded in market-validated AI startup product workflows and fine-grained deliverable rubrics, where even top models complete only about 30% of tasks.
 
@@ -394,7 +397,7 @@ Recent advances in Large Language Models(LLMs) and agents have substantially imp
 - **DOI:** [`10.48550/arxiv.2606.11042`](https://doi.org/10.48550/arxiv.2606.11042)
 - **Topics:** [Agent Benchmarks](./agent-benchmarks.md), [GUI & Web Agents](./gui-web-agents.md)
 - **Keywords:** `computer-use agents`, `GUI benchmark`, `long-horizon workflows`, `professional software`, `error propagation`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhu2026workflow.html) · [arXiv:2606.11042](https://arxiv.org/abs/2606.11042) · [PDF](https://arxiv.org/pdf/2606.11042.pdf) · [arXiv HTML](https://arxiv.org/html/2606.11042)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhu2026workflow.html) · [arXiv:2606.11042](https://arxiv.org/abs/2606.11042) · [PDF](https://arxiv.org/pdf/2606.11042.pdf) · [arXiv HTML](https://arxiv.org/html/2606.11042) · [Project Page](https://workflow-gym.github.io/)
 
 **TL;DR:** Introduces Workflow-GYM, a benchmark for long-horizon computer-use GUI tasks in specialized professional software environments, revealing that even the strongest models only slightly exceed 30% end-to-end success.
 
@@ -429,7 +432,7 @@ Recent years have witnessed the rapid evolution of AI agents toward handling inc
 - **DOI:** [`10.18653/2026.findings-emnlp.447`](https://doi.org/10.18653/2026.findings-emnlp.447)
 - **Topics:** [Agent Benchmarks](./agent-benchmarks.md), [GUI & Web Agents](./gui-web-agents.md)
 - **Keywords:** `everyday online tasks`, `live production websites`, `web agents`, `form filling`, `submission interception`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026clawbench.html) · [arXiv:2604.08523](https://arxiv.org/abs/2604.08523) · [PDF](https://arxiv.org/pdf/2604.08523.pdf) · [arXiv HTML](https://arxiv.org/html/2604.08523) · [Project Page](https://claw-bench.com)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026clawbench.html) · [arXiv:2604.08523](https://arxiv.org/abs/2604.08523) · [PDF](https://arxiv.org/pdf/2604.08523.pdf) · [arXiv HTML](https://arxiv.org/html/2604.08523) · [Code Repository](https://github.com/TIGER-AI-Lab/ClawBench) · [Project Page](https://claw-bench.com)
 
 **TL;DR:** Introduces ClawBench, an evaluation framework of 153 everyday online tasks across 144 live production platforms with a safe submission-interception layer, showing frontier AI agents still complete only a small fraction of tasks.
 
@@ -438,16 +441,19 @@ Recent years have witnessed the rapid evolution of AI agents toward handling inc
 AI agents may be able to assist with emails and documents, but can they reliably complete everyday online workflows on real websites? Everyday online tasks offer a realistic yet unsolved testbed for evaluating the next generation of AI agents. To this end, we introduce ClawBench, an evaluation framework comprising 153 everyday online tasks that people need to accomplish regularly in their lives and work, spanning 144 platforms across 15 categories, from completing purchases and booking appointments to submitting job applications. These tasks require capabilities beyond existing benchmarks, such as obtaining relevant information from user-provided documents, navigating multi-step workflows across diverse platforms, and write-heavy operations like filling in many detailed forms correctly. Unlike existing benchmarks that evaluate agents in offline sandboxes with static pages, ClawBench operates on production websites, preserving the full complexity, dynamic nature, and interaction challenges of real-world web environments. An interception layer captures and blocks the final submission request, ensuring safe evaluation without real-world side effects. Our evaluations of 8 frontier models show that both proprietary and open-source models complete only a small portion of these tasks. For example, Claude Sonnet 4.6 achieves only 33.3%, which exposes gaps in current AI agents. Progress on ClawBench brings us closer to AI agents that can function as general-purpose assistants.
 
 ```bibtex
-@article{zhang2026clawbench,
+@inproceedings{zhang2026clawbench,
   title={ClawBench: Can AI Agents Complete Everyday Online Tasks?},
   author={Yuxuan Zhang and Yubo Wang and Yipeng Zhu and Penghui Du and Junwen Miao and Xuan Lu and Zhuofeng Li and Xingwei Qu and Zhengkang Guo and Yuanzhe Shen and Dingjie Song and Han Zhou and Tuney Zheng and Xian Wu and Hao Yu and Songcheng Cai and Yi Lu and Yunzhuo Hao and Minyi Lei and Liang Chen and Kai Zou and Huifeng Yin and Wendong Xu and Dongfu Jiang and Ping Nie and Jiaheng Liu and Wenhu Chen and Kelsey R. Allen},
-  journal={arXiv preprint arXiv:2604.08523},
+  booktitle={Findings of the Association for Computational Linguistics: EMNLP 2026},
+  pages={9386--9408},
   year={2026},
   eprint={2604.08523},
   archivePrefix={arXiv},
   primaryClass={cs.CL},
   doi={10.18653/2026.findings-emnlp.447},
-  url={https://arxiv.org/abs/2604.08523}
+  url={https://aclanthology.org/2026.findings-emnlp.447/},
+  address={Budapest, Hungary},
+  publisher={Association for Computational Linguistics}
 }
 ```
 
@@ -464,7 +470,7 @@ AI agents may be able to assist with emails and documents, but can they reliably
 - **DOI:** [`10.48550/arxiv.2510.02190`](https://doi.org/10.48550/arxiv.2510.02190)
 - **Topics:** [Agent Benchmarks](./agent-benchmarks.md), [Scientific & Academic AI](./scientific-academic-ai.md)
 - **Keywords:** `deep research agents`, `long-form reports`, `multidimensional evaluation`, `retrieval trustworthiness`, `reference bundles`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/yao2025dr.html) · [arXiv:2510.02190](https://arxiv.org/abs/2510.02190) · [PDF](https://arxiv.org/pdf/2510.02190.pdf) · [arXiv HTML](https://arxiv.org/html/2510.02190)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/yao2025dr.html) · [arXiv:2510.02190](https://arxiv.org/abs/2510.02190) · [PDF](https://arxiv.org/pdf/2510.02190.pdf) · [arXiv HTML](https://arxiv.org/html/2510.02190) · [Code Repository](https://github.com/EVIGBYEN/DrBench)
 
 **TL;DR:** Introduces Dr. Bench, a multidimensional evaluation framework of 214 expert-curated tasks across 10 domains assessing long-form reports produced by Deep Research Agents on semantic quality, topical focus, and retrieval trustworthiness.
 
@@ -499,7 +505,7 @@ As an embodiment of intelligence evolution toward interconnected architectures, 
 - **DOI:** [`10.48550/arxiv.2505.20139`](https://doi.org/10.48550/arxiv.2505.20139)
 - **Topics:** [Agent Benchmarks](./agent-benchmarks.md)
 - **Keywords:** `structured output generation`, `format adherence`, `JSON/YAML/HTML/SVG`, `format conversion`, `LLM benchmark`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/yang2025structeval.html) · [arXiv:2505.20139](https://arxiv.org/abs/2505.20139) · [PDF](https://arxiv.org/pdf/2505.20139.pdf) · [arXiv HTML](https://arxiv.org/html/2505.20139)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/yang2025structeval.html) · [arXiv:2505.20139](https://arxiv.org/abs/2505.20139) · [PDF](https://arxiv.org/pdf/2505.20139.pdf) · [arXiv HTML](https://arxiv.org/html/2505.20139) · [Code Repository](https://github.com/TIGER-AI-Lab/StructEval) · [Project Page](https://tiger-ai-lab.github.io/StructEval/)
 
 **TL;DR:** Introduces StructEval, a benchmark spanning 18 non-renderable and renderable structured formats across 44 generation and conversion task types with fidelity metrics exposing persistent gaps in structured output generation.
 

@@ -1,8 +1,8 @@
 {
-  "title": "Yuxuan Zhang Research Bibliography & Agent-Ready Citation Catalog (CITEME.bib)",
-  "description": "An open, machine-readable bibliography, verified metadata corpus (50/50 abstracts, 49 DOIs, 48 arXiv IDs), llms.txt index, static scholarly web portal, CSL-JSON/RIS/SQLite exports, and zero-dependency Python & Node.js MCP citation hub covering 50 publications (2021-2026) curated by Yuxuan Zhang (University of British Columbia / TIGER-Lab) across agentic AI, LLM & GUI benchmarks, self-evolving agents, agent harnesses, multimodal post-training & evaluation, retrieval/memory systems, and scientific AI.",
+  "title": "Yuxuan Zhang Research Bibliography and Citation Catalog",
+  "description": "A collection of 50 papers (2021–2026) curated by Yuxuan Zhang. It covers AI agents, evaluation benchmarks, multimodal learning, information retrieval and AI for science. The original CITEME.bib is accompanied by abstracts, full author lists, links to source records and exports in BibTeX, CSL-JSON, RIS, CSV, JSONL, SQLite and Parquet. Bibliographic metadata is available under CC0. The search tools and MCP servers use the MIT license.",
   "upload_type": "dataset",
-  "license": "cc-zero",
+  "license": "cc0-1.0",
   "creators": [
     {
       "name": "Zhang, Yuxuan",
@@ -30,23 +30,21 @@
   "related_identifiers": [
     {
       "identifier": "https://yuxuan.world/citation/",
-      "relation": "isSupplementedBy",
-      "resource_type": "other"
+      "relation": "isDocumentedBy",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/AgPerry/agentic-ai-citations",
+      "relation": "isVariantFormOf",
+      "resource_type": "dataset",
+      "scheme": "url"
     },
     {
       "identifier": "https://github.com/reacher-z/citation",
       "relation": "isDerivedFrom",
-      "resource_type": "software"
-    },
-    {
-      "identifier": "https://yuxuan.world",
-      "relation": "isReferencedBy",
-      "resource_type": "other"
-    },
-    {
-      "identifier": "https://orcid.org/0009-0001-6983-5044",
-      "relation": "isDocumentedBy",
-      "resource_type": "other"
+      "resource_type": "software",
+      "scheme": "url"
     }
   ],
   "language": "eng",

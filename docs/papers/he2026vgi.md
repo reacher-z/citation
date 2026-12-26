@@ -5,10 +5,15 @@
 - **Date:** 2026-08-20
 - **Venue:** EMNLP 2026
 - **arXiv:** https://arxiv.org/abs/2608.19583
+- **Published version:** https://aclanthology.org/2026.emnlp-main.1770/
+- **Pages:** 40335–40371
 - **DOI:** https://doi.org/10.18653/2026.emnlp-main.1770
 - **PDF:** https://arxiv.org/pdf/2608.19583.pdf
 - **Project Page:** https://hexuan21.github.io/VGI-Bench/
+- **Source Code:** https://github.com/hexuan21/VGI-Bench
 - **Canonical HTML:** https://yuxuan.world/citation/papers/he2026vgi.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/he2026vgi.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/he2026vgi.json
 - **Topics:** Agent Benchmarks & Real-World Evaluation, Multimodal Video, Image Synthesis & Visual Evaluation
 
 ## Abstract
@@ -29,15 +34,18 @@ Recent studies suggest that video generation models can exhibit certain forms of
 ## Enriched BibTeX
 
 ```bibtex
-@article{he2026vgi,
+@inproceedings{he2026vgi,
   title={VGI-Bench: Probing Visual Intelligence in Video Generation Models},
   author={Xuan He and Cong Wei and Yuhao Cheng and Linrui Ma and Yuxuan Zhang and Zuojun Li and Yuhao Wen and Jize Jiang and Zeyi Liu and Yuren Hao and Songcheng Cai and Keming Wu and Penghui Du and Kai Zou and Rui Yang and Chenkai Sun and Ke Yang and Ping Nie and Kelsey R Allen and Chenglong Wang and Michel Galley and Jianfeng Gao and ChengXiang Zhai},
-  journal={arXiv preprint arXiv:2608.19583},
+  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
+  pages={40335--40371},
   year={2026},
   eprint={2608.19583},
   archivePrefix={arXiv},
   primaryClass={cs.CV},
   doi={10.18653/2026.emnlp-main.1770},
-  url={https://arxiv.org/abs/2608.19583}
+  url={https://aclanthology.org/2026.emnlp-main.1770/},
+  address={Budapest, Hungary},
+  publisher={Association for Computational Linguistics}
 }
 ```

@@ -7,6 +7,7 @@ Reads:
   - CITEME.bib                      (required; never modified)
   - data/raw_metadata.json          (optional; verified arXiv metadata)
   - data/enrichment_overrides.json  (optional; curated manual overrides)
+  - data/publication_metadata.json  (optional; version-specific publication records)
 
 Generates deterministically:
   - data/papers.json
@@ -29,6 +30,7 @@ from __future__ import annotations
 import argparse
 import csv
 import datetime as dt
+import hashlib
 import json
 import os
 import re
@@ -58,8 +60,14 @@ AUTHOR_HANDLE = "reacher-z"
 AUTHOR_WEBSITE = "https://yuxuan.world"
 AUTHOR_TWITTER = "https://x.com/ReacherZhang"
 AUTHOR_HF = "https://huggingface.co/AgPerry"
+HF_DATASET = "https://huggingface.co/datasets/AgPerry/agentic-ai-citations"
+HF_SPACE = "https://huggingface.co/spaces/AgPerry/agentic-ai-citations-hub"
+HF_COLLECTION = (
+    "https://huggingface.co/collections/AgPerry/"
+    "agentic-ai-and-multimodal-research-citations-6b2fb1777e784c03580e57f4"
+)
 AUTHOR_AFFILIATION = (
-    "Frontier Lab Research Scientist · University of British Columbia (UBC) · "
+    "University of British Columbia (UBC) · "
     "Natural and Artificial Intelligence Lab · Tiger Lab @ Waterloo"
 )
 
@@ -580,7 +588,10 @@ def is_code_host(url: str) -> bool:
         host = urllib.parse.urlparse(url).netloc.lower()
     except Exception:
         return False
-    if host.endswith(".github.io"):
+    if host.endswith(".github.io") or (
+        host in {"huggingface.co", "www.huggingface.co"}
+        and urllib.parse.urlparse(url).path.startswith(("/collections/", "/datasets/", "/papers/"))
+    ):
         return False
     return host in CODE_HOSTS
 
@@ -618,6 +629,8 @@ def split_and_clean_urls(
         deduped.append(cleaned)
 
     for u in deduped:
+        if u in {code_url, project_url}:
+            continue
         if is_code_host(u):
             if not code_url:
                 code_url = u
@@ -1065,6 +1078,11 @@ def build_canonical_dataset(
     if not bib_entries:
         raise ValueError(f"No BibTeX entries parsed from {bib_path}")
 
+    keys = [entry["citekey"] for entry in bib_entries]
+    duplicate_keys = [key for key, count in Counter(keys).items() if count > 1]
+    if duplicate_keys:
+        raise ValueError(f"Duplicate BibTeX citekeys: {duplicate_keys}")
+
     raw_meta_path = root / "data" / "raw_metadata.json"
     raw_by_key: dict[str, dict[str, Any]] = {}
     if raw_meta_path.is_file():
@@ -1075,6 +1093,8 @@ def build_canonical_dataset(
 
     overrides_path = root / "data" / "enrichment_overrides.json"
     paper_overrides, topic_overrides = load_overrides(overrides_path)
+    metadata_path = root / "data" / "publication_metadata.json"
+    metadata = json.loads(metadata_path.read_text(encoding="utf-8")) if metadata_path.is_file() else {}
 
     papers: list[dict[str, Any]] = []
     max_timestamp = ""
@@ -1086,11 +1106,19 @@ def build_canonical_dataset(
         raw = raw_by_key.get(citekey, {})
         arxiv = raw.get("arxiv") if isinstance(raw.get("arxiv"), dict) else {}
         ov = paper_overrides.get(citekey, {})
+        proceedings = metadata.get("proceedings", {}).get(citekey, {})
+        revision = metadata.get("arxiv_title_update", {}).get(citekey, {})
+        preprint = metadata.get("preprint_doi", {}).get(citekey, {})
+        publication_type = "inproceedings" if proceedings else entry_type
 
         # Title: respect override; fix pure capitalization from arXiv when exact words match
         bib_title = norm_ws(fields.get("title") or raw.get("title"))
         title_arxiv = norm_ws(arxiv.get("title_arxiv"))
-        if norm_ws(ov.get("title")):
+        if revision:
+            if title_arxiv != revision["title"]:
+                raise ValueError(f"Check the revised arXiv title for {citekey} before publishing.")
+            title = title_arxiv
+        elif norm_ws(ov.get("title")):
             title = norm_ws(ov["title"])
         elif title_arxiv and title_arxiv.lower() == bib_title.lower():
             title = title_arxiv
@@ -1100,7 +1128,7 @@ def build_canonical_dataset(
         # Authors
         authors_bib = norm_ws(fields.get("author") or raw.get("authors_bib"))
         bib_authors_list, bib_truncated = parse_bib_authors(authors_bib)
-        ov_authors_raw = ov.get("authors") or ov.get("authors_full")
+        ov_authors_raw = proceedings.get("authors_full") or ov.get("authors") or ov.get("authors_full")
         if isinstance(ov_authors_raw, list) and ov_authors_raw:
             authors = [norm_ws(a) for a in ov_authors_raw if norm_ws(a)]
             authors_truncated = False
@@ -1179,6 +1207,12 @@ def build_canonical_dataset(
 
         # DOI (official DataCite arXiv DOI fallback when arXiv ID exists)
         doi = norm_ws(ov.get("doi") or arxiv.get("doi") or fields.get("doi"))
+        if proceedings and (proceedings.get("doi", "").lower() != doi.lower() or proceedings["year"] != year):
+            raise ValueError(f"Conflicting publication metadata for {citekey}")
+        if preprint:
+            if preprint["doi"].lower() != f"10.48550/arxiv.{arxiv_id}".lower():
+                raise ValueError(f"Wrong preprint DOI for {citekey}")
+            doi = preprint["doi"]
         if not doi and arxiv_id:
             doi = f"10.48550/arXiv.{arxiv_id}"
 
@@ -1229,7 +1263,7 @@ def build_canonical_dataset(
         )
 
         paper_url = (
-            clean_url(ov.get("paper_url") or ov.get("openreview_url") or ov.get("proceedings_url"))
+            clean_url(proceedings.get("url") or ov.get("paper_url") or ov.get("openreview_url") or ov.get("proceedings_url"))
             or abs_url
             or (f"https://doi.org/{doi}" if doi else "")
             or project_url
@@ -1285,20 +1319,27 @@ def build_canonical_dataset(
         openalex_id = clean_url(ov.get("openalex_id")) if ov.get("openalex_id") else ""
 
         # Pages, volume, organization
-        pages = norm_ws(ov.get("pages") or fields.get("pages") or raw.get("pages"))
+        pages = norm_ws(proceedings.get("pages") or ov.get("pages") or fields.get("pages") or raw.get("pages"))
         volume = norm_ws(ov.get("volume") or fields.get("volume") or raw.get("volume"))
         organization = norm_ws(
             ov.get("organization") or fields.get("organization") or raw.get("organization")
         )
 
+        # Keep the original record and the publisher's record distinct. In particular,
+        # a proceedings DOI must not turn an arXiv preprint into a journal article.
+        booktitle = proceedings.get("booktitle") or (venue_bib if publication_type == "inproceedings" else "")
+        extra_fields = dict(ov.get("bibtex_fields") or {})
+        for field in ("publisher", "address", "series"):
+            if field in proceedings:
+                extra_fields[field] = proceedings[field]
         bibtex_enriched = build_bibtex_enriched(
-            entry_type=entry_type,
+            entry_type=publication_type,
             citekey=citekey,
             title=title,
             authors=authors,
             authors_bib=authors_bib,
             authors_truncated=authors_truncated,
-            venue_bib=venue_bib,
+            venue_bib=booktitle or venue_bib,
             year=year,
             pages=pages,
             volume=volume,
@@ -1307,14 +1348,18 @@ def build_canonical_dataset(
             primary_category=primary_category,
             doi=doi,
             url=paper_url,
-            extra_bib_fields=ov.get("bibtex_fields")
-            if isinstance(ov.get("bibtex_fields"), dict)
-            else None,
+            extra_bib_fields=extra_fields,
         )
 
         papers.append(
             {
                 "bib_index": bib["index"],
+                "publication_type": publication_type,
+                "booktitle": booktitle,
+                "publisher": proceedings.get("publisher", ""),
+                "title_bib": bib_title,
+                "metadata_source": (proceedings or revision or preprint).get("source_url") or abs_url,
+                "related_doi": preprint.get("related_doi", ""),
                 "citekey": citekey,
                 "entry_type": entry_type,
                 "title": title,
@@ -1412,7 +1457,14 @@ def build_canonical_dataset(
             }
         )
 
-    # Deterministic generated_at timestamp
+    # A release can correct metadata even when the most recent paper has not changed.
+    # Keep rebuilds stable by using the catalog revision, never the checkout time.
+    code_meta = root / "codemeta.json"
+    if code_meta.is_file():
+        revision_date = json.loads(code_meta.read_text(encoding="utf-8")).get("dateModified")
+        if revision_date:
+            date = dt.date.fromisoformat(revision_date)
+            max_timestamp = max(max_timestamp, f"{date.isoformat()}T00:00:00Z")
     if generated_at_override:
         generated_at = generated_at_override
     elif os.environ.get("SOURCE_DATE_EPOCH", "").isdigit():
@@ -1433,6 +1485,7 @@ def build_canonical_dataset(
         "total_papers": len(papers),
         "arxiv_papers": sum(1 for p in papers if p["arxiv_id"]),
         "with_abstract": sum(1 for p in papers if p["abstract"]),
+        "with_doi": sum(1 for p in papers if p["doi"]),
         "with_code_url": sum(1 for p in papers if p["code_url"]),
         "with_project_url": sum(1 for p in papers if p["project_url"]),
         "years": year_counts,
@@ -1529,7 +1582,7 @@ def write_csv_output(root: Path, dataset: dict[str, Any]) -> None:
     tmp_path = path.with_name(f".{path.name}.tmp.{os.getpid()}")
     try:
         with tmp_path.open("w", encoding="utf-8", newline="") as fh:
-            writer = csv.DictWriter(fh, fieldnames=columns)
+            writer = csv.DictWriter(fh, fieldnames=columns, lineterminator="\n")
             writer.writeheader()
             for p in dataset["papers"]:
                 writer.writerow(
@@ -2013,26 +2066,29 @@ def write_readme(root: Path, dataset: dict[str, Any]) -> None:
     year_span = f"{stats['year_min']}–{stats['year_max']}"
 
     lines: list[str] = [
-        f"# Research Publication Catalog & Agent-Ready Citation Hub — {AUTHOR_NAME}",
+        f"# {AUTHOR_NAME} · AI research bibliography",
         "",
         (
-            f"[![Papers](https://img.shields.io/badge/Papers-{stats['total_papers']}%20Verified-1f6feb?style=flat-square)]({SITE_URL}/) "
-            f"[![Years](https://img.shields.io/badge/Years-{stats['year_min']}%E2%80%93{stats['year_max']}-0969da?style=flat-square)](#complete-chronological-paper-catalog) "
-            f"[![License](https://img.shields.io/badge/License-MIT%20%2F%20CC0--1.0-2da44e?style=flat-square)](LICENSE) "
-            f"[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Catalog-8250df?style=flat-square)]({SITE_URL}/) "
-            f"[![llms.txt](https://img.shields.io/badge/llms.txt-llmstxt.org-bf3989?style=flat-square)](llms.txt) "
-            f"[![MCP Server](https://img.shields.io/badge/MCP%20Server-Zero--Dep%20Python-fb8500?style=flat-square)](mcp_server/) "
-            f"[![Formats](https://img.shields.io/badge/Formats-BibTeX%20%C2%B7%20JSONL%20%C2%B7%20CSV%20%C2%B7%20SQLite%20FTS5-57606a?style=flat-square)](#machine-readable-endpoints--formats)"
+            f"[**Download CITEME.bib**]({RAW_BASE_URL}/CITEME.bib) · "
+            f"[Search {stats['total_papers']} papers]({SITE_URL}/) · "
+            f"[Hugging Face]({HF_DATASET}) · "
+            f"[Agent index](llms.txt) · [Offline tools]({REPO_URL}/releases/latest)"
         ),
         "",
         (
-            f"> **Canonical, machine-readable bibliography and structured citation hub** for "
-            f"**[{AUTHOR_NAME}]({AUTHOR_WEBSITE})** (`{AUTHOR_HANDLE}`, {AUTHOR_AFFILIATION}). "
-            f"Indexes **{stats['total_papers']} verified publications ({year_span})** from [`CITEME.bib`](CITEME.bib), "
-            f"enriched with verified arXiv abstracts, full author rosters, project/code repositories, thematic annotated "
-            f"bibliographies, [`llms.txt`](llms.txt) / [`llms-full.txt`](llms-full.txt), SQLite FTS5 full-text search, "
-            f"static JSON APIs, and a zero-dependency Model Context Protocol (MCP) server."
+            f"[{AUTHOR_TITLE}]({AUTHOR_WEBSITE}) curates this collection of {stats['total_papers']} papers "
+            f"({year_span}). It includes work by collaborators. Check each paper’s author list before citing it."
         ),
+        "",
+        (
+            "Use [`CITEME.bib`](CITEME.bib) for the original entries. "
+            "The [enriched bibliography](data/cleaned.bib) keeps the same keys and adds full author lists, "
+            "publication details and identifiers from the linked records. "
+            f"Download [CSL-JSON]({SITE_URL}/exports/papers.csl.json), [RIS]({SITE_URL}/exports/papers.ris) "
+            f"or [Parquet]({HF_DATASET}/resolve/main/data/train.parquet) for other tools."
+        ),
+        "",
+        f"Code is [MIT](LICENSE) and catalog metadata is [CC0](LICENSE-DATA). See [CITATION.cff](CITATION.cff) to cite the dataset.",
         "",
         "---",
         "",
@@ -2134,7 +2190,17 @@ def write_readme(root: Path, dataset: dict[str, Any]) -> None:
             "and [`mcp_server/`](mcp_server/) (`yuxuan-cite-mcp` / `yuxuan-cite` CLI in [`pyproject.toml`](pyproject.toml))."
         ),
         (
-            "- **Hugging Face Export:** See [`hf_dataset/`](hf_dataset/) for flat JSONL/Parquet dataset export scripts."
+            f"- **Hugging Face** · [Dataset and viewer]({HF_DATASET}) · [Static mirror]({HF_SPACE}) · "
+            f"[Related benchmarks]({HF_COLLECTION}) · [Exporter](hf_dataset/)"
+        ),
+        (
+            f"- **Offline MCP bundle** · [Download the latest release]({REPO_URL}/releases/latest/download/yuxuan-citation-hub.mcpb) "
+            f"or [build and verify it locally](ops/mcpb.md). See the [MCP manifest]({SITE_URL}/server.json)."
+        ),
+        (
+            f"- **Single paper** · [JSON]({SITE_URL}/api/v1/papers/zhang2026websitebench.json) · "
+            f"[Markdown]({SITE_URL}/papers/zhang2026websitebench.md) · [BibTeX]({SITE_URL}/papers/zhang2026websitebench.bib). "
+            "Replace `zhang2026websitebench` with any citekey below."
         ),
         "",
         "---",
@@ -2189,12 +2255,12 @@ def write_readme(root: Path, dataset: dict[str, Any]) -> None:
             date_badge = p["published"] or str(p["year"] or "")
             venue_badge = p["venue"] or p["venue_bib"]
             lines.append(
-                f"- **[{p['title']}]({p['page_url']})** (`{p['citekey']}`)  "
+                f"- **[{p['title']}]({p['page_url']})** (`{p['citekey']}`)<br>"
             )
             lines.append(
-                f"  *{p['authors_display']}* · {date_badge} · {venue_badge} · {topic_tags}  "
+                f"  *{p['authors_display']}* · {date_badge} · {venue_badge} · {topic_tags}<br>"
             )
-            lines.append(f"  {links_md}  ")
+            lines.append(f"  {links_md}<br>")
             lines.append(f"  {p['tldr']}")
             lines.append("")
 
@@ -2243,13 +2309,19 @@ def write_readme(root: Path, dataset: dict[str, Any]) -> None:
                 "[`CITATION.cff`](CITATION.cff) (supported natively by GitHub's *Cite this repository* button)."
             ),
             "",
-            "### Deterministic Zero-Dependency Build",
+            "### Rebuild and verify the catalog",
             "",
-            "All derived files are generated deterministically from `CITEME.bib` using Python 3 standard library only (zero `pip` dependencies):",
+            "The catalog, website and JSONL exporter use the Python standard library. "
+            "Regenerate the optional Parquet file with PyArrow before updating the Hugging Face dataset.",
             "",
             "```bash",
             "python3 scripts/build_all.py",
+            "python3 scripts/verify_discoverability.py --strict",
+            "python3 -B tests/test_publication.py",
+            "uv run --no-project --python 3.12 --with pyarrow==27.0.0 python hf_dataset/prepare_hf_dataset.py --require-parquet",
             "```",
+            "",
+            "See the [release instructions](ops/release.md) to prepare and check all downloadable files.",
             "",
             "### Licensing",
             "",
@@ -2276,92 +2348,66 @@ def write_llms_txt(root: Path, dataset: dict[str, Any]) -> None:
     topics = dataset["topics"]
     year_span = f"{stats['year_min']}–{stats['year_max']}"
 
-    # Select crisp, representative flagship papers across themes (deterministic)
-    flagship = [p for p in papers if p["featured"]][:16]
-    if len(flagship) < 12:
-        seen = {p["citekey"] for p in flagship}
-        for p in papers:
-            if p["citekey"] not in seen:
-                flagship.append(p)
-                seen.add(p["citekey"])
-            if len(flagship) >= 16:
-                break
-
-    lines: list[str] = [
-        f"# {AUTHOR_TITLE} ({AUTHOR_HANDLE}) — Research Publication Catalog",
+    lines = [
+        f"# {AUTHOR_TITLE} — Research bibliography",
         "",
-        (
-            f"> Canonical, verified bibliography and structured citation hub indexing {stats['total_papers']} "
-            f"research publications ({year_span}) by {AUTHOR_TITLE} ({AUTHOR_AFFILIATION}) and collaborators. "
-            f"Covers agentic AI benchmarks, self-evolving agents and harnesses, GUI/browser environments, "
-            f"post-training and reward calibration, multimodal video/image synthesis and evaluation, "
-            f"omni-modal embeddings and agent memory, scientific AI workflows, and medical/3D vision."
-        ),
+        f"> {AUTHOR_NAME} curates {stats['total_papers']} research papers ({year_span}) on AI agents, "
+        "benchmarks, multimodal learning, retrieval and evaluation. Some entries are by collaborators. "
+        "Use the author list of each paper for attribution.",
         "",
-        (
-            f"`CITEME.bib` is the canonical BibTeX source of truth; preserve citekeys verbatim. "
-            f"Use `llms-full.txt` for a complete single-fetch Markdown dump of all {stats['total_papers']} "
-            f"papers (with verified abstracts and BibTeX), or query the static JSON API and SQLite FTS5 database."
-        ),
+        "Each paper below links to a Markdown record with the abstract, original BibTeX and enriched metadata. "
+        "Use the exact citekey to download one record as `papers/{citekey}.bib` or `api/v1/papers/{citekey}.json`.",
         "",
-        "## Core Catalog & Citation Sources",
+        "## Citation sources",
         "",
-        f"- [Interactive Publication Catalog (GitHub Pages)]({SITE_URL}/): Searchable web catalog with per-paper pages, topic views, and one-click BibTeX copy.",
-        f"- [Complete Single-File Corpus (llms-full.txt)]({RAW_BASE_URL}/llms-full.txt): Unabridged Markdown dump of all {stats['total_papers']} papers including full author lists, verified abstracts, URLs, and BibTeX.",
-        f"- [Canonical BibTeX Source (CITEME.bib)]({RAW_BASE_URL}/CITEME.bib): Original verbatim BibTeX ground truth for all {stats['total_papers']} publications.",
-        f"- [Enriched BibTeX Bibliography (data/cleaned.bib)]({RAW_BASE_URL}/data/cleaned.bib): Enriched BibTeX preserving exact citekeys with full arXiv author lists, eprint, primaryClass, DOI, and URL fields.",
-        f"- [Repository Landing Page (README.md)]({RAW_BASE_URL}/README.md): High-level research survey, thematic index, chronological paper catalog, and quick-start snippets.",
-        f"- [AI Agent Instructions (AGENTS.md)]({RAW_BASE_URL}/AGENTS.md): Strict anti-hallucination citation verification rules, disambiguation notes, and local query recipes.",
-        f"- [Catalog Citation Metadata (CITATION.cff)]({RAW_BASE_URL}/CITATION.cff): Standard Citation File Format metadata for citing this bibliography dataset.",
+        f"- [CITEME.bib]({SITE_URL}/CITEME.bib) — Original BibTeX, with all {stats['total_papers']} citation keys.",
+        f"- [Raw GitHub copy]({RAW_BASE_URL}/CITEME.bib) — Identical file for direct downloads.",
+        f"- [Complete digest]({SITE_URL}/llms-full.txt) — All abstracts, author lists and original BibTeX in one file.",
+        f"- [Enriched BibTeX]({SITE_URL}/cleaned.bib) — Full bylines, venues, DOIs and source URLs.",
+        f"- [Search the catalog]({SITE_URL}/) — Filter by topic or year.",
+        f"- [CITATION.cff]({SITE_URL}/CITATION.cff) — Cite the catalog itself.",
         "",
-        "## Machine-Readable APIs & Datasets",
+        "## Data and tools",
         "",
-        f"- [Static JSON API (api/v1/papers.json)]({SITE_URL}/api/v1/papers.json): CORS-friendly JSON endpoint served on GitHub Pages with all {stats['total_papers']} papers and topic metadata.",
-        f"- [CSL-JSON Export (exports/papers.csl.json)]({SITE_URL}/exports/papers.csl.json): Citation Style Language 1.0 JSON export for Zotero, Pandoc, Typst, and citeproc.",
-        f"- [RIS Export (exports/papers.ris)]({SITE_URL}/exports/papers.ris): Standard RIS export for EndNote, Zotero, and Mendeley.",
-        f"- [YAML Export (exports/papers.yaml)]({SITE_URL}/exports/papers.yaml): Human- and agent-readable YAML catalog of all {stats['total_papers']} papers.",
-        f"- [Canonical JSON Dataset (data/papers.json)]({RAW_BASE_URL}/data/papers.json): Complete normalized catalog JSON with aggregate statistics, topic taxonomy, and enriched BibTeX.",
-        f"- [JSON Lines Dataset (data/papers.jsonl)]({RAW_BASE_URL}/data/papers.jsonl): Streaming line-delimited JSON (one structured paper object per line) for RAG and Hugging Face workflows.",
-        f"- [SQLite FTS5 Database (data/papers.sqlite)]({RAW_BASE_URL}/data/papers.sqlite): Relational SQLite database (`papers`, `topics`, `paper_topics`) with BM25 FTS5 full-text search index (`papers_fts`).",
-        f"- [UTF-8 CSV Table (data/papers.csv)]({RAW_BASE_URL}/data/papers.csv): Flat tabular dataset for Pandas, R, DuckDB, and spreadsheet analysis.",
-        f"- [Zero-Dependency MCP Server (mcp_server/)]({BLOB_BASE_URL}/mcp_server/): Local Model Context Protocol server (`yuxuan-cite-mcp`, manifest at `{SITE_URL}/server.json`) exposing structured paper search and BibTeX verification tools.",
+        f"- [JSON API]({SITE_URL}/api/v1/papers.json) — Metadata and links to each paper’s JSON, Markdown and BibTeX.",
+        f"- [JSON Lines]({SITE_URL}/papers.jsonl) — One record per line.",
+        f"- [CSL-JSON]({SITE_URL}/exports/papers.csl.json) — For Zotero, Pandoc and citeproc.",
+        f"- [RIS]({SITE_URL}/exports/papers.ris) — For EndNote, Zotero and Mendeley.",
+        f"- [YAML]({SITE_URL}/exports/papers.yaml) — A compact list of publications.",
+        f"- [CSV]({SITE_URL}/exports/papers.csv) — For spreadsheets.",
+        f"- [SQLite]({SITE_URL}/papers.sqlite) — Full-text search in the papers_fts table.",
+        f"- [Hugging Face dataset]({HF_DATASET}) — Browse, filter or load the train split.",
+        f"- [Parquet]({HF_DATASET}/resolve/main/data/train.parquet) — Paper records with Markdown documents.",
+        f"- [Dataset metadata]({SITE_URL}/dataset.jsonld) — Schema.org description and file downloads.",
+        f"- [Discovery manifest]({SITE_URL}/.well-known/ai-citation.json) — File formats, URL templates and checksums.",
+        f"- [MCP server]({SITE_URL}/server.json) — Offline citation search and BibTeX retrieval.",
+        f"- [Agent skill]({RAW_BASE_URL}/skills/yuxuan-citations/SKILL.md) — Citation lookup and verification.",
+        f"- [Downloads]({REPO_URL}/releases/latest) — Snapshot, Python and Node packages, and MCP bundle.",
         "",
-        "## Thematic Annotated Bibliographies",
+        "## Topics",
         "",
     ]
-
-    for t in topics:
-        lines.append(
-            f"- [{t['name']} ({t['count']} papers)]({t['raw_url']}): {t['description']}"
-        )
-
-    lines.extend(["", "## Flagship & Recent Papers", ""])
-    for p in flagship:
-        id_tag = f"arXiv:{p['arxiv_id']}" if p["arxiv_id"] else (p["venue"] or str(p["year"]))
-        short_tldr = p["tldr"]
-        if len(short_tldr) > 220:
-            short_tldr = short_tldr[:217].rsplit(" ", 1)[0].rstrip(".,;:") + "..."
-        lines.append(
-            f"- [{p['title']} (`{p['citekey']}`, {p['year']}, {id_tag})]({p['page_url']}): {short_tldr}"
-        )
-
-    lines.extend(
-        [
-            "",
-            "## Optional",
-            "",
-            f"- [GitHub Pages llms.txt Mirror]({SITE_URL}/llms.txt): Mirror of this manifest served directly from GitHub Pages.",
-            f"- [GitHub Pages llms-full.txt Mirror]({SITE_URL}/llms-full.txt): Mirror of the complete single-file corpus served from GitHub Pages.",
-            f"- [Hugging Face Profile (AgPerry)]({AUTHOR_HF}): Official Hugging Face profile hosting research models and benchmark datasets.",
-            "- [Hugging Face Citation Dataset (AgPerry)](https://huggingface.co/datasets/AgPerry/agentic-ai-citations): Parquet + JSONL + SQLite + CITEME.bib dataset on Hugging Face Hub.",
-            "- [Hugging Face Citation Space (AgPerry)](https://huggingface.co/spaces/AgPerry/agentic-ai-citations-hub): Static web mirror on Hugging Face Spaces.",
-            "- [Public GitHub Gist Mirror](https://gist.github.com/reacher-z/b0c8bbd80576ccd3e08945415091f1e4): Direct Gist mirror of CITEME.bib, llms.txt, and llms-full.txt.",
-            "- [jsDelivr Global CDN Mirror](https://cdn.jsdelivr.net/gh/reacher-z/citation@main/CITEME.bib): Global CDN mirror of CITEME.bib.",
-            f"- [Author Homepage ({AUTHOR_TITLE})]({AUTHOR_WEBSITE}): Personal research homepage for {AUTHOR_TITLE}.",
-            "",
-        ]
-    )
-
+    lines.extend(f"- [{t['name']}]({t['raw_url']}) — {t['count']} papers." for t in topics)
+    lines.extend(["", "## Papers", ""])
+    for paper in papers:
+        key = paper["citekey"]
+        identifier = f"arXiv:{paper['arxiv_id']}" if paper["arxiv_id"] else paper["venue"]
+        lines.append(f"- [{paper['title']}]({SITE_URL}/papers/{key}.md) — `{key}` · {paper['year']} · {identifier}")
+    lines.extend([
+        "",
+        "## Optional",
+        "",
+        f"- [GitHub repository]({REPO_URL})",
+        f"- [Catalog mirror on Hugging Face]({HF_SPACE})",
+        f"- [Research datasets and benchmarks]({HF_COLLECTION})",
+        f"- [Hugging Face profile]({AUTHOR_HF})",
+        f"- [Research homepage]({AUTHOR_WEBSITE})",
+        f"- [Atom feed]({SITE_URL}/feed.xml)",
+        f"- [Sitemap]({SITE_URL}/sitemap.xml)",
+        "- [Gist mirror](https://gist.github.com/reacher-z/b0c8bbd80576ccd3e08945415091f1e4)",
+        "- [jsDelivr BibTeX mirror](https://cdn.jsdelivr.net/gh/reacher-z/citation@main/CITEME.bib)",
+        "",
+    ])
     write_text_atomic(root / "llms.txt", "\n".join(lines))
 
 
@@ -2381,19 +2427,21 @@ def write_llms_full_txt(root: Path, dataset: dict[str, Any]) -> None:
         f"# {AUTHOR_TITLE} ({AUTHOR_HANDLE}) — Complete Research Publication Corpus (llms-full.txt)",
         "",
         (
-            f"> Complete, zero-truncation single-file Markdown digest of all {stats['total_papers']} "
-            f"verified publications ({year_span}) by {AUTHOR_TITLE} in `{REPO_OWNER}/{REPO_NAME}`. "
-            f"Contains full author lists, publication dates, venues, arXiv identifiers, verified abstracts, "
-            f"project/code URLs, topic classifications, and exact BibTeX entries."
+            f"> All {stats['total_papers']} records ({year_span}) curated by {AUTHOR_NAME}. "
+            "Each record gives the full byline, abstract and original BibTeX. "
+            "Use the authors listed for each paper, including work by collaborators."
         ),
         "",
         "## Catalog Metadata",
         "",
-        f"- **Author / Maintainer:** {AUTHOR_TITLE} (`{AUTHOR_HANDLE}`) — {AUTHOR_AFFILIATION}",
+        f"- **Curator:** {AUTHOR_NAME} (`{AUTHOR_HANDLE}`) — {AUTHOR_AFFILIATION}",
         f"- **Author Homepage:** {AUTHOR_WEBSITE}",
         f"- **Hugging Face Profile:** {AUTHOR_HF}",
-        "- **Hugging Face Dataset:** https://huggingface.co/datasets/AgPerry/agentic-ai-citations",
-        "- **Hugging Face Space:** https://huggingface.co/spaces/AgPerry/agentic-ai-citations-hub",
+        f"- **Hugging Face Dataset:** {HF_DATASET}",
+        f"- **Hugging Face Space:** {HF_SPACE}",
+        f"- **Related Datasets:** {HF_COLLECTION}",
+        f"- **Enriched BibTeX:** {SITE_URL}/cleaned.bib",
+        f"- **Catalog License:** {SITE_URL}/LICENSE-DATA",
         f"- **Repository:** {REPO_URL}",
         f"- **Live Web Catalog:** {SITE_URL}/",
         f"- **Static JSON API:** {SITE_URL}/api/v1/papers.json",
@@ -2454,6 +2502,8 @@ def write_llms_full_txt(root: Path, dataset: dict[str, Any]) -> None:
             lines.append(f"- **Keywords:** {', '.join(p['keywords'])}")
         lines.append(f"- **Authors ({p['author_count']}{' +' if p['authors_truncated'] else ''}):** {authors_full}")
         lines.append(f"- **Static Paper Page:** {p['page_url']}")
+        lines.append(f"- **Original BibTeX:** {SITE_URL}/papers/{p['citekey']}.bib")
+        lines.append(f"- **Structured Record:** {SITE_URL}/api/v1/papers/{p['citekey']}.json")
         if p["abs_url"]:
             abs_lbl = "arXiv Abstract URL" if "arxiv.org" in p["abs_url"].lower() else f"{abs_link_label(p)} URL"
             lines.append(f"- **{abs_lbl}:** {p['abs_url']}")
@@ -2482,10 +2532,10 @@ def write_llms_full_txt(root: Path, dataset: dict[str, Any]) -> None:
                 "See the verified title, authors, and publication venue above."
             )
         lines.append("")
-        lines.append("### BibTeX")
+        lines.append("### Original BibTeX from `CITEME.bib`")
         lines.append("")
         lines.append("```bibtex")
-        lines.append(p["bibtex_enriched"])
+        lines.append(p["bibtex"])
         lines.append("```")
         lines.append("")
         lines.append("---")
@@ -2497,6 +2547,112 @@ def write_llms_full_txt(root: Path, dataset: dict[str, Any]) -> None:
 # ---------------------------------------------------------------------------
 # Downstream Builders & CLI
 # ---------------------------------------------------------------------------
+
+
+def write_discovery_manifest(root: Path, dataset: dict[str, Any]) -> None:
+    """Describe the actual catalog and its published representations."""
+    stats = dataset["stats"]
+    codemeta = json.loads((root / "codemeta.json").read_text(encoding="utf-8"))
+    person = codemeta["author"][0]
+    identities = person["sameAs"]
+    endpoints = {}
+    for key, path, source, media_type, description in (
+        ("bibtex", "CITEME.bib", "CITEME.bib", "application/x-bibtex", "Original bibliography"),
+        ("bibtex_enriched", "cleaned.bib", "data/cleaned.bib", "application/x-bibtex", "Expanded publication records"),
+        ("json", "api/v1/papers.json", "docs/api/v1/papers.json", "application/json", "Full index and per-paper URLs"),
+        ("jsonl", "papers.jsonl", "data/papers.jsonl", "application/x-ndjson", "One paper per line"),
+        ("csv", "exports/papers.csv", "exports/papers.csv", "text/csv", "Flat table"),
+        ("csl_json", "exports/papers.csl.json", "exports/papers.csl.json", "application/vnd.citationstyles.csl+json", "CSL-JSON"),
+        ("ris", "exports/papers.ris", "exports/papers.ris", "application/x-research-info-systems", "RIS"),
+        ("yaml", "exports/papers.yaml", "exports/papers.yaml", "application/yaml", "YAML"),
+        ("sqlite", "papers.sqlite", "data/papers.sqlite", "application/vnd.sqlite3", "FTS5 index"),
+        ("llms_txt", "llms.txt", "llms.txt", "text/markdown", "Index of every paper"),
+        ("llms_full_txt", "llms-full.txt", "llms-full.txt", "text/markdown", "Abstracts and original BibTeX"),
+        ("cff", "CITATION.cff", "CITATION.cff", "application/yaml", "Catalog citation"),
+        ("mcp", "server.json", "server.json", "application/json", "MCP server manifest"),
+        ("dataset", "dataset.jsonld", "docs/dataset.jsonld", "application/ld+json", "Dataset and downloads"),
+        ("checksums", "SHA256SUMS", "docs/SHA256SUMS", "text/plain", "SHA-256 digests for public site downloads"),
+        ("atom", "feed.xml", "docs/feed.xml", "application/atom+xml", "Atom feed"),
+        ("rss", "rss.xml", "docs/rss.xml", "application/rss+xml", "RSS feed"),
+        ("sitemap", "sitemap.xml", "docs/sitemap.xml", "application/xml", "Paper pages and data exports"),
+    ):
+        endpoints[key] = {
+            "url": f"{SITE_URL}/{path}",
+            "raw_url": f"{RAW_BASE_URL}/{source}",
+            "media_type": media_type,
+            "canonical": key == "bibtex",
+            "description": description,
+        }
+    bib = (root / "CITEME.bib").read_bytes()
+    endpoints["bibtex"].update({
+        "sha256": hashlib.sha256(bib).hexdigest(),
+        "bytes": len(bib),
+        "cdn_url": f"https://cdn.jsdelivr.net/gh/{REPO_OWNER}/{REPO_NAME}@main/CITEME.bib",
+    })
+    endpoints["llms_txt"]["well_known_url"] = f"{SITE_URL}/.well-known/llms.txt"
+    manifest = {
+        "schema_version": "1.2.0",
+        "spec": "ai-citation-discovery-manifest",
+        "manifest_url": f"{SITE_URL}/.well-known/ai-citation.json",
+        "canonical_base_url": f"{SITE_URL}/",
+        "repository_url": REPO_URL,
+        "raw_base_url": f"{RAW_BASE_URL}/",
+        "cdn_base_url": f"https://cdn.jsdelivr.net/gh/{REPO_OWNER}/{REPO_NAME}@main/",
+        "updated": dataset["generated_at"][:10],
+        "portfolio": {
+            "title": f"{AUTHOR_NAME} Research Bibliography and Citation Catalog",
+            "description": f"AI research papers curated by {AUTHOR_NAME}. Use each paper’s byline for attribution.",
+            "paper_count": dataset["count"],
+            "year_range": {"min": stats["year_min"], "max": stats["year_max"]},
+            "identifier_coverage": {
+                "abstracts_verified": stats["with_abstract"],
+                "arxiv_ids": stats["arxiv_papers"],
+                "dois": stats["with_doi"],
+                "project_pages": stats["with_project_url"],
+                "code_repositories": stats["with_code_url"],
+            },
+            "canonical_source": "CITEME.bib",
+        },
+        "author": {
+            "name": AUTHOR_NAME, "role": "Catalog curator", "job_title": person["jobTitle"],
+            "alternate_names": person["alternateName"],
+            "affiliations": [item["name"] for item in person["affiliation"]],
+            "orcid": person["@id"].rsplit("/", 1)[-1], "orcid_url": person["@id"],
+            "homepage": f"{AUTHOR_WEBSITE}/", "huggingface": AUTHOR_HF,
+            "github": f"https://github.com/{REPO_OWNER}", "twitter": AUTHOR_TWITTER,
+            "google_scholar": next((url for url in identities if "scholar.google.com/" in url), None),
+            "semantic_scholar": next((url for url in identities if "semanticscholar.org/" in url), None),
+            "alternate_homepages": [f"https://{REPO_OWNER}.github.io/"] + [
+                url for url in identities if "cs.ubc.ca/" in url
+            ],
+        },
+        "endpoints": endpoints,
+        "mirrors": {
+            "huggingface_dataset": HF_DATASET, "huggingface_space": HF_SPACE,
+            "huggingface_collection": HF_COLLECTION,
+            "huggingface_parquet": f"{HF_DATASET}/resolve/main/data/train.parquet",
+            "github_release": f"{REPO_URL}/releases/latest",
+        },
+        "url_templates": {
+            "paper_html": f"{SITE_URL}/papers/{{citekey}}.html",
+            "paper_markdown": f"{SITE_URL}/papers/{{citekey}}.md",
+            "paper_bibtex": f"{SITE_URL}/papers/{{citekey}}.bib",
+            "paper_json": f"{SITE_URL}/api/v1/papers/{{citekey}}.json",
+            "topic_page": f"{SITE_URL}/topics/{{slug}}.html",
+            "arxiv_abs": "https://arxiv.org/abs/{arxiv_id}",
+        },
+        "topics": [
+            {"slug": t["slug"], "name": t["name"], "url": t["site_url"], "paper_count": t["count"]}
+            for t in dataset["topics"]
+        ],
+        "license": {
+            "code_spdx": "MIT", "metadata_spdx": "CC0-1.0",
+            "repository_license_url": f"{BLOB_BASE_URL}/LICENSE",
+            "data_license_url": f"{BLOB_BASE_URL}/LICENSE-DATA",
+        },
+        "policy": {"canonical_authority": "CITEME.bib"},
+    }
+    write_text_atomic(root / ".well-known" / "ai-citation.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
 
 
 def run_downstream_script(script_path: Path, root: Path, label: str, quiet: bool = False) -> None:
@@ -2595,18 +2751,27 @@ def main(argv: list[str] | None = None) -> int:
                 csl_authors.append({"given": " ".join(parts[:-1]), "family": parts[-1]})
             elif parts:
                 csl_authors.append({"literal": parts[0]})
-        csl_type = "paper-conference" if p.get("entry_type") == "inproceedings" else "article-journal"
+        conference = p["publication_type"] == "inproceedings"
+        csl_type = "paper-conference" if conference else "article" if p["arxiv_id"] else "article-journal"
         csl_entry: dict[str, Any] = {
             "id": p["citekey"],
             "type": csl_type,
             "title": p["title"],
             "author": csl_authors,
-            "URL": p.get("abs_url") or p.get("page_url") or f"{SITE_URL}/papers/{p['citekey']}.html",
+            "URL": p["paper_url"] or p["page_url"],
         }
         if p.get("year"):
             csl_entry["issued"] = {"date-parts": [[int(p["year"])]]}
-        if p.get("venue"):
+        if conference:
+            csl_entry["container-title"] = p["booktitle"] or p["venue"]
+        elif p["arxiv_id"]:
+            csl_entry["archive"] = "arXiv"
+            csl_entry["archive_location"] = p["arxiv_id"]
+        elif p["venue"]:
             csl_entry["container-title"] = p["venue"]
+        for field, value in (("page", p["pages"].replace("--", "-")), ("publisher", p["publisher"]), ("volume", p["volume"])):
+            if value:
+                csl_entry[field] = value
         if p.get("doi"):
             csl_entry["DOI"] = p["doi"]
         if p.get("abstract"):
@@ -2614,20 +2779,31 @@ def main(argv: list[str] | None = None) -> int:
         csl_items.append(csl_entry)
 
         ris = [
-            f"TY  - {'CONF' if p.get('entry_type') == 'inproceedings' else 'JOUR'}",
+            f"TY  - {'CPAPER' if conference else 'UNPB' if p['arxiv_id'] else 'JOUR'}",
             f"ID  - {p['citekey']}",
             f"TI  - {p['title']}",
         ]
-        for a in p.get("authors") or []:
-            ris.append(f"AU  - {a}")
+        for author in csl_authors:
+            name = author.get("literal") or f"{author['family']}, {author['given']}"
+            ris.append(f"AU  - {name}")
         if p.get("year"):
             ris.append(f"PY  - {p['year']}")
-        if p.get("venue"):
+        if conference:
+            ris.append(f"T2  - {p['booktitle'] or p['venue']}")
+        elif p["arxiv_id"]:
+            ris.extend(["DB  - arXiv", f"AN  - {p['arxiv_id']}"])
+        elif p["venue"]:
             ris.append(f"JO  - {p['venue']}")
+        if p["pages"]:
+            page_range = re.split(r"--?|–", p["pages"], maxsplit=1)
+            ris.append(f"SP  - {page_range[0]}")
+            if len(page_range) == 2:
+                ris.append(f"EP  - {page_range[1]}")
+        if p["publisher"]:
+            ris.append(f"PB  - {p['publisher']}")
         if p.get("doi"):
             ris.append(f"DO  - {p['doi']}")
-        if p.get("abs_url") or p.get("page_url"):
-            ris.append(f"UR  - {p.get('abs_url') or p.get('page_url')}")
+        ris.append(f"UR  - {p['paper_url'] or p['page_url']}")
         if p.get("abstract"):
             ris.append(f"AB  - {p['abstract']}")
         for kw in p.get("keywords") or []:
@@ -2641,7 +2817,9 @@ def main(argv: list[str] | None = None) -> int:
         yaml_lines.append(f"    venue: {json.dumps(p.get('venue') or '', ensure_ascii=False)}")
         yaml_lines.append(f"    arxiv_id: {json.dumps(p.get('arxiv_id') or '')}")
         yaml_lines.append(f"    doi: {json.dumps(p.get('doi') or '')}")
-        yaml_lines.append(f"    url: {json.dumps(p.get('abs_url') or p.get('page_url') or '')}")
+        yaml_lines.append(f"    url: {json.dumps(p['paper_url'] or p['page_url'])}")
+        yaml_lines.append(f"    pages: {json.dumps(p['pages'])}")
+        yaml_lines.append(f"    publication_type: {json.dumps(p['publication_type'])}")
         yaml_lines.append(f"    authors: {json.dumps(p.get('authors') or [], ensure_ascii=False)}")
         yaml_lines.append(f"    topics: {json.dumps(p.get('topics') or [])}")
         yaml_lines.append(f"    tldr: {json.dumps(p.get('tldr') or '', ensure_ascii=False)}")
@@ -2652,9 +2830,13 @@ def main(argv: list[str] | None = None) -> int:
     (exports_dir / "papers.ris").write_text("\n\n".join(ris_blocks) + "\n", encoding="utf-8")
     (exports_dir / "papers.yaml").write_text("\n".join(yaml_lines) + "\n", encoding="utf-8")
 
+    write_discovery_manifest(root, dataset)
+
     # Sync canonical corpus files into npm_package/data/ when npm_package exists
     npm_pkg_dir = root / "npm_package"
     if npm_pkg_dir.is_dir():
+        for name in ("LICENSE", "LICENSE-DATA"):
+            (npm_pkg_dir / name).write_bytes((root / name).read_bytes())
         npm_data_dir = npm_pkg_dir / "data"
         npm_data_dir.mkdir(parents=True, exist_ok=True)
         for src_rel, dst_name in (

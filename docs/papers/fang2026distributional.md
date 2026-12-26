@@ -7,7 +7,11 @@
 - **arXiv:** https://arxiv.org/abs/2607.15933
 - **DOI:** https://doi.org/10.48550/arxiv.2607.15933
 - **PDF:** https://arxiv.org/pdf/2607.15933.pdf
+- **Project Page:** https://vq-research.github.io/Wasserstein-VQ/
+- **Source Code:** https://github.com/VQ-Research/Wasserstein-VQ
 - **Canonical HTML:** https://yuxuan.world/citation/papers/fang2026distributional.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/fang2026distributional.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/fang2026distributional.json
 - **Topics:** Multimodal Video, Image Synthesis & Visual Evaluation
 
 ## Abstract

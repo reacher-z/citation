@@ -1,0 +1,66 @@
+{
+  "citekey": "zhang2026self",
+  "title": "Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization",
+  "authors": [
+    "Xuanqi Zhang",
+    "Ruinan Jin",
+    "Running Yang",
+    "Yuxuan Zhang",
+    "Minghui Chen",
+    "Wenlong Deng",
+    "Xiaoxiao Li"
+  ],
+  "has_et_al": false,
+  "year": 2026,
+  "published": "2026-09-28",
+  "updated": "2026-09-28",
+  "entry_type": "article",
+  "publication_type": "article",
+  "title_bib": "Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization",
+  "pages": null,
+  "publisher": null,
+  "conference": null,
+  "arxiv_version": "v1",
+  "related_doi": null,
+  "venue": "arXiv preprint arXiv:2609.34151",
+  "venue_bib": "arXiv preprint arXiv:2609.34151",
+  "accepted_venue": null,
+  "arxiv_id": "2609.34151",
+  "doi": "10.48550/arxiv.2609.34151",
+  "primary_category": "cs.AI",
+  "categories": [
+    "cs.AI"
+  ],
+  "topics": [
+    {
+      "slug": "self-evolving-agents",
+      "name": "Self-Evolving Agents & Agent Harnesses",
+      "url": "https://yuxuan.world/citation/topics/self-evolving-agents.html"
+    },
+    {
+      "slug": "retrieval-memory-data",
+      "name": "Retrieval, Embeddings, Agent Memory & Data Curation",
+      "url": "https://yuxuan.world/citation/topics/retrieval-memory-data.html"
+    }
+  ],
+  "abstract": "Self-evolving agents can continually improve their behavior, while tools define the executable action space through which they interact with the environment. However, exposing the full tool library to model introduces substantial irrelevant context and can impair tool-use decisions. We study tool-space self-evolution, where each recurring task type maintains a persistent tool space which is constructed from accumulated output experience. We identify three limitations of existing methods: (1) output-unaware selection: they rely primarily on tool descriptions or model priors rather than observed tool outputs; (2) statelessness across request: they select tools independently for each request without consolidating prior output experience into persistent task-specific state; (3) inference cost: they repeatedly search, rank, or reason over candidate tools for subsequent requests of the same task. We address these limitations through output-aware tool scoring, persistent task-specific tool spaces, amortized tool selection, and reusable configurations across models. We introduce LOTS (Likelihood-Only Tool Scoring), which evolves an agent's tool space from accumulated output experience while keeping model parameters fixed. After each request, LOTS holds the model's generated answer and estimates each tool's contribution by measuring how much the answer likelihood changes when its observed output is removed. These contributions are aggregated within each recurring task to rank tools and update its persistent space. Across three benchmarks, LOTS improves task performance while substantially reducing tool context. More importantly, sequential experiments demonstrate that task-specific spaces persist and continue to improve over time, while cross-model experiments show that learned configurations transfer across different models.",
+  "urls": {
+    "portal": "https://yuxuan.world/citation/papers/zhang2026self.html",
+    "json": "https://yuxuan.world/citation/api/v1/papers/zhang2026self.json",
+    "markdown": "https://yuxuan.world/citation/papers/zhang2026self.md",
+    "bibtex": "https://yuxuan.world/citation/papers/zhang2026self.bib",
+    "publication": "https://arxiv.org/abs/2609.34151",
+    "metadata_source": "https://arxiv.org/abs/2609.34151",
+    "abstract": "https://arxiv.org/abs/2609.34151",
+    "pdf": "https://arxiv.org/pdf/2609.34151.pdf",
+    "arxiv_abs": "https://arxiv.org/abs/2609.34151",
+    "arxiv_pdf": "https://arxiv.org/pdf/2609.34151.pdf",
+    "arxiv_html": "https://arxiv.org/html/2609.34151",
+    "project": null,
+    "code": null,
+    "huggingface": null,
+    "extra": []
+  },
+  "bibtex": "@article{zhang2026self,\n  title={Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization},\n  author={Zhang, Xuanqi and Jin, Ruinan and Yang, Running and Zhang, Yuxuan and Chen, Minghui and Deng, Wenlong and Li, Xiaoxiao},\n  journal={arXiv preprint arXiv:2609.34151},\n  year={2026}\n}",
+  "bibtex_enriched": "@article{zhang2026self,\n  title={Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization},\n  author={Xuanqi Zhang and Ruinan Jin and Running Yang and Yuxuan Zhang and Minghui Chen and Wenlong Deng and Xiaoxiao Li},\n  journal={arXiv preprint arXiv:2609.34151},\n  year={2026},\n  eprint={2609.34151},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2609.34151},\n  url={https://arxiv.org/abs/2609.34151}\n}"
+}

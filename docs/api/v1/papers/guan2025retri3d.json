@@ -1,0 +1,67 @@
+{
+  "citekey": "guan2025retri3d",
+  "title": "Retri3D: 3D Neural Graphics Representation Retrieval",
+  "authors": [
+    "Yushi Guan",
+    "Daniel Kwan",
+    "Jean Dandurand",
+    "Xi Yan",
+    "Ruofan Liang",
+    "Yuxuan Zhang",
+    "Nilesh Jain",
+    "Nilesh Ahuja",
+    "Selvakumar Panneer",
+    "Nandita Vijaykumar"
+  ],
+  "has_et_al": false,
+  "year": 2025,
+  "published": "2025-05-01",
+  "updated": "2025-05-01",
+  "entry_type": "inproceedings",
+  "publication_type": "inproceedings",
+  "title_bib": "Retri3D: 3D Neural Graphics Representation Retrieval",
+  "pages": "31771--31813",
+  "publisher": null,
+  "conference": "International Conference on Learning Representations",
+  "arxiv_version": null,
+  "related_doi": null,
+  "venue": "ICLR 2025 (Spotlight)",
+  "venue_bib": "International Conference on Learning Representations",
+  "accepted_venue": null,
+  "arxiv_id": null,
+  "doi": null,
+  "primary_category": null,
+  "categories": [],
+  "topics": [
+    {
+      "slug": "vision-medical-3d",
+      "name": "Medical Imaging, Surgical Video, 3D Graphics & Visual Representation",
+      "url": "https://yuxuan.world/citation/topics/vision-medical-3d.html"
+    },
+    {
+      "slug": "retrieval-memory-data",
+      "name": "Retrieval, Embeddings, Agent Memory & Data Curation",
+      "url": "https://yuxuan.world/citation/topics/retrieval-memory-data.html"
+    }
+  ],
+  "abstract": "Learnable 3D Neural Graphics Representations (3DNGR) have emerged as promising 3D representations for reconstructing 3D scenes from 2D images. Numerous works, including Neural Radiance Fields (NeRF), 3D Gaussian Splatting (3DGS), and their variants, have significantly enhanced the quality of these representations. The ease of construction from 2D images, suitability for online viewing/sharing, and applications in game/art design downstream tasks make it a vital 3D representation, with potential creation of large numbers of such 3D models. This necessitates large data stores, local or online, to save 3D visual data in these formats. However, no existing framework enables accurate retrieval of stored 3DNGRs. In this work, we propose, Retri3D, a framework that enables accurate and efficient retrieval of 3D scenes represented as NGRs from large data stores using text queries. We introduce a novel Neural Field Artifact Analysis technique, combined with a Smart Camera Movement Module, to select clean views and navigate pre-trained 3DNGRs. These techniques enable accurate retrieval by selecting the best viewing directions in the 3D scene for high-quality visual feature embeddings. We demonstrate that Retri3D is compatible with any NGR representation. On the LERF and ScanNet++ datasets, we show significant improvement in retrieval accuracy compared to existing techniques, while being orders of magnitude faster and storage efficient.",
+  "urls": {
+    "portal": "https://yuxuan.world/citation/papers/guan2025retri3d.html",
+    "json": "https://yuxuan.world/citation/api/v1/papers/guan2025retri3d.json",
+    "markdown": "https://yuxuan.world/citation/papers/guan2025retri3d.md",
+    "bibtex": "https://yuxuan.world/citation/papers/guan2025retri3d.bib",
+    "publication": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html",
+    "metadata_source": "https://proceedings.iclr.cc/paper_files/paper/2032-/bibtex",
+    "abstract": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html",
+    "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/4ec3ddc465c6d650c9c419fb91f1c00a-Paper-Conference.pdf",
+    "arxiv_abs": null,
+    "arxiv_pdf": null,
+    "arxiv_html": null,
+    "project": null,
+    "code": "https://github.com/GavinGuan95/Retri3DCode",
+    "huggingface": null,
+    "extra": []
+  },
+  "bibtex": "@inproceedings{guan2025retri3d,\n  title={Retri3D: 3D Neural Graphics Representation Retrieval},\n  author={Guan, Yushi and Kwan, Daniel and Dandurand, Jean and Yan, Xi and Liang, Ruofan and Zhang, Yuxuan and Jain, Nilesh and Ahuja, Nilesh and Panneer, Selvakumar and Vijaykumar, Nandita},\n  booktitle={International Conference on Learning Representations},\n  volume={2025},\n  pages={31771--31813},\n  year={2025}\n}",
+  "bibtex_enriched": "@inproceedings{guan2025retri3d,\n  title={Retri3D: 3D Neural Graphics Representation Retrieval},\n  author={Yushi Guan and Daniel Kwan and Jean Dandurand and Xi Yan and Ruofan Liang and Yuxuan Zhang and Nilesh Jain and Nilesh Ahuja and Selvakumar Panneer and Nandita Vijaykumar},\n  booktitle={International Conference on Learning Representations},\n  volume={2025},\n  pages={31771--31813},\n  year={2025},\n  url={https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html}\n}"
+}

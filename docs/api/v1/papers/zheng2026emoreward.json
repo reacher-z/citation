@@ -1,0 +1,87 @@
+{
+  "citekey": "zheng2026emoreward",
+  "title": "EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL",
+  "authors": [
+    "Mingzhe Zheng",
+    "Yue Wu",
+    "Jing Tan",
+    "Chang Zou",
+    "Dengyang Jiang",
+    "Zeyue Tian",
+    "Xuanhua He",
+    "Ryan Xu",
+    "Yunyang Ge",
+    "Sihui Ji",
+    "Yunlong Lin",
+    "Kaihang Pan",
+    "Hongru Yan",
+    "Sixiang Chen",
+    "Dianyi Wang",
+    "Julian Zhang",
+    "Weijie Kong",
+    "Changlin Li",
+    "Lanqing Guo",
+    "Zhao Zhong",
+    "Qifeng Chen",
+    "Harry Yang"
+  ],
+  "has_et_al": false,
+  "year": 2026,
+  "published": "2026-11-04",
+  "updated": "2026-11-17",
+  "entry_type": "article",
+  "publication_type": "article",
+  "title_bib": "EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL",
+  "pages": null,
+  "publisher": null,
+  "conference": null,
+  "arxiv_version": "v2",
+  "related_doi": null,
+  "venue": "arXiv preprint arXiv:2611.06518",
+  "venue_bib": "arXiv preprint arXiv:2611.06518",
+  "accepted_venue": null,
+  "arxiv_id": "2611.06518",
+  "doi": "10.48550/arxiv.2611.06518",
+  "primary_category": "cs.CV",
+  "categories": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "topics": [
+    {
+      "slug": "post-training-reasoning",
+      "name": "Post-Training, Reward Modeling & Reasoning",
+      "url": "https://yuxuan.world/citation/topics/post-training-reasoning.html"
+    },
+    {
+      "slug": "multimodal-video-image",
+      "name": "Multimodal Video, Image Synthesis & Visual Evaluation",
+      "url": "https://yuxuan.world/citation/topics/multimodal-video-image.html"
+    },
+    {
+      "slug": "self-evolving-agents",
+      "name": "Self-Evolving Agents & Agent Harnesses",
+      "url": "https://yuxuan.world/citation/topics/self-evolving-agents.html"
+    }
+  ],
+  "abstract": "Group Relative Policy Optimization (GRPO) has advanced generative model post-training in verifiable domains such as code and mathematics, but evaluating video quality, especially emotional expression, often depends on subjective aesthetics and has no uniquely correct target. Existing approaches typically rely on fixed rewards for visual quality, motion quality, and text alignment that poorly capture emotional intent and can invite reward hacking, while RLHF is difficult to scale and subject to individual aesthetic differences that complicate the calibration of facial, body motion, and chromatic cues across narrative contexts. We introduce EmoReward, a new self-evolving training mechanism that distills evidence reliability from reward traces collected during an actual training run to adaptively guide multi-reward weight allocation in subsequent training by determining which emotional evidence to trust and how much to weight it. EmoReward first plans specific grounding cues from the emotional prompt to guide evaluation, then uses heterogeneous signal primitives to score the generated video during the act stage. Reflective Reward Gating calibrates their contributions through instance-level gates for phase, face confidence, conflict, and subtlety, then renormalizes weights over the active set to produce the sample's fused reward. RewardMemory then estimates each primitive's reliability from rollout scores and outcomes within each emotional regime in the finished training run, then fixes bounded multipliers that calibrate fusion weights in the next training run without updating reward models. Experiments on HunyuanVideo 1.5 show improvements across multiple RL algorithms and compare EmoReward with other agentic reward methods under SAGE-GRPO. Ablations and transfer experiments on SD 3.5 and FLUX further support adaptive reward calibration for visual generation.",
+  "urls": {
+    "portal": "https://yuxuan.world/citation/papers/zheng2026emoreward.html",
+    "json": "https://yuxuan.world/citation/api/v1/papers/zheng2026emoreward.json",
+    "markdown": "https://yuxuan.world/citation/papers/zheng2026emoreward.md",
+    "bibtex": "https://yuxuan.world/citation/papers/zheng2026emoreward.bib",
+    "publication": "https://arxiv.org/abs/2611.06518",
+    "metadata_source": "https://arxiv.org/abs/2611.06518",
+    "abstract": "https://arxiv.org/abs/2611.06518",
+    "pdf": "https://arxiv.org/pdf/2611.06518.pdf",
+    "arxiv_abs": "https://arxiv.org/abs/2611.06518",
+    "arxiv_pdf": "https://arxiv.org/pdf/2611.06518.pdf",
+    "arxiv_html": "https://arxiv.org/html/2611.06518",
+    "project": "https://emoreward-project.github.io/",
+    "code": "https://github.com/Tencent-Hunyuan/EmoReward",
+    "huggingface": null,
+    "extra": []
+  },
+  "bibtex": "@article{zheng2026emoreward,\n  title={EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL},\n  author={Zheng, Mingzhe and Wu, Yue and Tan, Jing and Zou, Chang and Jiang, Dengyang and Tian, Zeyue and He, Xuanhua and Xu, Ryan and Ge, Yunyang and Ji, Sihui and others},\n  journal={arXiv preprint arXiv:2611.06518},\n  year={2026}\n}",
+  "bibtex_enriched": "@article{zheng2026emoreward,\n  title={EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL},\n  author={Mingzhe Zheng and Yue Wu and Jing Tan and Chang Zou and Dengyang Jiang and Zeyue Tian and Xuanhua He and Ryan Xu and Yunyang Ge and Sihui Ji and Yunlong Lin and Kaihang Pan and Hongru Yan and Sixiang Chen and Dianyi Wang and Julian Zhang and Weijie Kong and Changlin Li and Lanqing Guo and Zhao Zhong and Qifeng Chen and Harry Yang},\n  journal={arXiv preprint arXiv:2611.06518},\n  year={2026},\n  eprint={2611.06518},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  doi={10.48550/arxiv.2611.06518},\n  url={https://arxiv.org/abs/2611.06518}\n}"
+}

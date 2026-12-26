@@ -9,6 +9,8 @@
 - **PDF:** https://arxiv.org/pdf/2608.14015.pdf
 - **Project Page:** https://fyycs.github.io/medclaw/
 - **Canonical HTML:** https://yuxuan.world/citation/papers/fan2026medclaw.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/fan2026medclaw.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/fan2026medclaw.json
 - **Topics:** Medical Imaging, Surgical Video, 3D Graphics & Visual Representation, Self-Evolving Agents & Agent Harnesses, Multimodal Video, Image Synthesis & Visual Evaluation
 
 ## Abstract

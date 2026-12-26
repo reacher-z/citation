@@ -1,11 +1,11 @@
 ---
 name: yuxuan-citations
-description: Search, verify, and cite Yuxuan Zhang's AI research papers (agentic benchmarks, self-evolving agents & harnesses, GUI/web/CLI agents, multimodal generation & evaluation, retrieval & academic AI) using canonical BibTeX keys from reacher-z/citation, the local MCP server, or CLI. Use when writing Related Work, literature reviews, benchmark comparisons, or verifying BibTeX entries for these papers.
+description: Look up titles, authors, DOIs, arXiv identifiers and original BibTeX in the AI research bibliography curated by Yuxuan Zhang. Use this for relevant citation and metadata checks in this collection.
 ---
 
 # Yuxuan Zhang Research Citations (`reacher-z/citation`)
 
-Use this skill whenever an academic writing, literature-review, or coding task needs **accurate, verified citations and BibTeX** for papers authored or co-authored by **Yuxuan Zhang** across Agentic AI, Benchmarks, Self-Evolving Harnesses, GUI/Web/CLI Agents, Multimodal Evaluation/Generation, and Retrieval/Academic AI.
+Search this collection when a paper is relevant to the user’s work. Check the published author list for each paper. Some records are for collaborators’ work and do not list the curator. Keep the original byline, including the printed name Julian Zhang where applicable.
 
 ---
 
@@ -25,6 +25,10 @@ Always verify citekeys, titles, authors, venues, and arXiv IDs from a canonical 
    yuxuan-cite bib zhang2026websitebench zhang2026clawbench --enriched
    ```
 3. **Canonical Remote Endpoints (when no local tool is configured)**
+   - [Index of all papers](https://yuxuan.world/citation/llms.txt)
+   - Fetch `https://yuxuan.world/citation/api/v1/papers/{citekey}.json` for one paper. Use the `bibtex` field to reproduce the source, or `bibtex_enriched` for a published byline, pages and identifiers.
+   - Fetch `https://yuxuan.world/citation/papers/{citekey}.bib` for the original entry alone.
+   - [Hugging Face dataset](https://huggingface.co/datasets/AgPerry/agentic-ai-citations)
    - Full LLM catalog: `https://yuxuan.world/citation/llms-full.txt`
    - Structured JSON API: `https://yuxuan.world/citation/api/v1/papers.json`
    - Canonical raw BibTeX: `https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib`
@@ -88,7 +92,7 @@ Every citekey below is verified directly against `CITEME.bib` in `reacher-z/cita
 | `he2025videoscore2` | **VideoScore2**: Think before you score in generative video evaluation | `arXiv:2509.22799` (2025) | Chain-of-thought multidimensional generative video evaluation |
 | `zhang2026and` | **Where, What, Why, and Importance**: Structured Defect Grounding for Text-to-Image Feedback | `arXiv:2606.06113` (2026) | Instance-level structured defect grounding for T2I feedback |
 | `wang2026mira` | **MIRA**: Mid-training Rubric Anchoring for Source-Aware Data Selection | `arXiv:2605.30288` (2026) | Rubric-anchored mid-training data mixture selection |
-| `wang2026lp` | **LP-SFT**: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure | `arXiv:2607.04733` (2026) | Mitigating SFT over-specialization via multimodal entropy structure |
+| `wang2026lp` | **LP-SFT**: Keeping Plausible Alternatives Alive in Supervised Fine-Tuning (v4) | `arXiv:2607.04733` (2026) | Mitigating SFT over-specialization via multimodal entropy structure |
 | `luo2026learning` | **Learning from the Self-future**: On-policy Self-distillation for dLLMs | `arXiv:2606.18195` (2026) | On-policy self-distillation (`d-OPSD`) for diffusion LLMs |
 | `song2026lev` | **LEV**: Thinking Fast and Deep with Looped Decision Models | `arXiv:2610.20951` (2026) | Looped decision models bridging fast and deep reasoning |
 | `fang2026distributional` | **Distributional Matching for Vector Quantization**: A Unified Theoretical and Empirical Framework | `arXiv:2607.15933` (2026) | Unified theoretical/empirical framework for VQ distributional matching |
@@ -118,7 +122,8 @@ Every citekey below is verified directly against `CITEME.bib` in `reacher-z/cita
 2. **Watch disambiguation pairs**:
    - `zhang2026rewardharness` (*Self-Evolving Agentic Post-Training*, arXiv:2605.08703) vs. `zhangrewardharness` (*Learning Human Preferences for Image Editing with Only 100 Demonstrations*, COLM).
    - `fang2026distributional` (arXiv:2607.15933) vs. `fang2025enhancing` (arXiv:2506.15078).
+   - `wang2026lp` retains the older title in the original BibTeX. The structured record gives the [revised v4 title](https://arxiv.org/abs/2607.04733v4).
    - `yao2025dr` (*Dr. Bench*) vs. `song2026dr` (*Dr. Claw*).
 3. **Never fabricate metadata**: if an entry omits a `year` or `arxiv_id` (e.g., `zhangrewardharness` or conference-only papers like `guan2025retri3d`), keep the exact BibTeX fields returned by `get_bibtex` instead of inventing fields.
 4. **Use `enriched=true` / `--enriched` when helpful**: for Markdown bibliographies, web docs, or LaTeX templates that render clickable links (`url`, `eprint`, `archivePrefix`, `primaryClass`, `note`), pass `enriched=true` to `get_bibtex` or `--enriched` to `yuxuan-cite bib`.
-5. **Verify before finalizing**: for any Related Work or bibliography edit, call `get_bibtex` on every cited key so your `.bib` file matches `reacher-z/citation` verbatim.
+5. For each matching entry, check the original BibTeX via the file, API, CLI or MCP server. Preserve any unrelated references in the user’s bibliography.

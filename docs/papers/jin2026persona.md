@@ -8,6 +8,8 @@
 - **DOI:** https://doi.org/10.48550/arxiv.2609.36388
 - **PDF:** https://arxiv.org/pdf/2609.36388.pdf
 - **Canonical HTML:** https://yuxuan.world/citation/papers/jin2026persona.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/jin2026persona.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/jin2026persona.json
 - **Topics:** Post-Training, Reward Modeling & Reasoning
 
 ## Abstract

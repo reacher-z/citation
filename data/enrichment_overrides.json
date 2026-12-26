@@ -63,7 +63,7 @@
     "doi": "",
     "abs_url": "https://arxiv.org/abs/2612.39766",
     "pdf_url": "https://arxiv.org/pdf/2612.39766.pdf",
-    "code_url": "",
+    "code_url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
     "project_url": "https://website-bench.com/",
     "published": "2026-12-23",
     "topics": [
@@ -100,7 +100,7 @@
     "abs_url": "https://arxiv.org/abs/2612.09747",
     "pdf_url": "https://arxiv.org/pdf/2612.09747.pdf",
     "code_url": "https://github.com/EIT-NLP/Omni2Vec",
-    "project_url": "",
+    "project_url": "https://lux-1997.github.io/omni2vec/",
     "published": "2026-12-06",
     "topics": [
       "retrieval-memory-data",
@@ -145,7 +145,7 @@
     "doi": "10.48550/arxiv.2611.06856",
     "abs_url": "https://arxiv.org/abs/2611.06856",
     "pdf_url": "https://arxiv.org/pdf/2611.06856.pdf",
-    "code_url": "",
+    "code_url": "https://github.com/TIGER-AI-Lab/LongBanana",
     "project_url": "https://long-banana.com/",
     "published": "2026-11-04",
     "topics": [
@@ -194,7 +194,7 @@
     "doi": "10.48550/arxiv.2611.06518",
     "abs_url": "https://arxiv.org/abs/2611.06518",
     "pdf_url": "https://arxiv.org/pdf/2611.06518.pdf",
-    "code_url": "",
+    "code_url": "https://github.com/Tencent-Hunyuan/EmoReward",
     "project_url": "https://emoreward-project.github.io/",
     "published": "2026-11-04",
     "topics": [
@@ -317,7 +317,7 @@
     "abs_url": "https://arxiv.org/abs/2611.03634",
     "pdf_url": "https://arxiv.org/pdf/2611.03634.pdf",
     "code_url": "https://github.com/aiming-lab/WebHarbor",
-    "project_url": "",
+    "project_url": "https://aiming-lab.github.io/WebHarbor/",
     "published": "2026-11-02",
     "topics": [
       "gui-web-agents",
@@ -349,8 +349,8 @@
     "doi": "10.48550/arxiv.2610.33861",
     "abs_url": "https://arxiv.org/abs/2610.33861",
     "pdf_url": "https://arxiv.org/pdf/2610.33861.pdf",
-    "code_url": "",
-    "project_url": "",
+    "code_url": "https://github.com/TIGER-AI-Lab/ReGE",
+    "project_url": "https://tiger-ai-lab.github.io/ReGE/",
     "published": "2026-10-24",
     "topics": [
       "self-evolving-agents",
@@ -553,7 +553,7 @@
     "doi": "10.48550/arxiv.2610.30949",
     "abs_url": "https://arxiv.org/abs/2610.30949",
     "pdf_url": "https://arxiv.org/pdf/2610.30949.pdf",
-    "code_url": "",
+    "code_url": "https://github.com/IQuestLab/IQuest-Q1",
     "project_url": "",
     "published": "2026-10-22",
     "topics": [
@@ -586,8 +586,8 @@
     "doi": "10.48550/arxiv.2610.25525",
     "abs_url": "https://arxiv.org/abs/2610.25525",
     "pdf_url": "https://arxiv.org/pdf/2610.25525.pdf",
-    "code_url": "",
-    "project_url": "",
+    "code_url": "https://github.com/TIGER-AI-Lab/StopLoss",
+    "project_url": "https://tiger-ai-lab.github.io/StopLoss/",
     "published": "2026-10-18",
     "topics": [
       "self-evolving-agents",
@@ -619,7 +619,7 @@
     "abs_url": "https://arxiv.org/abs/2610.21046",
     "pdf_url": "https://arxiv.org/pdf/2610.21046.pdf",
     "code_url": "https://github.com/OpenLAIR/PremiseCheck",
-    "project_url": "",
+    "project_url": "https://openlair.github.io/premisecheck/",
     "published": "2026-10-15",
     "topics": [
       "scientific-academic-ai",
@@ -650,7 +650,7 @@
     "abs_url": "https://arxiv.org/abs/2610.20951",
     "pdf_url": "https://arxiv.org/pdf/2610.20951.pdf",
     "code_url": "https://github.com/OpenLAIR/lev",
-    "project_url": "",
+    "project_url": "https://openlair.github.io/lev/",
     "published": "2026-10-14",
     "topics": [
       "post-training-reasoning"
@@ -753,7 +753,7 @@
     "doi": "10.48550/arxiv.2609.35561",
     "abs_url": "https://arxiv.org/abs/2609.35561",
     "pdf_url": "https://arxiv.org/pdf/2609.35561.pdf",
-    "code_url": "",
+    "code_url": "https://github.com/DorothyDUUU/RSI-Master",
     "project_url": "",
     "published": "2026-09-28",
     "topics": [
@@ -830,7 +830,7 @@
     "doi": "10.48550/arxiv.2609.14857",
     "abs_url": "https://arxiv.org/abs/2609.14857",
     "pdf_url": "https://arxiv.org/pdf/2609.14857.pdf",
-    "code_url": "",
+    "code_url": "https://github.com/IQuestLab/ModularRSI",
     "project_url": "",
     "published": "2026-09-14",
     "topics": [
@@ -891,7 +891,7 @@
     "abs_url": "https://arxiv.org/abs/2609.07784",
     "pdf_url": "https://arxiv.org/pdf/2609.07784.pdf",
     "code_url": "",
-    "project_url": "",
+    "project_url": "https://susan0803.github.io/xdaily/",
     "published": "2026-09-07",
     "topics": [
       "agent-benchmarks"
@@ -976,7 +976,7 @@
     "abs_url": "https://arxiv.org/abs/2609.00365",
     "pdf_url": "https://arxiv.org/pdf/2609.00365.pdf",
     "code_url": "https://github.com/OpenLAIR/dr-claw",
-    "project_url": "",
+    "project_url": "https://openlair.github.io/dr-claw/",
     "published": "2026-08-31",
     "topics": [
       "scientific-academic-ai",
@@ -1072,7 +1072,7 @@
     "abs_url": "https://arxiv.org/abs/2608.31100",
     "pdf_url": "https://arxiv.org/pdf/2608.31100.pdf",
     "code_url": "",
-    "project_url": "",
+    "project_url": "https://self-developing-agents.github.io/",
     "published": "2026-08-31",
     "topics": [
       "agent-benchmarks",
@@ -1109,7 +1109,7 @@
     "abs_url": "https://arxiv.org/abs/2608.30530",
     "pdf_url": "https://arxiv.org/pdf/2608.30530.pdf",
     "code_url": "",
-    "project_url": "",
+    "project_url": "https://huggingface.co/collections/Multilingual-Multimodal-NLP/webworld",
     "published": "2026-08-31",
     "topics": [
       "gui-web-agents",
@@ -1159,7 +1159,7 @@
     "doi": "10.18653/2026.emnlp-main.1770",
     "abs_url": "https://arxiv.org/abs/2608.19583",
     "pdf_url": "https://arxiv.org/pdf/2608.19583.pdf",
-    "code_url": "",
+    "code_url": "https://github.com/hexuan21/VGI-Bench",
     "project_url": "https://hexuan21.github.io/VGI-Bench/",
     "published": "2026-08-20",
     "topics": [
@@ -1225,7 +1225,7 @@
     "abs_url": "https://arxiv.org/abs/2608.17800",
     "pdf_url": "https://arxiv.org/pdf/2608.17800.pdf",
     "code_url": "",
-    "project_url": "",
+    "project_url": "https://startupbench.github.io/",
     "published": "2026-08-18",
     "topics": [
       "agent-benchmarks"
@@ -1302,8 +1302,8 @@
     "doi": "10.48550/arxiv.2607.15933",
     "abs_url": "https://arxiv.org/abs/2607.15933",
     "pdf_url": "https://arxiv.org/pdf/2607.15933.pdf",
-    "code_url": "",
-    "project_url": "",
+    "code_url": "https://github.com/VQ-Research/Wasserstein-VQ",
+    "project_url": "https://vq-research.github.io/Wasserstein-VQ/",
     "published": "2026-07-17",
     "topics": [
       "multimodal-video-image"
@@ -1336,7 +1336,7 @@
     "doi": "10.48550/arxiv.2607.12463",
     "abs_url": "https://arxiv.org/abs/2607.12463",
     "pdf_url": "https://arxiv.org/pdf/2607.12463.pdf",
-    "code_url": "",
+    "code_url": "https://github.com/TIGER-AI-Lab/FIM-Midtraining",
     "project_url": "",
     "published": "2026-07-14",
     "topics": [
@@ -1402,7 +1402,7 @@
     "doi": "10.48550/arxiv.2606.18195",
     "abs_url": "https://arxiv.org/abs/2606.18195",
     "pdf_url": "https://arxiv.org/pdf/2606.18195.pdf",
-    "code_url": "https://github.com/xingzhejun/d-OPSD",
+    "code_url": "https://github.com/xingzhejun/d-opsd-code",
     "project_url": "",
     "published": "2026-06-16",
     "topics": [
@@ -1529,7 +1529,7 @@
     "abs_url": "https://arxiv.org/abs/2606.11042",
     "pdf_url": "https://arxiv.org/pdf/2606.11042.pdf",
     "code_url": "",
-    "project_url": "",
+    "project_url": "https://workflow-gym.github.io/",
     "published": "2026-06-09",
     "topics": [
       "agent-benchmarks",
@@ -1567,7 +1567,7 @@
     "abs_url": "https://arxiv.org/abs/2606.06741",
     "pdf_url": "https://arxiv.org/pdf/2606.06741.pdf",
     "code_url": "https://github.com/OpenLAIR/OpenSkill",
-    "project_url": "",
+    "project_url": "https://openlair.github.io/openskill/",
     "published": "2026-06-04",
     "topics": [
       "self-evolving-agents"
@@ -1602,7 +1602,7 @@
     "doi": "10.48550/arxiv.2606.06113",
     "abs_url": "https://arxiv.org/abs/2606.06113",
     "pdf_url": "https://arxiv.org/pdf/2606.06113.pdf",
-    "code_url": "",
+    "code_url": "https://github.com/nianbai006/SDG",
     "project_url": "",
     "published": "2026-06-04",
     "topics": [
@@ -1642,7 +1642,7 @@
     "abs_url": "https://arxiv.org/abs/2605.30288",
     "pdf_url": "https://arxiv.org/pdf/2605.30288.pdf",
     "code_url": "",
-    "project_url": "",
+    "project_url": "https://huggingface.co/collections/Multilingual-Multimodal-NLP/mira",
     "published": "2026-05-28",
     "topics": [
       "retrieval-memory-data",
@@ -1682,7 +1682,7 @@
     "doi": "10.48550/arxiv.2605.08703",
     "abs_url": "https://arxiv.org/abs/2605.08703",
     "pdf_url": "https://arxiv.org/pdf/2605.08703.pdf",
-    "code_url": "",
+    "code_url": "https://github.com/TIGER-AI-Lab/RewardHarness",
     "project_url": "https://rewardharness.com",
     "published": "2026-05-09",
     "topics": [
@@ -1738,7 +1738,7 @@
     "doi": "10.18653/2026.findings-emnlp.447",
     "abs_url": "https://arxiv.org/abs/2604.08523",
     "pdf_url": "https://arxiv.org/pdf/2604.08523.pdf",
-    "code_url": "",
+    "code_url": "https://github.com/TIGER-AI-Lab/ClawBench",
     "project_url": "https://claw-bench.com",
     "published": "2026-04-09",
     "topics": [
@@ -1776,8 +1776,8 @@
     "doi": "10.48550/arxiv.2604.05117",
     "abs_url": "https://arxiv.org/abs/2604.05117",
     "pdf_url": "https://arxiv.org/pdf/2604.05117.pdf",
-    "code_url": "",
-    "project_url": "http://vidground.etuagi.com",
+    "code_url": "https://github.com/reacher-z/vidground",
+    "project_url": "https://vidground.etuagi.com/",
     "published": "2026-04-06",
     "topics": [
       "multimodal-video-image",
@@ -1816,7 +1816,7 @@
     "doi": "10.48550/arxiv.2510.02190",
     "abs_url": "https://arxiv.org/abs/2510.02190",
     "pdf_url": "https://arxiv.org/pdf/2510.02190.pdf",
-    "code_url": "",
+    "code_url": "https://github.com/EVIGBYEN/DrBench",
     "project_url": "",
     "published": "2025-10-02",
     "topics": [
@@ -1867,7 +1867,7 @@
     "doi": "10.48550/arxiv.2509.22799",
     "abs_url": "https://arxiv.org/abs/2509.22799",
     "pdf_url": "https://arxiv.org/pdf/2509.22799.pdf",
-    "code_url": "",
+    "code_url": "https://github.com/TIGER-AI-Lab/VideoScore2",
     "project_url": "https://tiger-ai-lab.github.io/VideoScore2/",
     "published": "2025-09-26",
     "topics": [
@@ -1939,7 +1939,7 @@
     "doi": "10.48550/arxiv.2506.15078",
     "abs_url": "https://arxiv.org/abs/2506.15078",
     "pdf_url": "https://arxiv.org/pdf/2506.15078.pdf",
-    "code_url": "",
+    "code_url": "https://github.com/VQ-Research/Wasserstein-VQ",
     "project_url": "",
     "published": "2025-06-18",
     "topics": [
@@ -1971,7 +1971,7 @@
     "doi": "10.48550/arxiv.2505.24195",
     "abs_url": "https://arxiv.org/abs/2505.24195",
     "pdf_url": "https://arxiv.org/pdf/2505.24195.pdf",
-    "code_url": "",
+    "code_url": "https://github.com/reacher-z/WikiGap",
     "project_url": "",
     "published": "2025-05-30",
     "topics": [
@@ -2018,8 +2018,8 @@
     "doi": "10.48550/arxiv.2505.20139",
     "abs_url": "https://arxiv.org/abs/2505.20139",
     "pdf_url": "https://arxiv.org/pdf/2505.20139.pdf",
-    "code_url": "",
-    "project_url": "",
+    "code_url": "https://github.com/TIGER-AI-Lab/StructEval",
+    "project_url": "https://tiger-ai-lab.github.io/StructEval/",
     "published": "2025-05-26",
     "topics": [
       "agent-benchmarks"
@@ -2055,7 +2055,7 @@
     "abs_url": "https://arxiv.org/abs/2505.12707",
     "pdf_url": "https://arxiv.org/pdf/2505.12707.pdf",
     "code_url": "",
-    "project_url": "",
+    "project_url": "https://plaicraft.ai/",
     "published": "2025-05-19",
     "topics": [
       "vision-medical-3d",
@@ -2092,7 +2092,7 @@
     "doi": "",
     "abs_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html",
     "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/4ec3ddc465c6d650c9c419fb91f1c00a-Paper-Conference.pdf",
-    "code_url": "",
+    "code_url": "https://github.com/GavinGuan95/Retri3DCode",
     "project_url": "",
     "published": "2025-05-01",
     "topics": [
@@ -2129,8 +2129,8 @@
     "doi": "10.52202/087201-0047",
     "abs_url": "https://arxiv.org/abs/2504.00824",
     "pdf_url": "https://arxiv.org/pdf/2504.00824.pdf",
-    "code_url": "",
-    "project_url": "",
+    "code_url": "https://github.com/TIGER-AI-Lab/ScholarCopilot",
+    "project_url": "https://tiger-ai-lab.github.io/ScholarCopilot/",
     "published": "2025-04-01",
     "topics": [
       "scientific-academic-ai",
@@ -2190,7 +2190,7 @@
     "doi": "10.48550/arxiv.2212.04661",
     "abs_url": "https://arxiv.org/abs/2212.04661",
     "pdf_url": "https://arxiv.org/pdf/2212.04661.pdf",
-    "code_url": "",
+    "code_url": "https://github.com/simonZhou86/dilran",
     "project_url": "",
     "published": "2022-12-09",
     "topics": [
@@ -2221,7 +2221,7 @@
     "doi": "10.1007/978-3-030-82153-1_27",
     "abs_url": "https://arxiv.org/abs/2104.06885",
     "pdf_url": "https://arxiv.org/pdf/2104.06885.pdf",
-    "code_url": "",
+    "code_url": "https://github.com/reacher-z/CelebHair",
     "project_url": "",
     "published": "2021-08-07",
     "topics": [
@@ -2261,7 +2261,7 @@
     "doi": "10.52202/087202-0626",
     "abs_url": "https://openreview.net/forum?id=tXv4YSeA2j",
     "pdf_url": "https://openreview.net/pdf?id=tXv4YSeA2j",
-    "code_url": "",
+    "code_url": "https://github.com/TIGER-AI-Lab/RewardHarness",
     "project_url": "https://rewardharness.com/",
     "published": "2026-07-08",
     "topics": [

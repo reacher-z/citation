@@ -7,7 +7,10 @@
 - **arXiv:** https://arxiv.org/abs/2506.15078
 - **DOI:** https://doi.org/10.48550/arxiv.2506.15078
 - **PDF:** https://arxiv.org/pdf/2506.15078.pdf
+- **Source Code:** https://github.com/VQ-Research/Wasserstein-VQ
 - **Canonical HTML:** https://yuxuan.world/citation/papers/fang2025enhancing.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/fang2025enhancing.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/fang2025enhancing.json
 - **Topics:** Multimodal Video, Image Synthesis & Visual Evaluation
 
 ## Abstract

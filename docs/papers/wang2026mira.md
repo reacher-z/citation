@@ -7,7 +7,10 @@
 - **arXiv:** https://arxiv.org/abs/2605.30288
 - **DOI:** https://doi.org/10.48550/arxiv.2605.30288
 - **PDF:** https://arxiv.org/pdf/2605.30288.pdf
+- **Project Page:** https://huggingface.co/collections/Multilingual-Multimodal-NLP/mira
 - **Canonical HTML:** https://yuxuan.world/citation/papers/wang2026mira.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/wang2026mira.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/wang2026mira.json
 - **Topics:** Retrieval, Embeddings, Agent Memory & Data Curation, Post-Training, Reward Modeling & Reasoning
 
 ## Abstract

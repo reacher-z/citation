@@ -7,7 +7,10 @@
 - **arXiv:** https://arxiv.org/abs/2609.14857
 - **DOI:** https://doi.org/10.48550/arxiv.2609.14857
 - **PDF:** https://arxiv.org/pdf/2609.14857.pdf
+- **Source Code:** https://github.com/IQuestLab/ModularRSI
 - **Canonical HTML:** https://yuxuan.world/citation/papers/wu2026modularrsi.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/wu2026modularrsi.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/wu2026modularrsi.json
 - **Topics:** Self-Evolving Agents & Agent Harnesses
 
 ## Abstract

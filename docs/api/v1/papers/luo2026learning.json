@@ -1,0 +1,63 @@
+{
+  "citekey": "luo2026learning",
+  "title": "Learning from the Self-future: On-policy Self-distillation for dLLMs",
+  "authors": [
+    "Yifu Luo",
+    "Zeyu Chen",
+    "Haoyu Wang",
+    "Xinhao Hu",
+    "Yuxuan Zhang",
+    "Zhizhou Sha",
+    "Shiwei Liu"
+  ],
+  "has_et_al": false,
+  "year": 2026,
+  "published": "2026-06-16",
+  "updated": "2026-11-28",
+  "entry_type": "article",
+  "publication_type": "article",
+  "title_bib": "Learning from the Self-future: On-policy Self-distillation for dLLMs",
+  "pages": null,
+  "publisher": null,
+  "conference": null,
+  "arxiv_version": "v3",
+  "related_doi": null,
+  "venue": "NeurIPS 2026",
+  "venue_bib": "arXiv preprint arXiv:2606.18195",
+  "accepted_venue": "NeurIPS 2026",
+  "arxiv_id": "2606.18195",
+  "doi": "10.48550/arxiv.2606.18195",
+  "primary_category": "cs.CL",
+  "categories": [
+    "cs.CL"
+  ],
+  "topics": [
+    {
+      "slug": "post-training-reasoning",
+      "name": "Post-Training, Reward Modeling & Reasoning",
+      "url": "https://yuxuan.world/citation/topics/post-training-reasoning.html"
+    }
+  ],
+  "abstract": "On-policy self-distillation (OPSD) has proven effective for post-training large language models (LLMs), yet its application to diffusion LLMs (dLLMs) remains unexplored. Existing OPSD methods are inherently autoregressive-centric. They inject privileged information via left-to-right prefix conditioning with token-level divergence supervision, a design that fundamentally conflicts with the arbitraryorder generation of dLLMs. We introduce d-OPSD, the first OPSD framework tailored for dLLMs. Our approach makes two core contributions. First, we reframe self-teacher construction by using self-generated answers as suffix conditioning, enabling the student model to learn from \"self future-experience\" rather than privileged prefixes. Second, we shift supervision from token-level to step-level, aligning training with the iterative denoising process of dLLMs. Experiments across four reasoning benchmarks show that d-OPSD consistently outperforms RLVR and SFT baselines with superior sample efficiency, requiring only around 10% of the optimization steps by RLVR and opening a promising pathway for dLLM posttraining. The code is available at https://github.com/xingzhejun/d-OPSD.",
+  "urls": {
+    "portal": "https://yuxuan.world/citation/papers/luo2026learning.html",
+    "json": "https://yuxuan.world/citation/api/v1/papers/luo2026learning.json",
+    "markdown": "https://yuxuan.world/citation/papers/luo2026learning.md",
+    "bibtex": "https://yuxuan.world/citation/papers/luo2026learning.bib",
+    "publication": "https://arxiv.org/abs/2606.18195",
+    "metadata_source": "https://arxiv.org/abs/2606.18195",
+    "abstract": "https://arxiv.org/abs/2606.18195",
+    "pdf": "https://arxiv.org/pdf/2606.18195.pdf",
+    "arxiv_abs": "https://arxiv.org/abs/2606.18195",
+    "arxiv_pdf": "https://arxiv.org/pdf/2606.18195.pdf",
+    "arxiv_html": "https://arxiv.org/html/2606.18195",
+    "project": null,
+    "code": "https://github.com/xingzhejun/d-opsd-code",
+    "huggingface": null,
+    "extra": [
+      "https://github.com/xingzhejun/d-OPSD"
+    ]
+  },
+  "bibtex": "@article{luo2026learning,\n  title={Learning from the Self-future: On-policy Self-distillation for dLLMs},\n  author={Luo, Yifu and Chen, Zeyu and Wang, Haoyu and Hu, Xinhao and Zhang, Yuxuan and Sha, Zhizhou and Liu, Shiwei},\n  journal={arXiv preprint arXiv:2606.18195},\n  year={2026}\n}",
+  "bibtex_enriched": "@article{luo2026learning,\n  title={Learning from the Self-future: On-policy Self-distillation for dLLMs},\n  author={Yifu Luo and Zeyu Chen and Haoyu Wang and Xinhao Hu and Yuxuan Zhang and Zhizhou Sha and Shiwei Liu},\n  journal={arXiv preprint arXiv:2606.18195},\n  year={2026},\n  eprint={2606.18195},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.48550/arxiv.2606.18195},\n  url={https://arxiv.org/abs/2606.18195}\n}"
+}

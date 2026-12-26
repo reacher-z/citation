@@ -8,7 +8,10 @@
 - **DOI:** https://doi.org/10.48550/arxiv.2611.06856
 - **PDF:** https://arxiv.org/pdf/2611.06856.pdf
 - **Project Page:** https://long-banana.com/
+- **Source Code:** https://github.com/TIGER-AI-Lab/LongBanana
 - **Canonical HTML:** https://yuxuan.world/citation/papers/cao2026longbanana.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/cao2026longbanana.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/cao2026longbanana.json
 - **Topics:** Agent Benchmarks & Real-World Evaluation, Multimodal Video, Image Synthesis & Visual Evaluation
 
 ## Abstract

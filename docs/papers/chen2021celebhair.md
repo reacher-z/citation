@@ -5,9 +5,14 @@
 - **Date:** 2021-08-07
 - **Venue:** KSEM 2021 (Springer LNCS)
 - **arXiv:** https://arxiv.org/abs/2104.06885
+- **Published version:** https://link.springer.com/chapter/10.1007/978-3-030-82153-1_27
+- **Pages:** 323–336
 - **DOI:** https://doi.org/10.1007/978-3-030-82153-1_27
 - **PDF:** https://arxiv.org/pdf/2104.06885.pdf
+- **Source Code:** https://github.com/reacher-z/CelebHair
 - **Canonical HTML:** https://yuxuan.world/citation/papers/chen2021celebhair.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/chen2021celebhair.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/chen2021celebhair.json
 - **Topics:** Medical Imaging, Surgical Video, 3D Graphics & Visual Representation, Retrieval, Embeddings, Agent Memory & Data Curation
 
 ## Abstract
@@ -33,13 +38,15 @@ In this paper, we present a new large-scale dataset for hairstyle recommendation
 @inproceedings{chen2021celebhair,
   title={Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba},
   author={Yutao Chen and Yuxuan Zhang and Zhongrui Huang and Zhenyao Luo and Jinpeng Chen},
-  booktitle={International Conference on Knowledge Science, Engineering and Management},
+  booktitle={Knowledge Science, Engineering and Management},
   pages={323--336},
   year={2021},
   organization={Springer},
   eprint={2104.06885},
   archivePrefix={arXiv},
   doi={10.1007/978-3-030-82153-1_27},
-  url={https://arxiv.org/abs/2104.06885}
+  url={https://link.springer.com/chapter/10.1007/978-3-030-82153-1_27},
+  publisher={Springer International Publishing},
+  series={Lecture Notes in Computer Science}
 }
 ```

@@ -4,10 +4,16 @@
 - **Authors:** Yuxuan Zhang, Cong Wei, Penghui Du, Bo Li, Huaisong Zhang, Songcheng Cai, Yubo Wang, Dongfu Jiang, Yuyu Zhang, Changqian Yu, Ping Nie, Wenhu Chen, Kelsey R Allen
 - **Date:** 2026-07-08
 - **Venue:** COLM 2026
+- **OpenReview:** https://openreview.net/forum?id=tXv4YSeA2j
+- **Published version:** https://doi.org/10.52202/087202-0626
+- **Pages:** 18849–18866
 - **DOI:** https://doi.org/10.52202/087202-0626
 - **PDF:** https://openreview.net/pdf?id=tXv4YSeA2j
 - **Project Page:** https://rewardharness.com/
+- **Source Code:** https://github.com/TIGER-AI-Lab/RewardHarness
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zhangrewardharness.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/zhangrewardharness.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/zhangrewardharness.json
 - **Topics:** Self-Evolving Agents & Agent Harnesses, Post-Training, Reward Modeling & Reasoning, Multimodal Video, Image Synthesis & Visual Evaluation
 
 ## Abstract
@@ -30,9 +36,11 @@ Aligning generative models with human preferences remains a central challenge. W
 @inproceedings{zhangrewardharness,
   title={RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations},
   author={Yuxuan Zhang and Cong Wei and Penghui Du and Bo Li and Huaisong Zhang and Songcheng Cai and Yubo Wang and Dongfu Jiang and Yuyu Zhang and Changqian Yu and Ping Nie and Wenhu Chen and Kelsey R Allen},
-  booktitle={Third Conference on Language Modeling},
+  booktitle={Third Annual Conference on Language Modeling (COLM 2026)},
+  pages={18849--18866},
   year={2026},
   doi={10.52202/087202-0626},
-  url={https://openreview.net/forum?id=tXv4YSeA2j}
+  url={https://doi.org/10.52202/087202-0626},
+  publisher={COLM (Conference on Language Modeling)}
 }
 ```

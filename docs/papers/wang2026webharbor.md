@@ -7,8 +7,11 @@
 - **arXiv:** https://arxiv.org/abs/2611.03634
 - **DOI:** https://doi.org/10.48550/arxiv.2611.03634
 - **PDF:** https://arxiv.org/pdf/2611.03634.pdf
+- **Project Page:** https://aiming-lab.github.io/WebHarbor/
 - **Source Code:** https://github.com/aiming-lab/WebHarbor
 - **Canonical HTML:** https://yuxuan.world/citation/papers/wang2026webharbor.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/wang2026webharbor.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/wang2026webharbor.json
 - **Topics:** GUI, Browser & Web Agent Environments, Agent Benchmarks & Real-World Evaluation
 
 ## Abstract

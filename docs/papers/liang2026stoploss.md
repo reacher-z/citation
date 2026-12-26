@@ -7,7 +7,11 @@
 - **arXiv:** https://arxiv.org/abs/2610.25525
 - **DOI:** https://doi.org/10.48550/arxiv.2610.25525
 - **PDF:** https://arxiv.org/pdf/2610.25525.pdf
+- **Project Page:** https://tiger-ai-lab.github.io/StopLoss/
+- **Source Code:** https://github.com/TIGER-AI-Lab/StopLoss
 - **Canonical HTML:** https://yuxuan.world/citation/papers/liang2026stoploss.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/liang2026stoploss.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/liang2026stoploss.json
 - **Topics:** Self-Evolving Agents & Agent Harnesses, Post-Training, Reward Modeling & Reasoning
 
 ## Abstract

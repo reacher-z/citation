@@ -7,7 +7,10 @@
 - **arXiv:** https://arxiv.org/abs/2606.11042
 - **DOI:** https://doi.org/10.48550/arxiv.2606.11042
 - **PDF:** https://arxiv.org/pdf/2606.11042.pdf
+- **Project Page:** https://workflow-gym.github.io/
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zhu2026workflow.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/zhu2026workflow.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/zhu2026workflow.json
 - **Topics:** Agent Benchmarks & Real-World Evaluation, GUI, Browser & Web Agent Environments
 
 ## Abstract

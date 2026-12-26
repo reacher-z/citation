@@ -7,8 +7,11 @@
 - **arXiv:** https://arxiv.org/abs/2612.09747
 - **DOI:** https://doi.org/10.48550/arxiv.2612.09747
 - **PDF:** https://arxiv.org/pdf/2612.09747.pdf
+- **Project Page:** https://lux-1997.github.io/omni2vec/
 - **Source Code:** https://github.com/EIT-NLP/Omni2Vec
 - **Canonical HTML:** https://yuxuan.world/citation/papers/lu2026omni2vec.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/lu2026omni2vec.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/lu2026omni2vec.json
 - **Topics:** Retrieval, Embeddings, Agent Memory & Data Curation, Multimodal Video, Image Synthesis & Visual Evaluation
 
 ## Abstract

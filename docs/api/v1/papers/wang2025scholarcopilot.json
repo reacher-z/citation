@@ -1,0 +1,69 @@
+{
+  "citekey": "wang2025scholarcopilot",
+  "title": "ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations",
+  "authors": [
+    "Yubo Wang",
+    "Xueguang Ma",
+    "Ping Nie",
+    "Huaye Zeng",
+    "Zhiheng Lyu",
+    "Yuxuan Zhang",
+    "Benjamin Schneider",
+    "Yi Lu",
+    "Xiang Yue",
+    "Wenhu Chen"
+  ],
+  "has_et_al": false,
+  "year": 2025,
+  "published": "2025-04-01",
+  "updated": "2025-04-03",
+  "entry_type": "article",
+  "publication_type": "inproceedings",
+  "title_bib": "Scholarcopilot: Training large language models for academic writing with accurate citations",
+  "pages": "1281--1303",
+  "publisher": "COLM (Conference on Language Modeling)",
+  "conference": "Second Annual Conference on Language Modeling (COLM 2025)",
+  "arxiv_version": "v2",
+  "related_doi": null,
+  "venue": "COLM 2025",
+  "venue_bib": "arXiv preprint arXiv:2504.00824",
+  "accepted_venue": null,
+  "arxiv_id": "2504.00824",
+  "doi": "10.52202/087201-0047",
+  "primary_category": "cs.CL",
+  "categories": [
+    "cs.CL"
+  ],
+  "topics": [
+    {
+      "slug": "scientific-academic-ai",
+      "name": "Scientific AI, Peer Review & Academic Workflows",
+      "url": "https://yuxuan.world/citation/topics/scientific-academic-ai.html"
+    },
+    {
+      "slug": "retrieval-memory-data",
+      "name": "Retrieval, Embeddings, Agent Memory & Data Curation",
+      "url": "https://yuxuan.world/citation/topics/retrieval-memory-data.html"
+    }
+  ],
+  "abstract": "Academic writing requires both coherent text generation and precise citation of relevant literature. Although recent Retrieval-Augmented Generation (RAG) systems have significantly improved factual accuracy in general-purpose text generation, their ability to support professional academic writing remains limited. In this work, we introduce ScholarCopilot, a unified framework designed to enhance existing large language models for generating professional academic articles with accurate and contextually relevant citations. ScholarCopilot dynamically determines when to retrieve scholarly references by generating a retrieval token [RET], which is then used to query a citation database. The retrieved references are fed into the model to augment the generation process. We jointly optimize both the generation and citation tasks within a single framework to improve efficiency. Our model is built upon Qwen-2.5-7B and trained on 500K papers from arXiv. It achieves a top-1 retrieval accuracy of 40.1% on our evaluation dataset, outperforming baselines such as E5-Mistral-7B-Instruct (15.0%) and BM25 (9.8%). On a dataset of 1,000 academic writing samples, ScholarCopilot scores 16.2/25 in generation quality – measured across relevance, coherence, academic rigor, completeness, and innovation – significantly surpassing all existing models, including much larger ones like the Retrieval-Augmented Qwen2.5-72B-Instruct. Human studies further demonstrate that ScholarCopilot, despite being a 7B model, significantly outperforms ChatGPT, achieving 100% preference in citation quality and over 70% in overall usefulness.",
+  "urls": {
+    "portal": "https://yuxuan.world/citation/papers/wang2025scholarcopilot.html",
+    "json": "https://yuxuan.world/citation/api/v1/papers/wang2025scholarcopilot.json",
+    "markdown": "https://yuxuan.world/citation/papers/wang2025scholarcopilot.md",
+    "bibtex": "https://yuxuan.world/citation/papers/wang2025scholarcopilot.bib",
+    "publication": "https://doi.org/10.52202/087201-0047",
+    "metadata_source": "https://api.crossref.org/works/10.52202/087201-0047",
+    "abstract": "https://arxiv.org/abs/2504.00824",
+    "pdf": "https://arxiv.org/pdf/2504.00824.pdf",
+    "arxiv_abs": "https://arxiv.org/abs/2504.00824",
+    "arxiv_pdf": "https://arxiv.org/pdf/2504.00824.pdf",
+    "arxiv_html": "https://arxiv.org/html/2504.00824",
+    "project": "https://tiger-ai-lab.github.io/ScholarCopilot/",
+    "code": "https://github.com/TIGER-AI-Lab/ScholarCopilot",
+    "huggingface": null,
+    "extra": []
+  },
+  "bibtex": "@article{wang2025scholarcopilot,\n  title={Scholarcopilot: Training large language models for academic writing with accurate citations},\n  author={Wang, Yubo and Ma, Xueguang and Nie, Ping and Zeng, Huaye and Lyu, Zhiheng and Zhang, Yuxuan and Schneider, Benjamin and Lu, Yi and Yue, Xiang and Chen, Wenhu},\n  journal={arXiv preprint arXiv:2504.00824},\n  year={2025}\n}",
+  "bibtex_enriched": "@inproceedings{wang2025scholarcopilot,\n  title={ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations},\n  author={Yubo Wang and Xueguang Ma and Ping Nie and Huaye Zeng and Zhiheng Lyu and Yuxuan Zhang and Benjamin Schneider and Yi Lu and Xiang Yue and Wenhu Chen},\n  booktitle={Second Annual Conference on Language Modeling (COLM 2025)},\n  pages={1281--1303},\n  year={2025},\n  eprint={2504.00824},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.52202/087201-0047},\n  url={https://doi.org/10.52202/087201-0047},\n  publisher={COLM (Conference on Language Modeling)}\n}"
+}

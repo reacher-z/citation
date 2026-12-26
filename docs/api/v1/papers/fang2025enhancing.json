@@ -1,0 +1,66 @@
+{
+  "citekey": "fang2025enhancing",
+  "title": "Enhancing Vector Quantization with Distributional Matching: A Theoretical and Empirical Study",
+  "authors": [
+    "Xianghong Fang",
+    "Litao Guo",
+    "Hengchao Chen",
+    "Yuxuan Zhang",
+    "XiaofanXia",
+    "Dingjie Song",
+    "Yexin Liu",
+    "Hao Wang",
+    "Harry Yang",
+    "Yuan Yuan",
+    "Qiang Sun"
+  ],
+  "has_et_al": false,
+  "year": 2025,
+  "published": "2025-06-18",
+  "updated": "2025-06-18",
+  "entry_type": "article",
+  "publication_type": "article",
+  "title_bib": "Enhancing vector quantization with distributional matching: A theoretical and empirical study",
+  "pages": null,
+  "publisher": null,
+  "conference": null,
+  "arxiv_version": "v1",
+  "related_doi": null,
+  "venue": "arXiv preprint arXiv:2506.15078",
+  "venue_bib": "arXiv preprint arXiv:2506.15078",
+  "accepted_venue": null,
+  "arxiv_id": "2506.15078",
+  "doi": "10.48550/arxiv.2506.15078",
+  "primary_category": "cs.CV",
+  "categories": [
+    "cs.CV",
+    "cs.LG"
+  ],
+  "topics": [
+    {
+      "slug": "multimodal-video-image",
+      "name": "Multimodal Video, Image Synthesis & Visual Evaluation",
+      "url": "https://yuxuan.world/citation/topics/multimodal-video-image.html"
+    }
+  ],
+  "abstract": "The success of autoregressive models largely depends on the effectiveness of vector quantization, a technique that discretizes continuous features by mapping them to the nearest code vectors within a learnable codebook. Two critical issues in existing vector quantization methods are training instability and codebook collapse. Training instability arises from the gradient discrepancy introduced by the straight-through estimator, especially in the presence of significant quantization errors, while codebook collapse occurs when only a small subset of code vectors are utilized during training. A closer examination of these issues reveals that they are primarily driven by a mismatch between the distributions of the features and code vectors, leading to unrepresentative code vectors and significant data information loss during compression. To address this, we employ the Wasserstein distance to align these two distributions, achieving near 100% codebook utilization and significantly reducing the quantization error. Both empirical and theoretical analyses validate the effectiveness of the proposed approach.",
+  "urls": {
+    "portal": "https://yuxuan.world/citation/papers/fang2025enhancing.html",
+    "json": "https://yuxuan.world/citation/api/v1/papers/fang2025enhancing.json",
+    "markdown": "https://yuxuan.world/citation/papers/fang2025enhancing.md",
+    "bibtex": "https://yuxuan.world/citation/papers/fang2025enhancing.bib",
+    "publication": "https://arxiv.org/abs/2506.15078",
+    "metadata_source": "https://arxiv.org/abs/2506.15078",
+    "abstract": "https://arxiv.org/abs/2506.15078",
+    "pdf": "https://arxiv.org/pdf/2506.15078.pdf",
+    "arxiv_abs": "https://arxiv.org/abs/2506.15078",
+    "arxiv_pdf": "https://arxiv.org/pdf/2506.15078.pdf",
+    "arxiv_html": "https://arxiv.org/html/2506.15078",
+    "project": null,
+    "code": "https://github.com/VQ-Research/Wasserstein-VQ",
+    "huggingface": null,
+    "extra": []
+  },
+  "bibtex": "@article{fang2025enhancing,\n  title={Enhancing vector quantization with distributional matching: A theoretical and empirical study},\n  author={Fang, Xianghong and Guo, Litao and Chen, Hengchao and Zhang, Yuxuan and Song, Dingjie and Liu, Yexin and Wang, Hao and Yang, Harry and Yuan, Yuan and Sun, Qiang and others},\n  journal={arXiv preprint arXiv:2506.15078},\n  year={2025}\n}",
+  "bibtex_enriched": "@article{fang2025enhancing,\n  title={Enhancing Vector Quantization with Distributional Matching: A Theoretical and Empirical Study},\n  author={Xianghong Fang and Litao Guo and Hengchao Chen and Yuxuan Zhang and XiaofanXia and Dingjie Song and Yexin Liu and Hao Wang and Harry Yang and Yuan Yuan and Qiang Sun},\n  journal={arXiv preprint arXiv:2506.15078},\n  year={2025},\n  eprint={2506.15078},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  doi={10.48550/arxiv.2506.15078},\n  url={https://arxiv.org/abs/2506.15078}\n}"
+}

@@ -1,0 +1,161 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://yuxuan.world/citation/#author",
+      "name": "Yuxuan Zhang",
+      "jobTitle": "Frontier Lab Research Scientist",
+      "alternateName": [
+        "reacher-z",
+        "Reacher Zhang",
+        "Julian Zhang"
+      ],
+      "url": "https://yuxuan.world",
+      "sameAs": [
+        "https://orcid.org/0009-0001-6983-5044",
+        "https://scholar.google.com/citations?user=CTY_8xgAAAAJ",
+        "https://www.semanticscholar.org/author/Yuxuan-Zhang/2191206519",
+        "https://huggingface.co/AgPerry",
+        "https://github.com/reacher-z",
+        "https://yuxuan.world",
+        "https://x.com/ReacherZhang",
+        "https://www.cs.ubc.ca/~reacher/",
+        "https://reacher-z.github.io/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://yuxuan.world/citation/#website",
+      "url": "https://yuxuan.world/citation/",
+      "name": "Yuxuan Zhang — Research Publications & Citation Index",
+      "description": "Yuxuan Zhang curates 50 AI papers (2021–2026) on agents, benchmarks, multimodal learning and retrieval. Search abstracts and download citations.",
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://yuxuan.world/citation/#author"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://yuxuan.world/citation/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "DataCatalog",
+      "@id": "https://yuxuan.world/citation/#catalog",
+      "name": "Yuxuan Zhang Research Publication & Citation Catalog",
+      "description": "Yuxuan Zhang curates 50 AI papers (2021–2026) on agents, benchmarks, multimodal learning and retrieval. Search abstracts and download citations.",
+      "url": "https://yuxuan.world/citation/",
+      "inLanguage": "en",
+      "creator": {
+        "@id": "https://yuxuan.world/citation/#author"
+      },
+      "dataset": {
+        "@id": "https://yuxuan.world/citation/#dataset"
+      }
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://yuxuan.world/citation/#dataset",
+      "name": "Yuxuan Zhang BibTeX & Scholarly Metadata Dataset",
+      "description": "Yuxuan Zhang curates 50 AI papers (2021–2026) on agents, benchmarks, multimodal learning and retrieval. Search abstracts and download citations.",
+      "url": "https://yuxuan.world/citation/",
+      "sameAs": [
+        "https://huggingface.co/datasets/AgPerry/agentic-ai-citations",
+        "https://github.com/reacher-z/citation"
+      ],
+      "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "version": "2026-12-26",
+      "dateModified": "2026-12-26",
+      "inLanguage": "en",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@id": "https://yuxuan.world/citation/#author"
+      },
+      "includedInDataCatalog": {
+        "@id": "https://yuxuan.world/citation/#catalog"
+      },
+      "keywords": [
+        "Agent Benchmarks & Real-World Evaluation",
+        "Self-Evolving Agents & Agent Harnesses",
+        "GUI, Browser & Web Agent Environments",
+        "Post-Training, Reward Modeling & Reasoning",
+        "Multimodal Video, Image Synthesis & Visual Evaluation",
+        "Retrieval, Embeddings, Agent Memory & Data Curation",
+        "Scientific AI, Peer Review & Academic Workflows",
+        "Medical Imaging, Surgical Video, 3D Graphics & Visual Representation"
+      ],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "Original BibTeX",
+          "encodingFormat": "application/x-bibtex",
+          "contentUrl": "https://yuxuan.world/citation/CITEME.bib"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Enriched BibTeX",
+          "encodingFormat": "application/x-bibtex",
+          "contentUrl": "https://yuxuan.world/citation/cleaned.bib"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Paper metadata",
+          "encodingFormat": "application/json",
+          "contentUrl": "https://yuxuan.world/citation/api/v1/papers.json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "One paper per line",
+          "encodingFormat": "application/x-ndjson",
+          "contentUrl": "https://yuxuan.world/citation/papers.jsonl"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "CSV table",
+          "encodingFormat": "text/csv",
+          "contentUrl": "https://yuxuan.world/citation/exports/papers.csv"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "CSL-JSON",
+          "encodingFormat": "application/vnd.citationstyles.csl+json",
+          "contentUrl": "https://yuxuan.world/citation/exports/papers.csl.json"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "RIS",
+          "encodingFormat": "application/x-research-info-systems",
+          "contentUrl": "https://yuxuan.world/citation/exports/papers.ris"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "YAML",
+          "encodingFormat": "application/yaml",
+          "contentUrl": "https://yuxuan.world/citation/exports/papers.yaml"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "SQLite full-text index",
+          "encodingFormat": "application/vnd.sqlite3",
+          "contentUrl": "https://yuxuan.world/citation/papers.sqlite"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Single-file Markdown catalog",
+          "encodingFormat": "text/plain",
+          "contentUrl": "https://yuxuan.world/citation/llms-full.txt"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "Hugging Face Parquet",
+          "encodingFormat": "application/vnd.apache.parquet",
+          "contentUrl": "https://huggingface.co/datasets/AgPerry/agentic-ai-citations/resolve/main/data/train.parquet"
+        }
+      ]
+    }
+  ]
+}

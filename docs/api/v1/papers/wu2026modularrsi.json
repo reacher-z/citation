@@ -1,0 +1,69 @@
+{
+  "citekey": "wu2026modularrsi",
+  "title": "ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement",
+  "authors": [
+    "Siwei Wu",
+    "Jincheng Ren",
+    "Yizhi Li",
+    "Haau-Sing Li",
+    "Chengran Yang",
+    "Xudong Ma",
+    "Yuxuan Zhang",
+    "Weicheng Gu",
+    "Jian Yang",
+    "Riza Batista-Navarro",
+    "Chuanyi Zhang",
+    "Xianglong Liu",
+    "Ming Zhou",
+    "Bryan Dai",
+    "Chenghua Lin"
+  ],
+  "has_et_al": false,
+  "year": 2026,
+  "published": "2026-09-14",
+  "updated": "2026-10-09",
+  "entry_type": "article",
+  "publication_type": "article",
+  "title_bib": "ModularRSI: Modular and generalizable recursive harness self-improvement",
+  "pages": null,
+  "publisher": null,
+  "conference": null,
+  "arxiv_version": "v2",
+  "related_doi": null,
+  "venue": "arXiv preprint arXiv:2609.14857",
+  "venue_bib": "arXiv preprint arXiv:2609.14857",
+  "accepted_venue": null,
+  "arxiv_id": "2609.14857",
+  "doi": "10.48550/arxiv.2609.14857",
+  "primary_category": "cs.CL",
+  "categories": [
+    "cs.CL"
+  ],
+  "topics": [
+    {
+      "slug": "self-evolving-agents",
+      "name": "Self-Evolving Agents & Agent Harnesses",
+      "url": "https://yuxuan.world/citation/topics/self-evolving-agents.html"
+    }
+  ],
+  "abstract": "Recent work extends recursive self-improvement (RSI) to agent harnesses for long-horizon coding and terminal tasks, enabling agents to improve execution mechanisms from experience. However, generalizable harness RSI remains challenging. First, evolving harnesses on evaluation benchmarks or their subsets makes it difficult to distinguish reusable improvements from benchmark-specific adaptation. Second, single-trajectory updates can conflate systematic harness deficiencies with instance-specific reasoning and solution details, producing modifications that transfer poorly to unseen tasks. Third, localizing recurring behavioral deficiencies within monolithic harnesses is difficult, while whole-harness optimization can entangle unrelated mechanisms and complicate attribution and validation. We propose ModularRSI, a benchmark-disjoint, contrastive, and modular framework for generalizable harness evolution. ModularRSI contrasts successful and failed trajectories for the same task and aggregates evidence across tasks to identify recurring behavioral deficiencies. It decomposes the evolvable harness into five functional modules: Agent Loop, Tool Use, Observation Management, Context Management, and Task Completion Detection. Each module evolves independently within a restricted modification scope, followed by an integration stage that combines the evolved modules into a unified harness and resolves potential conflicts. To support benchmark-disjoint evolution, we curate 2,000 executable evolution tasks from external sources that are disjoint from downstream evaluation benchmarks. Experiments on TB2.0 and SWE-Bench Verified show consistent improvements on unseen in-domain and cross-domain tasks, with the evolved harness also transferring across different foundation models.",
+  "urls": {
+    "portal": "https://yuxuan.world/citation/papers/wu2026modularrsi.html",
+    "json": "https://yuxuan.world/citation/api/v1/papers/wu2026modularrsi.json",
+    "markdown": "https://yuxuan.world/citation/papers/wu2026modularrsi.md",
+    "bibtex": "https://yuxuan.world/citation/papers/wu2026modularrsi.bib",
+    "publication": "https://arxiv.org/abs/2609.14857",
+    "metadata_source": "https://arxiv.org/abs/2609.14857",
+    "abstract": "https://arxiv.org/abs/2609.14857",
+    "pdf": "https://arxiv.org/pdf/2609.14857.pdf",
+    "arxiv_abs": "https://arxiv.org/abs/2609.14857",
+    "arxiv_pdf": "https://arxiv.org/pdf/2609.14857.pdf",
+    "arxiv_html": "https://arxiv.org/html/2609.14857",
+    "project": null,
+    "code": "https://github.com/IQuestLab/ModularRSI",
+    "huggingface": null,
+    "extra": []
+  },
+  "bibtex": "@article{wu2026modularrsi,\n  title={ModularRSI: Modular and generalizable recursive harness self-improvement},\n  author={Wu, Siwei and Ren, Jincheng and Li, Yizhi and Li, Haau-Sing and Yang, Chengran and Ma, Xudong and Zhang, Yuxuan and Gu, Weicheng and Yang, Jian and Batista-Navarro, Riza and others},\n  journal={arXiv preprint arXiv:2609.14857},\n  year={2026}\n}",
+  "bibtex_enriched": "@article{wu2026modularrsi,\n  title={ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement},\n  author={Siwei Wu and Jincheng Ren and Yizhi Li and Haau-Sing Li and Chengran Yang and Xudong Ma and Yuxuan Zhang and Weicheng Gu and Jian Yang and Riza Batista-Navarro and Chuanyi Zhang and Xianglong Liu and Ming Zhou and Bryan Dai and Chenghua Lin},\n  journal={arXiv preprint arXiv:2609.14857},\n  year={2026},\n  eprint={2609.14857},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.48550/arxiv.2609.14857},\n  url={https://arxiv.org/abs/2609.14857}\n}"
+}

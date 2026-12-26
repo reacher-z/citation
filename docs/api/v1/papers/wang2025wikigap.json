@@ -1,0 +1,66 @@
+{
+  "citekey": "wang2025wikigap",
+  "title": "WikiGap: Promoting Epistemic Equity by Surfacing Knowledge Gaps Between English Wikipedia and other Language Editions",
+  "authors": [
+    "Zining Wang",
+    "Yuxuan Zhang",
+    "Dongwook Yoon",
+    "Nicholas Vincent",
+    "Farhan Samir",
+    "Vered Shwartz"
+  ],
+  "has_et_al": false,
+  "year": 2025,
+  "published": "2025-05-30",
+  "updated": "2026-01-17",
+  "entry_type": "article",
+  "publication_type": "article",
+  "title_bib": "WikiGap: Promoting epistemic equity by surfacing knowledge gaps between English Wikipedia and other language editions",
+  "pages": null,
+  "publisher": null,
+  "conference": null,
+  "arxiv_version": "v4",
+  "related_doi": null,
+  "venue": "arXiv preprint arXiv:2505.24195",
+  "venue_bib": "arXiv preprint arXiv:2505.24195",
+  "accepted_venue": null,
+  "arxiv_id": "2505.24195",
+  "doi": "10.48550/arxiv.2505.24195",
+  "primary_category": "cs.HC",
+  "categories": [
+    "cs.HC",
+    "cs.CL"
+  ],
+  "topics": [
+    {
+      "slug": "scientific-academic-ai",
+      "name": "Scientific AI, Peer Review & Academic Workflows",
+      "url": "https://yuxuan.world/citation/topics/scientific-academic-ai.html"
+    },
+    {
+      "slug": "retrieval-memory-data",
+      "name": "Retrieval, Embeddings, Agent Memory & Data Curation",
+      "url": "https://yuxuan.world/citation/topics/retrieval-memory-data.html"
+    }
+  ],
+  "abstract": "With more than 11 times as many pageviews as the next largest edition, English Wikipedia dominates global knowledge access relative to other language editions. Readers are prone to assuming English Wikipedia as a superset of all language editions, leading many to prefer it even when their primary language is not English. Other language editions, however, comprise complementary facts rooted in their respective cultures and media environments, which are marginalized in English Wikipedia. While Wikipedia's user interface enables switching between language editions through its Interlanguage Link (ILL) system, it does not reveal to readers that other language editions contain valuable, complementary information. We present WikiGap, a system that surfaces complementary facts sourced from other Wikipedias within the English Wikipedia interface. Specifically, by combining a recent multilingual information-gap discovery method with a user-centered design, WikiGap enables access to complementary information from French, Russian, and Chinese Wikipedia. In a mixed-methods study (n=21), WikiGap significantly improved fact-finding accuracy, reduced task time, and received a 32-point higher usability score relative to Wikipedia's current ILL-based navigation system. Participants reported increased awareness of the availability of complementary information in non-English editions and reconsidered the completeness of English Wikipedia. WikiGap thus paves the way for improved epistemic equity across language editions.",
+  "urls": {
+    "portal": "https://yuxuan.world/citation/papers/wang2025wikigap.html",
+    "json": "https://yuxuan.world/citation/api/v1/papers/wang2025wikigap.json",
+    "markdown": "https://yuxuan.world/citation/papers/wang2025wikigap.md",
+    "bibtex": "https://yuxuan.world/citation/papers/wang2025wikigap.bib",
+    "publication": "https://arxiv.org/abs/2505.24195",
+    "metadata_source": "https://arxiv.org/abs/2505.24195",
+    "abstract": "https://arxiv.org/abs/2505.24195",
+    "pdf": "https://arxiv.org/pdf/2505.24195.pdf",
+    "arxiv_abs": "https://arxiv.org/abs/2505.24195",
+    "arxiv_pdf": "https://arxiv.org/pdf/2505.24195.pdf",
+    "arxiv_html": "https://arxiv.org/html/2505.24195",
+    "project": null,
+    "code": "https://github.com/reacher-z/WikiGap",
+    "huggingface": null,
+    "extra": []
+  },
+  "bibtex": "@article{wang2025wikigap,\n  title={WikiGap: Promoting epistemic equity by surfacing knowledge gaps between English Wikipedia and other language editions},\n  author={Wang, Zining and Zhang, Yuxuan and Yoon, Dongwook and Vincent, Nicholas and Samir, Farhan and Shwartz, Vered},\n  journal={arXiv preprint arXiv:2505.24195},\n  year={2025}\n}",
+  "bibtex_enriched": "@article{wang2025wikigap,\n  title={WikiGap: Promoting Epistemic Equity by Surfacing Knowledge Gaps Between English Wikipedia and other Language Editions},\n  author={Zining Wang and Yuxuan Zhang and Dongwook Yoon and Nicholas Vincent and Farhan Samir and Vered Shwartz},\n  journal={arXiv preprint arXiv:2505.24195},\n  year={2025},\n  eprint={2505.24195},\n  archivePrefix={arXiv},\n  primaryClass={cs.HC},\n  doi={10.48550/arxiv.2505.24195},\n  url={https://arxiv.org/abs/2505.24195}\n}"
+}

@@ -1,0 +1,60 @@
+{
+  "citekey": "song2026lev",
+  "title": "LEV: Thinking Fast and Deep with Looped Decision Models",
+  "authors": [
+    "Dingjie Song",
+    "Zhiling Yan",
+    "Yuxuan Zhang",
+    "Lichao Sun"
+  ],
+  "has_et_al": false,
+  "year": 2026,
+  "published": "2026-10-14",
+  "updated": "2026-10-14",
+  "entry_type": "article",
+  "publication_type": "article",
+  "title_bib": "LEV: Thinking Fast and Deep with Looped Decision Models",
+  "pages": null,
+  "publisher": null,
+  "conference": null,
+  "arxiv_version": "v1",
+  "related_doi": null,
+  "venue": "arXiv preprint arXiv:2610.20951",
+  "venue_bib": "arXiv preprint arXiv:2610.20951",
+  "accepted_venue": null,
+  "arxiv_id": "2610.20951",
+  "doi": "10.48550/arxiv.2610.20951",
+  "primary_category": "cs.AI",
+  "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.LG"
+  ],
+  "topics": [
+    {
+      "slug": "post-training-reasoning",
+      "name": "Post-Training, Reward Modeling & Reasoning",
+      "url": "https://yuxuan.world/citation/topics/post-training-reasoning.html"
+    }
+  ],
+  "abstract": "Decision models answer typed questions about an input with one probability per option, computed in a single forward pass without generating text. Like the fast System 1 of dual-process theory, they answer at once, but their depth is fixed at training time, so they spend the same computation on easy and hard questions. Models that reason in generated text can think longer, but they pay for every extra step in decoded tokens. We present LEV, a decision model that thinks deeper by rerunning its layers in a loop instead of generating tokens. LEV builds on a language model pretrained as a loop, reads the options after every loop step and trains all steps jointly, so one checkpoint can answer at any depth. On three looped backbones, accuracy rises with depth on the same weights, mostly on hard questions, and a 2.6B LEV goes from 63.2% at depth one to 76.2% at depth four on JevBench. On-demand depth, set per question by a small stopper with a threshold fitted on unlabelled requests, saves 15% to 24% of the computation at a cost of under one accuracy point, level with or slightly above a fixed mix of depths. On a locked test set, the 1.4B and 3B models are 5.4 to 8.8 points more accurate than dense (non-looped) models and cascades of the same latency below 50 ms.",
+  "urls": {
+    "portal": "https://yuxuan.world/citation/papers/song2026lev.html",
+    "json": "https://yuxuan.world/citation/api/v1/papers/song2026lev.json",
+    "markdown": "https://yuxuan.world/citation/papers/song2026lev.md",
+    "bibtex": "https://yuxuan.world/citation/papers/song2026lev.bib",
+    "publication": "https://arxiv.org/abs/2610.20951",
+    "metadata_source": "https://arxiv.org/abs/2610.20951",
+    "abstract": "https://arxiv.org/abs/2610.20951",
+    "pdf": "https://arxiv.org/pdf/2610.20951.pdf",
+    "arxiv_abs": "https://arxiv.org/abs/2610.20951",
+    "arxiv_pdf": "https://arxiv.org/pdf/2610.20951.pdf",
+    "arxiv_html": "https://arxiv.org/html/2610.20951",
+    "project": "https://openlair.github.io/lev/",
+    "code": "https://github.com/OpenLAIR/lev",
+    "huggingface": null,
+    "extra": []
+  },
+  "bibtex": "@article{song2026lev,\n  title={LEV: Thinking Fast and Deep with Looped Decision Models},\n  author={Song, Dingjie and Yan, Zhiling and Zhang, Yuxuan and Sun, Lichao},\n  journal={arXiv preprint arXiv:2610.20951},\n  year={2026}\n}",
+  "bibtex_enriched": "@article{song2026lev,\n  title={LEV: Thinking Fast and Deep with Looped Decision Models},\n  author={Dingjie Song and Zhiling Yan and Yuxuan Zhang and Lichao Sun},\n  journal={arXiv preprint arXiv:2610.20951},\n  year={2026},\n  eprint={2610.20951},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2610.20951},\n  url={https://arxiv.org/abs/2610.20951}\n}"
+}

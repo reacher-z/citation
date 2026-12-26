@@ -17,24 +17,44 @@ export function loadLlmsFull() {
   return readFileSync(join(DATA_DIR, "llms-full.txt"), "utf8");
 }
 
+// Identifiers must never fall through to a keyword match on "arxiv" or "doi".
+function identifierFilter(query) {
+  const id = query.toLowerCase().replace(/^(?:doi:\s*|https?:\/\/(?:dx\.)?doi\.org\/)/, "");
+  const arxiv = id.match(
+    /^(?:arxiv:\s*|https?:\/\/(?:www\.)?arxiv\.org\/(?:abs|pdf|html)\/|10\.48550\/arxiv\.)?(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?(?:[?#]\S*)?$/
+  );
+  if (arxiv) return (p) => p.arxiv_id === arxiv[1];
+  if (/^10\.\d{4,9}\/\S+$/.test(id)) return (p) => p.doi?.toLowerCase() === id || p.related_doi?.toLowerCase() === id;
+  if (/^https?:\/\//i.test(query)) {
+    return (p) => [p.paper_url, p.abs_url, p.page_url, p.pdf_url, p.html_url, p.project_url, p.code_url].includes(query);
+  }
+  return null;
+}
+
 export function searchPapers(query = "", { topic = "", year = 0, limit = 10 } = {}) {
   const catalog = loadCatalog();
-  const terms = String(query || "")
-    .toLowerCase()
-    .split(/[^a-z0-9._-]+/)
-    .filter(Boolean);
+  const text = String(query ?? "").trim();
+  const lower = text.toLowerCase();
+  const exact = (p) => [p.citekey, p.title, p.title_bib].some((v) => v?.toLowerCase() === lower);
+  const matchesId = identifierFilter(text) || (text && catalog.papers.some(exact) ? exact : null);
+  const terms = new Set(text.toLowerCase().match(/[\p{L}\p{N}_]+(?:[.-][\p{L}\p{N}_]+)*/gu));
+  if (text && !matchesId && !terms.size) return [];
 
   const scored = [];
   for (const p of catalog.papers || []) {
     if (topic && !(p.topics || []).includes(topic)) continue;
     if (year && Number(p.year) !== Number(year)) continue;
-    if (terms.length === 0) {
+    if (matchesId) {
+      if (matchesId(p)) scored.push({ score: 100, paper: p });
+      continue;
+    }
+    if (!text) {
       scored.push({ score: 1, paper: p });
       continue;
     }
     const hayTitle = String(p.title || "").toLowerCase();
     const hayKey = String(p.citekey || "").toLowerCase();
-    const hayAbs = String(p.abstract || "").toLowerCase();
+    const hayAbs = [p.abstract, p.tldr].join(" ").toLowerCase();
     const hayAuthors = (p.authors || []).join(" ").toLowerCase();
     const hayVenue = String(p.venue || "").toLowerCase();
     const hayTopics = (p.topics || []).join(" ").toLowerCase();
@@ -50,7 +70,7 @@ export function searchPapers(query = "", { topic = "", year = 0, limit = 10 } = 
     if (score > 0) scored.push({ score, paper: p });
   }
   scored.sort((a, b) => b.score - a.score || (b.paper.year || 0) - (a.paper.year || 0));
-  return scored.slice(0, Math.max(1, Math.min(limit || 10, 50)));
+  return scored.slice(0, Math.max(1, Math.min(limit ?? 10, 50)));
 }
 
 export function getPaper(citekey) {
@@ -59,6 +79,10 @@ export function getPaper(citekey) {
 }
 
 export function getBibtex(citekeys = [], { enriched = false } = {}) {
+  if (!Array.isArray(citekeys) || !citekeys.every((key) => typeof key === "string")) {
+    throw new TypeError("citekeys must be an array of strings");
+  }
+  if (typeof enriched !== "boolean") throw new TypeError("enriched must be a boolean");
   const catalog = loadCatalog();
   const byKey = new Map((catalog.papers || []).map((p) => [p.citekey, p]));
   const found = [];

@@ -1,4 +1,4 @@
-# LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure
+# LP-SFT: Keeping Plausible Alternatives Alive in Supervised Fine-Tuning
 
 - **BibTeX Citekey:** `wang2026lp`
 - **Authors:** Yueyang Wang, Baolong Bi, Shuo Lu, Jingyuan Zhang, Jiajun Shi, Yuxuan Zhang
@@ -8,6 +8,8 @@
 - **DOI:** https://doi.org/10.48550/arxiv.2607.04733
 - **PDF:** https://arxiv.org/pdf/2607.04733.pdf
 - **Canonical HTML:** https://yuxuan.world/citation/papers/wang2026lp.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/wang2026lp.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/wang2026lp.json
 - **Topics:** Post-Training, Reward Modeling & Reasoning
 
 ## Abstract
@@ -29,7 +31,7 @@ Supervised fine-tuning (SFT) is widely used to adapt pretrained language models 
 
 ```bibtex
 @article{wang2026lp,
-  title={LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure},
+  title={LP-SFT: Keeping Plausible Alternatives Alive in Supervised Fine-Tuning},
   author={Yueyang Wang and Baolong Bi and Shuo Lu and Jingyuan Zhang and Jiajun Shi and Yuxuan Zhang},
   journal={arXiv preprint arXiv:2607.04733},
   year={2026},

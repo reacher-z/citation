@@ -1,0 +1,145 @@
+{
+  "proceedings": {
+    "chen2021celebhair": {
+      "title": "CelebHair: A New Large-Scale Dataset for Hairstyle Recommendation Based on CelebA",
+      "booktitle": "Knowledge Science, Engineering and Management",
+      "doi": "10.1007/978-3-030-82153-1_27",
+      "pages": "323--336",
+      "year": 2021,
+      "publisher": "Springer International Publishing",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-030-82153-1_27",
+      "source_url": "https://api.crossref.org/works/10.1007/978-3-030-82153-1_27",
+      "series": "Lecture Notes in Computer Science"
+    },
+    "guan2025retri3d": {
+      "title": "Retri3D: 3D Neural Graphics Representation Retrieval",
+      "booktitle": "International Conference on Learning Representations",
+      "year": 2025,
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2032-/bibtex",
+      "pages": "31771--31813",
+      "volume": "2025",
+      "authors_full": [
+        "Yushi Guan",
+        "Daniel Kwan",
+        "Jean Dandurand",
+        "Xi Yan",
+        "Ruofan Liang",
+        "Yuxuan Zhang",
+        "Nilesh Jain",
+        "Nilesh Ahuja",
+        "Selvakumar Panneer",
+        "Nandita Vijaykumar"
+      ]
+    },
+    "he2026vgi": {
+      "title": "VGI-Bench: Probing Visual Intelligence in Video Generation Models",
+      "booktitle": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "doi": "10.18653/2026.emnlp-main.1770",
+      "pages": "40335--40371",
+      "year": 2026,
+      "publisher": "Association for Computational Linguistics",
+      "url": "https://aclanthology.org/2026.emnlp-main.1770/",
+      "source_url": "https://aclanthology.org/2026.emnlp-main.1770.bib",
+      "month": "oct",
+      "address": "Budapest, Hungary",
+      "crossref_url": "https://api.crossref.org/works/10.18653/2026.emnlp-main.1770"
+    },
+    "song2026dr": {
+      "title": "Dr. Claw: An AI Scientist Workspace for Vibe Research",
+      "booktitle": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: System Demonstrations",
+      "doi": "10.18653/2026.emnlp-demos.82",
+      "pages": "868--879",
+      "year": 2026,
+      "publisher": "Association for Computational Linguistics",
+      "url": "https://aclanthology.org/2026.emnlp-demos.82/",
+      "source_url": "https://aclanthology.org/2026.emnlp-demos.82.bib",
+      "month": "oct",
+      "address": "Budapest, Hungary",
+      "crossref_url": "https://api.crossref.org/works/10.18653/2026.emnlp-demos.82"
+    },
+    "wang2025scholarcopilot": {
+      "title": "ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations",
+      "booktitle": "Second Annual Conference on Language Modeling (COLM 2025)",
+      "doi": "10.52202/087201-0047",
+      "pages": "1281--1303",
+      "year": 2025,
+      "publisher": "COLM (Conference on Language Modeling)",
+      "url": "https://doi.org/10.52202/087201-0047",
+      "source_url": "https://api.crossref.org/works/10.52202/087201-0047"
+    },
+    "wu2026webworld": {
+      "title": "WebWorld: The Browser as a World Model for Self-Improving Web Code",
+      "booktitle": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "doi": "10.18653/2026.emnlp-main.612",
+      "pages": "14080--14102",
+      "year": 2026,
+      "publisher": "Association for Computational Linguistics",
+      "url": "https://aclanthology.org/2026.emnlp-main.612/",
+      "source_url": "https://aclanthology.org/2026.emnlp-main.612.bib",
+      "month": "oct",
+      "address": "Budapest, Hungary",
+      "crossref_url": "https://api.crossref.org/works/10.18653/2026.emnlp-main.612"
+    },
+    "yan2026openskill": {
+      "title": "OpenSkill: Open-World Self-Evolution for LLM Agents",
+      "booktitle": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+      "doi": "10.18653/2026.emnlp-main.1118",
+      "pages": "25602--25618",
+      "year": 2026,
+      "publisher": "Association for Computational Linguistics",
+      "url": "https://aclanthology.org/2026.emnlp-main.1118/",
+      "source_url": "https://aclanthology.org/2026.emnlp-main.1118.bib",
+      "month": "oct",
+      "address": "Budapest, Hungary",
+      "crossref_url": "https://api.crossref.org/works/10.18653/2026.emnlp-main.1118"
+    },
+    "zhang2026clawbench": {
+      "title": "ClawBench: Can AI Agents Complete Everyday Online Tasks?",
+      "booktitle": "Findings of the Association for Computational Linguistics: EMNLP 2026",
+      "doi": "10.18653/2026.findings-emnlp.447",
+      "pages": "9386--9408",
+      "year": 2026,
+      "publisher": "Association for Computational Linguistics",
+      "url": "https://aclanthology.org/2026.findings-emnlp.447/",
+      "source_url": "https://aclanthology.org/2026.findings-emnlp.447.bib",
+      "month": "oct",
+      "address": "Budapest, Hungary",
+      "crossref_url": "https://api.crossref.org/works/10.18653/2026.findings-emnlp.447"
+    },
+    "zhangrewardharness": {
+      "title": "RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations",
+      "booktitle": "Third Annual Conference on Language Modeling (COLM 2026)",
+      "doi": "10.52202/087202-0626",
+      "pages": "18849--18866",
+      "year": 2026,
+      "publisher": "COLM (Conference on Language Modeling)",
+      "url": "https://doi.org/10.52202/087202-0626",
+      "source_url": "https://api.crossref.org/works/10.52202/087202-0626"
+    },
+    "zhou2024edge": {
+      "title": "Edge-Enhanced Dilated Residual Attention Network for Multimodal Medical Image Fusion",
+      "booktitle": "2024 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+      "doi": "10.1109/bibm62325.2024.10821967",
+      "pages": "4108--4111",
+      "year": 2024,
+      "publisher": "IEEE",
+      "url": "https://ieeexplore.ieee.org/document/10821967/",
+      "source_url": "https://api.crossref.org/works/10.1109/bibm62325.2024.10821967"
+    }
+  },
+  "arxiv_title_update": {
+    "wang2026lp": {
+      "title": "LP-SFT: Keeping Plausible Alternatives Alive in Supervised Fine-Tuning",
+      "source_url": "https://arxiv.org/abs/2607.04733v4",
+      "datacite_url": "https://api.datacite.org/dois/10.48550/arxiv.2607.04733"
+    }
+  },
+  "preprint_doi": {
+    "xiang2026evomemstate": {
+      "doi": "10.48550/arXiv.2611.03743",
+      "source_url": "https://arxiv.org/abs/2611.03743",
+      "related_doi": "10.20944/preprints202611.0407.v1"
+    }
+  }
+}

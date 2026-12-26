@@ -1,0 +1,71 @@
+{
+  "citekey": "wang2026mira",
+  "title": "MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection",
+  "authors": [
+    "Haowen Wang",
+    "Yaxin Du",
+    "Jian Yang",
+    "Jiajun Wu",
+    "Shukai Liu",
+    "Yuxuan Zhang",
+    "Pingjie Wang",
+    "Siheng Chen",
+    "Tuney Zheng",
+    "Ming Zhou",
+    "Xianglong Liu",
+    "Bryan Dai"
+  ],
+  "has_et_al": false,
+  "year": 2026,
+  "published": "2026-05-28",
+  "updated": "2026-05-29",
+  "entry_type": "article",
+  "publication_type": "article",
+  "title_bib": "MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection",
+  "pages": null,
+  "publisher": null,
+  "conference": null,
+  "arxiv_version": "v2",
+  "related_doi": null,
+  "venue": "arXiv preprint arXiv:2605.30288",
+  "venue_bib": "arXiv preprint arXiv:2605.30288",
+  "accepted_venue": null,
+  "arxiv_id": "2605.30288",
+  "doi": "10.48550/arxiv.2605.30288",
+  "primary_category": "cs.AI",
+  "categories": [
+    "cs.AI"
+  ],
+  "topics": [
+    {
+      "slug": "retrieval-memory-data",
+      "name": "Retrieval, Embeddings, Agent Memory & Data Curation",
+      "url": "https://yuxuan.world/citation/topics/retrieval-memory-data.html"
+    },
+    {
+      "slug": "post-training-reasoning",
+      "name": "Post-Training, Reward Modeling & Reasoning",
+      "url": "https://yuxuan.world/citation/topics/post-training-reasoning.html"
+    }
+  ],
+  "abstract": "Mid-training has become an important stage in modern LLM development, using large-scale curated mixtures to strengthen capabilities before final post-training. Its data selection problem is distinct: the data are optimized under a pretraining-style objective at near-pretraining scale, but are curated toward downstream capabilities and drawn from heterogeneous sources with different formats and training roles. As a result, effective selection requires both scalability and source-adaptive semantic criteria. Existing model-based methods scale well, but provide only implicit quality signals. Semantic selection methods offer stronger judgments, but usually assume fixed rubrics or standardized data formats. To address this mismatch, we propose MIRA, a source-aware filtering framework based on self-anchored rubric discovery. The key idea is to make rubric construction part of data selection: MIRA first discovers what should be evaluated for each source group, then distills those judgments into scalable student scorers for full-corpus filtering. On code-oriented mid-training with 21 sources and 5 source groups, MIRA outperforms selection baselines across nine code benchmarks and matches the full-corpus run while using only half the tokens.",
+  "urls": {
+    "portal": "https://yuxuan.world/citation/papers/wang2026mira.html",
+    "json": "https://yuxuan.world/citation/api/v1/papers/wang2026mira.json",
+    "markdown": "https://yuxuan.world/citation/papers/wang2026mira.md",
+    "bibtex": "https://yuxuan.world/citation/papers/wang2026mira.bib",
+    "publication": "https://arxiv.org/abs/2605.30288",
+    "metadata_source": "https://arxiv.org/abs/2605.30288",
+    "abstract": "https://arxiv.org/abs/2605.30288",
+    "pdf": "https://arxiv.org/pdf/2605.30288.pdf",
+    "arxiv_abs": "https://arxiv.org/abs/2605.30288",
+    "arxiv_pdf": "https://arxiv.org/pdf/2605.30288.pdf",
+    "arxiv_html": "https://arxiv.org/html/2605.30288",
+    "project": "https://huggingface.co/collections/Multilingual-Multimodal-NLP/mira",
+    "code": null,
+    "huggingface": null,
+    "extra": []
+  },
+  "bibtex": "@article{wang2026mira,\n  title={MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection},\n  author={Wang, Haowen and Du, Yaxin and Yang, Jian and Wu, Jiajun and Liu, Shukai and Zhang, Yuxuan and Wang, Pingjie and Chen, Siheng and Zheng, Tuney and Zhou, Ming and others},\n  journal={arXiv preprint arXiv:2605.30288},\n  year={2026}\n}",
+  "bibtex_enriched": "@article{wang2026mira,\n  title={MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection},\n  author={Haowen Wang and Yaxin Du and Jian Yang and Jiajun Wu and Shukai Liu and Yuxuan Zhang and Pingjie Wang and Siheng Chen and Tuney Zheng and Ming Zhou and Xianglong Liu and Bryan Dai},\n  journal={arXiv preprint arXiv:2605.30288},\n  year={2026},\n  eprint={2605.30288},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2605.30288},\n  url={https://arxiv.org/abs/2605.30288}\n}"
+}

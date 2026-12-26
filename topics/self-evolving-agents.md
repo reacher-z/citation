@@ -16,25 +16,25 @@ Complementing empirical frameworks for open-world skill acquisition, modular rec
 
 | # | Paper | Date / Year | Venue / arXiv | Links | Summary (TL;DR) |
 |---:|---|---|---|---|---|
-| 1 | **[EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL](#zheng2026emoreward)** (`zheng2026emoreward`) | 2026-11-04 | arXiv preprint arXiv:2611.06518 | [arXiv](https://arxiv.org/abs/2611.06518) · [PDF](https://arxiv.org/pdf/2611.06518.pdf) · [Project](https://emoreward-project.github.io/) · [Page](https://yuxuan.world/citation/papers/zheng2026emoreward.html) | Proposes EmoReward, a self-evolving reward calibration mechanism using Reflective Reward Gating and cross-run RewardMemory to adaptively weight heterogeneous emotional cues during reinforcement learning for video generation. |
+| 1 | **[EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL](#zheng2026emoreward)** (`zheng2026emoreward`) | 2026-11-04 | arXiv preprint arXiv:2611.06518 | [arXiv](https://arxiv.org/abs/2611.06518) · [PDF](https://arxiv.org/pdf/2611.06518.pdf) · [Code](https://github.com/Tencent-Hunyuan/EmoReward) · [Project](https://emoreward-project.github.io/) · [Page](https://yuxuan.world/citation/papers/zheng2026emoreward.html) | Proposes EmoReward, a self-evolving reward calibration mechanism using Reflective Reward Gating and cross-run RewardMemory to adaptively weight heterogeneous emotional cues during reinforcement learning for video generation. |
 | 2 | **[EvoMemState: Evolving Memory State for Personal Agents](#xiang2026evomemstate)** (`xiang2026evomemstate`) | 2026-11-02 | arXiv preprint arXiv:2611.03743 | [arXiv](https://arxiv.org/abs/2611.03743) · [PDF](https://arxiv.org/pdf/2611.03743.pdf) · [Code](https://github.com/XMUDeepLIT/EvoMemState) · [Page](https://yuxuan.world/citation/papers/xiang2026evomemstate.html) | Introduces EvoMemState, a state-centric personal-agent memory framework that augments persistent facts with ontology-guided Relational States and RL-evolved Reasoning States to improve retrieval completeness and grounded responses. |
-| 3 | **[ReGE: Stronger Agents through Experience Synthesis](#liang2026rege)** (`liang2026rege`) | 2026-10-24 | arXiv preprint arXiv:2610.33861 | [arXiv](https://arxiv.org/abs/2610.33861) · [PDF](https://arxiv.org/pdf/2610.33861.pdf) · [Page](https://yuxuan.world/citation/papers/liang2026rege.html) | Introduces ReGE, a parameter-free framework whose ReGE-Syn coach synthesizes prior execution records and artifacts into compact, self-contained guidance that improves subsequent agent accuracy while substantially reducing token usage. |
-| 4 | **[IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems](#yang2026iquest)** (`yang2026iquest`) | 2026-10-22 | arXiv preprint arXiv:2610.30949 | [arXiv](https://arxiv.org/abs/2610.30949) · [PDF](https://arxiv.org/pdf/2610.30949.pdf) · [Page](https://yuxuan.world/citation/papers/yang2026iquest.html) | Presents IQuest-Q1, an open-source 320B-parameter (15B-activated) sparse MoE agentic foundation model built through pre-training, mid-training, multi-scaffold post-training, and model merging for agentic CLI and coding systems. |
-| 5 | **[StopLoss: Teaching Agents to Predict Failure and Stop Early](#liang2026stoploss)** (`liang2026stoploss`) | 2026-10-18 | arXiv preprint arXiv:2610.25525 | [arXiv](https://arxiv.org/abs/2610.25525) · [PDF](https://arxiv.org/pdf/2610.25525.pdf) · [Page](https://yuxuan.world/citation/papers/liang2026stoploss.html) | Introduces StopLoss, a lightweight outcome-supervised external monitor that scores recent tool-step windows in a single forward pass to abort failing coding-agent runs early and substantially reduce cost per retained solve. |
+| 3 | **[ReGE: Stronger Agents through Experience Synthesis](#liang2026rege)** (`liang2026rege`) | 2026-10-24 | arXiv preprint arXiv:2610.33861 | [arXiv](https://arxiv.org/abs/2610.33861) · [PDF](https://arxiv.org/pdf/2610.33861.pdf) · [Code](https://github.com/TIGER-AI-Lab/ReGE) · [Project](https://tiger-ai-lab.github.io/ReGE/) · [Page](https://yuxuan.world/citation/papers/liang2026rege.html) | Introduces ReGE, a parameter-free framework whose ReGE-Syn coach synthesizes prior execution records and artifacts into compact, self-contained guidance that improves subsequent agent accuracy while substantially reducing token usage. |
+| 4 | **[IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems](#yang2026iquest)** (`yang2026iquest`) | 2026-10-22 | arXiv preprint arXiv:2610.30949 | [arXiv](https://arxiv.org/abs/2610.30949) · [PDF](https://arxiv.org/pdf/2610.30949.pdf) · [Code](https://github.com/IQuestLab/IQuest-Q1) · [Page](https://yuxuan.world/citation/papers/yang2026iquest.html) | Presents IQuest-Q1, an open-source 320B-parameter (15B-activated) sparse MoE agentic foundation model built through pre-training, mid-training, multi-scaffold post-training, and model merging for agentic CLI and coding systems. |
+| 5 | **[StopLoss: Teaching Agents to Predict Failure and Stop Early](#liang2026stoploss)** (`liang2026stoploss`) | 2026-10-18 | arXiv preprint arXiv:2610.25525 | [arXiv](https://arxiv.org/abs/2610.25525) · [PDF](https://arxiv.org/pdf/2610.25525.pdf) · [Code](https://github.com/TIGER-AI-Lab/StopLoss) · [Project](https://tiger-ai-lab.github.io/StopLoss/) · [Page](https://yuxuan.world/citation/papers/liang2026stoploss.html) | Introduces StopLoss, a lightweight outcome-supervised external monitor that scores recent tool-step windows in a single forward pass to abort failing coding-agent runs early and substantially reduce cost per retained solve. |
 | 6 | **[Harnessing LLMs as Agents: What Does It Cost?](#zhao2026harnessing)** (`zhao2026harnessing`) | 2026-10-01 | arXiv preprint arXiv:2610.02488 | [arXiv](https://arxiv.org/abs/2610.02488) · [PDF](https://arxiv.org/pdf/2610.02488.pdf) · [Page](https://yuxuan.world/citation/papers/zhao2026harnessing.html) | Introduces the Language Model Agent Machine (LAM), a resource-bounded abstraction establishing tight communication, memory-access, recomputation, and optimal verification-checkpointing bounds for LLM agent harnesses. |
-| 7 | **[RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement](#du2026rsi)** (`du2026rsi`) | 2026-09-28 | arXiv preprint arXiv:2609.35561 | [arXiv](https://arxiv.org/abs/2609.35561) · [PDF](https://arxiv.org/pdf/2609.35561.pdf) · [Page](https://yuxuan.world/citation/papers/du2026rsi.html) | Introduces RSI-Master, a recursive self-improvement framework combining a regularized Experiment OS with Reviewer-Guided Research Orchestration over a research DAG to prevent hacking and strategy lock-in during autonomous post-training. |
+| 7 | **[RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement](#du2026rsi)** (`du2026rsi`) | 2026-09-28 | arXiv preprint arXiv:2609.35561 | [arXiv](https://arxiv.org/abs/2609.35561) · [PDF](https://arxiv.org/pdf/2609.35561.pdf) · [Code](https://github.com/DorothyDUUU/RSI-Master) · [Page](https://yuxuan.world/citation/papers/du2026rsi.html) | Introduces RSI-Master, a recursive self-improvement framework combining a regularized Experiment OS with Reviewer-Guided Research Orchestration over a research DAG to prevent hacking and strategy lock-in during autonomous post-training. |
 | 8 | **[Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization](#zhang2026self)** (`zhang2026self`) | 2026-09-28 | arXiv preprint arXiv:2609.34151 | [arXiv](https://arxiv.org/abs/2609.34151) · [PDF](https://arxiv.org/pdf/2609.34151.pdf) · [Page](https://yuxuan.world/citation/papers/zhang2026self.html) | Proposes LOTS (Likelihood-Only Tool Scoring), a parameter-free tool-space evolution method estimating each tool's contribution from counterfactual answer-likelihood changes to maintain persistent, transferable task-specific tool spaces. |
-| 9 | **[ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement](#wu2026modularrsi)** (`wu2026modularrsi`) | 2026-09-14 | arXiv preprint arXiv:2609.14857 | [arXiv](https://arxiv.org/abs/2609.14857) · [PDF](https://arxiv.org/pdf/2609.14857.pdf) · [Page](https://yuxuan.world/citation/papers/wu2026modularrsi.html) | Presents ModularRSI, a benchmark-disjoint contrastive framework that decomposes an agent harness into five functional modules, evolves each independently on 2,000 external tasks, and integrates them for generalizable cross-model gains. |
+| 9 | **[ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement](#wu2026modularrsi)** (`wu2026modularrsi`) | 2026-09-14 | arXiv preprint arXiv:2609.14857 | [arXiv](https://arxiv.org/abs/2609.14857) · [PDF](https://arxiv.org/pdf/2609.14857.pdf) · [Code](https://github.com/IQuestLab/ModularRSI) · [Page](https://yuxuan.world/citation/papers/wu2026modularrsi.html) | Presents ModularRSI, a benchmark-disjoint contrastive framework that decomposes an agent harness into five functional modules, evolves each independently on 2,000 external tasks, and integrates them for generalizable cross-model gains. |
 | 10 | **[HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?](#wu2026harnessdev)** (`wu2026harnessdev`) | 2026-09-01 | arXiv preprint arXiv:2609.01437 | [arXiv](https://arxiv.org/abs/2609.01437) · [PDF](https://arxiv.org/pdf/2609.01437.pdf) · [Project](https://self-developing-agents.github.io/) · [Page](https://yuxuan.world/citation/papers/wu2026harnessdev.html) | Introduces HarnessDev, a benchmark shifting evaluation from task outputs to runnable infrastructure by testing whether LLMs can create and iteratively evolve agent harnesses across four domains and 2,207 downstream instances. |
-| 11 | **[Dr. Claw: An AI Scientist Workspace for Vibe Research](#song2026dr)** (`song2026dr`) | 2026-08-31 | EMNLP 2026 (System Demonstrations) | [arXiv](https://arxiv.org/abs/2609.00365) · [PDF](https://arxiv.org/pdf/2609.00365.pdf) · [Code](https://github.com/OpenLAIR/dr-claw) · [Page](https://yuxuan.world/citation/papers/song2026dr.html) | Presents Dr. Claw, an open-source human-in-the-loop research workspace wrapping CLI coding-agent executors with persistent state objects, a reusable skill library, and multi-executor coordination for auditable, recoverable research. |
+| 11 | **[Dr. Claw: An AI Scientist Workspace for Vibe Research](#song2026dr)** (`song2026dr`) | 2026-08-31 | EMNLP 2026 (System Demonstrations) | [arXiv](https://arxiv.org/abs/2609.00365) · [PDF](https://arxiv.org/pdf/2609.00365.pdf) · [Code](https://github.com/OpenLAIR/dr-claw) · [Project](https://openlair.github.io/dr-claw/) · [Page](https://yuxuan.world/citation/papers/song2026dr.html) | Presents Dr. Claw, an open-source human-in-the-loop research workspace wrapping CLI coding-agent executors with persistent state objects, a reusable skill library, and multi-executor coordination for auditable, recoverable research. |
 | 12 | **[Aspire: Can Models Self-Evolve from Vague Goals?](#wu2026aspire)** (`wu2026aspire`) | 2026-08-31 | arXiv preprint arXiv:2608.31111 | [arXiv](https://arxiv.org/abs/2608.31111) · [PDF](https://arxiv.org/pdf/2608.31111.pdf) · [Project](https://self-developing-agents.github.io/) · [Page](https://yuxuan.world/citation/papers/wu2026aspire.html) | Introduces ASPIRE, an interactive benchmark of 520 hidden expert-authored items across six natural-language capability goals testing whether models can self-evolve weights and harnesses from vague goals alone. |
-| 13 | **[S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?](#shi2026s3gym)** (`shi2026s3gym`) | 2026-08-31 | arXiv preprint arXiv:2608.31100 | [arXiv](https://arxiv.org/abs/2608.31100) · [PDF](https://arxiv.org/pdf/2608.31100.pdf) · [Page](https://yuxuan.world/citation/papers/shi2026s3gym.html) | Introduces S3Gym, an interactive benchmark across seven text-based games with executable verifiers diagnosing how effectively LLMs convert self-testing and self-judging into held-out self-improvement via ICL, memory, or training. |
-| 14 | **[WebWorld: The Browser as a World Model for Self-Improving Web Code](#wu2026webworld)** (`wu2026webworld`) | 2026-08-31 | EMNLP 2026 | [arXiv](https://arxiv.org/abs/2608.30530) · [PDF](https://arxiv.org/pdf/2608.30530.pdf) · [Page](https://yuxuan.world/citation/papers/wu2026webworld.html) | Presents WebWorld, a self-improvement interface that uses an executable browser as a deterministic world model to verify typed interaction contracts and admit only certified interactive HTML transitions into SFT supervision. |
+| 13 | **[S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?](#shi2026s3gym)** (`shi2026s3gym`) | 2026-08-31 | arXiv preprint arXiv:2608.31100 | [arXiv](https://arxiv.org/abs/2608.31100) · [PDF](https://arxiv.org/pdf/2608.31100.pdf) · [Project](https://self-developing-agents.github.io/) · [Page](https://yuxuan.world/citation/papers/shi2026s3gym.html) | Introduces S3Gym, an interactive benchmark across seven text-based games with executable verifiers diagnosing how effectively LLMs convert self-testing and self-judging into held-out self-improvement via ICL, memory, or training. |
+| 14 | **[WebWorld: The Browser as a World Model for Self-Improving Web Code](#wu2026webworld)** (`wu2026webworld`) | 2026-08-31 | EMNLP 2026 | [arXiv](https://arxiv.org/abs/2608.30530) · [PDF](https://arxiv.org/pdf/2608.30530.pdf) · [Project](https://huggingface.co/collections/Multilingual-Multimodal-NLP/webworld) · [Page](https://yuxuan.world/citation/papers/wu2026webworld.html) | Presents WebWorld, a self-improvement interface that uses an executable browser as a deterministic world model to verify typed interaction contracts and admit only certified interactive HTML transitions into SFT supervision. |
 | 15 | **[MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning](#fan2026medclaw)** (`fan2026medclaw`) | 2026-08-14 | arXiv preprint arXiv:2608.14015 | [arXiv](https://arxiv.org/abs/2608.14015) · [PDF](https://arxiv.org/pdf/2608.14015.pdf) · [Project](https://fyycs.github.io/medclaw/) · [Page](https://yuxuan.world/citation/papers/fan2026medclaw.html) | Presents MedClaw, a context-evolving agent harness using reward-gated Heuristic Skill Distillation for long-horizon surgical video reasoning, together with MedClawBench featuring 1,123 doctor-grounded neurosurgery and lecture video questions. |
-| 16 | **[Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models](#wang2026function)** (`wang2026function`) | 2026-07-14 | arXiv preprint arXiv:2607.12463 | [arXiv](https://arxiv.org/abs/2607.12463) · [PDF](https://arxiv.org/pdf/2607.12463.pdf) · [Page](https://yuxuan.world/citation/papers/wang2026function.html) | Introduces function-aware fill-in-the-middle (FIM) mid-training using program dependency graph masking on 2.6B tokens of repository code to boost SWE-bench coding-agent performance while curbing post-training capability erosion. |
-| 17 | **[RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations](#zhangrewardharness)** (`zhangrewardharness`) | 2026-07-08 | COLM 2026 | [OpenReview](https://openreview.net/forum?id=tXv4YSeA2j) · [PDF](https://openreview.net/pdf?id=tXv4YSeA2j) · [Project](https://rewardharness.com/) · [Page](https://yuxuan.world/citation/papers/zhangrewardharness.html) | Presents the COLM 2026 publication of RewardHarness, a self-evolving agentic reward framework that reframes reward modeling as context evolution to learn human preferences for instruction-guided image editing from only 100 demonstrations. |
-| 18 | **[OpenSkill: Open-World Self-Evolution for LLM Agents](#yan2026openskill)** (`yan2026openskill`) | 2026-06-04 | EMNLP 2026 | [arXiv](https://arxiv.org/abs/2606.06741) · [PDF](https://arxiv.org/pdf/2606.06741.pdf) · [Code](https://github.com/OpenLAIR/OpenSkill) · [Page](https://yuxuan.world/citation/papers/yan2026openskill.html) | Presents OpenSkill, an open-world self-evolution framework that extracts grounded knowledge and verification anchors from docs, repos, and the web to synthesize and refine transferable agent skills without target-task supervision. |
-| 19 | **[RewardHarness: Self-Evolving Agentic Post-Training](#zhang2026rewardharness)** (`zhang2026rewardharness`) | 2026-05-09 | arXiv preprint arXiv:2605.08703 | [arXiv](https://arxiv.org/abs/2605.08703) · [PDF](https://arxiv.org/pdf/2605.08703.pdf) · [Project](https://rewardharness.com) · [Page](https://yuxuan.world/citation/papers/zhang2026rewardharness.html) | Presents RewardHarness, a training-free self-evolving agentic reward framework that iteratively refines a tool-and-skill library from as few as 100 preference demonstrations to evaluate and RL-align instruction-guided image editing. |
+| 16 | **[Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models](#wang2026function)** (`wang2026function`) | 2026-07-14 | arXiv preprint arXiv:2607.12463 | [arXiv](https://arxiv.org/abs/2607.12463) · [PDF](https://arxiv.org/pdf/2607.12463.pdf) · [Code](https://github.com/TIGER-AI-Lab/FIM-Midtraining) · [Page](https://yuxuan.world/citation/papers/wang2026function.html) | Introduces function-aware fill-in-the-middle (FIM) mid-training using program dependency graph masking on 2.6B tokens of repository code to boost SWE-bench coding-agent performance while curbing post-training capability erosion. |
+| 17 | **[RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations](#zhangrewardharness)** (`zhangrewardharness`) | 2026-07-08 | COLM 2026 | [OpenReview](https://openreview.net/forum?id=tXv4YSeA2j) · [PDF](https://openreview.net/pdf?id=tXv4YSeA2j) · [Code](https://github.com/TIGER-AI-Lab/RewardHarness) · [Project](https://rewardharness.com/) · [Page](https://yuxuan.world/citation/papers/zhangrewardharness.html) | Presents the COLM 2026 publication of RewardHarness, a self-evolving agentic reward framework that reframes reward modeling as context evolution to learn human preferences for instruction-guided image editing from only 100 demonstrations. |
+| 18 | **[OpenSkill: Open-World Self-Evolution for LLM Agents](#yan2026openskill)** (`yan2026openskill`) | 2026-06-04 | EMNLP 2026 | [arXiv](https://arxiv.org/abs/2606.06741) · [PDF](https://arxiv.org/pdf/2606.06741.pdf) · [Code](https://github.com/OpenLAIR/OpenSkill) · [Project](https://openlair.github.io/openskill/) · [Page](https://yuxuan.world/citation/papers/yan2026openskill.html) | Presents OpenSkill, an open-world self-evolution framework that extracts grounded knowledge and verification anchors from docs, repos, and the web to synthesize and refine transferable agent skills without target-task supervision. |
+| 19 | **[RewardHarness: Self-Evolving Agentic Post-Training](#zhang2026rewardharness)** (`zhang2026rewardharness`) | 2026-05-09 | arXiv preprint arXiv:2605.08703 | [arXiv](https://arxiv.org/abs/2605.08703) · [PDF](https://arxiv.org/pdf/2605.08703.pdf) · [Code](https://github.com/TIGER-AI-Lab/RewardHarness) · [Project](https://rewardharness.com) · [Page](https://yuxuan.world/citation/papers/zhang2026rewardharness.html) | Presents RewardHarness, a training-free self-evolving agentic reward framework that iteratively refines a tool-and-skill library from as few as 100 preference demonstrations to evaluate and RL-align instruction-guided image editing. |
 
 ## Annotated Bibliography
 
@@ -49,7 +49,7 @@ Complementing empirical frameworks for open-world skill acquisition, modular rec
 - **DOI:** [`10.48550/arxiv.2611.06518`](https://doi.org/10.48550/arxiv.2611.06518)
 - **Topics:** [Post-Training & Reasoning](./post-training-reasoning.md), [Multimodal Video & Image](./multimodal-video-image.md), [Self-Evolving Agents](./self-evolving-agents.md)
 - **Keywords:** `video generation RL`, `reward calibration`, `emotional expression`, `reflective reward gating`, `GRPO`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zheng2026emoreward.html) · [arXiv:2611.06518](https://arxiv.org/abs/2611.06518) · [PDF](https://arxiv.org/pdf/2611.06518.pdf) · [arXiv HTML](https://arxiv.org/html/2611.06518) · [Project Page](https://emoreward-project.github.io/)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zheng2026emoreward.html) · [arXiv:2611.06518](https://arxiv.org/abs/2611.06518) · [PDF](https://arxiv.org/pdf/2611.06518.pdf) · [arXiv HTML](https://arxiv.org/html/2611.06518) · [Code Repository](https://github.com/Tencent-Hunyuan/EmoReward) · [Project Page](https://emoreward-project.github.io/)
 
 **TL;DR:** Proposes EmoReward, a self-evolving reward calibration mechanism using Reflective Reward Gating and cross-run RewardMemory to adaptively weight heterogeneous emotional cues during reinforcement learning for video generation.
 
@@ -81,7 +81,7 @@ Group Relative Policy Optimization (GRPO) has advanced generative model post-tra
 - **Published / Year:** 2026-11-02 (2026)
 - **Venue:** arXiv preprint arXiv:2611.03743
 - **arXiv Categories:** `cs.IR`, `cs.AI`
-- **DOI:** [`10.20944/preprints202611.0407.v1`](https://doi.org/10.20944/preprints202611.0407.v1)
+- **DOI:** [`10.48550/arXiv.2611.03743`](https://doi.org/10.48550/arXiv.2611.03743)
 - **Topics:** [Retrieval, Memory & Data](./retrieval-memory-data.md), [Self-Evolving Agents](./self-evolving-agents.md)
 - **Keywords:** `long-term agent memory`, `personal agents`, `relational state`, `reasoning state`, `reinforcement learning`
 - **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/xiang2026evomemstate.html) · [arXiv:2611.03743](https://arxiv.org/abs/2611.03743) · [PDF](https://arxiv.org/pdf/2611.03743.pdf) · [arXiv HTML](https://arxiv.org/html/2611.03743) · [Code Repository](https://github.com/XMUDeepLIT/EvoMemState)
@@ -101,7 +101,7 @@ Long-term memory enables large language model (LLM) agents to provide continuous
   eprint={2611.03743},
   archivePrefix={arXiv},
   primaryClass={cs.IR},
-  doi={10.20944/preprints202611.0407.v1},
+  doi={10.48550/arXiv.2611.03743},
   url={https://arxiv.org/abs/2611.03743}
 }
 ```
@@ -119,7 +119,7 @@ Long-term memory enables large language model (LLM) agents to provide continuous
 - **DOI:** [`10.48550/arxiv.2610.33861`](https://doi.org/10.48550/arxiv.2610.33861)
 - **Topics:** [Self-Evolving Agents](./self-evolving-agents.md), [Retrieval, Memory & Data](./retrieval-memory-data.md)
 - **Keywords:** `experience synthesis`, `test-time self-improvement`, `agent guidance`, `trajectory consolidation`, `token efficiency`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/liang2026rege.html) · [arXiv:2610.33861](https://arxiv.org/abs/2610.33861) · [PDF](https://arxiv.org/pdf/2610.33861.pdf) · [arXiv HTML](https://arxiv.org/html/2610.33861)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/liang2026rege.html) · [arXiv:2610.33861](https://arxiv.org/abs/2610.33861) · [PDF](https://arxiv.org/pdf/2610.33861.pdf) · [arXiv HTML](https://arxiv.org/html/2610.33861) · [Code Repository](https://github.com/TIGER-AI-Lab/ReGE) · [Project Page](https://tiger-ai-lab.github.io/ReGE/)
 
 **TL;DR:** Introduces ReGE, a parameter-free framework whose ReGE-Syn coach synthesizes prior execution records and artifacts into compact, self-contained guidance that improves subsequent agent accuracy while substantially reducing token usage.
 
@@ -154,7 +154,7 @@ Repeated attempts at interactive tasks uncover facts, useful operations, and fai
 - **DOI:** [`10.48550/arxiv.2610.30949`](https://doi.org/10.48550/arxiv.2610.30949)
 - **Topics:** [Post-Training & Reasoning](./post-training-reasoning.md), [Self-Evolving Agents](./self-evolving-agents.md)
 - **Keywords:** `agentic foundation model`, `Mixture-of-Experts`, `CLI coding agents`, `multi-scaffold post-training`, `model merging`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/yang2026iquest.html) · [arXiv:2610.30949](https://arxiv.org/abs/2610.30949) · [PDF](https://arxiv.org/pdf/2610.30949.pdf) · [arXiv HTML](https://arxiv.org/html/2610.30949)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/yang2026iquest.html) · [arXiv:2610.30949](https://arxiv.org/abs/2610.30949) · [PDF](https://arxiv.org/pdf/2610.30949.pdf) · [arXiv HTML](https://arxiv.org/html/2610.30949) · [Code Repository](https://github.com/IQuestLab/IQuest-Q1)
 
 **TL;DR:** Presents IQuest-Q1, an open-source 320B-parameter (15B-activated) sparse MoE agentic foundation model built through pre-training, mid-training, multi-scaffold post-training, and model merging for agentic CLI and coding systems.
 
@@ -189,7 +189,7 @@ We present IQuest-Q1, a sparse Mixture-of-Experts (MoE) agentic foundation model
 - **DOI:** [`10.48550/arxiv.2610.25525`](https://doi.org/10.48550/arxiv.2610.25525)
 - **Topics:** [Self-Evolving Agents](./self-evolving-agents.md), [Post-Training & Reasoning](./post-training-reasoning.md)
 - **Keywords:** `early stopping`, `failure prediction`, `coding agents`, `outcome supervision`, `cost efficiency`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/liang2026stoploss.html) · [arXiv:2610.25525](https://arxiv.org/abs/2610.25525) · [PDF](https://arxiv.org/pdf/2610.25525.pdf) · [arXiv HTML](https://arxiv.org/html/2610.25525)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/liang2026stoploss.html) · [arXiv:2610.25525](https://arxiv.org/abs/2610.25525) · [PDF](https://arxiv.org/pdf/2610.25525.pdf) · [arXiv HTML](https://arxiv.org/html/2610.25525) · [Code Repository](https://github.com/TIGER-AI-Lab/StopLoss) · [Project Page](https://tiger-ai-lab.github.io/StopLoss/)
 
 **TL;DR:** Introduces StopLoss, a lightweight outcome-supervised external monitor that scores recent tool-step windows in a single forward pass to abort failing coding-agent runs early and substantially reduce cost per retained solve.
 
@@ -259,7 +259,7 @@ Language-model agents increasingly rely on harnesses that manage bounded context
 - **DOI:** [`10.48550/arxiv.2609.35561`](https://doi.org/10.48550/arxiv.2609.35561)
 - **Topics:** [Self-Evolving Agents](./self-evolving-agents.md), [Post-Training & Reasoning](./post-training-reasoning.md), [Scientific & Academic AI](./scientific-academic-ai.md)
 - **Keywords:** `recursive self-improvement`, `autonomous post-training`, `Experiment OS`, `research DAG`, `anti-hacking`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/du2026rsi.html) · [arXiv:2609.35561](https://arxiv.org/abs/2609.35561) · [PDF](https://arxiv.org/pdf/2609.35561.pdf) · [arXiv HTML](https://arxiv.org/html/2609.35561)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/du2026rsi.html) · [arXiv:2609.35561](https://arxiv.org/abs/2609.35561) · [PDF](https://arxiv.org/pdf/2609.35561.pdf) · [arXiv HTML](https://arxiv.org/html/2609.35561) · [Code Repository](https://github.com/DorothyDUUU/RSI-Master)
 
 **TL;DR:** Introduces RSI-Master, a recursive self-improvement framework combining a regularized Experiment OS with Reviewer-Guided Research Orchestration over a research DAG to prevent hacking and strategy lock-in during autonomous post-training.
 
@@ -329,7 +329,7 @@ Self-evolving agents can continually improve their behavior, while tools define 
 - **DOI:** [`10.48550/arxiv.2609.14857`](https://doi.org/10.48550/arxiv.2609.14857)
 - **Topics:** [Self-Evolving Agents](./self-evolving-agents.md)
 - **Keywords:** `recursive self-improvement`, `agent harness evolution`, `modular decomposition`, `contrastive trajectory analysis`, `benchmark-disjoint evolution`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wu2026modularrsi.html) · [arXiv:2609.14857](https://arxiv.org/abs/2609.14857) · [PDF](https://arxiv.org/pdf/2609.14857.pdf) · [arXiv HTML](https://arxiv.org/html/2609.14857)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wu2026modularrsi.html) · [arXiv:2609.14857](https://arxiv.org/abs/2609.14857) · [PDF](https://arxiv.org/pdf/2609.14857.pdf) · [arXiv HTML](https://arxiv.org/html/2609.14857) · [Code Repository](https://github.com/IQuestLab/ModularRSI)
 
 **TL;DR:** Presents ModularRSI, a benchmark-disjoint contrastive framework that decomposes an agent harness into five functional modules, evolves each independently on 2,000 external tasks, and integrates them for generalizable cross-model gains.
 
@@ -399,7 +399,7 @@ As agents move from research prototypes to deployed tools, their capability incr
 - **DOI:** [`10.18653/2026.emnlp-demos.82`](https://doi.org/10.18653/2026.emnlp-demos.82)
 - **Topics:** [Scientific & Academic AI](./scientific-academic-ai.md), [Self-Evolving Agents](./self-evolving-agents.md)
 - **Keywords:** `AI scientist workspace`, `human-in-the-loop research`, `auditable workflows`, `skill library`, `coding-agent orchestration`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/song2026dr.html) · [arXiv:2609.00365](https://arxiv.org/abs/2609.00365) · [PDF](https://arxiv.org/pdf/2609.00365.pdf) · [arXiv HTML](https://arxiv.org/html/2609.00365) · [Code Repository](https://github.com/OpenLAIR/dr-claw)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/song2026dr.html) · [arXiv:2609.00365](https://arxiv.org/abs/2609.00365) · [PDF](https://arxiv.org/pdf/2609.00365.pdf) · [arXiv HTML](https://arxiv.org/html/2609.00365) · [Code Repository](https://github.com/OpenLAIR/dr-claw) · [Project Page](https://openlair.github.io/dr-claw/)
 
 **TL;DR:** Presents Dr. Claw, an open-source human-in-the-loop research workspace wrapping CLI coding-agent executors with persistent state objects, a reusable skill library, and multi-executor coordination for auditable, recoverable research.
 
@@ -408,16 +408,19 @@ As agents move from research prototypes to deployed tools, their capability incr
 Command-line coding agents (e.g., Claude Code, Gemini CLI) can already read and write files and sustain long sessions, yet end-to-end research still fragments across chat tools, IDEs, terminals, and writing environments, and the decisions that make it auditable are rarely preserved. We present Dr. Claw, an open-source workspace that wraps existing coding-agent executors in a controllable and auditable human-in-the-loop workflow rather than introducing another autonomous agent. Persistent state objects, a reusable skill library, and multi-executor coordination link human decisions to AI execution, turning planning, execution, and writing into one traceable, recoverable loop. We demonstrate Dr. Claw through an interactive three-view scenario and a failure-recovery walkthrough, and evaluate it against a bare command-line agent sharing the same backend executor, so the comparison contrasts the whole orchestration layer (task graph, state objects, and skill library) with the agent it wraps. Holding the executor fixed, Dr. Claw scores higher on research completeness while persisting an auditable, recoverable process trail. Demo access: repository https://github.com/OpenLAIR/dr-claw, released under AGPL-3.0 with GPL-3.0 upstream components.
 
 ```bibtex
-@article{song2026dr,
+@inproceedings{song2026dr,
   title={Dr. Claw: An AI Scientist Workspace for Vibe Research},
   author={Dingjie Song and Hanrong Zhang and Dawei Liu and Yixin Liu and Zongxia Li and Zhengqing Yuan and Siqi Zhang and Henry Peng Zou and Zhiling Yan and Yuxuan Zhang and Yanfang Ye and Philip S. Yu and Lichao Sun},
-  journal={arXiv preprint arXiv:2609.00365},
+  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: System Demonstrations},
+  pages={868--879},
   year={2026},
   eprint={2609.00365},
   archivePrefix={arXiv},
   primaryClass={cs.AI},
   doi={10.18653/2026.emnlp-demos.82},
-  url={https://arxiv.org/abs/2609.00365}
+  url={https://aclanthology.org/2026.emnlp-demos.82/},
+  address={Budapest, Hungary},
+  publisher={Association for Computational Linguistics}
 }
 ```
 
@@ -469,7 +472,7 @@ Many important forms of human learning begin with a vague goal, such as "become 
 - **DOI:** [`10.48550/arxiv.2608.31100`](https://doi.org/10.48550/arxiv.2608.31100)
 - **Topics:** [Agent Benchmarks](./agent-benchmarks.md), [Self-Evolving Agents](./self-evolving-agents.md)
 - **Keywords:** `self-testing`, `self-judging`, `self-improvement`, `interactive text games`, `experience utilization`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/shi2026s3gym.html) · [arXiv:2608.31100](https://arxiv.org/abs/2608.31100) · [PDF](https://arxiv.org/pdf/2608.31100.pdf) · [arXiv HTML](https://arxiv.org/html/2608.31100)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/shi2026s3gym.html) · [arXiv:2608.31100](https://arxiv.org/abs/2608.31100) · [PDF](https://arxiv.org/pdf/2608.31100.pdf) · [arXiv HTML](https://arxiv.org/html/2608.31100) · [Project Page](https://self-developing-agents.github.io/)
 
 **TL;DR:** Introduces S3Gym, an interactive benchmark across seven text-based games with executable verifiers diagnosing how effectively LLMs convert self-testing and self-judging into held-out self-improvement via ICL, memory, or training.
 
@@ -504,7 +507,7 @@ Large language models (LLMs) increasingly interact with external environments an
 - **DOI:** [`10.18653/2026.emnlp-main.612`](https://doi.org/10.18653/2026.emnlp-main.612)
 - **Topics:** [GUI & Web Agents](./gui-web-agents.md), [Self-Evolving Agents](./self-evolving-agents.md), [Post-Training & Reasoning](./post-training-reasoning.md)
 - **Keywords:** `browser world model`, `web code generation`, `VLM self-improvement`, `interaction contracts`, `certified SFT`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wu2026webworld.html) · [arXiv:2608.30530](https://arxiv.org/abs/2608.30530) · [PDF](https://arxiv.org/pdf/2608.30530.pdf) · [arXiv HTML](https://arxiv.org/html/2608.30530)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wu2026webworld.html) · [arXiv:2608.30530](https://arxiv.org/abs/2608.30530) · [PDF](https://arxiv.org/pdf/2608.30530.pdf) · [arXiv HTML](https://arxiv.org/html/2608.30530) · [Project Page](https://huggingface.co/collections/Multilingual-Multimodal-NLP/webworld)
 
 **TL;DR:** Presents WebWorld, a self-improvement interface that uses an executable browser as a deterministic world model to verify typed interaction contracts and admit only certified interactive HTML transitions into SFT supervision.
 
@@ -513,16 +516,19 @@ Large language models (LLMs) increasingly interact with external environments an
 VLM-driven self-improvement of web code has a structural flaw: the model that proposes the repair is the model that judges it, and visual plausibility under that judge is a poor proxy for whether the page actually works. What the loop is missing is a counterparty the VLM cannot fool, and the browser already is that counterparty: a deterministic, executable simulator of how an HTML artifact behaves under user actions, and in everything but name a world model for web code. We present WebWorld, the interface that lets a VLM prior interact with this browser-as-world-model autonomously and decides which interactions become supervision. Each round, the VLM emits a critique that the planner compiles into a typed interaction contract; the browser re-executes the candidate and issues an acceptance certificate only when both target progress and preservation of every previously verified capability hold; certified transitions accumulate as a quality ratchet that is the only thing the SFT export ever sees. Under matched training, WebWorld-27B improves Raw-27B by 5.3 points on HTMLBench-400 and 14.9 points on MiniAppBench-Val, and reaches the level of strong frontier systems such as Kimi-K2.6 and GPT-5.4 on interactive HTML generation. Equal-size ablations show that browser-backed admission carries the gain: without the certificate, the matched 9B lift nearly disappears.
 
 ```bibtex
-@article{wu2026webworld,
+@inproceedings{wu2026webworld,
   title={WebWorld: The Browser as a World Model for Self-Improving Web Code},
   author={Jiajun Wu and Jian Yang and Yaxin Du and Wei Zhang and Haowen Wang and Junhang Cheng and Yuxuan Zhang and Tuney Zheng and Xianglong Liu and Ming Zhou},
-  journal={arXiv preprint arXiv:2608.30530},
+  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
+  pages={14080--14102},
   year={2026},
   eprint={2608.30530},
   archivePrefix={arXiv},
   primaryClass={cs.CL},
   doi={10.18653/2026.emnlp-main.612},
-  url={https://arxiv.org/abs/2608.30530}
+  url={https://aclanthology.org/2026.emnlp-main.612/},
+  address={Budapest, Hungary},
+  publisher={Association for Computational Linguistics}
 }
 ```
 
@@ -574,7 +580,7 @@ Understanding tens-of-minutes surgical videos requires long-horizon temporal rea
 - **DOI:** [`10.48550/arxiv.2607.12463`](https://doi.org/10.48550/arxiv.2607.12463)
 - **Topics:** [Post-Training & Reasoning](./post-training-reasoning.md), [Self-Evolving Agents](./self-evolving-agents.md)
 - **Keywords:** `coding agents`, `mid-training`, `fill-in-the-middle`, `program dependency graph`, `capability preservation`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wang2026function.html) · [arXiv:2607.12463](https://arxiv.org/abs/2607.12463) · [PDF](https://arxiv.org/pdf/2607.12463.pdf) · [arXiv HTML](https://arxiv.org/html/2607.12463)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wang2026function.html) · [arXiv:2607.12463](https://arxiv.org/abs/2607.12463) · [PDF](https://arxiv.org/pdf/2607.12463.pdf) · [arXiv HTML](https://arxiv.org/html/2607.12463) · [Code Repository](https://github.com/TIGER-AI-Lab/FIM-Midtraining)
 
 **TL;DR:** Introduces function-aware fill-in-the-middle (FIM) mid-training using program dependency graph masking on 2.6B tokens of repository code to boost SWE-bench coding-agent performance while curbing post-training capability erosion.
 
@@ -608,7 +614,7 @@ Coding agents must integrate external tool returns into ongoing reasoning - a ca
 - **DOI:** [`10.52202/087202-0626`](https://doi.org/10.52202/087202-0626)
 - **Topics:** [Self-Evolving Agents](./self-evolving-agents.md), [Post-Training & Reasoning](./post-training-reasoning.md), [Multimodal Video & Image](./multimodal-video-image.md)
 - **Keywords:** `agentic reward modeling`, `instruction-guided image editing`, `few-shot preference learning`, `context evolution`, `COLM 2026`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhangrewardharness.html) · [OpenReview](https://openreview.net/forum?id=tXv4YSeA2j) · [PDF](https://openreview.net/pdf?id=tXv4YSeA2j) · [Project Page](https://rewardharness.com/)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhangrewardharness.html) · [OpenReview](https://openreview.net/forum?id=tXv4YSeA2j) · [PDF](https://openreview.net/pdf?id=tXv4YSeA2j) · [Code Repository](https://github.com/TIGER-AI-Lab/RewardHarness) · [Project Page](https://rewardharness.com/)
 
 **TL;DR:** Presents the COLM 2026 publication of RewardHarness, a self-evolving agentic reward framework that reframes reward modeling as context evolution to learn human preferences for instruction-guided image editing from only 100 demonstrations.
 
@@ -620,10 +626,12 @@ Aligning generative models with human preferences remains a central challenge. W
 @inproceedings{zhangrewardharness,
   title={RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations},
   author={Yuxuan Zhang and Cong Wei and Penghui Du and Bo Li and Huaisong Zhang and Songcheng Cai and Yubo Wang and Dongfu Jiang and Yuyu Zhang and Changqian Yu and Ping Nie and Wenhu Chen and Kelsey R Allen},
-  booktitle={Third Conference on Language Modeling},
+  booktitle={Third Annual Conference on Language Modeling (COLM 2026)},
+  pages={18849--18866},
   year={2026},
   doi={10.52202/087202-0626},
-  url={https://openreview.net/forum?id=tXv4YSeA2j}
+  url={https://doi.org/10.52202/087202-0626},
+  publisher={COLM (Conference on Language Modeling)}
 }
 ```
 
@@ -640,7 +648,7 @@ Aligning generative models with human preferences remains a central challenge. W
 - **DOI:** [`10.18653/2026.emnlp-main.1118`](https://doi.org/10.18653/2026.emnlp-main.1118)
 - **Topics:** [Self-Evolving Agents](./self-evolving-agents.md)
 - **Keywords:** `open-world self-evolution`, `skill synthesis`, `self-built verifiers`, `zero target supervision`, `transferable skills`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/yan2026openskill.html) · [arXiv:2606.06741](https://arxiv.org/abs/2606.06741) · [PDF](https://arxiv.org/pdf/2606.06741.pdf) · [arXiv HTML](https://arxiv.org/html/2606.06741) · [Code Repository](https://github.com/OpenLAIR/OpenSkill)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/yan2026openskill.html) · [arXiv:2606.06741](https://arxiv.org/abs/2606.06741) · [PDF](https://arxiv.org/pdf/2606.06741.pdf) · [arXiv HTML](https://arxiv.org/html/2606.06741) · [Code Repository](https://github.com/OpenLAIR/OpenSkill) · [Project Page](https://openlair.github.io/openskill/)
 
 **TL;DR:** Presents OpenSkill, an open-world self-evolution framework that extracts grounded knowledge and verification anchors from docs, repos, and the web to synthesize and refine transferable agent skills without target-task supervision.
 
@@ -649,16 +657,19 @@ Aligning generative models with human preferences remains a central challenge. W
 Self-evolving agents requires adaptation after deployment, but existing approaches assume a usable learning loop, such as curated skills, successful trajectories, or verifier signals. Real open-world deployments may provide none of these, offering only a task prompt. In this work, we study open-world self-evolution, where an agent must build both its skills and its own verification signals from scratch, using open-world resources but no target-task supervision. We propose OpenSkill, a framework that bootstraps this loop: it acquires grounded knowledge and verification anchors from documentation, repositories, and the web, synthesizes them into transferable skills, and refines those skills against self-built virtual tasks grounded in the anchors rather than in target answers. The open world thus supplies both the knowledge to be learned and a supervision-independent practice environment, with target-task supervision reserved for final evaluation. Across three benchmarks and two target agents, OpenSkill attains the best automated pass rate while satisfying the no-supervision constraint. Analysis shows its skills transfer across models without model-specific adaptation, and its self-built verifier aligns with ground-truth outcomes despite never accessing them.
 
 ```bibtex
-@article{yan2026openskill,
+@inproceedings{yan2026openskill,
   title={OpenSkill: Open-World Self-Evolution for LLM Agents},
   author={Zhiling Yan and Dingjie Song and Hanrong Zhang and Wei Liang and Yuxuan Zhang and Yutong Dai and Lifang He and Philip S. Yu and Ran Xu and Xiang Li and Lichao Sun},
-  journal={arXiv preprint arXiv:2606.06741},
+  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
+  pages={25602--25618},
   year={2026},
   eprint={2606.06741},
   archivePrefix={arXiv},
   primaryClass={cs.AI},
   doi={10.18653/2026.emnlp-main.1118},
-  url={https://arxiv.org/abs/2606.06741}
+  url={https://aclanthology.org/2026.emnlp-main.1118/},
+  address={Budapest, Hungary},
+  publisher={Association for Computational Linguistics}
 }
 ```
 
@@ -675,7 +686,7 @@ Self-evolving agents requires adaptation after deployment, but existing approach
 - **DOI:** [`10.48550/arxiv.2605.08703`](https://doi.org/10.48550/arxiv.2605.08703)
 - **Topics:** [Self-Evolving Agents](./self-evolving-agents.md), [Post-Training & Reasoning](./post-training-reasoning.md), [Multimodal Video & Image](./multimodal-video-image.md)
 - **Keywords:** `agentic reward modeling`, `context evolution`, `instruction-guided image editing`, `FlowGRPO`, `few-shot preference alignment`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026rewardharness.html) · [arXiv:2605.08703](https://arxiv.org/abs/2605.08703) · [PDF](https://arxiv.org/pdf/2605.08703.pdf) · [arXiv HTML](https://arxiv.org/html/2605.08703) · [Project Page](https://rewardharness.com)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026rewardharness.html) · [arXiv:2605.08703](https://arxiv.org/abs/2605.08703) · [PDF](https://arxiv.org/pdf/2605.08703.pdf) · [arXiv HTML](https://arxiv.org/html/2605.08703) · [Code Repository](https://github.com/TIGER-AI-Lab/RewardHarness) · [Project Page](https://rewardharness.com)
 
 **TL;DR:** Presents RewardHarness, a training-free self-evolving agentic reward framework that iteratively refines a tool-and-skill library from as few as 100 preference demonstrations to evaluate and RL-align instruction-guided image editing.
 

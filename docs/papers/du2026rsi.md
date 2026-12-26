@@ -7,7 +7,10 @@
 - **arXiv:** https://arxiv.org/abs/2609.35561
 - **DOI:** https://doi.org/10.48550/arxiv.2609.35561
 - **PDF:** https://arxiv.org/pdf/2609.35561.pdf
+- **Source Code:** https://github.com/DorothyDUUU/RSI-Master
 - **Canonical HTML:** https://yuxuan.world/citation/papers/du2026rsi.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/du2026rsi.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/du2026rsi.json
 - **Topics:** Self-Evolving Agents & Agent Harnesses, Post-Training, Reward Modeling & Reasoning, Scientific AI, Peer Review & Academic Workflows
 
 ## Abstract

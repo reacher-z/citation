@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "Cite individual papers using their original entries in CITEME.bib. Cite this dataset when referring to the catalog as a whole."
+type: dataset
+title: "Yuxuan Zhang Research Bibliography and Citation Catalog"
+version: "2026.12.26"
+date-released: "2026-12-26"
+abstract: >-
+  Yuxuan Zhang curates 50 publications on agents, benchmarks, multimodal
+  learning, retrieval and scientific AI. This dataset contains the original
+  BibTeX entries, 50 abstracts, 49 DOI identifiers and 48 arXiv identifiers.
+  Search tools and MCP servers are distributed under the MIT license.
+authors:
+  - family-names: "Zhang"
+    given-names: "Yuxuan"
+    alias: "reacher-z"
+    orcid: "https://orcid.org/0009-0001-6983-5044"
+    affiliation: "University of British Columbia (UBC)"
+    website: "https://yuxuan.world"
+repository-code: "https://github.com/reacher-z/citation"
+url: "https://yuxuan.world/citation/"
+repository-artifact: "https://huggingface.co/datasets/AgPerry/agentic-ai-citations"
+license: CC0-1.0
+keywords:
+  - "agentic AI"
+  - "AI agents"
+  - "benchmarks"
+  - "LLM benchmarks"
+  - "self-evolving agents"
+  - "agent harness"
+  - "GUI agents"
+  - "computer-use agents"
+  - "multimodal evaluation"
+  - "post-training"
+  - "citation dataset"
+  - "bibliography"
+  - "BibTeX"
+  - "llms.txt"
+  - "MCP"
+  - "open science"

@@ -5,10 +5,15 @@
 - **Date:** 2026-04-09
 - **Venue:** Findings of EMNLP 2026
 - **arXiv:** https://arxiv.org/abs/2604.08523
+- **Published version:** https://aclanthology.org/2026.findings-emnlp.447/
+- **Pages:** 9386–9408
 - **DOI:** https://doi.org/10.18653/2026.findings-emnlp.447
 - **PDF:** https://arxiv.org/pdf/2604.08523.pdf
 - **Project Page:** https://claw-bench.com
+- **Source Code:** https://github.com/TIGER-AI-Lab/ClawBench
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zhang2026clawbench.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/zhang2026clawbench.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/zhang2026clawbench.json
 - **Topics:** Agent Benchmarks & Real-World Evaluation, GUI, Browser & Web Agent Environments
 
 ## Abstract
@@ -29,15 +34,18 @@ AI agents may be able to assist with emails and documents, but can they reliably
 ## Enriched BibTeX
 
 ```bibtex
-@article{zhang2026clawbench,
+@inproceedings{zhang2026clawbench,
   title={ClawBench: Can AI Agents Complete Everyday Online Tasks?},
   author={Yuxuan Zhang and Yubo Wang and Yipeng Zhu and Penghui Du and Junwen Miao and Xuan Lu and Zhuofeng Li and Xingwei Qu and Zhengkang Guo and Yuanzhe Shen and Dingjie Song and Han Zhou and Tuney Zheng and Xian Wu and Hao Yu and Songcheng Cai and Yi Lu and Yunzhuo Hao and Minyi Lei and Liang Chen and Kai Zou and Huifeng Yin and Wendong Xu and Dongfu Jiang and Ping Nie and Jiaheng Liu and Wenhu Chen and Kelsey R. Allen},
-  journal={arXiv preprint arXiv:2604.08523},
+  booktitle={Findings of the Association for Computational Linguistics: EMNLP 2026},
+  pages={9386--9408},
   year={2026},
   eprint={2604.08523},
   archivePrefix={arXiv},
   primaryClass={cs.CL},
   doi={10.18653/2026.findings-emnlp.447},
-  url={https://arxiv.org/abs/2604.08523}
+  url={https://aclanthology.org/2026.findings-emnlp.447/},
+  address={Budapest, Hungary},
+  publisher={Association for Computational Linguistics}
 }
 ```

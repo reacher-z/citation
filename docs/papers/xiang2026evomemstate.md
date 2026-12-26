@@ -5,10 +5,12 @@
 - **Date:** 2026-11-02
 - **Venue:** arXiv preprint arXiv:2611.03743
 - **arXiv:** https://arxiv.org/abs/2611.03743
-- **DOI:** https://doi.org/10.20944/preprints202611.0407.v1
+- **DOI:** https://doi.org/10.48550/arXiv.2611.03743
 - **PDF:** https://arxiv.org/pdf/2611.03743.pdf
 - **Source Code:** https://github.com/XMUDeepLIT/EvoMemState
 - **Canonical HTML:** https://yuxuan.world/citation/papers/xiang2026evomemstate.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/xiang2026evomemstate.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/xiang2026evomemstate.json
 - **Topics:** Retrieval, Embeddings, Agent Memory & Data Curation, Self-Evolving Agents & Agent Harnesses
 
 ## Abstract
@@ -37,7 +39,7 @@ Long-term memory enables large language model (LLM) agents to provide continuous
   eprint={2611.03743},
   archivePrefix={arXiv},
   primaryClass={cs.IR},
-  doi={10.20944/preprints202611.0407.v1},
+  doi={10.48550/arXiv.2611.03743},
   url={https://arxiv.org/abs/2611.03743}
 }
 ```

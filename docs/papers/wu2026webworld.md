@@ -5,9 +5,14 @@
 - **Date:** 2026-08-31
 - **Venue:** EMNLP 2026
 - **arXiv:** https://arxiv.org/abs/2608.30530
+- **Published version:** https://aclanthology.org/2026.emnlp-main.612/
+- **Pages:** 14080–14102
 - **DOI:** https://doi.org/10.18653/2026.emnlp-main.612
 - **PDF:** https://arxiv.org/pdf/2608.30530.pdf
+- **Project Page:** https://huggingface.co/collections/Multilingual-Multimodal-NLP/webworld
 - **Canonical HTML:** https://yuxuan.world/citation/papers/wu2026webworld.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/wu2026webworld.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/wu2026webworld.json
 - **Topics:** GUI, Browser & Web Agent Environments, Self-Evolving Agents & Agent Harnesses, Post-Training, Reward Modeling & Reasoning
 
 ## Abstract
@@ -28,15 +33,18 @@ VLM-driven self-improvement of web code has a structural flaw: the model that pr
 ## Enriched BibTeX
 
 ```bibtex
-@article{wu2026webworld,
+@inproceedings{wu2026webworld,
   title={WebWorld: The Browser as a World Model for Self-Improving Web Code},
   author={Jiajun Wu and Jian Yang and Yaxin Du and Wei Zhang and Haowen Wang and Junhang Cheng and Yuxuan Zhang and Tuney Zheng and Xianglong Liu and Ming Zhou},
-  journal={arXiv preprint arXiv:2608.30530},
+  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
+  pages={14080--14102},
   year={2026},
   eprint={2608.30530},
   archivePrefix={arXiv},
   primaryClass={cs.CL},
   doi={10.18653/2026.emnlp-main.612},
-  url={https://arxiv.org/abs/2608.30530}
+  url={https://aclanthology.org/2026.emnlp-main.612/},
+  address={Budapest, Hungary},
+  publisher={Association for Computational Linguistics}
 }
 ```

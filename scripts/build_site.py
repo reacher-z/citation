@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import hashlib
 import html
 import json
 import re
@@ -25,6 +26,21 @@ import xml.etree.ElementTree as ET
 
 SITE_URL = "https://yuxuan.world/citation"
 REPO_URL = "https://github.com/reacher-z/citation"
+HF_DATASET = "https://huggingface.co/datasets/AgPerry/agentic-ai-citations"
+DATA_LICENSE = "https://creativecommons.org/publicdomain/zero/1.0/"
+DISTRIBUTIONS = (
+    ("CITEME.bib", "Original BibTeX", "application/x-bibtex"),
+    ("cleaned.bib", "Enriched BibTeX", "application/x-bibtex"),
+    ("api/v1/papers.json", "Paper metadata", "application/json"),
+    ("papers.jsonl", "One paper per line", "application/x-ndjson"),
+    ("exports/papers.csv", "CSV table", "text/csv"),
+    ("exports/papers.csl.json", "CSL-JSON", "application/vnd.citationstyles.csl+json"),
+    ("exports/papers.ris", "RIS", "application/x-research-info-systems"),
+    ("exports/papers.yaml", "YAML", "application/yaml"),
+    ("papers.sqlite", "SQLite full-text index", "application/vnd.sqlite3"),
+    ("llms-full.txt", "Single-file Markdown catalog", "text/plain"),
+)
+
 
 AUTHOR_PROFILE = {
     "name": "Yuxuan Zhang",
@@ -330,17 +346,9 @@ def highlight_authors_html(authors: list[str], has_et_al: bool = False, limit: i
     if not authors:
         return '<span class="muted">Authors listed in BibTeX</span>'
 
-    display = authors
-    truncated_count = 0
-    if limit is not None and len(authors) > limit:
-        # Always keep Yuxuan Zhang visible even when truncated on cards
-        primary_idx = next((i for i, a in enumerate(authors) if is_primary_author(a)), None)
-        if primary_idx is not None and primary_idx >= limit:
-            display = authors[: limit - 1] + [authors[primary_idx]]
-            truncated_count = len(authors) - len(display)
-        else:
-            display = authors[:limit]
-            truncated_count = len(authors) - limit
+    # A shortened byline must keep the published author order.
+    display = authors[:limit] if limit is not None else authors
+    truncated_count = len(authors) - len(display)
 
     rendered: list[str] = []
     for name in display:
@@ -764,13 +772,14 @@ def normalize_paper(
 
     # Determine Google Scholar venue tag type (conference vs journal)
     is_conference = (
-        entry_type in {"inproceedings", "conference", "proceedings"}
+        raw.get("publication_type") == "inproceedings"
+        or entry_type in {"inproceedings", "conference", "proceedings"}
         or str(raw.get("venue_type") or "").lower() == "conference"
     )
     conference_title = ""
     journal_title = ""
     if is_conference:
-        conference_title = str(raw.get("conference_title") or venue_bib or venue_display).strip()
+        conference_title = str(raw.get("booktitle") or raw.get("conference_title") or venue_bib or venue_display).strip()
     else:
         journal_title = str(raw.get("journal_title") or journal_ref or venue_bib).strip()
 
@@ -819,7 +828,7 @@ def normalize_paper(
             continue
         if ("github.com" in host or "gitlab.com" in host) and not code_url:
             code_url = u
-        elif "huggingface.co" in host and not hf_url:
+        elif "huggingface.co" in host and not hf_url and u != project_url:
             hf_url = u
         elif not project_url and "github.com" not in host and "huggingface.co" not in host:
             project_url = u
@@ -867,10 +876,24 @@ def normalize_paper(
     bibtex_raw = str(raw.get("bibtex_raw") or raw.get("bibtex") or "").strip()
     pages = str(raw.get("pages") or "").strip()
     volume = str(raw.get("volume") or "").strip()
-    organization = str(raw.get("organization") or raw.get("publisher") or "").strip()
+    organization = str(raw.get("publisher") or raw.get("organization") or "").strip()
+    source_host = urlparse(abs_url).hostname or ""
+    source_label = {
+        "arxiv.org": "arXiv",
+        "openreview.net": "OpenReview",
+        "proceedings.iclr.cc": "ICLR Proceedings",
+    }.get(source_host, "Paper")
+    publication_url = sanitize_url(str(raw.get("paper_url") or abs_url))
 
     paper: dict[str, Any] = {
         "index": int(raw.get("index") or idx_fallback),
+        "title_bib": raw.get("title_bib") or title,
+        "publication_type": raw.get("publication_type") or entry_type,
+        "publication_url": publication_url,
+        "source_label": source_label,
+        "related_doi": raw.get("related_doi") or "",
+        "arxiv_version": raw.get("arxiv_version") or "",
+        "metadata_source": raw.get("metadata_source") or abs_url,
         "citekey": citekey,
         "entry_type": entry_type,
         "title": title,
@@ -973,11 +996,8 @@ def normalize_paper(
             for u in [
                 abs_url,
                 html_url,
-                project_url,
-                code_url,
-                hf_url,
+                publication_url,
                 f"https://doi.org/{doi}" if doi else "",
-                *extra_urls,
             ]
             if u
         ]
@@ -1169,7 +1189,7 @@ a:hover {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding: 0.85rem 0;
+  padding-block: 0.85rem;
   flex-wrap: wrap;
 }
 
@@ -1491,6 +1511,13 @@ a:hover {
 }
 
 @media (max-width: 520px) {
+  .site-header { position: static; }
+  .header-inner { gap: 0.55rem; }
+  .site-nav { gap: 0.5rem 0.85rem; font-size: 0.84rem; }
+  .hero { padding: 1.7rem 0; }
+  .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+  .stat-card { padding: 0.72rem; }
+  .stat-card:last-child { grid-column: 1 / -1; }
   .filter-bar {
     grid-template-columns: 1fr;
   }
@@ -2146,7 +2173,7 @@ def render_paper_card(
 
     actions = [f'<a class="btn btn-sm btn-primary" href="{paper_href}">Details &amp; BibTeX</a>']
     if paper["abs_url"]:
-        actions.append(f'<a class="btn btn-sm" href="{esc(paper["abs_url"])}" rel="noopener">arXiv</a>')
+        actions.append(f'<a class="btn btn-sm" href="{esc(paper["abs_url"])}" rel="noopener">{esc(paper["source_label"])}</a>')
     if paper["pdf_url"]:
         actions.append(f'<a class="btn btn-sm" href="{esc(paper["pdf_url"])}" rel="noopener">PDF</a>')
     if paper["project_url"]:
@@ -2162,6 +2189,13 @@ def render_paper_card(
         [
             paper["citekey"],
             paper["title"],
+            paper["title_bib"],
+            paper["doi"],
+            paper["related_doi"],
+            paper["abs_url"],
+            paper["publication_url"],
+            paper["portal_url"],
+            " ".join(paper["keywords"]),
             " ".join(paper["authors"]),
             paper["venue_display"],
             paper["venue_bib"],
@@ -2203,24 +2237,19 @@ def render_paper_card(
 # ---------------------------------------------------------------------------
 
 
-def generate_index_html(
+def catalog_graph(
     papers: list[dict[str, Any]],
     topics_ordered: list[dict[str, Any]],
-    topic_meta: dict[str, dict[str, str]],
     base_url: str,
     generated_date: str,
-) -> str:
+) -> dict[str, Any]:
     canonical = f"{base_url}/"
     years = sorted({p["year"] for p in papers if p["year"]}, reverse=True)
     year_span = f"{min(years)}–{max(years)}" if years else "2021–2026"
-    arxiv_count = sum(1 for p in papers if p["arxiv_id"])
-    with_code_or_proj = sum(1 for p in papers if p["code_url"] or p["project_url"])
-
     title = f"{AUTHOR_PROFILE['name']} — Research Publications & Citation Index"
     description = (
-        f"Complete machine-readable research publication portal and canonical BibTeX catalog for "
-        f"{AUTHOR_PROFILE['name']} ({len(papers)} papers, {year_span}) across {len(topics_ordered)} research themes, "
-        f"with verified abstracts, Google Scholar metadata, Schema.org JSON-LD, Atom feed, and LLM-ready corpora."
+        f"{AUTHOR_PROFILE['name']} curates {len(papers)} AI papers ({year_span}) on agents, "
+        "benchmarks, multimodal learning and retrieval. Search abstracts and download citations."
     )
 
     # Schema.org @graph (WebSite + DataCatalog + Dataset + Person)
@@ -2267,11 +2296,10 @@ def generate_index_html(
                 "@type": "Dataset",
                 "@id": f"{base_url}/#dataset",
                 "name": f"{AUTHOR_PROFILE['name']} BibTeX & Scholarly Metadata Dataset",
-                "description": (
-                    f"Structured bibliographic records, verified arXiv abstracts, topic taxonomies, "
-                    f"and canonical BibTeX entries for {len(papers)} research papers by {AUTHOR_PROFILE['name']}."
-                ),
+                "description": description,
                 "url": canonical,
+                "sameAs": [HF_DATASET, REPO_URL],
+                "license": DATA_LICENSE,
                 "version": generated_date,
                 "dateModified": generated_date,
                 "inLanguage": "en",
@@ -2282,38 +2310,40 @@ def generate_index_html(
                 "distribution": [
                     {
                         "@type": "DataDownload",
-                        "name": "Canonical BibTeX Bibliography (CITEME.bib)",
-                        "encodingFormat": "application/x-bibtex",
-                        "contentUrl": f"{base_url}/CITEME.bib",
-                    },
-                    {
-                        "@type": "DataDownload",
-                        "name": "Structured Papers Metadata JSON (api/v1/papers.json)",
-                        "encodingFormat": "application/json",
-                        "contentUrl": f"{base_url}/api/v1/papers.json",
-                    },
-                    {
-                        "@type": "DataDownload",
-                        "name": "LLM-Ready Full Publication Corpus (llms-full.txt)",
-                        "encodingFormat": "text/plain",
-                        "contentUrl": f"{base_url}/llms-full.txt",
-                    },
-                    {
-                        "@type": "DataDownload",
-                        "name": "LLM Index Directory (llms.txt)",
-                        "encodingFormat": "text/plain",
-                        "contentUrl": f"{base_url}/llms.txt",
-                    },
-                    {
-                        "@type": "DataDownload",
-                        "name": "Atom 1.0 Syndication Feed (feed.xml)",
-                        "encodingFormat": "application/atom+xml",
-                        "contentUrl": f"{base_url}/feed.xml",
-                    },
-                ],
+                        "name": name,
+                        "encodingFormat": media_type,
+                        "contentUrl": f"{base_url}/{path}",
+                    }
+                    for path, name, media_type in DISTRIBUTIONS
+                ] + [{
+                    "@type": "DataDownload",
+                    "name": "Hugging Face Parquet",
+                    "encodingFormat": "application/vnd.apache.parquet",
+                    "contentUrl": f"{HF_DATASET}/resolve/main/data/train.parquet",
+                }],
             },
         ],
     }
+    return json_ld
+
+
+def generate_index_html(
+    papers: list[dict[str, Any]],
+    topics_ordered: list[dict[str, Any]],
+    topic_meta: dict[str, dict[str, str]],
+    base_url: str,
+    generated_date: str,
+) -> str:
+    canonical = f"{base_url}/"
+    years = sorted({p["year"] for p in papers if p["year"]}, reverse=True)
+    year_span = f"{min(years)}–{max(years)}" if years else "Undated"
+    doi_count = sum(1 for p in papers if p["doi"])
+    with_code = sum(1 for p in papers if p["code_url"])
+    with_project = sum(1 for p in papers if p["project_url"])
+    json_ld = catalog_graph(papers, topics_ordered, base_url, generated_date)
+    website = next(node for node in json_ld["@graph"] if node["@type"] == "WebSite")
+    title = website["name"]
+    description = website["description"]
 
     topic_cards_html = []
     for t in topics_ordered:
@@ -2393,6 +2423,9 @@ def generate_index_html(
 
   function applyFilters() {{
     var q = (qInput ? qInput.value : '').trim().toLowerCase();
+    q = q.replace(/^(?:doi:\\s*|https?:\\/\\/(?:dx\\.)?doi\\.org\\/)/, '');
+    var arxiv = q.match(/^(?:arxiv:\\s*|https?:\\/\\/arxiv\\.org\\/(?:abs|pdf|html)\\/|10\\.48550\\/arxiv\\.)([0-9]{{4}}\\.[0-9]{{4,5}})(?:v[0-9]+)?(?:\\.pdf)?$/);
+    if (arxiv) q = arxiv[1];
     var terms = q ? q.split(/\\s+/).filter(Boolean) : [];
     var topic = topicSel ? topicSel.value : '';
     var year = yearSel ? yearSel.value : '';
@@ -2471,6 +2504,10 @@ def generate_index_html(
   <link rel="canonical" href="{esc(canonical)}">
   <link rel="alternate" type="application/atom+xml" title="{esc(AUTHOR_PROFILE["name"])} Publications Atom Feed" href="feed.xml">
   <link rel="alternate" type="application/json" title="Structured Papers JSON API" href="api/v1/papers.json">
+  <link rel="alternate" type="application/x-bibtex" title="Original BibTeX" href="CITEME.bib">
+  <link rel="alternate" type="text/plain" title="Agent index" href="llms.txt">
+  <link rel="describedby" type="application/ld+json" href="dataset.jsonld">
+  <link rel="license" href="{DATA_LICENSE}">
   <link rel="stylesheet" href="style.css">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{esc(AUTHOR_PROFILE["name"])} Citation Index">
@@ -2490,17 +2527,18 @@ def generate_index_html(
 <main id="main-content">
   <section class="hero">
     <div class="container">
-      <p class="hero-eyebrow">Scholarly Archive &amp; Canonical BibTeX Catalog</p>
-      <h1>{esc(AUTHOR_PROFILE["name"])} — Research Publications &amp; Citation Index</h1>
+      <p class="hero-eyebrow">Research bibliography · {esc(year_span)}</p>
+      <h1>{esc(AUTHOR_PROFILE["name"])} — AI Research &amp; Citations</h1>
       <p class="hero-lead">
-        Verified publication portal, abstracts, and canonical BibTeX entries spanning self-evolving AI agents,
-        web &amp; computer-use benchmarks, multimodal generation rewards, LLM post-training, omni-modal retrieval,
-        and medical vision. Every paper has a dedicated static page with Google Scholar, Dublin Core, and Schema.org JSON-LD metadata.
+        Search {len(papers)} papers on AI agents, benchmarks, multimodal learning and retrieval.
+        Each record includes the full byline, abstract, source links and original BibTeX.
+        The collection also includes work by collaborators.
       </p>
       <div class="profile-links">
         <a class="btn btn-primary" href="CITEME.bib">Download CITEME.bib</a>
         <a class="btn" href="{esc(AUTHOR_PROFILE["url"])}" rel="noopener">yuxuan.world</a>
-        <a class="btn" href="{esc(AUTHOR_PROFILE["github"])}" rel="noopener">GitHub (@reacher-z)</a>
+        <a class="btn" href="{REPO_URL}" rel="noopener">GitHub</a>
+        <a class="btn" href="{HF_DATASET}" rel="noopener">Hugging Face dataset</a>
         <a class="btn" href="{esc(AUTHOR_PROFILE["twitter"])}" rel="noopener">X ({esc(AUTHOR_PROFILE["handle"])})</a>
       </div>
 
@@ -2510,33 +2548,42 @@ def generate_index_html(
           <div class="stat-label">Indexed Publications</div>
         </div>
         <div class="stat-card">
-          <div class="stat-value">{esc(year_span)}</div>
-          <div class="stat-label">Publication Span</div>
+          <div class="stat-value">{with_project}</div>
+          <div class="stat-label">Project Pages</div>
         </div>
         <div class="stat-card">
           <div class="stat-value">{len(topics_ordered)}</div>
           <div class="stat-label">Research Themes</div>
         </div>
         <div class="stat-card">
-          <div class="stat-value">{arxiv_count}</div>
-          <div class="stat-label">arXiv-Verified Abstracts</div>
+          <div class="stat-value">{doi_count}</div>
+          <div class="stat-label">Papers with DOIs</div>
         </div>
         <div class="stat-card">
-          <div class="stat-value">{with_code_or_proj}</div>
-          <div class="stat-label">Code &amp; Project Links</div>
+          <div class="stat-value">{with_code}</div>
+          <div class="stat-label">Papers with Code</div>
         </div>
       </div>
 
       <div class="endpoints-banner" role="region" aria-label="Machine-readable endpoints">
-        <p class="endpoints-title">Machine-Readable Endpoints</p>
+        <p class="endpoints-title">Download data and tools</p>
         <div class="endpoints-links">
           <a class="endpoint-pill" href="llms.txt">llms.txt</a>
           <a class="endpoint-pill" href="llms-full.txt">llms-full.txt</a>
-          <a class="endpoint-pill" href="api/v1/papers.json">api/v1/papers.json</a>
-          <a class="endpoint-pill" href="api/v1/topics.json">api/v1/topics.json</a>
-          <a class="endpoint-pill" href="CITEME.bib">CITEME.bib</a>
-          <a class="endpoint-pill" href="feed.xml">feed.xml</a>
-          <a class="endpoint-pill" href="sitemap.xml">sitemap.xml</a>
+          <a class="endpoint-pill" href="api/v1/papers.json">JSON API</a>
+          <a class="endpoint-pill" href="papers.jsonl">JSONL</a>
+          <a class="endpoint-pill" href="exports/papers.csv">CSV</a>
+          <a class="endpoint-pill" href="exports/papers.csl.json">CSL-JSON</a>
+          <a class="endpoint-pill" href="exports/papers.ris">RIS</a>
+          <a class="endpoint-pill" href="cleaned.bib">Enriched BibTeX</a>
+          <a class="endpoint-pill" href="papers.sqlite">SQLite</a>
+          <a class="endpoint-pill" href="{HF_DATASET}/resolve/main/data/train.parquet">Parquet</a>
+          <a class="endpoint-pill" href="CITATION.cff">Cite this catalog</a>
+          <a class="endpoint-pill" href="server.json">MCP manifest</a>
+          <a class="endpoint-pill" href="{REPO_URL}/releases/latest">Offline packages</a>
+          <a class="endpoint-pill" href="SHA256SUMS">Checksums</a>
+          <a class="endpoint-pill" href="dataset.jsonld">JSON-LD</a>
+          <a class="endpoint-pill" href="LICENSE-DATA">CC0 metadata</a>
         </div>
       </div>
     </div>
@@ -2750,9 +2797,11 @@ def generate_paper_html(
             "contentUrl": paper["pdf_url"],
             "encodingFormat": "application/pdf",
         }
-    if paper["venue_display"]:
+    if paper["pages"]:
+        scholarly_ld["pagination"] = paper["pages"].replace("--", "–")
+    if paper["conference_title"]:
         scholarly_ld["publication"] = {
-            "@type": "PublicationEvent" if paper["conference_title"] else "Periodical",
+            "@type": "PublicationEvent",
             "name": paper["venue_display"],
         }
 
@@ -2787,7 +2836,9 @@ def generate_paper_html(
     # Action buttons
     action_buttons: list[str] = []
     if paper["abs_url"]:
-        action_buttons.append(f'<a class="btn btn-primary" href="{esc(paper["abs_url"])}" rel="noopener">arXiv Abstract</a>')
+        action_buttons.append(f'<a class="btn btn-primary" href="{esc(paper["abs_url"])}" rel="noopener">{esc(paper["source_label"])}</a>')
+    if paper["publication_url"] and paper["publication_url"] != paper["abs_url"]:
+        action_buttons.append(f'<a class="btn" href="{esc(paper["publication_url"])}" rel="noopener">Published version</a>')
     if paper["pdf_url"]:
         action_buttons.append(f'<a class="btn" href="{esc(paper["pdf_url"])}" rel="noopener">Download PDF</a>')
     if paper["html_url"]:
@@ -2803,6 +2854,7 @@ def generate_paper_html(
         action_buttons.append(f'<a class="btn" href="{esc(extra)}" rel="noopener">{esc(host)}</a>')
     action_buttons.append(f'<a class="btn" href="{esc(paper["citekey"])}.md">Markdown (.md)</a>')
     action_buttons.append(f'<a class="btn" href="{esc(paper["citekey"])}.bib">BibTeX (.bib)</a>')
+    action_buttons.append(f'<a class="btn" href="../api/v1/papers/{esc(paper["citekey"])}.json">JSON</a>')
     action_buttons.append('<a class="btn" href="../CITEME.bib">Full CITEME.bib</a>')
 
     # Badges
@@ -2931,6 +2983,7 @@ def generate_paper_html(
   <meta name="description" content="{esc(paper["meta_description"])}">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
   <link rel="canonical" href="{esc(canonical)}">
+  <link rel="alternate" type="application/json" title="Paper metadata" href="../api/v1/papers/{esc(paper["citekey"])}.json">
   <link rel="alternate" type="text/markdown" title="Markdown version ({esc(paper["citekey"])}.md)" href="{esc(paper["citekey"])}.md">
   <link rel="alternate" type="application/x-bibtex" title="BibTeX entry ({esc(paper["citekey"])}.bib)" href="{esc(paper["citekey"])}.bib">
   <link rel="alternate" type="application/atom+xml" title="{esc(AUTHOR_PROFILE["name"])} Publications Atom Feed" href="../feed.xml">
@@ -3046,7 +3099,7 @@ def generate_topic_html(
     canonical = f"{base_url}/topics/{slug}.html"
     page_title = f"{topic['name']} — {AUTHOR_PROFILE['name']} Publications"
     description = (
-        f"{topic['description']} Browse {len(topic_papers)} publications by {AUTHOR_PROFILE['name']} "
+        f"{topic['description']} Browse {len(topic_papers)} publications curated by {AUTHOR_PROFILE['name']} "
         f"with verified abstracts, links, and BibTeX citations."
     ).strip()
 
@@ -3191,7 +3244,7 @@ def generate_topics_index_html(
     page_title = f"Research Topics — {AUTHOR_PROFILE['name']} Publications"
     description = (
         f"Explore {len(topics_ordered)} research themes covering {total_papers} publications "
-        f"by {AUTHOR_PROFILE['name']}."
+        f"curated by {AUTHOR_PROFILE['name']}."
     )
 
     collection_ld = {
@@ -3325,12 +3378,16 @@ def generate_sitemap_xml(
         add_url(f"{base_url}/topics/{t['slug']}.html", generated_date, "weekly", "0.8")
 
     for p in papers:
-        lastmod = p["updated_ymd"] or p["published_ymd"] or generated_date
+        # The catalog page was updated with this release, even for older publications.
+        lastmod = generated_date
         add_url(p["portal_url"], lastmod, "monthly", "0.9")
         add_url(f"{base_url}/papers/{p['citekey']}.md", lastmod, "monthly", "0.8")
         add_url(f"{base_url}/papers/{p['citekey']}.bib", lastmod, "monthly", "0.7")
+        add_url(f"{base_url}/api/v1/papers/{p['citekey']}.json", lastmod, "monthly", "0.7")
 
     # Machine-readable endpoints
+    for path in ("CITATION.cff", "dataset.jsonld", "papers.sqlite", "exports/papers.csv", ".well-known/mcp.json"):
+        add_url(f"{base_url}/{path}", generated_date, "monthly", "0.7")
     add_url(f"{base_url}/llms.txt", generated_date, "weekly", "0.9")
     add_url(f"{base_url}/.well-known/llms.txt", generated_date, "weekly", "0.8")
     add_url(f"{base_url}/.well-known/ai-citation.json", generated_date, "weekly", "0.8")
@@ -3364,7 +3421,7 @@ def generate_atom_feed(
     ET.SubElement(feed, "id").text = f"{base_url}/feed.xml"
     ET.SubElement(feed, "title").text = f"{AUTHOR_PROFILE['name']} — Research Publications & Citations"
     ET.SubElement(feed, "subtitle").text = (
-        f"Latest papers, verified abstracts, and canonical BibTeX entries by {AUTHOR_PROFILE['name']}."
+        f"Latest papers, verified abstracts, and canonical BibTeX entries curated by {AUTHOR_PROFILE['name']}."
     )
     ET.SubElement(feed, "link", rel="self", type="application/atom+xml", href=f"{base_url}/feed.xml")
     ET.SubElement(feed, "link", rel="alternate", type="text/html", href=f"{base_url}/")
@@ -3381,8 +3438,10 @@ def generate_atom_feed(
         ET.SubElement(entry, "id").text = p["portal_url"]
         ET.SubElement(entry, "title").text = p["title"]
         ET.SubElement(entry, "link", rel="alternate", type="text/html", href=p["portal_url"])
+        ET.SubElement(entry, "link", rel="alternate", type="application/x-bibtex", href=f"{base_url}/papers/{p['citekey']}.bib")
+        ET.SubElement(entry, "link", rel="alternate", type="application/json", href=f"{base_url}/api/v1/papers/{p['citekey']}.json")
         if p["abs_url"]:
-            ET.SubElement(entry, "link", rel="related", type="text/html", href=p["abs_url"], title="arXiv Abstract")
+            ET.SubElement(entry, "link", rel="related", type="text/html", href=p["abs_url"], title=p["source_label"])
         if p["pdf_url"]:
             ET.SubElement(entry, "link", rel="enclosure", type="application/pdf", href=p["pdf_url"], title="Paper PDF")
 
@@ -3407,7 +3466,7 @@ def generate_atom_feed(
 
         links_html = [f'<a href="{esc(p["portal_url"])}">Paper Page</a>']
         if p["abs_url"]:
-            links_html.append(f'<a href="{esc(p["abs_url"])}">arXiv</a>')
+            links_html.append(f'<a href="{esc(p["abs_url"])}">{esc(p["source_label"])}</a>')
         if p["pdf_url"]:
             links_html.append(f'<a href="{esc(p["pdf_url"])}">PDF</a>')
         if p["project_url"]:
@@ -3448,6 +3507,13 @@ def generate_api_papers_json(
                 "published": p["published_ymd"] or None,
                 "updated": p["updated_ymd"] or None,
                 "entry_type": p["entry_type"],
+                "publication_type": p["publication_type"],
+                "title_bib": p["title_bib"],
+                "pages": p["pages"] or None,
+                "publisher": p["organization"] or None,
+                "conference": p["conference_title"] or None,
+                "arxiv_version": p["arxiv_version"] or None,
+                "related_doi": p["related_doi"] or None,
                 "venue": p["venue_display"] or p["venue_bib"] or None,
                 "venue_bib": p["venue_bib"] or None,
                 "accepted_venue": p["accepted_venue"] or None,
@@ -3467,9 +3533,16 @@ def generate_api_papers_json(
                 "abstract": p["abstract"] or None,
                 "urls": {
                     "portal": p["portal_url"],
-                    "arxiv_abs": p["abs_url"] or None,
-                    "arxiv_pdf": p["pdf_url"] or None,
-                    "arxiv_html": p["html_url"] or None,
+                    "json": f"{base_url}/api/v1/papers/{p['citekey']}.json",
+                    "markdown": f"{base_url}/papers/{p['citekey']}.md",
+                    "bibtex": f"{base_url}/papers/{p['citekey']}.bib",
+                    "publication": p["publication_url"] or None,
+                    "metadata_source": p["metadata_source"] or None,
+                    "abstract": p["abs_url"] or None,
+                    "pdf": p["pdf_url"] or None,
+                    "arxiv_abs": p["abs_url"] if p["arxiv_id"] else None,
+                    "arxiv_pdf": p["pdf_url"] if p["arxiv_id"] else None,
+                    "arxiv_html": p["html_url"] if p["arxiv_id"] else None,
                     "project": p["project_url"] or None,
                     "code": p["code_url"] or None,
                     "huggingface": p["hf_url"] or None,
@@ -3488,6 +3561,11 @@ def generate_api_papers_json(
         "count": len(api_papers),
         "endpoints": {
             "papers": f"{base_url}/api/v1/papers.json",
+            "paper_template": f"{base_url}/api/v1/papers/{{citekey}}.json",
+            "discovery": f"{base_url}/.well-known/ai-citation.json",
+            "dataset": f"{base_url}/dataset.jsonld",
+            "huggingface": HF_DATASET,
+            "mcp": f"{base_url}/server.json",
             "topics": f"{base_url}/api/v1/topics.json",
             "bibtex": f"{base_url}/CITEME.bib",
             "llms_txt": f"{base_url}/llms.txt",
@@ -3650,6 +3728,9 @@ def build_site(
         encoding="utf-8",
     )
 
+    graph = catalog_graph(papers, topics_ordered, base_url, generated_date)
+    (output_dir / "dataset.jsonld").write_text(render_json_ld(graph) + "\n", encoding="utf-8")
+
     # 4. docs/papers/<citekey>.html, .md (llmstxt.org twin), and .bib (standalone BibTeX)
     for p in papers:
         html_out = generate_paper_html(p, papers, topic_meta, base_url, generated_date)
@@ -3664,6 +3745,12 @@ def build_site(
         ]
         if p["arxiv_id"]:
             md_lines.append(f"- **arXiv:** https://arxiv.org/abs/{p['arxiv_id']}")
+        elif p["abs_url"]:
+            md_lines.append(f"- **{p['source_label']}:** {p['abs_url']}")
+        if p["publication_url"] and p["publication_url"] != p["abs_url"]:
+            md_lines.append(f"- **Published version:** {p['publication_url']}")
+        if p["pages"]:
+            md_lines.append(f"- **Pages:** {p['pages'].replace('--', '–')}")
         if p["doi"]:
             md_lines.append(f"- **DOI:** https://doi.org/{p['doi']}")
         if p["pdf_url"]:
@@ -3673,6 +3760,8 @@ def build_site(
         if p["code_url"]:
             md_lines.append(f"- **Source Code:** {p['code_url']}")
         md_lines.append(f"- **Canonical HTML:** {p['portal_url']}")
+        md_lines.append(f"- **Original BibTeX:** {base_url}/papers/{p['citekey']}.bib")
+        md_lines.append(f"- **JSON:** {base_url}/api/v1/papers/{p['citekey']}.json")
         md_lines.append(f"- **Topics:** {', '.join(topic_meta[s]['name'] for s in p['topics'] if s in topic_meta)}")
         if p["abstract"]:
             md_lines.extend(["", "## Abstract", "", p["abstract"]])
@@ -3751,6 +3840,17 @@ def build_site(
         encoding="utf-8",
     )
 
+    records_dir = api_dir / "papers"
+    records_dir.mkdir(exist_ok=True)
+    records = {record["citekey"]: record for record in api_papers_payload["papers"]}
+    for stale in records_dir.glob("*.json"):
+        if stale.stem not in records:
+            stale.unlink()
+    for key, record in records.items():
+        (records_dir / f"{key}.json").write_text(
+            json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+        )
+
     api_topics_payload = generate_api_topics_json(topics_ordered, papers_by_topic, base_url, generated_ts)
     (api_dir / "topics.json").write_text(
         json.dumps(api_topics_payload, ensure_ascii=False, indent=2) + "\n",
@@ -3758,7 +3858,7 @@ def build_site(
     )
 
     copied_files: list[str] = []
-    for filename in ("CITEME.bib", "llms.txt", "llms-full.txt", "codemeta.json", "server.json", "LICENSE", "LICENSE-DATA"):
+    for filename in ("CITEME.bib", "CITATION.cff", "llms.txt", "llms-full.txt", "codemeta.json", "server.json", "LICENSE", "LICENSE-DATA"):
         src = repo_root / filename
         if src.exists() and src.is_file():
             shutil.copyfile(src, output_dir / filename)
@@ -3773,7 +3873,11 @@ def build_site(
     if ai_cit_src.exists():
         shutil.copyfile(ai_cit_src, well_known_dir / "ai-citation.json")
         copied_files.append(".well-known/ai-citation.json")
-    for src_rel, dst_name in (("data/papers.jsonl", "papers.jsonl"), ("data/cleaned.bib", "cleaned.bib")):
+    for src_rel, dst_name in (
+        ("data/papers.jsonl", "papers.jsonl"),
+        ("data/cleaned.bib", "cleaned.bib"),
+        ("data/papers.sqlite", "papers.sqlite"),
+    ):
         src = repo_root / src_rel
         if src.exists() and src.is_file():
             shutil.copyfile(src, output_dir / dst_name)
@@ -3786,6 +3890,16 @@ def build_site(
             if f.is_file():
                 shutil.copyfile(f, exports_dst / f.name)
                 copied_files.append(f"exports/{f.name}")
+
+    checksum_paths = {path for path, _, _ in DISTRIBUTIONS} | {
+        "dataset.jsonld", "CITATION.cff", "codemeta.json", "llms.txt", "server.json",
+        ".well-known/ai-citation.json", "api/v1/topics.json", "LICENSE", "LICENSE-DATA",
+    }
+    checksums = [
+        f"{hashlib.sha256((output_dir / path).read_bytes()).hexdigest()}  {path}\n"
+        for path in sorted(checksum_paths) if (output_dir / path).is_file()
+    ]
+    (output_dir / "SHA256SUMS").write_text("".join(checksums), encoding="utf-8")
 
     return {
         "data_source": str(data_path),

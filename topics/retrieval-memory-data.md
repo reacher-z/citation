@@ -16,18 +16,18 @@ Featured work introduces open training recipes for omni-modal any-to-any embeddi
 
 | # | Paper | Date / Year | Venue / arXiv | Links | Summary (TL;DR) |
 |---:|---|---|---|---|---|
-| 1 | **[Omni2Vec: From Omni-Modal Language Models to Unified Embeddings](#lu2026omni2vec)** (`lu2026omni2vec`) | 2026-12-06 | arXiv preprint arXiv:2612.09747 | [arXiv](https://arxiv.org/abs/2612.09747) · [PDF](https://arxiv.org/pdf/2612.09747.pdf) · [Code](https://github.com/EIT-NLP/Omni2Vec) · [Page](https://yuxuan.world/citation/papers/lu2026omni2vec.html) | Presents Omni2Vec, an open framework that transforms omni-modal language models into unified any-to-any multimodal embedding models using balanced exposure, source-homogeneous batching, and multi-positive contrastive learning. |
+| 1 | **[Omni2Vec: From Omni-Modal Language Models to Unified Embeddings](#lu2026omni2vec)** (`lu2026omni2vec`) | 2026-12-06 | arXiv preprint arXiv:2612.09747 | [arXiv](https://arxiv.org/abs/2612.09747) · [PDF](https://arxiv.org/pdf/2612.09747.pdf) · [Code](https://github.com/EIT-NLP/Omni2Vec) · [Project](https://lux-1997.github.io/omni2vec/) · [Page](https://yuxuan.world/citation/papers/lu2026omni2vec.html) | Presents Omni2Vec, an open framework that transforms omni-modal language models into unified any-to-any multimodal embedding models using balanced exposure, source-homogeneous batching, and multi-positive contrastive learning. |
 | 2 | **[EvoMemState: Evolving Memory State for Personal Agents](#xiang2026evomemstate)** (`xiang2026evomemstate`) | 2026-11-02 | arXiv preprint arXiv:2611.03743 | [arXiv](https://arxiv.org/abs/2611.03743) · [PDF](https://arxiv.org/pdf/2611.03743.pdf) · [Code](https://github.com/XMUDeepLIT/EvoMemState) · [Page](https://yuxuan.world/citation/papers/xiang2026evomemstate.html) | Introduces EvoMemState, a state-centric personal-agent memory framework that augments persistent facts with ontology-guided Relational States and RL-evolved Reasoning States to improve retrieval completeness and grounded responses. |
-| 3 | **[ReGE: Stronger Agents through Experience Synthesis](#liang2026rege)** (`liang2026rege`) | 2026-10-24 | arXiv preprint arXiv:2610.33861 | [arXiv](https://arxiv.org/abs/2610.33861) · [PDF](https://arxiv.org/pdf/2610.33861.pdf) · [Page](https://yuxuan.world/citation/papers/liang2026rege.html) | Introduces ReGE, a parameter-free framework whose ReGE-Syn coach synthesizes prior execution records and artifacts into compact, self-contained guidance that improves subsequent agent accuracy while substantially reducing token usage. |
+| 3 | **[ReGE: Stronger Agents through Experience Synthesis](#liang2026rege)** (`liang2026rege`) | 2026-10-24 | arXiv preprint arXiv:2610.33861 | [arXiv](https://arxiv.org/abs/2610.33861) · [PDF](https://arxiv.org/pdf/2610.33861.pdf) · [Code](https://github.com/TIGER-AI-Lab/ReGE) · [Project](https://tiger-ai-lab.github.io/ReGE/) · [Page](https://yuxuan.world/citation/papers/liang2026rege.html) | Introduces ReGE, a parameter-free framework whose ReGE-Syn coach synthesizes prior execution records and artifacts into compact, self-contained guidance that improves subsequent agent accuracy while substantially reducing token usage. |
 | 4 | **[Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization](#zhang2026self)** (`zhang2026self`) | 2026-09-28 | arXiv preprint arXiv:2609.34151 | [arXiv](https://arxiv.org/abs/2609.34151) · [PDF](https://arxiv.org/pdf/2609.34151.pdf) · [Page](https://yuxuan.world/citation/papers/zhang2026self.html) | Proposes LOTS (Likelihood-Only Tool Scoring), a parameter-free tool-space evolution method estimating each tool's contribution from counterfactual answer-likelihood changes to maintain persistent, transferable task-specific tool spaces. |
 | 5 | **[CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring](#lu2026comprank)** (`lu2026comprank`) | 2026-06-10 | arXiv preprint arXiv:2606.11700 | [arXiv](https://arxiv.org/abs/2606.11700) · [PDF](https://arxiv.org/pdf/2606.11700.pdf) · [Page](https://yuxuan.world/citation/papers/lu2026comprank.html) | Proposes CompRank, a token-efficient LLM reranking framework combining decoupled document states, segment-wise token compression, and decoding-free scoring to achieve 4.9x-9.5x speedup while retaining only 10.2% of document tokens. |
-| 6 | **[MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection](#wang2026mira)** (`wang2026mira`) | 2026-05-28 | arXiv preprint arXiv:2605.30288 | [arXiv](https://arxiv.org/abs/2605.30288) · [PDF](https://arxiv.org/pdf/2605.30288.pdf) · [Page](https://yuxuan.world/citation/papers/wang2026mira.html) | Proposes MIRA, a source-aware mid-training data-selection framework that discovers per-source rubrics and distills them into scalable student scorers, matching full-corpus code benchmark performance with half the training tokens. |
-| 7 | **[Watch Before You Answer: Learning from Visually Grounded Post-Training](#zhang2026watch)** (`zhang2026watch`) | 2026-04-06 | arXiv preprint arXiv:2604.05117 | [arXiv](https://arxiv.org/abs/2604.05117) · [PDF](https://arxiv.org/pdf/2604.05117.pdf) · [Project](http://vidground.etuagi.com) · [Page](https://yuxuan.world/citation/papers/zhang2026watch.html) | Shows that 40-60% of questions in common long-video benchmarks can be answered from text cues alone, and introduces VidGround to curate visually grounded RL post-training data yielding up to +6.2 points with 69.1% of the original data. |
-| 8 | **[WikiGap: Promoting Epistemic Equity by Surfacing Knowledge Gaps Between English Wikipedia and other Language Editions](#wang2025wikigap)** (`wang2025wikigap`) | 2025-05-30 | arXiv preprint arXiv:2505.24195 | [arXiv](https://arxiv.org/abs/2505.24195) · [PDF](https://arxiv.org/pdf/2505.24195.pdf) · [Page](https://yuxuan.world/citation/papers/wang2025wikigap.html) | Presents WikiGap, a user-centered interface surfacing complementary facts from French, Russian, and Chinese Wikipedia inside English Wikipedia, improving fact-finding accuracy, speed, and usability in a mixed-methods study. |
-| 9 | **[PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI](#he2025plaicraft)** (`he2025plaicraft`) | 2025-05-19 | arXiv preprint arXiv:2505.12707 | [arXiv](https://arxiv.org/abs/2505.12707) · [PDF](https://arxiv.org/pdf/2505.12707.pdf) · [Page](https://yuxuan.world/citation/papers/he2025plaicraft.html) | Presents PLAICraft, a 5,525-hour multiplayer Minecraft dataset from over 232 participants capturing millisecond-aligned video, game audio, speech, mouse, and keyboard actions with an embodied-AI evaluation suite. |
-| 10 | **[Retri3D: 3D Neural Graphics Representation Retrieval](#guan2025retri3d)** (`guan2025retri3d`) | 2025-05-01 | ICLR 2025 (Spotlight) | [Proceedings](https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html) · [PDF](https://proceedings.iclr.cc/paper_files/paper/2025/file/4ec3ddc465c6d650c9c419fb91f1c00a-Paper-Conference.pdf) · [Page](https://yuxuan.world/citation/papers/guan2025retri3d.html) | Proposes Retri3D, a representation-agnostic text-to-3D retrieval framework for NeRF and 3D Gaussian Splatting data stores using Neural Field Artifact Analysis and a Smart Camera Movement Module to extract clean multi-view embeddings. |
-| 11 | **[ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations](#wang2025scholarcopilot)** (`wang2025scholarcopilot`) | 2025-04-01 | COLM 2025 | [arXiv](https://arxiv.org/abs/2504.00824) · [PDF](https://arxiv.org/pdf/2504.00824.pdf) · [Page](https://yuxuan.world/citation/papers/wang2025scholarcopilot.html) | Introduces ScholarCopilot, a Qwen-2.5-7B academic writing model trained on 500K arXiv papers that dynamically triggers reference lookup via a [RET] token and jointly optimizes coherent generation with accurate citations. |
-| 12 | **[Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba](#chen2021celebhair)** (`chen2021celebhair`) | 2021-08-07 | KSEM 2021 (Springer LNCS) | [arXiv](https://arxiv.org/abs/2104.06885) · [PDF](https://arxiv.org/pdf/2104.06885.pdf) · [Page](https://yuxuan.world/citation/papers/chen2021celebhair.html) | Presents CelebHair, a large-scale CelebA-derived hairstyle recommendation dataset enriched with facial landmark features and deep CNN face-shape and hairstyle classifications. |
+| 6 | **[MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection](#wang2026mira)** (`wang2026mira`) | 2026-05-28 | arXiv preprint arXiv:2605.30288 | [arXiv](https://arxiv.org/abs/2605.30288) · [PDF](https://arxiv.org/pdf/2605.30288.pdf) · [Project](https://huggingface.co/collections/Multilingual-Multimodal-NLP/mira) · [Page](https://yuxuan.world/citation/papers/wang2026mira.html) | Proposes MIRA, a source-aware mid-training data-selection framework that discovers per-source rubrics and distills them into scalable student scorers, matching full-corpus code benchmark performance with half the training tokens. |
+| 7 | **[Watch Before You Answer: Learning from Visually Grounded Post-Training](#zhang2026watch)** (`zhang2026watch`) | 2026-04-06 | arXiv preprint arXiv:2604.05117 | [arXiv](https://arxiv.org/abs/2604.05117) · [PDF](https://arxiv.org/pdf/2604.05117.pdf) · [Code](https://github.com/reacher-z/vidground) · [Project](https://vidground.etuagi.com/) · [Page](https://yuxuan.world/citation/papers/zhang2026watch.html) | Shows that 40-60% of questions in common long-video benchmarks can be answered from text cues alone, and introduces VidGround to curate visually grounded RL post-training data yielding up to +6.2 points with 69.1% of the original data. |
+| 8 | **[WikiGap: Promoting Epistemic Equity by Surfacing Knowledge Gaps Between English Wikipedia and other Language Editions](#wang2025wikigap)** (`wang2025wikigap`) | 2025-05-30 | arXiv preprint arXiv:2505.24195 | [arXiv](https://arxiv.org/abs/2505.24195) · [PDF](https://arxiv.org/pdf/2505.24195.pdf) · [Code](https://github.com/reacher-z/WikiGap) · [Page](https://yuxuan.world/citation/papers/wang2025wikigap.html) | Presents WikiGap, a user-centered interface surfacing complementary facts from French, Russian, and Chinese Wikipedia inside English Wikipedia, improving fact-finding accuracy, speed, and usability in a mixed-methods study. |
+| 9 | **[PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI](#he2025plaicraft)** (`he2025plaicraft`) | 2025-05-19 | arXiv preprint arXiv:2505.12707 | [arXiv](https://arxiv.org/abs/2505.12707) · [PDF](https://arxiv.org/pdf/2505.12707.pdf) · [Project](https://plaicraft.ai/) · [Page](https://yuxuan.world/citation/papers/he2025plaicraft.html) | Presents PLAICraft, a 5,525-hour multiplayer Minecraft dataset from over 232 participants capturing millisecond-aligned video, game audio, speech, mouse, and keyboard actions with an embodied-AI evaluation suite. |
+| 10 | **[Retri3D: 3D Neural Graphics Representation Retrieval](#guan2025retri3d)** (`guan2025retri3d`) | 2025-05-01 | ICLR 2025 (Spotlight) | [Proceedings](https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html) · [PDF](https://proceedings.iclr.cc/paper_files/paper/2025/file/4ec3ddc465c6d650c9c419fb91f1c00a-Paper-Conference.pdf) · [Code](https://github.com/GavinGuan95/Retri3DCode) · [Page](https://yuxuan.world/citation/papers/guan2025retri3d.html) | Proposes Retri3D, a representation-agnostic text-to-3D retrieval framework for NeRF and 3D Gaussian Splatting data stores using Neural Field Artifact Analysis and a Smart Camera Movement Module to extract clean multi-view embeddings. |
+| 11 | **[ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations](#wang2025scholarcopilot)** (`wang2025scholarcopilot`) | 2025-04-01 | COLM 2025 | [arXiv](https://arxiv.org/abs/2504.00824) · [PDF](https://arxiv.org/pdf/2504.00824.pdf) · [Code](https://github.com/TIGER-AI-Lab/ScholarCopilot) · [Project](https://tiger-ai-lab.github.io/ScholarCopilot/) · [Page](https://yuxuan.world/citation/papers/wang2025scholarcopilot.html) | Introduces ScholarCopilot, a Qwen-2.5-7B academic writing model trained on 500K arXiv papers that dynamically triggers reference lookup via a [RET] token and jointly optimizes coherent generation with accurate citations. |
+| 12 | **[Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba](#chen2021celebhair)** (`chen2021celebhair`) | 2021-08-07 | KSEM 2021 (Springer LNCS) | [arXiv](https://arxiv.org/abs/2104.06885) · [PDF](https://arxiv.org/pdf/2104.06885.pdf) · [Code](https://github.com/reacher-z/CelebHair) · [Page](https://yuxuan.world/citation/papers/chen2021celebhair.html) | Presents CelebHair, a large-scale CelebA-derived hairstyle recommendation dataset enriched with facial landmark features and deep CNN face-shape and hairstyle classifications. |
 
 ## Annotated Bibliography
 
@@ -42,7 +42,7 @@ Featured work introduces open training recipes for omni-modal any-to-any embeddi
 - **DOI:** [`10.48550/arxiv.2612.09747`](https://doi.org/10.48550/arxiv.2612.09747)
 - **Topics:** [Retrieval, Memory & Data](./retrieval-memory-data.md), [Multimodal Video & Image](./multimodal-video-image.md)
 - **Keywords:** `omni-modal embeddings`, `multimodal retrieval`, `contrastive learning`, `KL distillation`, `MMEB-V3`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/lu2026omni2vec.html) · [arXiv:2612.09747](https://arxiv.org/abs/2612.09747) · [PDF](https://arxiv.org/pdf/2612.09747.pdf) · [arXiv HTML](https://arxiv.org/html/2612.09747) · [Code Repository](https://github.com/EIT-NLP/Omni2Vec)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/lu2026omni2vec.html) · [arXiv:2612.09747](https://arxiv.org/abs/2612.09747) · [PDF](https://arxiv.org/pdf/2612.09747.pdf) · [arXiv HTML](https://arxiv.org/html/2612.09747) · [Code Repository](https://github.com/EIT-NLP/Omni2Vec) · [Project Page](https://lux-1997.github.io/omni2vec/)
 
 **TL;DR:** Presents Omni2Vec, an open framework that transforms omni-modal language models into unified any-to-any multimodal embedding models using balanced exposure, source-homogeneous batching, and multi-positive contrastive learning.
 
@@ -74,7 +74,7 @@ Recent advances in omni-modal large language models (Omni LLMs) offer unpreceden
 - **Published / Year:** 2026-11-02 (2026)
 - **Venue:** arXiv preprint arXiv:2611.03743
 - **arXiv Categories:** `cs.IR`, `cs.AI`
-- **DOI:** [`10.20944/preprints202611.0407.v1`](https://doi.org/10.20944/preprints202611.0407.v1)
+- **DOI:** [`10.48550/arXiv.2611.03743`](https://doi.org/10.48550/arXiv.2611.03743)
 - **Topics:** [Retrieval, Memory & Data](./retrieval-memory-data.md), [Self-Evolving Agents](./self-evolving-agents.md)
 - **Keywords:** `long-term agent memory`, `personal agents`, `relational state`, `reasoning state`, `reinforcement learning`
 - **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/xiang2026evomemstate.html) · [arXiv:2611.03743](https://arxiv.org/abs/2611.03743) · [PDF](https://arxiv.org/pdf/2611.03743.pdf) · [arXiv HTML](https://arxiv.org/html/2611.03743) · [Code Repository](https://github.com/XMUDeepLIT/EvoMemState)
@@ -94,7 +94,7 @@ Long-term memory enables large language model (LLM) agents to provide continuous
   eprint={2611.03743},
   archivePrefix={arXiv},
   primaryClass={cs.IR},
-  doi={10.20944/preprints202611.0407.v1},
+  doi={10.48550/arXiv.2611.03743},
   url={https://arxiv.org/abs/2611.03743}
 }
 ```
@@ -112,7 +112,7 @@ Long-term memory enables large language model (LLM) agents to provide continuous
 - **DOI:** [`10.48550/arxiv.2610.33861`](https://doi.org/10.48550/arxiv.2610.33861)
 - **Topics:** [Self-Evolving Agents](./self-evolving-agents.md), [Retrieval, Memory & Data](./retrieval-memory-data.md)
 - **Keywords:** `experience synthesis`, `test-time self-improvement`, `agent guidance`, `trajectory consolidation`, `token efficiency`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/liang2026rege.html) · [arXiv:2610.33861](https://arxiv.org/abs/2610.33861) · [PDF](https://arxiv.org/pdf/2610.33861.pdf) · [arXiv HTML](https://arxiv.org/html/2610.33861)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/liang2026rege.html) · [arXiv:2610.33861](https://arxiv.org/abs/2610.33861) · [PDF](https://arxiv.org/pdf/2610.33861.pdf) · [arXiv HTML](https://arxiv.org/html/2610.33861) · [Code Repository](https://github.com/TIGER-AI-Lab/ReGE) · [Project Page](https://tiger-ai-lab.github.io/ReGE/)
 
 **TL;DR:** Introduces ReGE, a parameter-free framework whose ReGE-Syn coach synthesizes prior execution records and artifacts into compact, self-contained guidance that improves subsequent agent accuracy while substantially reducing token usage.
 
@@ -217,7 +217,7 @@ Large language model (LLM) rerankers have become an important component of moder
 - **DOI:** [`10.48550/arxiv.2605.30288`](https://doi.org/10.48550/arxiv.2605.30288)
 - **Topics:** [Retrieval, Memory & Data](./retrieval-memory-data.md), [Post-Training & Reasoning](./post-training-reasoning.md)
 - **Keywords:** `data selection`, `mid-training`, `rubric discovery`, `student scorers`, `code corpus filtering`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wang2026mira.html) · [arXiv:2605.30288](https://arxiv.org/abs/2605.30288) · [PDF](https://arxiv.org/pdf/2605.30288.pdf) · [arXiv HTML](https://arxiv.org/html/2605.30288)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wang2026mira.html) · [arXiv:2605.30288](https://arxiv.org/abs/2605.30288) · [PDF](https://arxiv.org/pdf/2605.30288.pdf) · [arXiv HTML](https://arxiv.org/html/2605.30288) · [Project Page](https://huggingface.co/collections/Multilingual-Multimodal-NLP/mira)
 
 **TL;DR:** Proposes MIRA, a source-aware mid-training data-selection framework that discovers per-source rubrics and distills them into scalable student scorers, matching full-corpus code benchmark performance with half the training tokens.
 
@@ -252,7 +252,7 @@ Mid-training has become an important stage in modern LLM development, using larg
 - **DOI:** [`10.48550/arxiv.2604.05117`](https://doi.org/10.48550/arxiv.2604.05117)
 - **Topics:** [Multimodal Video & Image](./multimodal-video-image.md), [Post-Training & Reasoning](./post-training-reasoning.md), [Retrieval, Memory & Data](./retrieval-memory-data.md)
 - **Keywords:** `video understanding`, `visual grounding`, `post-training data curation`, `linguistic bias`, `VLM reinforcement learning`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026watch.html) · [arXiv:2604.05117](https://arxiv.org/abs/2604.05117) · [PDF](https://arxiv.org/pdf/2604.05117.pdf) · [arXiv HTML](https://arxiv.org/html/2604.05117) · [Project Page](http://vidground.etuagi.com)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026watch.html) · [arXiv:2604.05117](https://arxiv.org/abs/2604.05117) · [PDF](https://arxiv.org/pdf/2604.05117.pdf) · [arXiv HTML](https://arxiv.org/html/2604.05117) · [Code Repository](https://github.com/reacher-z/vidground) · [Project Page](https://vidground.etuagi.com/)
 
 **TL;DR:** Shows that 40-60% of questions in common long-video benchmarks can be answered from text cues alone, and introduces VidGround to curate visually grounded RL post-training data yielding up to +6.2 points with 69.1% of the original data.
 
@@ -287,7 +287,7 @@ It is critical for vision-language models (VLMs) to comprehensively understand v
 - **DOI:** [`10.48550/arxiv.2505.24195`](https://doi.org/10.48550/arxiv.2505.24195)
 - **Topics:** [Scientific & Academic AI](./scientific-academic-ai.md), [Retrieval, Memory & Data](./retrieval-memory-data.md)
 - **Keywords:** `epistemic equity`, `multilingual Wikipedia`, `knowledge gaps`, `human-computer interaction`, `cross-lingual information access`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wang2025wikigap.html) · [arXiv:2505.24195](https://arxiv.org/abs/2505.24195) · [PDF](https://arxiv.org/pdf/2505.24195.pdf) · [arXiv HTML](https://arxiv.org/html/2505.24195)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wang2025wikigap.html) · [arXiv:2505.24195](https://arxiv.org/abs/2505.24195) · [PDF](https://arxiv.org/pdf/2505.24195.pdf) · [arXiv HTML](https://arxiv.org/html/2505.24195) · [Code Repository](https://github.com/reacher-z/WikiGap)
 
 **TL;DR:** Presents WikiGap, a user-centered interface surfacing complementary facts from French, Russian, and Chinese Wikipedia inside English Wikipedia, improving fact-finding accuracy, speed, and usability in a mixed-methods study.
 
@@ -322,7 +322,7 @@ With more than 11 times as many pageviews as the next largest edition, English W
 - **DOI:** [`10.48550/arxiv.2505.12707`](https://doi.org/10.48550/arxiv.2505.12707)
 - **Topics:** [Medical, 3D & Vision](./vision-medical-3d.md), [Multimodal Video & Image](./multimodal-video-image.md), [Retrieval, Memory & Data](./retrieval-memory-data.md)
 - **Keywords:** `embodied AI`, `multimodal dataset`, `Minecraft gameplay`, `vision-speech-action`, `millisecond alignment`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/he2025plaicraft.html) · [arXiv:2505.12707](https://arxiv.org/abs/2505.12707) · [PDF](https://arxiv.org/pdf/2505.12707.pdf) · [arXiv HTML](https://arxiv.org/html/2505.12707)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/he2025plaicraft.html) · [arXiv:2505.12707](https://arxiv.org/abs/2505.12707) · [PDF](https://arxiv.org/pdf/2505.12707.pdf) · [arXiv HTML](https://arxiv.org/html/2505.12707) · [Project Page](https://plaicraft.ai/)
 
 **TL;DR:** Presents PLAICraft, a 5,525-hour multiplayer Minecraft dataset from over 232 participants capturing millisecond-aligned video, game audio, speech, mouse, and keyboard actions with an embodied-AI evaluation suite.
 
@@ -350,12 +350,12 @@ Advances in deep generative modeling have made it increasingly plausible to trai
 ### Retri3D: 3D Neural Graphics Representation Retrieval
 
 - **Citekey:** `guan2025retri3d`
-- **Authors (10):** Yushi Guan, Daniel Kwan, Jean Sebastien Dandurand, Xi Yan, Ruofan Liang, Yuxuan Zhang, Nilesh Jain, Nilesh Ahuja, Selvakumar Panneer, Nandita Vijaykumar
+- **Authors (10):** Yushi Guan, Daniel Kwan, Jean Dandurand, Xi Yan, Ruofan Liang, Yuxuan Zhang, Nilesh Jain, Nilesh Ahuja, Selvakumar Panneer, Nandita Vijaykumar
 - **Published / Year:** 2025-05-01 (2025)
 - **Venue:** ICLR 2025 (Spotlight)
 - **Topics:** [Medical, 3D & Vision](./vision-medical-3d.md), [Retrieval, Memory & Data](./retrieval-memory-data.md)
 - **Keywords:** `3D retrieval`, `neural graphics representations`, `NeRF`, `3D Gaussian Splatting`, `view selection`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/guan2025retri3d.html) · [Proceedings](https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html) · [PDF](https://proceedings.iclr.cc/paper_files/paper/2025/file/4ec3ddc465c6d650c9c419fb91f1c00a-Paper-Conference.pdf)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/guan2025retri3d.html) · [Proceedings](https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html) · [PDF](https://proceedings.iclr.cc/paper_files/paper/2025/file/4ec3ddc465c6d650c9c419fb91f1c00a-Paper-Conference.pdf) · [Code Repository](https://github.com/GavinGuan95/Retri3DCode)
 
 **TL;DR:** Proposes Retri3D, a representation-agnostic text-to-3D retrieval framework for NeRF and 3D Gaussian Splatting data stores using Neural Field Artifact Analysis and a Smart Camera Movement Module to extract clean multi-view embeddings.
 
@@ -366,7 +366,7 @@ Learnable 3D Neural Graphics Representations (3DNGR) have emerged as promising 3
 ```bibtex
 @inproceedings{guan2025retri3d,
   title={Retri3D: 3D Neural Graphics Representation Retrieval},
-  author={Yushi Guan and Daniel Kwan and Jean Sebastien Dandurand and Xi Yan and Ruofan Liang and Yuxuan Zhang and Nilesh Jain and Nilesh Ahuja and Selvakumar Panneer and Nandita Vijaykumar},
+  author={Yushi Guan and Daniel Kwan and Jean Dandurand and Xi Yan and Ruofan Liang and Yuxuan Zhang and Nilesh Jain and Nilesh Ahuja and Selvakumar Panneer and Nandita Vijaykumar},
   booktitle={International Conference on Learning Representations},
   volume={2025},
   pages={31771--31813},
@@ -388,7 +388,7 @@ Learnable 3D Neural Graphics Representations (3DNGR) have emerged as promising 3
 - **DOI:** [`10.52202/087201-0047`](https://doi.org/10.52202/087201-0047)
 - **Topics:** [Scientific & Academic AI](./scientific-academic-ai.md), [Retrieval, Memory & Data](./retrieval-memory-data.md)
 - **Keywords:** `academic writing`, `citation generation`, `retrieval-augmented generation`, `scholarly retrieval`, `arXiv corpus`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wang2025scholarcopilot.html) · [arXiv:2504.00824](https://arxiv.org/abs/2504.00824) · [PDF](https://arxiv.org/pdf/2504.00824.pdf) · [arXiv HTML](https://arxiv.org/html/2504.00824)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wang2025scholarcopilot.html) · [arXiv:2504.00824](https://arxiv.org/abs/2504.00824) · [PDF](https://arxiv.org/pdf/2504.00824.pdf) · [arXiv HTML](https://arxiv.org/html/2504.00824) · [Code Repository](https://github.com/TIGER-AI-Lab/ScholarCopilot) · [Project Page](https://tiger-ai-lab.github.io/ScholarCopilot/)
 
 **TL;DR:** Introduces ScholarCopilot, a Qwen-2.5-7B academic writing model trained on 500K arXiv papers that dynamically triggers reference lookup via a [RET] token and jointly optimizes coherent generation with accurate citations.
 
@@ -397,16 +397,18 @@ Learnable 3D Neural Graphics Representations (3DNGR) have emerged as promising 3
 Academic writing requires both coherent text generation and precise citation of relevant literature. Although recent Retrieval-Augmented Generation (RAG) systems have significantly improved factual accuracy in general-purpose text generation, their ability to support professional academic writing remains limited. In this work, we introduce ScholarCopilot, a unified framework designed to enhance existing large language models for generating professional academic articles with accurate and contextually relevant citations. ScholarCopilot dynamically determines when to retrieve scholarly references by generating a retrieval token [RET], which is then used to query a citation database. The retrieved references are fed into the model to augment the generation process. We jointly optimize both the generation and citation tasks within a single framework to improve efficiency. Our model is built upon Qwen-2.5-7B and trained on 500K papers from arXiv. It achieves a top-1 retrieval accuracy of 40.1% on our evaluation dataset, outperforming baselines such as E5-Mistral-7B-Instruct (15.0%) and BM25 (9.8%). On a dataset of 1,000 academic writing samples, ScholarCopilot scores 16.2/25 in generation quality – measured across relevance, coherence, academic rigor, completeness, and innovation – significantly surpassing all existing models, including much larger ones like the Retrieval-Augmented Qwen2.5-72B-Instruct. Human studies further demonstrate that ScholarCopilot, despite being a 7B model, significantly outperforms ChatGPT, achieving 100% preference in citation quality and over 70% in overall usefulness.
 
 ```bibtex
-@article{wang2025scholarcopilot,
+@inproceedings{wang2025scholarcopilot,
   title={ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations},
   author={Yubo Wang and Xueguang Ma and Ping Nie and Huaye Zeng and Zhiheng Lyu and Yuxuan Zhang and Benjamin Schneider and Yi Lu and Xiang Yue and Wenhu Chen},
-  journal={arXiv preprint arXiv:2504.00824},
+  booktitle={Second Annual Conference on Language Modeling (COLM 2025)},
+  pages={1281--1303},
   year={2025},
   eprint={2504.00824},
   archivePrefix={arXiv},
   primaryClass={cs.CL},
   doi={10.52202/087201-0047},
-  url={https://arxiv.org/abs/2504.00824}
+  url={https://doi.org/10.52202/087201-0047},
+  publisher={COLM (Conference on Language Modeling)}
 }
 ```
 
@@ -422,7 +424,7 @@ Academic writing requires both coherent text generation and precise citation of 
 - **DOI:** [`10.1007/978-3-030-82153-1_27`](https://doi.org/10.1007/978-3-030-82153-1_27)
 - **Topics:** [Medical, 3D & Vision](./vision-medical-3d.md), [Retrieval, Memory & Data](./retrieval-memory-data.md)
 - **Keywords:** `CelebHair`, `hairstyle recommendation`, `CelebA`, `facial landmarks`, `vision dataset`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/chen2021celebhair.html) · [arXiv:2104.06885](https://arxiv.org/abs/2104.06885) · [PDF](https://arxiv.org/pdf/2104.06885.pdf) · [arXiv HTML](https://arxiv.org/html/2104.06885)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/chen2021celebhair.html) · [arXiv:2104.06885](https://arxiv.org/abs/2104.06885) · [PDF](https://arxiv.org/pdf/2104.06885.pdf) · [arXiv HTML](https://arxiv.org/html/2104.06885) · [Code Repository](https://github.com/reacher-z/CelebHair)
 
 **TL;DR:** Presents CelebHair, a large-scale CelebA-derived hairstyle recommendation dataset enriched with facial landmark features and deep CNN face-shape and hairstyle classifications.
 
@@ -434,14 +436,16 @@ In this paper, we present a new large-scale dataset for hairstyle recommendation
 @inproceedings{chen2021celebhair,
   title={Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba},
   author={Yutao Chen and Yuxuan Zhang and Zhongrui Huang and Zhenyao Luo and Jinpeng Chen},
-  booktitle={International Conference on Knowledge Science, Engineering and Management},
+  booktitle={Knowledge Science, Engineering and Management},
   pages={323--336},
   year={2021},
   organization={Springer},
   eprint={2104.06885},
   archivePrefix={arXiv},
   doi={10.1007/978-3-030-82153-1_27},
-  url={https://arxiv.org/abs/2104.06885}
+  url={https://link.springer.com/chapter/10.1007/978-3-030-82153-1_27},
+  publisher={Springer International Publishing},
+  series={Lecture Notes in Computer Science}
 }
 ```
 

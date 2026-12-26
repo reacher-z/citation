@@ -1,22 +1,26 @@
 {
-  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@context": [
+    "https://doi.org/10.5063/schema/codemeta-2.0",
+    {
+      "jobTitle": "https://schema.org/jobTitle",
+      "alternateName": "https://schema.org/alternateName",
+      "relatedLink": "https://schema.org/relatedLink"
+    }
+  ],
   "@type": "SoftwareSourceCode",
   "@id": "https://github.com/reacher-z/citation",
   "identifier": "https://github.com/reacher-z/citation",
-  "name": "Yuxuan Zhang Research Bibliography & Agent-Ready Citation Hub",
-  "description": "Open, machine-readable bibliography, BibTeX archive (CITEME.bib), verified metadata corpus (50/50 abstracts, 49 DOIs, 48 arXiv IDs), static scholarly portal, SQLite FTS5 index, CSL-JSON/RIS/YAML exports, Hugging Face dataset kit, and zero-dependency Python & Node.js MCP servers for 50 publications (2021-2026) curated by Yuxuan Zhang (University of British Columbia / TIGER-Lab). Code is MIT-licensed; bibliographic metadata are dedicated under CC0-1.0.",
-  "version": "2026.12.25",
+  "name": "Yuxuan Zhang Research Bibliography and Citation Tools",
+  "description": "Offline Python and Node.js tools for searching the AI bibliography curated by Yuxuan Zhang and retrieving original BibTeX entries. The repository includes the static research catalog, machine-readable datasets, citation verification tools and MCP servers. Code is MIT-licensed. Catalog metadata is available under CC0.",
+  "version": "2026.12.26",
   "dateCreated": "2026-07-16",
   "datePublished": "2026-12-25",
-  "dateModified": "2026-12-25",
+  "dateModified": "2026-12-26",
   "url": "https://yuxuan.world/citation/",
   "codeRepository": "https://github.com/reacher-z/citation",
   "issueTracker": "https://github.com/reacher-z/citation/issues",
   "readme": "https://github.com/reacher-z/citation/blob/main/README.md",
-  "license": [
-    "https://spdx.org/licenses/MIT",
-    "https://spdx.org/licenses/CC0-1.0"
-  ],
+  "license": "https://spdx.org/licenses/MIT.html",
   "isAccessibleForFree": true,
   "developmentStatus": "https://www.repostatus.org/#active",
   "applicationCategory": "https://en.wikipedia.org/wiki/Artificial_intelligence",
@@ -86,7 +90,11 @@
     "https://yuxuan.world/research/papers/catalog.json",
     "https://scholar.google.com/citations?user=CTY_8xgAAAAJ",
     "https://www.semanticscholar.org/author/Yuxuan-Zhang/2191206519",
-    "https://orcid.org/0009-0001-6983-5044"
+    "https://orcid.org/0009-0001-6983-5044",
+    "https://huggingface.co/datasets/AgPerry/agentic-ai-citations",
+    "https://huggingface.co/spaces/AgPerry/agentic-ai-citations-hub",
+    "https://yuxuan.world/citation/CITEME.bib",
+    "https://yuxuan.world/citation/dataset.jsonld"
   ],
   "keywords": [
     "bibliography",

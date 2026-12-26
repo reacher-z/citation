@@ -1,0 +1,70 @@
+{
+  "citekey": "xiang2026evomemstate",
+  "title": "EvoMemState: Evolving Memory State for Personal Agents",
+  "authors": [
+    "Zhishang Xiang",
+    "Yunbo Tang",
+    "Zhongqiao Liu",
+    "Junkai Chen",
+    "Zerui Chen",
+    "Qingguo Hu",
+    "Yuxuan Zhang",
+    "William Grant",
+    "Qinggang Zhang",
+    "Jinsong Su"
+  ],
+  "has_et_al": false,
+  "year": 2026,
+  "published": "2026-11-02",
+  "updated": "2026-12-02",
+  "entry_type": "article",
+  "publication_type": "article",
+  "title_bib": "EvoMemState: Evolving Memory State for Personal Agents",
+  "pages": null,
+  "publisher": null,
+  "conference": null,
+  "arxiv_version": "v2",
+  "related_doi": "10.20944/preprints202611.0407.v1",
+  "venue": "arXiv preprint arXiv:2611.03743",
+  "venue_bib": "arXiv preprint arXiv:2611.03743",
+  "accepted_venue": null,
+  "arxiv_id": "2611.03743",
+  "doi": "10.48550/arXiv.2611.03743",
+  "primary_category": "cs.IR",
+  "categories": [
+    "cs.IR",
+    "cs.AI"
+  ],
+  "topics": [
+    {
+      "slug": "retrieval-memory-data",
+      "name": "Retrieval, Embeddings, Agent Memory & Data Curation",
+      "url": "https://yuxuan.world/citation/topics/retrieval-memory-data.html"
+    },
+    {
+      "slug": "self-evolving-agents",
+      "name": "Self-Evolving Agents & Agent Harnesses",
+      "url": "https://yuxuan.world/citation/topics/self-evolving-agents.html"
+    }
+  ],
+  "abstract": "Long-term memory enables large language model (LLM) agents to provide continuous personalized assistance by retaining user information across interactions. Existing systems support this process through fact extraction, organization, updating, and retrieval, but largely maintain memories as independent facts. This fact-centric paradigm may overlook how new facts update, constrain, or conflict with earlier ones, while leaving their applicability, role, and priority for the current request implicit. In this paper, we introduce EvoMemState, a state-centric framework that augments persistent facts with two complementary states: Relational States that capture how facts remain valid and relate to one another as memory evolves, and a Reasoning State that determines how these facts should be applied to the current request. Specifically, EvoMemState consists of three key components: (i) Ontology-Guided Memory State Induction extracts Persistent Facts and constructs Relational States that maintain their validity, scope, and evolving relations. (ii) RL-Based State Evolution internalizes memory-use experience into a policy through reinforcement learning to generate a request-specific Reasoning State. (iii) State-Aware Reasoning then combines the relevant facts with their Relational States and the generated Reasoning State to guide the personal agent. Extensive experiments on long-term dialogue and memory-use benchmarks demonstrate consistent improvements over existing memory systems in retrieval completeness and memory-grounded response accuracy. Our code and implementation details are available at https://github.com/XMUDeepLIT/EvoMemState.git.",
+  "urls": {
+    "portal": "https://yuxuan.world/citation/papers/xiang2026evomemstate.html",
+    "json": "https://yuxuan.world/citation/api/v1/papers/xiang2026evomemstate.json",
+    "markdown": "https://yuxuan.world/citation/papers/xiang2026evomemstate.md",
+    "bibtex": "https://yuxuan.world/citation/papers/xiang2026evomemstate.bib",
+    "publication": "https://arxiv.org/abs/2611.03743",
+    "metadata_source": "https://arxiv.org/abs/2611.03743",
+    "abstract": "https://arxiv.org/abs/2611.03743",
+    "pdf": "https://arxiv.org/pdf/2611.03743.pdf",
+    "arxiv_abs": "https://arxiv.org/abs/2611.03743",
+    "arxiv_pdf": "https://arxiv.org/pdf/2611.03743.pdf",
+    "arxiv_html": "https://arxiv.org/html/2611.03743",
+    "project": null,
+    "code": "https://github.com/XMUDeepLIT/EvoMemState",
+    "huggingface": null,
+    "extra": []
+  },
+  "bibtex": "@article{xiang2026evomemstate,\n  title={EvoMemState: Evolving Memory State for Personal Agents},\n  author={Xiang, Zhishang and Tang, Yunbo and Liu, Zhongqiao and Chen, Junkai and Chen, Zerui and Hu, Qingguo and Zhang, Yuxuan and Grant, William and Zhang, Qinggang and Su, Jinsong},\n  journal={arXiv preprint arXiv:2611.03743},\n  year={2026}\n}",
+  "bibtex_enriched": "@article{xiang2026evomemstate,\n  title={EvoMemState: Evolving Memory State for Personal Agents},\n  author={Zhishang Xiang and Yunbo Tang and Zhongqiao Liu and Junkai Chen and Zerui Chen and Qingguo Hu and Yuxuan Zhang and William Grant and Qinggang Zhang and Jinsong Su},\n  journal={arXiv preprint arXiv:2611.03743},\n  year={2026},\n  eprint={2611.03743},\n  archivePrefix={arXiv},\n  primaryClass={cs.IR},\n  doi={10.48550/arXiv.2611.03743},\n  url={https://arxiv.org/abs/2611.03743}\n}"
+}

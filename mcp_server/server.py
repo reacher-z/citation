@@ -10,17 +10,28 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+from pathlib import Path
 from typing import Any, BinaryIO, Optional
+
+if __name__ == "__main__" and not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+    __package__ = "mcp_server"
 
 from . import SERVER_NAME, __version__
 from .data_loader import CitationCorpus, load_corpus
 
-PROTOCOL_VERSION = "2024-11-05"
+PROTOCOL_VERSION = "2026-07-28"
+LEGACY_VERSIONS = ("2025-11-25", "2025-06-18", "2025-03-26", "2024-11-05")
+SUPPORTED_VERSIONS = [PROTOCOL_VERSION, *LEGACY_VERSIONS]
+VERSION_KEY = "io.modelcontextprotocol/protocolVersion"
+CAPABILITIES_KEY = "io.modelcontextprotocol/clientCapabilities"
+SERVER_INFO = {"name": SERVER_NAME, "version": __version__}
+CAPABILITIES = {"tools": {}, "resources": {}}
 
 SERVER_INSTRUCTIONS = (
     "Use this server to search, verify, and retrieve canonical BibTeX citations "
-    "from Yuxuan Zhang's AI research corpus (reacher-z/citation). Always look up "
-    "exact citekeys with search_papers or get_paper before citing in academic writing."
+    "from Yuxuan Zhang's curated AI bibliography (reacher-z/citation). Check the "
+    "author list for each paper. Some records describe related work by collaborators."
 )
 
 TOOLS_SCHEMA: list[dict[str, Any]] = [
@@ -183,6 +194,7 @@ class CitationMCPServer:
 
     def __init__(self, corpus: CitationCorpus) -> None:
         self.corpus = corpus
+        self.legacy_version: Optional[str] = None
 
     def handle_message(self, message: Any) -> Optional[dict[str, Any]]:
         """Process one parsed JSON-RPC 2.0 message and return a response or None."""
@@ -201,6 +213,8 @@ class CitationMCPServer:
         # Notifications do not have an "id" and must never receive a response.
         if not has_id or method.startswith("notifications/"):
             return None
+        if message.get("jsonrpc") != "2.0" or type(req_id) not in (str, int):
+            return _jsonrpc_error(None, -32600, "Expected JSON-RPC 2.0 and a string or integer ID")
 
         params = message.get("params")
         if params is None:
@@ -208,63 +222,92 @@ class CitationMCPServer:
         if not isinstance(params, dict):
             return _jsonrpc_error(req_id, -32602, "Invalid params: expected JSON object")
 
-        try:
-            if method == "initialize":
-                return _jsonrpc_result(
-                    req_id,
-                    {
-                        "protocolVersion": PROTOCOL_VERSION,
-                        "capabilities": {
-                            "tools": {},
-                            "resources": {},
-                        },
-                        "serverInfo": {
-                            "name": SERVER_NAME,
-                            "version": __version__,
-                        },
-                        "instructions": SERVER_INSTRUCTIONS,
-                    },
+        # Current clients declare the protocol on each request. Older clients
+        # use initialize and omit this metadata on subsequent requests.
+        meta = params.get("_meta", {})
+        if not isinstance(meta, dict):
+            return _jsonrpc_error(req_id, -32602, "Invalid params: expected _meta object")
+        modern = method == "server/discover" or VERSION_KEY in meta or CAPABILITIES_KEY in meta
+        if modern:
+            version = meta.get(VERSION_KEY)
+            if isinstance(version, str) and version != PROTOCOL_VERSION:
+                return _jsonrpc_error(
+                    req_id, -32022, "Unsupported protocol version",
+                    {"supported": SUPPORTED_VERSIONS, "requested": version},
                 )
+            if not isinstance(version, str) or not isinstance(meta.get(CAPABILITIES_KEY), dict):
+                return _jsonrpc_error(req_id, -32602, "Expected protocolVersion and clientCapabilities in _meta")
 
-            if method == "ping":
-                return _jsonrpc_result(req_id, {})
-
-            if method == "tools/list":
-                return _jsonrpc_result(req_id, {"tools": TOOLS_SCHEMA})
-
-            if method == "tools/call":
-                return _jsonrpc_result(req_id, self._handle_tool_call(params))
-
-            if method == "resources/list":
-                return _jsonrpc_result(req_id, {"resources": RESOURCES_LIST})
-
-            if method == "resources/templates/list":
-                return _jsonrpc_result(req_id, {"resourceTemplates": []})
-
-            if method == "resources/read":
-                return self._handle_resource_read(req_id, params)
-
-            return _jsonrpc_error(req_id, -32601, f"Method not found: {method}")
+        try:
+            response = self._dispatch(req_id, method, params, modern)
+            if modern and "result" in response:
+                response["result"]["resultType"] = "complete"
+                response["result"]["_meta"] = {"io.modelcontextprotocol/serverInfo": SERVER_INFO}
+            return response
         except Exception as exc:  # pragma: no cover - defensive boundary
             return _jsonrpc_error(req_id, -32603, f"Internal error: {exc}")
 
-    def _handle_tool_call(self, params: dict[str, Any]) -> dict[str, Any]:
-        name = params.get("name")
-        arguments = params.get("arguments") or {}
-        if not isinstance(name, str) or not name:
-            return _tool_text_result("Missing required 'name' parameter.", is_error=True)
-        if not isinstance(arguments, dict):
-            return _tool_text_result("Tool 'arguments' must be a JSON object.", is_error=True)
+    def _dispatch(self, req_id: Any, method: str, params: dict[str, Any], modern: bool) -> dict[str, Any]:
+        if method == "server/discover":
+            return _jsonrpc_result(req_id, {
+                "supportedVersions": SUPPORTED_VERSIONS,
+                "capabilities": CAPABILITIES,
+                "instructions": SERVER_INSTRUCTIONS,
+            })
 
+        if method == "initialize" and not modern:
+            version = params.get("protocolVersion")
+            self.legacy_version = version if version in LEGACY_VERSIONS else LEGACY_VERSIONS[0]
+            return _jsonrpc_result(
+                req_id,
+                {
+                    "protocolVersion": self.legacy_version,
+                    "capabilities": CAPABILITIES,
+                    "serverInfo": SERVER_INFO,
+                    "instructions": SERVER_INSTRUCTIONS,
+                },
+            )
+
+        if method == "ping":
+            return _jsonrpc_result(req_id, {})
+
+        if method == "tools/list":
+            return _jsonrpc_result(req_id, {"tools": TOOLS_SCHEMA})
+
+        if method == "tools/call":
+            name = params.get("name")
+            tool = next((t for t in TOOLS_SCHEMA if t["name"] == name), None)
+            if tool is None:
+                return _jsonrpc_error(req_id, -32602, f"Unknown tool: {name}")
+            arguments = params.get("arguments", {})
+            if not isinstance(arguments, dict):
+                return _jsonrpc_error(req_id, -32602, "Expected a tool arguments object")
+            if arguments.keys() - tool["inputSchema"]["properties"].keys():
+                return _jsonrpc_result(req_id, _tool_text_result("Unknown tool arguments.", is_error=True))
+            return _jsonrpc_result(req_id, self._handle_tool_call(name, arguments))
+
+        if method == "resources/list":
+            return _jsonrpc_result(req_id, {"resources": RESOURCES_LIST})
+
+        if method == "resources/templates/list":
+            return _jsonrpc_result(req_id, {"resourceTemplates": []})
+
+        if method == "resources/read":
+            return self._handle_resource_read(req_id, params, modern)
+
+        return _jsonrpc_error(req_id, -32601, f"Method not found: {method}")
+
+    def _handle_tool_call(self, name: str, arguments: dict[str, Any]) -> dict[str, Any]:
         if name == "search_papers":
-            query = str(arguments.get("query", ""))
-            topic = str(arguments.get("topic", ""))
-            try:
-                year = int(arguments.get("year", 0) or 0)
-                limit = int(arguments.get("limit", 10) or 10)
-            except (TypeError, ValueError):
+            query = arguments.get("query")
+            topic = arguments.get("topic", "")
+            year = arguments.get("year", 0)
+            limit = arguments.get("limit", 10)
+            if not isinstance(query, str) or not isinstance(topic, str):
+                return _tool_text_result("Pass a query string and an optional topic string.", is_error=True)
+            if type(year) is not int or type(limit) is not int or not 1 <= limit <= 50:
                 return _tool_text_result(
-                    "Parameters 'year' and 'limit' must be integers.", is_error=True
+                    "Use an integer year and an integer limit between 1 and 50.", is_error=True
                 )
             hits = self.corpus.search(query=query, topic=topic, year=year, limit=limit)
             payload = {
@@ -292,9 +335,10 @@ class CitationMCPServer:
             return _tool_text_result(json.dumps(payload, indent=2, ensure_ascii=False))
 
         if name == "get_paper":
-            citekey = str(arguments.get("citekey", "")).strip()
-            if not citekey:
+            citekey = arguments.get("citekey")
+            if not isinstance(citekey, str) or not citekey.strip():
                 return _tool_text_result("Parameter 'citekey' is required.", is_error=True)
+            citekey = citekey.strip()
             paper = self.corpus.get_paper(citekey)
             if paper is None:
                 suggestions = self.corpus.suggest_citekeys(citekey)
@@ -309,20 +353,16 @@ class CitationMCPServer:
             )
 
         if name == "get_bibtex":
-            raw_keys = arguments.get("citekeys")
-            if isinstance(raw_keys, str):
-                citekeys = [raw_keys]
-            elif isinstance(raw_keys, list) and all(isinstance(k, str) for k in raw_keys):
-                citekeys = raw_keys
-            else:
+            citekeys = arguments.get("citekeys")
+            if not isinstance(citekeys, list) or not citekeys or not all(
+                isinstance(k, str) and k.strip() for k in citekeys
+            ):
                 return _tool_text_result(
                     "Parameter 'citekeys' must be a non-empty list of strings.", is_error=True
                 )
-            if not citekeys:
-                return _tool_text_result(
-                    "Parameter 'citekeys' must contain at least one citekey.", is_error=True
-                )
-            enriched = bool(arguments.get("enriched", False))
+            enriched = arguments.get("enriched", False)
+            if not isinstance(enriched, bool):
+                return _tool_text_result("Parameter 'enriched' must be a boolean.", is_error=True)
             bib_text, missing = self.corpus.get_bibtex(citekeys, enriched=enriched)
             if missing and not bib_text:
                 suggestions = {k: self.corpus.suggest_citekeys(k, n=3) for k in missing}
@@ -351,7 +391,7 @@ class CitationMCPServer:
 
         return _tool_text_result(f"Unknown tool: {name}", is_error=True)
 
-    def _handle_resource_read(self, req_id: Any, params: dict[str, Any]) -> dict[str, Any]:
+    def _handle_resource_read(self, req_id: Any, params: dict[str, Any], modern: bool) -> dict[str, Any]:
         uri = params.get("uri")
         if not isinstance(uri, str) or not uri:
             return _jsonrpc_error(req_id, -32602, "Invalid params: missing 'uri'")
@@ -366,7 +406,7 @@ class CitationMCPServer:
             text = self.corpus.get_papers_json()
             mime = "application/json"
         else:
-            return _jsonrpc_error(req_id, -32002, f"Resource not found: {uri}")
+            return _jsonrpc_error(req_id, -32602 if modern else -32002, f"Resource not found: {uri}")
 
         return _jsonrpc_result(
             req_id,
@@ -414,7 +454,7 @@ def _read_message(stream: BinaryIO) -> tuple[Optional[str], Optional[str]]:
         return stripped.decode("utf-8", errors="replace"), "ndjson"
 
 
-def _write_message(stream: BinaryIO, payload: dict[str, Any], framing: str) -> None:
+def _write_message(stream: BinaryIO, payload: Any, framing: str) -> None:
     encoded = json.dumps(payload, ensure_ascii=False).encode("utf-8")
     if framing == "content-length":
         header = f"Content-Length: {len(encoded)}\r\n\r\n".encode("ascii")
@@ -445,7 +485,12 @@ def serve_stdio(
             _write_message(out_stream, err, framing)
             continue
 
-        response = server.handle_message(message)
+        # Only the March 2025 revision requires receiving JSON-RPC batches.
+        if server.legacy_version == "2025-03-26" and isinstance(message, list) and message:
+            replies = (server.handle_message(item) for item in message)
+            response = [reply for reply in replies if reply is not None] or None
+        else:
+            response = server.handle_message(message)
         if response is not None:
             try:
                 _write_message(out_stream, response, framing)

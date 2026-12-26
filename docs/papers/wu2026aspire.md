@@ -9,6 +9,8 @@
 - **PDF:** https://arxiv.org/pdf/2608.31111.pdf
 - **Project Page:** https://self-developing-agents.github.io/
 - **Canonical HTML:** https://yuxuan.world/citation/papers/wu2026aspire.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/wu2026aspire.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/wu2026aspire.json
 - **Topics:** Agent Benchmarks & Real-World Evaluation, Self-Evolving Agents & Agent Harnesses
 
 ## Abstract

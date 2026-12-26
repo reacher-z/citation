@@ -8,7 +8,10 @@
 - **DOI:** https://doi.org/10.48550/arXiv.2612.39766
 - **PDF:** https://arxiv.org/pdf/2612.39766.pdf
 - **Project Page:** https://website-bench.com/
+- **Source Code:** https://github.com/TIGER-AI-Lab/WebsiteBench
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zhang2026websitebench.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/zhang2026websitebench.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/zhang2026websitebench.json
 - **Topics:** Agent Benchmarks & Real-World Evaluation, GUI, Browser & Web Agent Environments
 
 ## Abstract

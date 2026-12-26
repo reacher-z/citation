@@ -7,7 +7,10 @@
 - **arXiv:** https://arxiv.org/abs/2608.17800
 - **DOI:** https://doi.org/10.48550/arxiv.2608.17800
 - **PDF:** https://arxiv.org/pdf/2608.17800.pdf
+- **Project Page:** https://startupbench.github.io/
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zhu2026startupbench.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/zhu2026startupbench.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/zhu2026startupbench.json
 - **Topics:** Agent Benchmarks & Real-World Evaluation
 
 ## Abstract

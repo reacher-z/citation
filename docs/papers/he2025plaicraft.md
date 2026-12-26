@@ -7,7 +7,10 @@
 - **arXiv:** https://arxiv.org/abs/2505.12707
 - **DOI:** https://doi.org/10.48550/arxiv.2505.12707
 - **PDF:** https://arxiv.org/pdf/2505.12707.pdf
+- **Project Page:** https://plaicraft.ai/
 - **Canonical HTML:** https://yuxuan.world/citation/papers/he2025plaicraft.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/he2025plaicraft.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/he2025plaicraft.json
 - **Topics:** Medical Imaging, Surgical Video, 3D Graphics & Visual Representation, Multimodal Video, Image Synthesis & Visual Evaluation, Retrieval, Embeddings, Agent Memory & Data Curation
 
 ## Abstract

@@ -1,0 +1,81 @@
+{
+  "citekey": "zhang2026rewardharness",
+  "title": "RewardHarness: Self-Evolving Agentic Post-Training",
+  "authors": [
+    "Yuxuan Zhang",
+    "Cong Wei",
+    "Penghui Du",
+    "Bo Li",
+    "Junwen Miao",
+    "Huaisong Zhang",
+    "Songcheng Cai",
+    "Yubo Wang",
+    "Dongfu Jiang",
+    "Yuyu Zhang",
+    "Changqian Yu",
+    "Ping Nie",
+    "Wenhu Chen",
+    "Kelsey R. Allen"
+  ],
+  "has_et_al": false,
+  "year": 2026,
+  "published": "2026-05-09",
+  "updated": "2026-10-12",
+  "entry_type": "article",
+  "publication_type": "article",
+  "title_bib": "RewardHarness: Self-Evolving Agentic Post-Training",
+  "pages": null,
+  "publisher": null,
+  "conference": null,
+  "arxiv_version": "v2",
+  "related_doi": null,
+  "venue": "arXiv preprint arXiv:2605.08703",
+  "venue_bib": "arXiv preprint arXiv:2605.08703",
+  "accepted_venue": null,
+  "arxiv_id": "2605.08703",
+  "doi": "10.48550/arxiv.2605.08703",
+  "primary_category": "cs.AI",
+  "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.CV",
+    "cs.LG"
+  ],
+  "topics": [
+    {
+      "slug": "self-evolving-agents",
+      "name": "Self-Evolving Agents & Agent Harnesses",
+      "url": "https://yuxuan.world/citation/topics/self-evolving-agents.html"
+    },
+    {
+      "slug": "post-training-reasoning",
+      "name": "Post-Training, Reward Modeling & Reasoning",
+      "url": "https://yuxuan.world/citation/topics/post-training-reasoning.html"
+    },
+    {
+      "slug": "multimodal-video-image",
+      "name": "Multimodal Video, Image Synthesis & Visual Evaluation",
+      "url": "https://yuxuan.world/citation/topics/multimodal-video-image.html"
+    }
+  ],
+  "abstract": "Aligning generative models with human preferences remains a central challenge. While RLHF is widely adopted, it relies on large-scale preference data. This limitation is particularly evident in evaluating instruction-guided image edits, even though humans can often learn such preferences from only a few examples. We present RewardHarness, a training-free, self-evolving agentic reward framework that reframes reward modeling as context evolution rather than weight optimization. Instead of learning from large-scale annotations, RewardHarness aligns with human preferences by iteratively evolving a library of tools and skills from as few as 100 preference demonstrations. Given a source image, an edited image, and an editing instruction, an orchestrator agent selects the most relevant subset of tools and skills from the maintained library, and sub-agents invoke them to construct a reasoning chain that produces a reward score. By comparing predicted scores with ground-truth preferences and analyzing successes and failures in the reasoning process, the orchestrator automatically refines its library of tools and skills without additional human annotation. Using only 0.05% of the EditReward preference data, RewardHarness achieves 47.4% average accuracy on EditReward-Bench K=2/3/4 and GenAI-Bench, surpassing GPT-5 by 5.3 points. When used as a reward signal in FlowGRPO, RL-tuned models achieve 3.52 on ImgEdit-Bench. Code and model are available at the project page: https://rewardharness.com/",
+  "urls": {
+    "portal": "https://yuxuan.world/citation/papers/zhang2026rewardharness.html",
+    "json": "https://yuxuan.world/citation/api/v1/papers/zhang2026rewardharness.json",
+    "markdown": "https://yuxuan.world/citation/papers/zhang2026rewardharness.md",
+    "bibtex": "https://yuxuan.world/citation/papers/zhang2026rewardharness.bib",
+    "publication": "https://arxiv.org/abs/2605.08703",
+    "metadata_source": "https://arxiv.org/abs/2605.08703",
+    "abstract": "https://arxiv.org/abs/2605.08703",
+    "pdf": "https://arxiv.org/pdf/2605.08703.pdf",
+    "arxiv_abs": "https://arxiv.org/abs/2605.08703",
+    "arxiv_pdf": "https://arxiv.org/pdf/2605.08703.pdf",
+    "arxiv_html": "https://arxiv.org/html/2605.08703",
+    "project": "https://rewardharness.com",
+    "code": "https://github.com/TIGER-AI-Lab/RewardHarness",
+    "huggingface": null,
+    "extra": []
+  },
+  "bibtex": "@article{zhang2026rewardharness,\n  title={RewardHarness: Self-Evolving Agentic Post-Training},\n  author={Zhang, Yuxuan and Du, Penghui and Li, Bo and Wei, Cong and Miao, Junwen and Zhang, Huaisong and Cai, Songcheng and Wang, Yubo and Jiang, Dongfu and Zhang, Yuyu and others},\n  journal={arXiv preprint arXiv:2605.08703},\n  year={2026}\n}",
+  "bibtex_enriched": "@article{zhang2026rewardharness,\n  title={RewardHarness: Self-Evolving Agentic Post-Training},\n  author={Yuxuan Zhang and Cong Wei and Penghui Du and Bo Li and Junwen Miao and Huaisong Zhang and Songcheng Cai and Yubo Wang and Dongfu Jiang and Yuyu Zhang and Changqian Yu and Ping Nie and Wenhu Chen and Kelsey R. Allen},\n  journal={arXiv preprint arXiv:2605.08703},\n  year={2026},\n  eprint={2605.08703},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2605.08703},\n  url={https://arxiv.org/abs/2605.08703}\n}"
+}

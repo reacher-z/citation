@@ -1,11 +1,17 @@
 # `yuxuan-citation-hub` — MCP Server & CLI
 
-Zero-dependency **Model Context Protocol (MCP)** stdio server and CLI for searching, verifying, and citing **Yuxuan Zhang's** AI research corpus ([`reacher-z/citation`](https://github.com/reacher-z/citation)).
+<!-- mcp-name: io.github.reacher-z/citation -->
 
-- **Zero external runtime dependencies** — Python 3.9+ standard library only.
-- **Spec-compliant MCP JSON-RPC 2.0 over stdio** (`protocolVersion: "2024-11-05"`), supporting both newline-delimited JSON-RPC and `Content-Length` framing.
-- **BM25 token-weighted search** across title, abstract, authors, venue, topics, keywords, and citekey.
-- **Local-first with remote fallback**: automatically loads `data/papers.json` -> `docs/api/v1/papers.json` -> `data/raw_metadata.json` -> `CITEME.bib`, or fetches `https://yuxuan.world/citation/api/v1/papers.json` when installed standalone via PyPI / `uvx` (or when `--remote` is passed).
+Search [Yuxuan Zhang’s AI bibliography](https://yuxuan.world/citation/) and
+retrieve the original BibTeX from the CLI or a local Model Context Protocol
+(MCP) server. The catalog includes related work by collaborators. Check each
+record for its author list.
+
+- Python 3.9 or later. No third-party runtime dependencies.
+- Both the wheel and source archive include [`CITEME.bib`](https://yuxuan.world/citation/CITEME.bib), [`data/papers.json`](https://github.com/reacher-z/citation/blob/main/data/papers.json) and [`llms-full.txt`](https://yuxuan.world/citation/llms-full.txt). After installation, searches and exports work offline.
+- Paste a DOI, arXiv link, exact title or citekey to retrieve a record. BM25 search ranks keyword matches in titles, abstracts, author lists, venues and topics.
+- The stdio server accepts [`server/discover`](https://modelcontextprotocol.io/specification/2026-07-28/server/discover) and legacy `initialize` handshakes. Send one JSON-RPC message per line.
+- Use `--remote` before the command to request newer records from the public catalog. If the network is unavailable, the server falls back to the packaged snapshot. An explicit `--data-path` or `YUXUAN_CITATION_DATA` takes precedence.
 
 ---
 
@@ -25,24 +31,18 @@ python3 -m mcp_server.cli export --format md
 python3 -m mcp_server.server
 ```
 
-### Install via `pip` or run via `uvx` (after PyPI release)
+### Install from GitHub
 
 ```bash
-# Install locally from source
-pip install -e .
-
-# Or install from PyPI
-pip install yuxuan-citation-hub
-
-# CLI entry point
+python3 -m pip install https://github.com/reacher-z/citation/archive/refs/heads/main.zip
 yuxuan-cite search "website benchmark"
-
-# MCP server entry point (fetches remote corpus if outside repo)
-yuxuan-cite-mcp --remote
-
-# Zero-install execution with uvx
-uvx --from yuxuan-citation-hub yuxuan-cite-mcp --remote
+yuxuan-cite export --format bib --output references.bib
+yuxuan-cite-mcp
 ```
+
+From a checkout, use `python3 -m pip install .` instead. The two commands
+`yuxuan-citation-hub` and `yuxuan-cite-mcp` start the same server. Once the
+package is on PyPI, `uvx yuxuan-citation-hub` starts it directly.
 
 ---
 
@@ -52,14 +52,13 @@ uvx --from yuxuan-citation-hub yuxuan-cite-mcp --remote
 
 Edit `~/Library/Application Support/Claude/claude_desktop_config.json` (macOS) or `%APPDATA%\Claude\claude_desktop_config.json` (Windows):
 
-**Option A — PyPI / `uvx` (recommended once published):**
+**Option A — Installed package:**
 
 ```json
 {
   "mcpServers": {
     "yuxuan-citation-hub": {
-      "command": "uvx",
-      "args": ["--from", "yuxuan-citation-hub", "yuxuan-cite-mcp", "--remote"]
+      "command": "yuxuan-cite-mcp"
     }
   }
 }
@@ -82,11 +81,11 @@ Edit `~/Library/Application Support/Claude/claude_desktop_config.json` (macOS) o
 ### 2. Claude Code
 
 ```bash
-# Local repository checkout
-claude mcp add yuxuan-citation-hub -- python3 -m mcp_server.server --data-path /ABSOLUTE/PATH/TO/citation/data/papers.json
+# Installed package
+claude mcp add yuxuan-citation-hub -- yuxuan-cite-mcp
 
-# Or via uvx (once published to PyPI)
-claude mcp add yuxuan-citation-hub -- uvx --from yuxuan-citation-hub yuxuan-cite-mcp --remote
+# Local checkout
+claude mcp add yuxuan-citation-hub -- python3 /ABSOLUTE/PATH/TO/citation/mcp_server/server.py
 ```
 
 ### 3. Cursor
@@ -97,8 +96,7 @@ Add to `.cursor/mcp.json` (project) or `~/.cursor/mcp.json` (global):
 {
   "mcpServers": {
     "yuxuan-citation-hub": {
-      "command": "uvx",
-      "args": ["--from", "yuxuan-citation-hub", "yuxuan-cite-mcp", "--remote"]
+      "command": "yuxuan-cite-mcp"
     }
   }
 }
@@ -139,14 +137,13 @@ Add to your Antigravity MCP configuration (`~/.gemini/antigravity/mcp_config.jso
 }
 ```
 
-### 5. Codex CLI / OpenClaw
+### 5. Codex CLI
 
 Add to `~/.codex/config.toml`:
 
 ```toml
 [mcp_servers.yuxuan-citation-hub]
-command = "uvx"
-args = ["--from", "yuxuan-citation-hub", "yuxuan-cite-mcp", "--remote"]
+command = "yuxuan-cite-mcp"
 ```
 
 ---
@@ -203,65 +200,21 @@ Environment variable override: set `YUXUAN_CITATION_DATA=/path/to/papers.json` (
 
 ---
 
-## Publishing & Registry Submission Checklist
+## Verify a release locally
 
-Follow this exact checklist to publish `yuxuan-citation-hub` across PyPI, MCP directories, and Agent Skill hubs:
+From a checkout with `uv` installed, run the following commands. The tests
+install the wheel and source distribution outside the checkout, run the CLI and
+MCP server, and check the bytes of the raw bibliography.
 
-### 1. PyPI (`yuxuan-citation-hub`)
+```bash
+python3 -m unittest discover -s tests -p test_python_package.py -v
+uv build
+uvx twine check --strict dist/*
+```
 
-- [ ] Verify build tools are installed: `python3 -m pip install --upgrade build twine`
-- [ ] Verify clean build from repo root:
-  ```bash
-  rm -rf dist/ build/ *.egg-info
-  python3 -m build
-  python3 -m twine check dist/*
-  ```
-- [ ] Test installing the wheel into a fresh virtual environment and running smoke tests:
-  ```bash
-  python3 -m venv /tmp/test-cite-venv
-  /tmp/test-cite-venv/bin/pip install dist/yuxuan_citation_hub-*.whl
-  /tmp/test-cite-venv/bin/yuxuan-cite --remote stats
-  ```
-- [ ] Configure [PyPI Trusted Publishing](https://docs.pypi.org/trusted-publishers/) for `reacher-z/citation`, or upload manually:
-  ```bash
-  python3 -m twine upload dist/*
-  ```
-- [ ] Verify `uvx --from yuxuan-citation-hub yuxuan-cite --remote stats` works from outside the repo.
-
-### 2. Smithery (`smithery.ai`)
-
-- [ ] Ensure `reacher-z/citation` is public and PyPI package `yuxuan-citation-hub` is live.
-- [ ] Visit <https://smithery.ai/new> and submit repository `https://github.com/reacher-z/citation`.
-- [ ] Provide stdio launch command: `uvx --from yuxuan-citation-hub yuxuan-cite-mcp --remote`.
-- [ ] Tag categories: `Research`, `Citations`, `BibTeX`, `AI Agents`, `Benchmarks`.
-
-### 3. Glama (`glama.ai`)
-
-- [ ] Visit <https://glama.ai/mcp/servers> and submit `https://github.com/reacher-z/citation`.
-- [ ] Verify Glama inspects `mcp_server/server.py` and `pyproject.toml`, then claim the listing via GitHub OAuth.
-- [ ] Confirm all 5 tools (`search_papers`, `get_paper`, `get_bibtex`, `list_topics`, `get_corpus_stats`) and 3 resources render on the server card.
-
-### 4. `mcp.so` & `awesome-mcp-servers`
-
-- [ ] Submit `https://github.com/reacher-z/citation` on <https://mcp.so/submit> with package name `yuxuan-citation-hub` and category `Research & Knowledge`.
-- [ ] Open a PR to `punkpeye/awesome-mcp-servers` (and `modelcontextprotocol/servers` community list) under **Research / Academic / Knowledge**:
-  ```markdown
-  - [reacher-z/citation](https://github.com/reacher-z/citation) 🐍 🏠 - Zero-dependency MCP server & CLI (`yuxuan-citation-hub`) for searching and retrieving verified BibTeX citations across Yuxuan Zhang's AI agent, benchmark, and multimodal research corpus.
-  ```
-
-### 5. ClawHub & `skills.sh` (`skills/yuxuan-citations/SKILL.md`)
-
-- [ ] Verify `skills/yuxuan-citations/SKILL.md` has valid YAML frontmatter (`name: yuxuan-citations` and concise `description`).
-- [ ] Test installation via `skills.sh` CLI:
-  ```bash
-  npx skills add reacher-z/citation --skill yuxuan-citations
-  ```
-- [ ] Publish to ClawHub (OpenClaw skill registry):
-  ```bash
-  clawhub publish skills/yuxuan-citations \
-    --slug yuxuan-citations \
-    --name "Yuxuan Zhang Citations" \
-    --version 1.0.0 \
-    --changelog "Initial release covering 50 verified papers in reacher-z/citation"
-  ```
-- [ ] Verify listing resolves on `https://skills.sh/reacher-z/citation/yuxuan-citations` and ClawHub search.
+The [source repository](https://github.com/reacher-z/citation) contains the
+[agent skill](https://github.com/reacher-z/citation/tree/main/skills/yuxuan-citations)
+and [MCP manifest](https://github.com/reacher-z/citation/blob/main/server.json).
+See [LICENSE](https://github.com/reacher-z/citation/blob/main/LICENSE) for the
+code and [LICENSE-DATA](https://github.com/reacher-z/citation/blob/main/LICENSE-DATA)
+for the bibliographic metadata.

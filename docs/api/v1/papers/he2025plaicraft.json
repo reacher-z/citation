@@ -1,0 +1,76 @@
+{
+  "citekey": "he2025plaicraft",
+  "title": "PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI",
+  "authors": [
+    "Yingchen He",
+    "Christian D. Weilbach",
+    "Martyna E. Wojciechowska",
+    "Yiyuan Sun",
+    "Jason Yoo",
+    "Yuxuan Zhang",
+    "Oluwanifemi A. Adekanye",
+    "Chia-Hong Hsu",
+    "Vasileios Lioutas",
+    "Frank Wood"
+  ],
+  "has_et_al": false,
+  "year": 2025,
+  "published": "2025-05-19",
+  "updated": "2026-11-25",
+  "entry_type": "article",
+  "publication_type": "article",
+  "title_bib": "Plaicraft: Large-scale time-aligned vision-speech-action dataset for embodied ai",
+  "pages": null,
+  "publisher": null,
+  "conference": null,
+  "arxiv_version": "v3",
+  "related_doi": null,
+  "venue": "arXiv preprint arXiv:2505.12707",
+  "venue_bib": "arXiv preprint arXiv:2505.12707",
+  "accepted_venue": null,
+  "arxiv_id": "2505.12707",
+  "doi": "10.48550/arxiv.2505.12707",
+  "primary_category": "cs.LG",
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.MA"
+  ],
+  "topics": [
+    {
+      "slug": "vision-medical-3d",
+      "name": "Medical Imaging, Surgical Video, 3D Graphics & Visual Representation",
+      "url": "https://yuxuan.world/citation/topics/vision-medical-3d.html"
+    },
+    {
+      "slug": "multimodal-video-image",
+      "name": "Multimodal Video, Image Synthesis & Visual Evaluation",
+      "url": "https://yuxuan.world/citation/topics/multimodal-video-image.html"
+    },
+    {
+      "slug": "retrieval-memory-data",
+      "name": "Retrieval, Embeddings, Agent Memory & Data Curation",
+      "url": "https://yuxuan.world/citation/topics/retrieval-memory-data.html"
+    }
+  ],
+  "abstract": "Advances in deep generative modeling have made it increasingly plausible to train human-level embodied agents. Yet progress has been limited by the absence of large-scale, real-time, multi-modal, and socially interactive datasets that reflect the sensory-motor complexity of natural environments. To address this, we present PLAICraft, a novel data collection platform and dataset capturing multiplayer Minecraft interactions across five time-aligned modalities: video, game output audio, microphone input audio, mouse, and keyboard actions. Each modality is logged with millisecond time precision, enabling the study of synchronous, embodied behaviour in a rich, open-ended world. The dataset comprises 5525 hours of interactive gameplay from more than 232 participants. Alongside the dataset, we provide an evaluation suite for benchmarking model capabilities in object recognition, spatial awareness, language grounding, and long-term memory. PLAICraft opens a path toward training and evaluating agents that act fluently and purposefully in real time, paving the way for truly embodied artificial intelligence.",
+  "urls": {
+    "portal": "https://yuxuan.world/citation/papers/he2025plaicraft.html",
+    "json": "https://yuxuan.world/citation/api/v1/papers/he2025plaicraft.json",
+    "markdown": "https://yuxuan.world/citation/papers/he2025plaicraft.md",
+    "bibtex": "https://yuxuan.world/citation/papers/he2025plaicraft.bib",
+    "publication": "https://arxiv.org/abs/2505.12707",
+    "metadata_source": "https://arxiv.org/abs/2505.12707",
+    "abstract": "https://arxiv.org/abs/2505.12707",
+    "pdf": "https://arxiv.org/pdf/2505.12707.pdf",
+    "arxiv_abs": "https://arxiv.org/abs/2505.12707",
+    "arxiv_pdf": "https://arxiv.org/pdf/2505.12707.pdf",
+    "arxiv_html": "https://arxiv.org/html/2505.12707",
+    "project": "https://plaicraft.ai/",
+    "code": null,
+    "huggingface": null,
+    "extra": []
+  },
+  "bibtex": "@article{he2025plaicraft,\n  title={Plaicraft: Large-scale time-aligned vision-speech-action dataset for embodied ai},\n  author={He, Yingchen and Weilbach, Christian D and Wojciechowska, Martyna E and Zhang, Yuxuan and Wood, Frank},\n  journal={arXiv preprint arXiv:2505.12707},\n  year={2025}\n}",
+  "bibtex_enriched": "@article{he2025plaicraft,\n  title={PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI},\n  author={Yingchen He and Christian D. Weilbach and Martyna E. Wojciechowska and Yiyuan Sun and Jason Yoo and Yuxuan Zhang and Oluwanifemi A. Adekanye and Chia-Hong Hsu and Vasileios Lioutas and Frank Wood},\n  journal={arXiv preprint arXiv:2505.12707},\n  year={2025},\n  eprint={2505.12707},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  doi={10.48550/arxiv.2505.12707},\n  url={https://arxiv.org/abs/2505.12707}\n}"
+}

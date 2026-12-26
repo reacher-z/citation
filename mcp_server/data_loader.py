@@ -2,7 +2,7 @@
 
 Loads Yuxuan Zhang's citation corpus from:
 1. Explicit ``--data-path`` or ``YUXUAN_CITATION_DATA`` environment variable.
-2. Local repository files (``data/papers.json`` -> ``docs/api/v1/papers.json``
+2. Bundled or local repository files (``data/papers.json`` -> ``docs/api/v1/papers.json``
    -> ``data/raw_metadata.json`` -> ``CITEME.bib``).
 3. Local cache (``~/.cache/yuxuan-citation-hub/papers.json``).
 4. Remote canonical endpoints (``https://yuxuan.world/citation/api/v1/papers.json``
@@ -165,6 +165,10 @@ class Paper:
     html_url: str = ""
     project_urls: list[str] = field(default_factory=list)
     doi: str = ""
+    related_doi: str = ""
+    paper_url: str = ""
+    page_url: str = ""
+    title_bib: str = ""
     published: str = ""
     updated: str = ""
     primary_category: str = ""
@@ -196,6 +200,10 @@ class Paper:
             "html_url": self.html_url or None,
             "project_urls": self.project_urls,
             "doi": self.doi or None,
+            "related_doi": self.related_doi or None,
+            "paper_url": self.paper_url or None,
+            "page_url": self.page_url or None,
+            "title_bib": self.title_bib or self.title,
             "published": self.published or None,
             "primary_category": self.primary_category or None,
             "categories": self.categories,
@@ -661,6 +669,7 @@ def normalize_paper(raw: dict[str, Any]) -> Paper:
         str(
             raw.get("abs_url")
             or raw.get("arxiv_url")
+            or urls_dict.get("abstract")
             or urls_dict.get("arxiv_abs")
             or raw.get("url")
             or ""
@@ -672,6 +681,7 @@ def normalize_paper(raw: dict[str, Any]) -> Paper:
         str(
             raw.get("abs_url")
             or raw.get("arxiv_url")
+            or urls_dict.get("abstract")
             or urls_dict.get("arxiv_abs")
             or arxiv.get("abs_url")
             or (f"https://arxiv.org/abs/{arxiv_id}" if arxiv_id else "")
@@ -680,6 +690,7 @@ def normalize_paper(raw: dict[str, Any]) -> Paper:
     pdf_url = _clean_url(
         str(
             raw.get("pdf_url")
+            or urls_dict.get("pdf")
             or urls_dict.get("arxiv_pdf")
             or arxiv.get("pdf_url")
             or (f"https://arxiv.org/pdf/{arxiv_id}.pdf" if arxiv_id else "")
@@ -800,6 +811,10 @@ def normalize_paper(raw: dict[str, Any]) -> Paper:
         html_url=html_url,
         project_urls=project_urls,
         doi=doi,
+        related_doi=str(raw.get("related_doi") or "").strip(),
+        paper_url=_clean_url(str(raw.get("paper_url") or urls_dict.get("publication") or abs_url)),
+        page_url=_clean_url(str(raw.get("page_url") or urls_dict.get("portal") or "")),
+        title_bib=str(raw.get("title_bib") or title),
         published=published,
         updated=updated,
         primary_category=primary_category,
@@ -927,6 +942,30 @@ class CitationCorpus:
             return filtered[:limit]
 
         q_lower = clean_query.lower()
+        # Treat identifiers as lookups. A missing DOI must never match unrelated
+        # papers merely because their identifiers share a publisher prefix.
+        key = re.sub(r"^(?:doi:\s*|https?://(?:dx\.)?doi\.org/)", "", q_lower)
+        arxiv = re.fullmatch(
+            r"(?:arxiv:\s*|https?://(?:www\.)?arxiv\.org/(?:abs|pdf|html)/|10\.48550/arxiv\.)?"
+            r"(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?(?:[?#]\S*)?", key
+        )
+        if arxiv:
+            exact = [p for p in self.papers if p.arxiv_id == arxiv[1]]
+        elif re.fullmatch(r"10\.\d{4,9}/\S+", key):
+            exact = [p for p in self.papers if key in (p.doi.lower(), p.related_doi.lower())]
+        elif q_lower.startswith(("http://", "https://")):
+            exact = [p for p in self.papers if clean_query in (
+                p.paper_url, p.page_url, p.abs_url, p.pdf_url, p.html_url, *p.project_urls
+            )]
+        elif q_lower in self._by_key:
+            exact = [self._by_key[q_lower]]
+        else:
+            exact = [p for p in self.papers if q_lower in (p.title.lower(), p.title_bib.lower())]
+            if not exact:
+                exact = None
+        if exact is not None:
+            return [(p, 100.0) for p in exact if self._matches_filters(p, topic, year)][:limit]
+
         raw_terms = _tokenize(clean_query)
         q_terms = [t for t in raw_terms if t not in _STOPWORDS] or raw_terms
         unique_q_terms = list(dict.fromkeys(q_terms))
@@ -940,11 +979,6 @@ class CitationCorpus:
                 continue
 
             score = 0.0
-            if q_lower == paper.citekey.lower() or (
-                paper.arxiv_id and q_lower == paper.arxiv_id.lower()
-            ):
-                score += 25.0
-
             title_lower = paper.title.lower()
             if len(q_lower) >= 3 and q_lower in title_lower:
                 score += 8.0
@@ -1110,19 +1144,19 @@ class CitationCorpus:
 
     def get_raw_bib(self) -> str:
         """Return raw CITEME.bib text from disk if present, else joined entries."""
-        for base in _candidate_base_dirs(self.repo_root):
-            bib_path = base / "CITEME.bib"
+        if self.repo_root is not None:
+            bib_path = self.repo_root / "CITEME.bib"
             if bib_path.is_file():
-                return bib_path.read_text(encoding="utf-8")
+                return bib_path.read_bytes().decode("utf-8")
         return "\n\n".join(p.bibtex for p in self.papers) + "\n"
 
     def get_llms_full(self) -> str:
         """Return local llms-full.txt if available, else synthesize markdown catalog."""
-        for base in _candidate_base_dirs(self.repo_root):
+        if self.repo_root is not None:
             for rel in ("llms-full.txt", "docs/llms-full.txt"):
-                path = base / rel
+                path = self.repo_root / rel
                 if path.is_file():
-                    return path.read_text(encoding="utf-8")
+                    return path.read_bytes().decode("utf-8")
         return self.export_markdown()
 
     def get_papers_json(self) -> str:
@@ -1148,7 +1182,7 @@ class CitationCorpus:
         """Synthesize an LLM-friendly Markdown catalog of the entire corpus."""
         stats = self.get_corpus_stats()
         lines: list[str] = [
-            "# Yuxuan Zhang — Research Citation Corpus",
+            "# Yuxuan Zhang, Frontier Lab Research Scientist — Research Citation Corpus",
             "",
             "> Canonical BibTeX & metadata catalog from `reacher-z/citation`.",
             f"> Total papers: **{stats['total_papers']}** | "
@@ -1175,7 +1209,7 @@ class CitationCorpus:
             if p.venue:
                 lines.append(f"- **Venue**: {p.venue}")
             if p.abs_url:
-                lines.append(f"- **arXiv**: {p.abs_url}")
+                lines.append(f"- **Paper**: {p.abs_url}")
             if p.project_urls:
                 lines.append(f"- **Project/Code**: {', '.join(p.project_urls)}")
             if p.topics:
@@ -1190,24 +1224,12 @@ class CitationCorpus:
         return "\n".join(lines)
 
 
-def _candidate_base_dirs(extra: Optional[Path] = None) -> list[Path]:
-    dirs: list[Path] = []
-    seen: set[Path] = set()
-    package_root = Path(__file__).resolve().parent.parent
-    for cand in (extra, Path.cwd(), package_root):
-        if cand is None:
-            continue
-        resolved = cand.resolve()
-        if resolved not in seen:
-            seen.add(resolved)
-            dirs.append(resolved)
-    return dirs
-
-
 def _extract_records_from_json(payload: Any) -> list[dict[str, Any]]:
     if isinstance(payload, list):
         return [item for item in payload if isinstance(item, dict)]
     if isinstance(payload, dict):
+        if payload.get("citekey") and payload.get("bibtex"):
+            return [payload]
         for key in ("papers", "items", "entries", "records"):
             val = payload.get(key)
             if isinstance(val, list):
@@ -1223,12 +1245,15 @@ def _load_from_path(path: Path) -> tuple[list[Paper], str, Optional[Path]]:
     else:
         records = _extract_records_from_json(json.loads(text))
     papers = [normalize_paper(rec) for rec in records if rec.get("citekey") or rec.get("key") or rec.get("id")]
-    # Infer repo root if file lives in repo root or data/ or docs/api/v1/
-    root = resolved.parent
-    for ancestor in (resolved.parent, *resolved.parents):
-        if (ancestor / "CITEME.bib").is_file() or (ancestor / "pyproject.toml").is_file():
-            root = ancestor
-            break
+    # Only serve companion files belonging to this catalog. A custom source
+    # or a remote query must never serve the installed snapshot's raw BibTeX.
+    root = None
+    if resolved.name == "CITEME.bib":
+        root = resolved.parent
+    elif resolved.match("data/papers.json") or resolved.match("data/raw_metadata.json"):
+        root = resolved.parents[1]
+    elif resolved.match("docs/api/v1/papers.json"):
+        root = resolved.parents[2]
     return papers, f"local:{resolved}", root
 
 
@@ -1267,17 +1292,21 @@ def _fetch_remote(
 
 
 def _discover_local_file() -> Optional[Path]:
+    # Wheels store the files inside mcp_server. A checkout (including an
+    # editable install) keeps them one level up. Never use an MCP client's
+    # working directory as an implicit source of citations.
+    package = Path(__file__).resolve().parent
+    base = package if (package / "data/papers.json").is_file() else package.parent
     relative_candidates = (
         Path("data/papers.json"),
         Path("docs/api/v1/papers.json"),
         Path("data/raw_metadata.json"),
         Path("CITEME.bib"),
     )
-    for base in _candidate_base_dirs():
-        for rel in relative_candidates:
-            cand = base / rel
-            if cand.is_file():
-                return cand
+    for rel in relative_candidates:
+        cand = base / rel
+        if cand.is_file():
+            return cand
     return None
 
 

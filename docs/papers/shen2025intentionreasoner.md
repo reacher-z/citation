@@ -8,6 +8,8 @@
 - **DOI:** https://doi.org/10.48550/arxiv.2508.20151
 - **PDF:** https://arxiv.org/pdf/2508.20151.pdf
 - **Canonical HTML:** https://yuxuan.world/citation/papers/shen2025intentionreasoner.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/shen2025intentionreasoner.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/shen2025intentionreasoner.json
 - **Topics:** Post-Training, Reward Modeling & Reasoning
 
 ## Abstract

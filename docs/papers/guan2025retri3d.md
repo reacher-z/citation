@@ -1,11 +1,16 @@
 # Retri3D: 3D Neural Graphics Representation Retrieval
 
 - **BibTeX Citekey:** `guan2025retri3d`
-- **Authors:** Yushi Guan, Daniel Kwan, Jean Sebastien Dandurand, Xi Yan, Ruofan Liang, Yuxuan Zhang, Nilesh Jain, Nilesh Ahuja, Selvakumar Panneer, Nandita Vijaykumar
+- **Authors:** Yushi Guan, Daniel Kwan, Jean Dandurand, Xi Yan, Ruofan Liang, Yuxuan Zhang, Nilesh Jain, Nilesh Ahuja, Selvakumar Panneer, Nandita Vijaykumar
 - **Date:** 2025-05-01
 - **Venue:** ICLR 2025 (Spotlight)
+- **ICLR Proceedings:** https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html
+- **Pages:** 31771–31813
 - **PDF:** https://proceedings.iclr.cc/paper_files/paper/2025/file/4ec3ddc465c6d650c9c419fb91f1c00a-Paper-Conference.pdf
+- **Source Code:** https://github.com/GavinGuan95/Retri3DCode
 - **Canonical HTML:** https://yuxuan.world/citation/papers/guan2025retri3d.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/guan2025retri3d.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/guan2025retri3d.json
 - **Topics:** Medical Imaging, Surgical Video, 3D Graphics & Visual Representation, Retrieval, Embeddings, Agent Memory & Data Curation
 
 ## Abstract
@@ -30,7 +35,7 @@ Learnable 3D Neural Graphics Representations (3DNGR) have emerged as promising 3
 ```bibtex
 @inproceedings{guan2025retri3d,
   title={Retri3D: 3D Neural Graphics Representation Retrieval},
-  author={Yushi Guan and Daniel Kwan and Jean Sebastien Dandurand and Xi Yan and Ruofan Liang and Yuxuan Zhang and Nilesh Jain and Nilesh Ahuja and Selvakumar Panneer and Nandita Vijaykumar},
+  author={Yushi Guan and Daniel Kwan and Jean Dandurand and Xi Yan and Ruofan Liang and Yuxuan Zhang and Nilesh Jain and Nilesh Ahuja and Selvakumar Panneer and Nandita Vijaykumar},
   booktitle={International Conference on Learning Representations},
   volume={2025},
   pages={31771--31813},

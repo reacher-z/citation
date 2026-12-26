@@ -7,7 +7,10 @@
 - **arXiv:** https://arxiv.org/abs/2510.02190
 - **DOI:** https://doi.org/10.48550/arxiv.2510.02190
 - **PDF:** https://arxiv.org/pdf/2510.02190.pdf
+- **Source Code:** https://github.com/EVIGBYEN/DrBench
 - **Canonical HTML:** https://yuxuan.world/citation/papers/yao2025dr.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/yao2025dr.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/yao2025dr.json
 - **Topics:** Agent Benchmarks & Real-World Evaluation, Scientific AI, Peer Review & Academic Workflows
 
 ## Abstract

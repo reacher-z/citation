@@ -1,0 +1,62 @@
+{
+  "citekey": "shen2025intentionreasoner",
+  "title": "IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement",
+  "authors": [
+    "Yuanzhe Shen",
+    "Zisu Huang",
+    "Zhengkang Guo",
+    "Yide Liu",
+    "Guanxu Chen",
+    "Ruicheng Yin",
+    "Xiaoqing Zheng",
+    "Xuanjing Huang"
+  ],
+  "has_et_al": false,
+  "year": 2025,
+  "published": "2025-08-27",
+  "updated": "2025-08-27",
+  "entry_type": "article",
+  "publication_type": "article",
+  "title_bib": "Intentionreasoner: Facilitating adaptive llm safeguards through intent reasoning and selective query refinement",
+  "pages": null,
+  "publisher": null,
+  "conference": null,
+  "arxiv_version": "v1",
+  "related_doi": null,
+  "venue": "arXiv preprint arXiv:2508.20151",
+  "venue_bib": "arXiv preprint arXiv:2508.20151",
+  "accepted_venue": null,
+  "arxiv_id": "2508.20151",
+  "doi": "10.48550/arxiv.2508.20151",
+  "primary_category": "cs.AI",
+  "categories": [
+    "cs.AI"
+  ],
+  "topics": [
+    {
+      "slug": "post-training-reasoning",
+      "name": "Post-Training, Reward Modeling & Reasoning",
+      "url": "https://yuxuan.world/citation/topics/post-training-reasoning.html"
+    }
+  ],
+  "abstract": "The rapid advancement of large language models (LLMs) has driven their adoption across diverse domains, yet their ability to generate harmful content poses significant safety challenges. While extensive research has focused on mitigating harmful outputs, such efforts often come at the cost of excessively rejecting harmless prompts. Striking a balance among safety, over-refusal, and utility remains a critical challenge. In this work, we introduce IntentionReasoner, a novel safeguard mechanism that leverages a dedicated guard model to perform intent reasoning, multi-level safety classification, and query rewriting to neutralize potentially harmful intent in edge-case queries. Specifically, we first construct a comprehensive dataset comprising approximately 163,000 queries, each annotated with intent reasoning, safety labels, and rewritten versions. Supervised fine-tuning is then applied to equip the guard model with foundational capabilities in format adherence, intent analysis, and safe rewriting. Finally, we apply a tailored multi-reward optimization strategy that integrates rule-based heuristics and reward model signals within a reinforcement learning framework to further enhance performance. Extensive experiments show that IntentionReasoner excels in multiple safeguard benchmarks, generation quality evaluations, and jailbreak attack scenarios, significantly enhancing safety while effectively reducing over-refusal rates and improving the quality of responses.",
+  "urls": {
+    "portal": "https://yuxuan.world/citation/papers/shen2025intentionreasoner.html",
+    "json": "https://yuxuan.world/citation/api/v1/papers/shen2025intentionreasoner.json",
+    "markdown": "https://yuxuan.world/citation/papers/shen2025intentionreasoner.md",
+    "bibtex": "https://yuxuan.world/citation/papers/shen2025intentionreasoner.bib",
+    "publication": "https://arxiv.org/abs/2508.20151",
+    "metadata_source": "https://arxiv.org/abs/2508.20151",
+    "abstract": "https://arxiv.org/abs/2508.20151",
+    "pdf": "https://arxiv.org/pdf/2508.20151.pdf",
+    "arxiv_abs": "https://arxiv.org/abs/2508.20151",
+    "arxiv_pdf": "https://arxiv.org/pdf/2508.20151.pdf",
+    "arxiv_html": "https://arxiv.org/html/2508.20151",
+    "project": null,
+    "code": null,
+    "huggingface": null,
+    "extra": []
+  },
+  "bibtex": "@article{shen2025intentionreasoner,\n  title={Intentionreasoner: Facilitating adaptive llm safeguards through intent reasoning and selective query refinement},\n  author={Shen, Yuanzhe and Huang, Zisu and Guo, Zhengkang and Liu, Yide and Chen, Guanxu and Yin, Ruicheng and Zheng, Xiaoqing and Huang, Xuanjing},\n  journal={arXiv preprint arXiv:2508.20151},\n  year={2025}\n}",
+  "bibtex_enriched": "@article{shen2025intentionreasoner,\n  title={IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement},\n  author={Yuanzhe Shen and Zisu Huang and Zhengkang Guo and Yide Liu and Guanxu Chen and Ruicheng Yin and Xiaoqing Zheng and Xuanjing Huang},\n  journal={arXiv preprint arXiv:2508.20151},\n  year={2025},\n  eprint={2508.20151},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2508.20151},\n  url={https://arxiv.org/abs/2508.20151}\n}"
+}

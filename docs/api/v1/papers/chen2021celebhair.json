@@ -1,0 +1,62 @@
+{
+  "citekey": "chen2021celebhair",
+  "title": "Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba",
+  "authors": [
+    "Yutao Chen",
+    "Yuxuan Zhang",
+    "Zhongrui Huang",
+    "Zhenyao Luo",
+    "Jinpeng Chen"
+  ],
+  "has_et_al": false,
+  "year": 2021,
+  "published": "2021-08-07",
+  "updated": "2021-08-07",
+  "entry_type": "inproceedings",
+  "publication_type": "inproceedings",
+  "title_bib": "Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba",
+  "pages": "323--336",
+  "publisher": "Springer International Publishing",
+  "conference": "Knowledge Science, Engineering and Management",
+  "arxiv_version": null,
+  "related_doi": null,
+  "venue": "KSEM 2021 (Springer LNCS)",
+  "venue_bib": "International Conference on Knowledge Science, Engineering and Management",
+  "accepted_venue": null,
+  "arxiv_id": "2104.06885",
+  "doi": "10.1007/978-3-030-82153-1_27",
+  "primary_category": null,
+  "categories": [],
+  "topics": [
+    {
+      "slug": "vision-medical-3d",
+      "name": "Medical Imaging, Surgical Video, 3D Graphics & Visual Representation",
+      "url": "https://yuxuan.world/citation/topics/vision-medical-3d.html"
+    },
+    {
+      "slug": "retrieval-memory-data",
+      "name": "Retrieval, Embeddings, Agent Memory & Data Curation",
+      "url": "https://yuxuan.world/citation/topics/retrieval-memory-data.html"
+    }
+  ],
+  "abstract": "In this paper, we present a new large-scale dataset for hairstyle recommendation, CelebHair, based on the celebrity facial attributes dataset, CelebA. Our dataset inherited the majority of facial images along with some beauty-related facial attributes from CelebA. Additionally, we employed facial landmark detection techniques to extract extra features such as nose length and pupillary distance, and deep convolutional neural networks for face shape and hairstyle classification. Empirical comparison has demonstrated the superiority of our dataset to other existing hairstyle-related datasets regarding variety, veracity, and volume. Analysis and experiments have been conducted on the dataset in order to evaluate its robustness and usability.",
+  "urls": {
+    "portal": "https://yuxuan.world/citation/papers/chen2021celebhair.html",
+    "json": "https://yuxuan.world/citation/api/v1/papers/chen2021celebhair.json",
+    "markdown": "https://yuxuan.world/citation/papers/chen2021celebhair.md",
+    "bibtex": "https://yuxuan.world/citation/papers/chen2021celebhair.bib",
+    "publication": "https://link.springer.com/chapter/10.1007/978-3-030-82153-1_27",
+    "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-82153-1_27",
+    "abstract": "https://arxiv.org/abs/2104.06885",
+    "pdf": "https://arxiv.org/pdf/2104.06885.pdf",
+    "arxiv_abs": "https://arxiv.org/abs/2104.06885",
+    "arxiv_pdf": "https://arxiv.org/pdf/2104.06885.pdf",
+    "arxiv_html": "https://arxiv.org/html/2104.06885",
+    "project": null,
+    "code": "https://github.com/reacher-z/CelebHair",
+    "huggingface": null,
+    "extra": []
+  },
+  "bibtex": "@inproceedings{chen2021celebhair,\n  title={Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba},\n  author={Chen, Yutao and Zhang, Yuxuan and Huang, Zhongrui and Luo, Zhenyao and Chen, Jinpeng},\n  booktitle={International Conference on Knowledge Science, Engineering and Management},\n  pages={323--336},\n  year={2021},\n  organization={Springer}\n}",
+  "bibtex_enriched": "@inproceedings{chen2021celebhair,\n  title={Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba},\n  author={Yutao Chen and Yuxuan Zhang and Zhongrui Huang and Zhenyao Luo and Jinpeng Chen},\n  booktitle={Knowledge Science, Engineering and Management},\n  pages={323--336},\n  year={2021},\n  organization={Springer},\n  eprint={2104.06885},\n  archivePrefix={arXiv},\n  doi={10.1007/978-3-030-82153-1_27},\n  url={https://link.springer.com/chapter/10.1007/978-3-030-82153-1_27},\n  publisher={Springer International Publishing},\n  series={Lecture Notes in Computer Science}\n}"
+}

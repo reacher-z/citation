@@ -11,7 +11,8 @@ HTTP GET requests to:
     entries whose arXiv preprints are discovered via OpenAlex.
 
 Never fabricates abstracts, DOIs, venues, or author lists: unverified fields are
-left empty (`""` or `None`). Writes `data/enrichment_overrides.json`.
+left empty (`""` or `None`). Refreshing an existing output keeps its curated
+code and project URLs. Use a new --output path to inspect automatic matches.
 """
 
 from __future__ import annotations
@@ -1447,7 +1448,19 @@ def main() -> int:
     with args.input.open("r", encoding="utf-8") as fh:
         raw_data = json.load(fh)
 
+    previous = {}
+    if args.output.is_file() and args.output.stat().st_size:
+        previous = json.loads(args.output.read_text(encoding="utf-8"))
     overrides = build_overrides(raw_data)
+
+    # Author-provided links often live only on the project site or in the paper
+    # body. Abstract mining must not overwrite those reviewed destinations.
+    for citekey, record in overrides.items():
+        existing = previous.get(citekey, {})
+        for field in ("code_url", "project_url"):
+            link = existing.get(field)
+            if isinstance(link, str) and link.startswith(("https://", "http://")):
+                record[field] = link
 
     args.output.parent.mkdir(parents=True, exist_ok=True)
     with args.output.open("w", encoding="utf-8") as fh:

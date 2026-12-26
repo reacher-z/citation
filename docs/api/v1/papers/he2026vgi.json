@@ -1,0 +1,83 @@
+{
+  "citekey": "he2026vgi",
+  "title": "VGI-Bench: Probing Visual Intelligence in Video Generation Models",
+  "authors": [
+    "Xuan He",
+    "Cong Wei",
+    "Yuhao Cheng",
+    "Linrui Ma",
+    "Yuxuan Zhang",
+    "Zuojun Li",
+    "Yuhao Wen",
+    "Jize Jiang",
+    "Zeyi Liu",
+    "Yuren Hao",
+    "Songcheng Cai",
+    "Keming Wu",
+    "Penghui Du",
+    "Kai Zou",
+    "Rui Yang",
+    "Chenkai Sun",
+    "Ke Yang",
+    "Ping Nie",
+    "Kelsey R Allen",
+    "Chenglong Wang",
+    "Michel Galley",
+    "Jianfeng Gao",
+    "ChengXiang Zhai"
+  ],
+  "has_et_al": false,
+  "year": 2026,
+  "published": "2026-08-20",
+  "updated": "2026-08-26",
+  "entry_type": "article",
+  "publication_type": "inproceedings",
+  "title_bib": "VGI-BENCH: Probing Visual Intelligence in Video Generation Models",
+  "pages": "40335--40371",
+  "publisher": "Association for Computational Linguistics",
+  "conference": "Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing",
+  "arxiv_version": "v3",
+  "related_doi": null,
+  "venue": "EMNLP 2026",
+  "venue_bib": "arXiv preprint arXiv:2608.19583",
+  "accepted_venue": null,
+  "arxiv_id": "2608.19583",
+  "doi": "10.18653/2026.emnlp-main.1770",
+  "primary_category": "cs.CV",
+  "categories": [
+    "cs.CV",
+    "cs.AI"
+  ],
+  "topics": [
+    {
+      "slug": "agent-benchmarks",
+      "name": "Agent Benchmarks & Real-World Evaluation",
+      "url": "https://yuxuan.world/citation/topics/agent-benchmarks.html"
+    },
+    {
+      "slug": "multimodal-video-image",
+      "name": "Multimodal Video, Image Synthesis & Visual Evaluation",
+      "url": "https://yuxuan.world/citation/topics/multimodal-video-image.html"
+    }
+  ],
+  "abstract": "Recent studies suggest that video generation models can exhibit certain forms of zero-shot visual reasoning through generated frames. Yet reliable evaluation remains challenging: benchmarks should adopt inputs aligned with the visual priors of current video models, require valid evolving processes rather than only plausible final states, and calibrate task difficulty to remain challenging yet partly feasible. To this end, we introduce VGI-bench, containing 27 tasks and 810 instances, organized by a two-level taxonomy of task domains and skill tags for fine-grained evaluation of visual reasoning capabilities of video generation models. Our evaluations show that current generative systems can solve a subset of visually grounded reasoning tasks, but remain far from reliable, with even the strongest model, Seedance 2.0, achieving only 51.0% under our evaluation criteria. Our analysis further explore the output failure modes, input condition sensitivity, performance transfer boundary from synthetic fine-tuning, and internal denoising perspective revealing limited self-correction, where later steps mainly refine early hypotheses rather than correct reasoning errors. We hope VGI-bench will help stimulate the development of next-generation video generation models. Website: https://hexuan21.github.io/VGI-Bench/",
+  "urls": {
+    "portal": "https://yuxuan.world/citation/papers/he2026vgi.html",
+    "json": "https://yuxuan.world/citation/api/v1/papers/he2026vgi.json",
+    "markdown": "https://yuxuan.world/citation/papers/he2026vgi.md",
+    "bibtex": "https://yuxuan.world/citation/papers/he2026vgi.bib",
+    "publication": "https://aclanthology.org/2026.emnlp-main.1770/",
+    "metadata_source": "https://aclanthology.org/2026.emnlp-main.1770.bib",
+    "abstract": "https://arxiv.org/abs/2608.19583",
+    "pdf": "https://arxiv.org/pdf/2608.19583.pdf",
+    "arxiv_abs": "https://arxiv.org/abs/2608.19583",
+    "arxiv_pdf": "https://arxiv.org/pdf/2608.19583.pdf",
+    "arxiv_html": "https://arxiv.org/html/2608.19583",
+    "project": "https://hexuan21.github.io/VGI-Bench/",
+    "code": "https://github.com/hexuan21/VGI-Bench",
+    "huggingface": null,
+    "extra": []
+  },
+  "bibtex": "@article{he2026vgi,\n  title={VGI-BENCH: Probing Visual Intelligence in Video Generation Models},\n  author={He, Xuan and Wei, Cong and Cheng, Yuhao and Ma, Linrui and Zhang, Yuxuan and Li, Zuojun and Wen, Yuhao and Liu, Zeyi and Hao, Yuren and Cai, Songcheng and others},\n  journal={arXiv preprint arXiv:2608.19583},\n  year={2026}\n}",
+  "bibtex_enriched": "@inproceedings{he2026vgi,\n  title={VGI-Bench: Probing Visual Intelligence in Video Generation Models},\n  author={Xuan He and Cong Wei and Yuhao Cheng and Linrui Ma and Yuxuan Zhang and Zuojun Li and Yuhao Wen and Jize Jiang and Zeyi Liu and Yuren Hao and Songcheng Cai and Keming Wu and Penghui Du and Kai Zou and Rui Yang and Chenkai Sun and Ke Yang and Ping Nie and Kelsey R Allen and Chenglong Wang and Michel Galley and Jianfeng Gao and ChengXiang Zhai},\n  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},\n  pages={40335--40371},\n  year={2026},\n  eprint={2608.19583},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  doi={10.18653/2026.emnlp-main.1770},\n  url={https://aclanthology.org/2026.emnlp-main.1770/},\n  address={Budapest, Hungary},\n  publisher={Association for Computational Linguistics}\n}"
+}

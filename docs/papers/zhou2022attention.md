@@ -7,7 +7,10 @@
 - **arXiv:** https://arxiv.org/abs/2212.04661
 - **DOI:** https://doi.org/10.48550/arxiv.2212.04661
 - **PDF:** https://arxiv.org/pdf/2212.04661.pdf
+- **Source Code:** https://github.com/simonZhou86/dilran
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zhou2022attention.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/zhou2022attention.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/zhou2022attention.json
 - **Topics:** Medical Imaging, Surgical Video, 3D Graphics & Visual Representation
 
 ## Abstract

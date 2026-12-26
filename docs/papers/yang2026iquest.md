@@ -7,7 +7,10 @@
 - **arXiv:** https://arxiv.org/abs/2610.30949
 - **DOI:** https://doi.org/10.48550/arxiv.2610.30949
 - **PDF:** https://arxiv.org/pdf/2610.30949.pdf
+- **Source Code:** https://github.com/IQuestLab/IQuest-Q1
 - **Canonical HTML:** https://yuxuan.world/citation/papers/yang2026iquest.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/yang2026iquest.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/yang2026iquest.json
 - **Topics:** Post-Training, Reward Modeling & Reasoning, Self-Evolving Agents & Agent Harnesses
 
 ## Abstract

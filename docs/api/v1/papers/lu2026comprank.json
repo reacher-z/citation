@@ -1,0 +1,62 @@
+{
+  "citekey": "lu2026comprank",
+  "title": "CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring",
+  "authors": [
+    "Xuan Lu",
+    "Haohang Huang",
+    "Yingqi Fan",
+    "Junlong Tong",
+    "Yuxuan Zhang",
+    "Ping Nie",
+    "Rui Meng",
+    "Xiaoyu Shen"
+  ],
+  "has_et_al": false,
+  "year": 2026,
+  "published": "2026-06-10",
+  "updated": "2026-06-10",
+  "entry_type": "article",
+  "publication_type": "article",
+  "title_bib": "CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring",
+  "pages": null,
+  "publisher": null,
+  "conference": null,
+  "arxiv_version": "v1",
+  "related_doi": null,
+  "venue": "arXiv preprint arXiv:2606.11700",
+  "venue_bib": "arXiv preprint arXiv:2606.11700",
+  "accepted_venue": null,
+  "arxiv_id": "2606.11700",
+  "doi": "10.48550/arxiv.2606.11700",
+  "primary_category": "cs.IR",
+  "categories": [
+    "cs.IR"
+  ],
+  "topics": [
+    {
+      "slug": "retrieval-memory-data",
+      "name": "Retrieval, Embeddings, Agent Memory & Data Curation",
+      "url": "https://yuxuan.world/citation/topics/retrieval-memory-data.html"
+    }
+  ],
+  "abstract": "Large language model (LLM) rerankers have become an important component of modern retrieval and retrieval-augmented generation pipelines, but their high computational cost limits their applicability to long candidate lists. In this paper, we propose CompRank, a token-efficient reranking framework that reduces redundant computation by aligning reranker design with the sparsity of ranking signals. CompRank decouples document representations from candidate order and query context, enabling reusable document-side states; applies segment-wise token compression to reduce query–document interaction cost; and introduces a CopyNet-style objective that directly aligns attention-based document scoring with training supervision. Experiments on seven BEIR datasets show that CompRank achieves strong reranking performance while retaining only 10.2% of document tokens, reaching an average NDCG@10 of 39.2 compared with 39.7 under full-token attention. Further scaling experiments on TREC-COVID show that CompRank remains stable when evaluated on candidate lists of up to 500 documents after training on 30-document lists, while achieving 4.9×–9.5× end-to-end speedup over generation-based listwise reranking and approximately 1.3× speedup over the full-token CompRank variant. These results suggest that token-level compression and decoding-free attention scoring provide an effective path toward scalable LLM-based reranking.",
+  "urls": {
+    "portal": "https://yuxuan.world/citation/papers/lu2026comprank.html",
+    "json": "https://yuxuan.world/citation/api/v1/papers/lu2026comprank.json",
+    "markdown": "https://yuxuan.world/citation/papers/lu2026comprank.md",
+    "bibtex": "https://yuxuan.world/citation/papers/lu2026comprank.bib",
+    "publication": "https://arxiv.org/abs/2606.11700",
+    "metadata_source": "https://arxiv.org/abs/2606.11700",
+    "abstract": "https://arxiv.org/abs/2606.11700",
+    "pdf": "https://arxiv.org/pdf/2606.11700.pdf",
+    "arxiv_abs": "https://arxiv.org/abs/2606.11700",
+    "arxiv_pdf": "https://arxiv.org/pdf/2606.11700.pdf",
+    "arxiv_html": "https://arxiv.org/html/2606.11700",
+    "project": null,
+    "code": null,
+    "huggingface": null,
+    "extra": []
+  },
+  "bibtex": "@article{lu2026comprank,\n  title={CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring},\n  author={Lu, Xuan and Huang, Haohang and Fan, Yingqi and Tong, Junlong and Zhang, Yuxuan and Nie, Ping and Meng, Rui and Shen, Xiaoyu},\n  journal={arXiv preprint arXiv:2606.11700},\n  year={2026}\n}",
+  "bibtex_enriched": "@article{lu2026comprank,\n  title={CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring},\n  author={Xuan Lu and Haohang Huang and Yingqi Fan and Junlong Tong and Yuxuan Zhang and Ping Nie and Rui Meng and Xiaoyu Shen},\n  journal={arXiv preprint arXiv:2606.11700},\n  year={2026},\n  eprint={2606.11700},\n  archivePrefix={arXiv},\n  primaryClass={cs.IR},\n  doi={10.48550/arxiv.2606.11700},\n  url={https://arxiv.org/abs/2606.11700}\n}"
+}

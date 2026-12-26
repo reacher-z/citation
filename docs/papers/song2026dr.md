@@ -5,10 +5,15 @@
 - **Date:** 2026-08-31
 - **Venue:** EMNLP 2026 (System Demonstrations)
 - **arXiv:** https://arxiv.org/abs/2609.00365
+- **Published version:** https://aclanthology.org/2026.emnlp-demos.82/
+- **Pages:** 868–879
 - **DOI:** https://doi.org/10.18653/2026.emnlp-demos.82
 - **PDF:** https://arxiv.org/pdf/2609.00365.pdf
+- **Project Page:** https://openlair.github.io/dr-claw/
 - **Source Code:** https://github.com/OpenLAIR/dr-claw
 - **Canonical HTML:** https://yuxuan.world/citation/papers/song2026dr.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/song2026dr.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/song2026dr.json
 - **Topics:** Scientific AI, Peer Review & Academic Workflows, Self-Evolving Agents & Agent Harnesses
 
 ## Abstract
@@ -29,15 +34,18 @@ Command-line coding agents (e.g., Claude Code, Gemini CLI) can already read and 
 ## Enriched BibTeX
 
 ```bibtex
-@article{song2026dr,
+@inproceedings{song2026dr,
   title={Dr. Claw: An AI Scientist Workspace for Vibe Research},
   author={Dingjie Song and Hanrong Zhang and Dawei Liu and Yixin Liu and Zongxia Li and Zhengqing Yuan and Siqi Zhang and Henry Peng Zou and Zhiling Yan and Yuxuan Zhang and Yanfang Ye and Philip S. Yu and Lichao Sun},
-  journal={arXiv preprint arXiv:2609.00365},
+  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: System Demonstrations},
+  pages={868--879},
   year={2026},
   eprint={2609.00365},
   archivePrefix={arXiv},
   primaryClass={cs.AI},
   doi={10.18653/2026.emnlp-demos.82},
-  url={https://arxiv.org/abs/2609.00365}
+  url={https://aclanthology.org/2026.emnlp-demos.82/},
+  address={Budapest, Hungary},
+  publisher={Association for Computational Linguistics}
 }
 ```

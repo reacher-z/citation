@@ -7,7 +7,10 @@
 - **arXiv:** https://arxiv.org/abs/2607.12463
 - **DOI:** https://doi.org/10.48550/arxiv.2607.12463
 - **PDF:** https://arxiv.org/pdf/2607.12463.pdf
+- **Source Code:** https://github.com/TIGER-AI-Lab/FIM-Midtraining
 - **Canonical HTML:** https://yuxuan.world/citation/papers/wang2026function.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/wang2026function.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/wang2026function.json
 - **Topics:** Post-Training, Reward Modeling & Reasoning, Self-Evolving Agents & Agent Harnesses
 
 ## Abstract

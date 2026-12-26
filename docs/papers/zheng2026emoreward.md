@@ -8,7 +8,10 @@
 - **DOI:** https://doi.org/10.48550/arxiv.2611.06518
 - **PDF:** https://arxiv.org/pdf/2611.06518.pdf
 - **Project Page:** https://emoreward-project.github.io/
+- **Source Code:** https://github.com/Tencent-Hunyuan/EmoReward
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zheng2026emoreward.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/zheng2026emoreward.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/zheng2026emoreward.json
 - **Topics:** Post-Training, Reward Modeling & Reasoning, Multimodal Video, Image Synthesis & Visual Evaluation, Self-Evolving Agents & Agent Harnesses
 
 ## Abstract

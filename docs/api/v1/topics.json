@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "site_url": "https://yuxuan.world/citation",
-  "generated_at": "2026-12-23T18:59:41Z",
+  "generated_at": "2026-12-26T00:00:00Z",
   "count": 8,
   "topics": [
     {
@@ -440,7 +440,7 @@
         },
         {
           "citekey": "wang2026lp",
-          "title": "LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure",
+          "title": "LP-SFT: Keeping Plausible Alternatives Alive in Supervised Fine-Tuning",
           "year": 2026,
           "published": "2026-07-06",
           "url": "https://yuxuan.world/citation/papers/wang2026lp.html"

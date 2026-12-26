@@ -16,19 +16,19 @@ Specific efforts include expert-verified graph-grounded benchmarks for long-cont
 
 | # | Paper | Date / Year | Venue / arXiv | Links | Summary (TL;DR) |
 |---:|---|---|---|---|---|
-| 1 | **[Omni2Vec: From Omni-Modal Language Models to Unified Embeddings](#lu2026omni2vec)** (`lu2026omni2vec`) | 2026-12-06 | arXiv preprint arXiv:2612.09747 | [arXiv](https://arxiv.org/abs/2612.09747) · [PDF](https://arxiv.org/pdf/2612.09747.pdf) · [Code](https://github.com/EIT-NLP/Omni2Vec) · [Page](https://yuxuan.world/citation/papers/lu2026omni2vec.html) | Presents Omni2Vec, an open framework that transforms omni-modal language models into unified any-to-any multimodal embedding models using balanced exposure, source-homogeneous batching, and multi-positive contrastive learning. |
-| 2 | **[LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis](#cao2026longbanana)** (`cao2026longbanana`) | 2026-11-04 | NeurIPS 2026 (Evaluations and Datasets Track) | [arXiv](https://arxiv.org/abs/2611.06856) · [PDF](https://arxiv.org/pdf/2611.06856.pdf) · [Project](https://long-banana.com/) · [Page](https://yuxuan.world/citation/papers/cao2026longbanana.html) | Introduces LongBanana, an expert-verified benchmark of 90 tasks and 4,670 atomic checklist items evaluating long-context multi-reference image synthesis, alongside the LongBanana-Gen agent-harness framework. |
-| 3 | **[EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL](#zheng2026emoreward)** (`zheng2026emoreward`) | 2026-11-04 | arXiv preprint arXiv:2611.06518 | [arXiv](https://arxiv.org/abs/2611.06518) · [PDF](https://arxiv.org/pdf/2611.06518.pdf) · [Project](https://emoreward-project.github.io/) · [Page](https://yuxuan.world/citation/papers/zheng2026emoreward.html) | Proposes EmoReward, a self-evolving reward calibration mechanism using Reflective Reward Gating and cross-run RewardMemory to adaptively weight heterogeneous emotional cues during reinforcement learning for video generation. |
-| 4 | **[VGI-Bench: Probing Visual Intelligence in Video Generation Models](#he2026vgi)** (`he2026vgi`) | 2026-08-20 | EMNLP 2026 | [arXiv](https://arxiv.org/abs/2608.19583) · [PDF](https://arxiv.org/pdf/2608.19583.pdf) · [Project](https://hexuan21.github.io/VGI-Bench/) · [Page](https://yuxuan.world/citation/papers/he2026vgi.html) | Introduces VGI-Bench, a 27-task, 810-instance benchmark organized by task domains and skill tags probing zero-shot visually grounded reasoning and evolving-process validity in video generation models. |
+| 1 | **[Omni2Vec: From Omni-Modal Language Models to Unified Embeddings](#lu2026omni2vec)** (`lu2026omni2vec`) | 2026-12-06 | arXiv preprint arXiv:2612.09747 | [arXiv](https://arxiv.org/abs/2612.09747) · [PDF](https://arxiv.org/pdf/2612.09747.pdf) · [Code](https://github.com/EIT-NLP/Omni2Vec) · [Project](https://lux-1997.github.io/omni2vec/) · [Page](https://yuxuan.world/citation/papers/lu2026omni2vec.html) | Presents Omni2Vec, an open framework that transforms omni-modal language models into unified any-to-any multimodal embedding models using balanced exposure, source-homogeneous batching, and multi-positive contrastive learning. |
+| 2 | **[LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis](#cao2026longbanana)** (`cao2026longbanana`) | 2026-11-04 | NeurIPS 2026 (Evaluations and Datasets Track) | [arXiv](https://arxiv.org/abs/2611.06856) · [PDF](https://arxiv.org/pdf/2611.06856.pdf) · [Code](https://github.com/TIGER-AI-Lab/LongBanana) · [Project](https://long-banana.com/) · [Page](https://yuxuan.world/citation/papers/cao2026longbanana.html) | Introduces LongBanana, an expert-verified benchmark of 90 tasks and 4,670 atomic checklist items evaluating long-context multi-reference image synthesis, alongside the LongBanana-Gen agent-harness framework. |
+| 3 | **[EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL](#zheng2026emoreward)** (`zheng2026emoreward`) | 2026-11-04 | arXiv preprint arXiv:2611.06518 | [arXiv](https://arxiv.org/abs/2611.06518) · [PDF](https://arxiv.org/pdf/2611.06518.pdf) · [Code](https://github.com/Tencent-Hunyuan/EmoReward) · [Project](https://emoreward-project.github.io/) · [Page](https://yuxuan.world/citation/papers/zheng2026emoreward.html) | Proposes EmoReward, a self-evolving reward calibration mechanism using Reflective Reward Gating and cross-run RewardMemory to adaptively weight heterogeneous emotional cues during reinforcement learning for video generation. |
+| 4 | **[VGI-Bench: Probing Visual Intelligence in Video Generation Models](#he2026vgi)** (`he2026vgi`) | 2026-08-20 | EMNLP 2026 | [arXiv](https://arxiv.org/abs/2608.19583) · [PDF](https://arxiv.org/pdf/2608.19583.pdf) · [Code](https://github.com/hexuan21/VGI-Bench) · [Project](https://hexuan21.github.io/VGI-Bench/) · [Page](https://yuxuan.world/citation/papers/he2026vgi.html) | Introduces VGI-Bench, a 27-task, 810-instance benchmark organized by task domains and skill tags probing zero-shot visually grounded reasoning and evolving-process validity in video generation models. |
 | 5 | **[MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning](#fan2026medclaw)** (`fan2026medclaw`) | 2026-08-14 | arXiv preprint arXiv:2608.14015 | [arXiv](https://arxiv.org/abs/2608.14015) · [PDF](https://arxiv.org/pdf/2608.14015.pdf) · [Project](https://fyycs.github.io/medclaw/) · [Page](https://yuxuan.world/citation/papers/fan2026medclaw.html) | Presents MedClaw, a context-evolving agent harness using reward-gated Heuristic Skill Distillation for long-horizon surgical video reasoning, together with MedClawBench featuring 1,123 doctor-grounded neurosurgery and lecture video questions. |
-| 6 | **[Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework](#fang2026distributional)** (`fang2026distributional`) | 2026-07-17 | arXiv preprint arXiv:2607.15933 | [arXiv](https://arxiv.org/abs/2607.15933) · [PDF](https://arxiv.org/pdf/2607.15933.pdf) · [Page](https://yuxuan.world/citation/papers/fang2026distributional.html) | Presents a unified theoretical and empirical distributional matching framework for vector quantization using closed-form Wasserstein and nonparametric MMD objectives to mitigate training instability and codebook collapse in visual tokenization. |
-| 7 | **[RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations](#zhangrewardharness)** (`zhangrewardharness`) | 2026-07-08 | COLM 2026 | [OpenReview](https://openreview.net/forum?id=tXv4YSeA2j) · [PDF](https://openreview.net/pdf?id=tXv4YSeA2j) · [Project](https://rewardharness.com/) · [Page](https://yuxuan.world/citation/papers/zhangrewardharness.html) | Presents the COLM 2026 publication of RewardHarness, a self-evolving agentic reward framework that reframes reward modeling as context evolution to learn human preferences for instruction-guided image editing from only 100 demonstrations. |
-| 8 | **[Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback](#zhang2026and)** (`zhang2026and`) | 2026-06-04 | NeurIPS 2026 | [arXiv](https://arxiv.org/abs/2606.06113) · [PDF](https://arxiv.org/pdf/2606.06113.pdf) · [Page](https://yuxuan.world/citation/papers/zhang2026and.html) | Proposes Structured Defect Grounding (SDG), casting text-to-image defect diagnosis as structured (location, type, reason, importance) set prediction with the SDG-30K dataset and BoxFlow-GRPO for spatially weighted diffusion alignment. |
-| 9 | **[RewardHarness: Self-Evolving Agentic Post-Training](#zhang2026rewardharness)** (`zhang2026rewardharness`) | 2026-05-09 | arXiv preprint arXiv:2605.08703 | [arXiv](https://arxiv.org/abs/2605.08703) · [PDF](https://arxiv.org/pdf/2605.08703.pdf) · [Project](https://rewardharness.com) · [Page](https://yuxuan.world/citation/papers/zhang2026rewardharness.html) | Presents RewardHarness, a training-free self-evolving agentic reward framework that iteratively refines a tool-and-skill library from as few as 100 preference demonstrations to evaluate and RL-align instruction-guided image editing. |
-| 10 | **[Watch Before You Answer: Learning from Visually Grounded Post-Training](#zhang2026watch)** (`zhang2026watch`) | 2026-04-06 | arXiv preprint arXiv:2604.05117 | [arXiv](https://arxiv.org/abs/2604.05117) · [PDF](https://arxiv.org/pdf/2604.05117.pdf) · [Project](http://vidground.etuagi.com) · [Page](https://yuxuan.world/citation/papers/zhang2026watch.html) | Shows that 40-60% of questions in common long-video benchmarks can be answered from text cues alone, and introduces VidGround to curate visually grounded RL post-training data yielding up to +6.2 points with 69.1% of the original data. |
-| 11 | **[VideoScore2: Think before You Score in Generative Video Evaluation](#he2025videoscore2)** (`he2025videoscore2`) | 2025-09-26 | TMLR 2026 | [arXiv](https://arxiv.org/abs/2509.22799) · [PDF](https://arxiv.org/pdf/2509.22799.pdf) · [Project](https://tiger-ai-lab.github.io/VideoScore2/) · [Page](https://yuxuan.world/citation/papers/he2025videoscore2.html) | Presents VideoScore2, a multi-dimensional interpretable video evaluator trained via SFT and GRPO on 27,168 human-annotated videos (VideoFeedback2) to score visual quality, text alignment, and physical consistency with chain-of-thought rationales. |
-| 12 | **[Enhancing Vector Quantization with Distributional Matching: A Theoretical and Empirical Study](#fang2025enhancing)** (`fang2025enhancing`) | 2025-06-18 | arXiv preprint arXiv:2506.15078 | [arXiv](https://arxiv.org/abs/2506.15078) · [PDF](https://arxiv.org/pdf/2506.15078.pdf) · [Page](https://yuxuan.world/citation/papers/fang2025enhancing.html) | Demonstrates theoretically and empirically that aligning feature and code vector distributions with Wasserstein distance mitigates training instability and codebook collapse in vector quantization, achieving near-100% utilization. |
-| 13 | **[PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI](#he2025plaicraft)** (`he2025plaicraft`) | 2025-05-19 | arXiv preprint arXiv:2505.12707 | [arXiv](https://arxiv.org/abs/2505.12707) · [PDF](https://arxiv.org/pdf/2505.12707.pdf) · [Page](https://yuxuan.world/citation/papers/he2025plaicraft.html) | Presents PLAICraft, a 5,525-hour multiplayer Minecraft dataset from over 232 participants capturing millisecond-aligned video, game audio, speech, mouse, and keyboard actions with an embodied-AI evaluation suite. |
+| 6 | **[Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework](#fang2026distributional)** (`fang2026distributional`) | 2026-07-17 | arXiv preprint arXiv:2607.15933 | [arXiv](https://arxiv.org/abs/2607.15933) · [PDF](https://arxiv.org/pdf/2607.15933.pdf) · [Code](https://github.com/VQ-Research/Wasserstein-VQ) · [Project](https://vq-research.github.io/Wasserstein-VQ/) · [Page](https://yuxuan.world/citation/papers/fang2026distributional.html) | Presents a unified theoretical and empirical distributional matching framework for vector quantization using closed-form Wasserstein and nonparametric MMD objectives to mitigate training instability and codebook collapse in visual tokenization. |
+| 7 | **[RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations](#zhangrewardharness)** (`zhangrewardharness`) | 2026-07-08 | COLM 2026 | [OpenReview](https://openreview.net/forum?id=tXv4YSeA2j) · [PDF](https://openreview.net/pdf?id=tXv4YSeA2j) · [Code](https://github.com/TIGER-AI-Lab/RewardHarness) · [Project](https://rewardharness.com/) · [Page](https://yuxuan.world/citation/papers/zhangrewardharness.html) | Presents the COLM 2026 publication of RewardHarness, a self-evolving agentic reward framework that reframes reward modeling as context evolution to learn human preferences for instruction-guided image editing from only 100 demonstrations. |
+| 8 | **[Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback](#zhang2026and)** (`zhang2026and`) | 2026-06-04 | NeurIPS 2026 | [arXiv](https://arxiv.org/abs/2606.06113) · [PDF](https://arxiv.org/pdf/2606.06113.pdf) · [Code](https://github.com/nianbai006/SDG) · [Page](https://yuxuan.world/citation/papers/zhang2026and.html) | Proposes Structured Defect Grounding (SDG), casting text-to-image defect diagnosis as structured (location, type, reason, importance) set prediction with the SDG-30K dataset and BoxFlow-GRPO for spatially weighted diffusion alignment. |
+| 9 | **[RewardHarness: Self-Evolving Agentic Post-Training](#zhang2026rewardharness)** (`zhang2026rewardharness`) | 2026-05-09 | arXiv preprint arXiv:2605.08703 | [arXiv](https://arxiv.org/abs/2605.08703) · [PDF](https://arxiv.org/pdf/2605.08703.pdf) · [Code](https://github.com/TIGER-AI-Lab/RewardHarness) · [Project](https://rewardharness.com) · [Page](https://yuxuan.world/citation/papers/zhang2026rewardharness.html) | Presents RewardHarness, a training-free self-evolving agentic reward framework that iteratively refines a tool-and-skill library from as few as 100 preference demonstrations to evaluate and RL-align instruction-guided image editing. |
+| 10 | **[Watch Before You Answer: Learning from Visually Grounded Post-Training](#zhang2026watch)** (`zhang2026watch`) | 2026-04-06 | arXiv preprint arXiv:2604.05117 | [arXiv](https://arxiv.org/abs/2604.05117) · [PDF](https://arxiv.org/pdf/2604.05117.pdf) · [Code](https://github.com/reacher-z/vidground) · [Project](https://vidground.etuagi.com/) · [Page](https://yuxuan.world/citation/papers/zhang2026watch.html) | Shows that 40-60% of questions in common long-video benchmarks can be answered from text cues alone, and introduces VidGround to curate visually grounded RL post-training data yielding up to +6.2 points with 69.1% of the original data. |
+| 11 | **[VideoScore2: Think before You Score in Generative Video Evaluation](#he2025videoscore2)** (`he2025videoscore2`) | 2025-09-26 | TMLR 2026 | [arXiv](https://arxiv.org/abs/2509.22799) · [PDF](https://arxiv.org/pdf/2509.22799.pdf) · [Code](https://github.com/TIGER-AI-Lab/VideoScore2) · [Project](https://tiger-ai-lab.github.io/VideoScore2/) · [Page](https://yuxuan.world/citation/papers/he2025videoscore2.html) | Presents VideoScore2, a multi-dimensional interpretable video evaluator trained via SFT and GRPO on 27,168 human-annotated videos (VideoFeedback2) to score visual quality, text alignment, and physical consistency with chain-of-thought rationales. |
+| 12 | **[Enhancing Vector Quantization with Distributional Matching: A Theoretical and Empirical Study](#fang2025enhancing)** (`fang2025enhancing`) | 2025-06-18 | arXiv preprint arXiv:2506.15078 | [arXiv](https://arxiv.org/abs/2506.15078) · [PDF](https://arxiv.org/pdf/2506.15078.pdf) · [Code](https://github.com/VQ-Research/Wasserstein-VQ) · [Page](https://yuxuan.world/citation/papers/fang2025enhancing.html) | Demonstrates theoretically and empirically that aligning feature and code vector distributions with Wasserstein distance mitigates training instability and codebook collapse in vector quantization, achieving near-100% utilization. |
+| 13 | **[PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI](#he2025plaicraft)** (`he2025plaicraft`) | 2025-05-19 | arXiv preprint arXiv:2505.12707 | [arXiv](https://arxiv.org/abs/2505.12707) · [PDF](https://arxiv.org/pdf/2505.12707.pdf) · [Project](https://plaicraft.ai/) · [Page](https://yuxuan.world/citation/papers/he2025plaicraft.html) | Presents PLAICraft, a 5,525-hour multiplayer Minecraft dataset from over 232 participants capturing millisecond-aligned video, game audio, speech, mouse, and keyboard actions with an embodied-AI evaluation suite. |
 
 ## Annotated Bibliography
 
@@ -43,7 +43,7 @@ Specific efforts include expert-verified graph-grounded benchmarks for long-cont
 - **DOI:** [`10.48550/arxiv.2612.09747`](https://doi.org/10.48550/arxiv.2612.09747)
 - **Topics:** [Retrieval, Memory & Data](./retrieval-memory-data.md), [Multimodal Video & Image](./multimodal-video-image.md)
 - **Keywords:** `omni-modal embeddings`, `multimodal retrieval`, `contrastive learning`, `KL distillation`, `MMEB-V3`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/lu2026omni2vec.html) · [arXiv:2612.09747](https://arxiv.org/abs/2612.09747) · [PDF](https://arxiv.org/pdf/2612.09747.pdf) · [arXiv HTML](https://arxiv.org/html/2612.09747) · [Code Repository](https://github.com/EIT-NLP/Omni2Vec)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/lu2026omni2vec.html) · [arXiv:2612.09747](https://arxiv.org/abs/2612.09747) · [PDF](https://arxiv.org/pdf/2612.09747.pdf) · [arXiv HTML](https://arxiv.org/html/2612.09747) · [Code Repository](https://github.com/EIT-NLP/Omni2Vec) · [Project Page](https://lux-1997.github.io/omni2vec/)
 
 **TL;DR:** Presents Omni2Vec, an open framework that transforms omni-modal language models into unified any-to-any multimodal embedding models using balanced exposure, source-homogeneous batching, and multi-positive contrastive learning.
 
@@ -78,7 +78,7 @@ Recent advances in omni-modal large language models (Omni LLMs) offer unpreceden
 - **DOI:** [`10.48550/arxiv.2611.06856`](https://doi.org/10.48550/arxiv.2611.06856)
 - **Topics:** [Agent Benchmarks](./agent-benchmarks.md), [Multimodal Video & Image](./multimodal-video-image.md)
 - **Keywords:** `image synthesis`, `multi-reference generation`, `long-context visual benchmark`, `entity-relation graph`, `agent harness`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/cao2026longbanana.html) · [arXiv:2611.06856](https://arxiv.org/abs/2611.06856) · [PDF](https://arxiv.org/pdf/2611.06856.pdf) · [arXiv HTML](https://arxiv.org/html/2611.06856) · [Project Page](https://long-banana.com/)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/cao2026longbanana.html) · [arXiv:2611.06856](https://arxiv.org/abs/2611.06856) · [PDF](https://arxiv.org/pdf/2611.06856.pdf) · [arXiv HTML](https://arxiv.org/html/2611.06856) · [Code Repository](https://github.com/TIGER-AI-Lab/LongBanana) · [Project Page](https://long-banana.com/)
 
 **TL;DR:** Introduces LongBanana, an expert-verified benchmark of 90 tasks and 4,670 atomic checklist items evaluating long-context multi-reference image synthesis, alongside the LongBanana-Gen agent-harness framework.
 
@@ -113,7 +113,7 @@ We introduce LongBanana, to our knowledge the first expert-designed and expert-v
 - **DOI:** [`10.48550/arxiv.2611.06518`](https://doi.org/10.48550/arxiv.2611.06518)
 - **Topics:** [Post-Training & Reasoning](./post-training-reasoning.md), [Multimodal Video & Image](./multimodal-video-image.md), [Self-Evolving Agents](./self-evolving-agents.md)
 - **Keywords:** `video generation RL`, `reward calibration`, `emotional expression`, `reflective reward gating`, `GRPO`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zheng2026emoreward.html) · [arXiv:2611.06518](https://arxiv.org/abs/2611.06518) · [PDF](https://arxiv.org/pdf/2611.06518.pdf) · [arXiv HTML](https://arxiv.org/html/2611.06518) · [Project Page](https://emoreward-project.github.io/)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zheng2026emoreward.html) · [arXiv:2611.06518](https://arxiv.org/abs/2611.06518) · [PDF](https://arxiv.org/pdf/2611.06518.pdf) · [arXiv HTML](https://arxiv.org/html/2611.06518) · [Code Repository](https://github.com/Tencent-Hunyuan/EmoReward) · [Project Page](https://emoreward-project.github.io/)
 
 **TL;DR:** Proposes EmoReward, a self-evolving reward calibration mechanism using Reflective Reward Gating and cross-run RewardMemory to adaptively weight heterogeneous emotional cues during reinforcement learning for video generation.
 
@@ -148,7 +148,7 @@ Group Relative Policy Optimization (GRPO) has advanced generative model post-tra
 - **DOI:** [`10.18653/2026.emnlp-main.1770`](https://doi.org/10.18653/2026.emnlp-main.1770)
 - **Topics:** [Agent Benchmarks](./agent-benchmarks.md), [Multimodal Video & Image](./multimodal-video-image.md)
 - **Keywords:** `video generation`, `visual reasoning`, `visual intelligence benchmark`, `failure analysis`, `denoising dynamics`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/he2026vgi.html) · [arXiv:2608.19583](https://arxiv.org/abs/2608.19583) · [PDF](https://arxiv.org/pdf/2608.19583.pdf) · [arXiv HTML](https://arxiv.org/html/2608.19583) · [Project Page](https://hexuan21.github.io/VGI-Bench/)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/he2026vgi.html) · [arXiv:2608.19583](https://arxiv.org/abs/2608.19583) · [PDF](https://arxiv.org/pdf/2608.19583.pdf) · [arXiv HTML](https://arxiv.org/html/2608.19583) · [Code Repository](https://github.com/hexuan21/VGI-Bench) · [Project Page](https://hexuan21.github.io/VGI-Bench/)
 
 **TL;DR:** Introduces VGI-Bench, a 27-task, 810-instance benchmark organized by task domains and skill tags probing zero-shot visually grounded reasoning and evolving-process validity in video generation models.
 
@@ -157,16 +157,19 @@ Group Relative Policy Optimization (GRPO) has advanced generative model post-tra
 Recent studies suggest that video generation models can exhibit certain forms of zero-shot visual reasoning through generated frames. Yet reliable evaluation remains challenging: benchmarks should adopt inputs aligned with the visual priors of current video models, require valid evolving processes rather than only plausible final states, and calibrate task difficulty to remain challenging yet partly feasible. To this end, we introduce VGI-bench, containing 27 tasks and 810 instances, organized by a two-level taxonomy of task domains and skill tags for fine-grained evaluation of visual reasoning capabilities of video generation models. Our evaluations show that current generative systems can solve a subset of visually grounded reasoning tasks, but remain far from reliable, with even the strongest model, Seedance 2.0, achieving only 51.0% under our evaluation criteria. Our analysis further explore the output failure modes, input condition sensitivity, performance transfer boundary from synthetic fine-tuning, and internal denoising perspective revealing limited self-correction, where later steps mainly refine early hypotheses rather than correct reasoning errors. We hope VGI-bench will help stimulate the development of next-generation video generation models. Website: https://hexuan21.github.io/VGI-Bench/
 
 ```bibtex
-@article{he2026vgi,
+@inproceedings{he2026vgi,
   title={VGI-Bench: Probing Visual Intelligence in Video Generation Models},
   author={Xuan He and Cong Wei and Yuhao Cheng and Linrui Ma and Yuxuan Zhang and Zuojun Li and Yuhao Wen and Jize Jiang and Zeyi Liu and Yuren Hao and Songcheng Cai and Keming Wu and Penghui Du and Kai Zou and Rui Yang and Chenkai Sun and Ke Yang and Ping Nie and Kelsey R Allen and Chenglong Wang and Michel Galley and Jianfeng Gao and ChengXiang Zhai},
-  journal={arXiv preprint arXiv:2608.19583},
+  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
+  pages={40335--40371},
   year={2026},
   eprint={2608.19583},
   archivePrefix={arXiv},
   primaryClass={cs.CV},
   doi={10.18653/2026.emnlp-main.1770},
-  url={https://arxiv.org/abs/2608.19583}
+  url={https://aclanthology.org/2026.emnlp-main.1770/},
+  address={Budapest, Hungary},
+  publisher={Association for Computational Linguistics}
 }
 ```
 
@@ -218,7 +221,7 @@ Understanding tens-of-minutes surgical videos requires long-horizon temporal rea
 - **DOI:** [`10.48550/arxiv.2607.15933`](https://doi.org/10.48550/arxiv.2607.15933)
 - **Topics:** [Multimodal Video & Image](./multimodal-video-image.md)
 - **Keywords:** `vector quantization`, `distributional matching`, `Wasserstein distance`, `maximum mean discrepancy`, `codebook collapse`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/fang2026distributional.html) · [arXiv:2607.15933](https://arxiv.org/abs/2607.15933) · [PDF](https://arxiv.org/pdf/2607.15933.pdf) · [arXiv HTML](https://arxiv.org/html/2607.15933)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/fang2026distributional.html) · [arXiv:2607.15933](https://arxiv.org/abs/2607.15933) · [PDF](https://arxiv.org/pdf/2607.15933.pdf) · [arXiv HTML](https://arxiv.org/html/2607.15933) · [Code Repository](https://github.com/VQ-Research/Wasserstein-VQ) · [Project Page](https://vq-research.github.io/Wasserstein-VQ/)
 
 **TL;DR:** Presents a unified theoretical and empirical distributional matching framework for vector quantization using closed-form Wasserstein and nonparametric MMD objectives to mitigate training instability and codebook collapse in visual tokenization.
 
@@ -252,7 +255,7 @@ The effectiveness of modern visual representation learning and autoregressive mo
 - **DOI:** [`10.52202/087202-0626`](https://doi.org/10.52202/087202-0626)
 - **Topics:** [Self-Evolving Agents](./self-evolving-agents.md), [Post-Training & Reasoning](./post-training-reasoning.md), [Multimodal Video & Image](./multimodal-video-image.md)
 - **Keywords:** `agentic reward modeling`, `instruction-guided image editing`, `few-shot preference learning`, `context evolution`, `COLM 2026`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhangrewardharness.html) · [OpenReview](https://openreview.net/forum?id=tXv4YSeA2j) · [PDF](https://openreview.net/pdf?id=tXv4YSeA2j) · [Project Page](https://rewardharness.com/)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhangrewardharness.html) · [OpenReview](https://openreview.net/forum?id=tXv4YSeA2j) · [PDF](https://openreview.net/pdf?id=tXv4YSeA2j) · [Code Repository](https://github.com/TIGER-AI-Lab/RewardHarness) · [Project Page](https://rewardharness.com/)
 
 **TL;DR:** Presents the COLM 2026 publication of RewardHarness, a self-evolving agentic reward framework that reframes reward modeling as context evolution to learn human preferences for instruction-guided image editing from only 100 demonstrations.
 
@@ -264,10 +267,12 @@ Aligning generative models with human preferences remains a central challenge. W
 @inproceedings{zhangrewardharness,
   title={RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations},
   author={Yuxuan Zhang and Cong Wei and Penghui Du and Bo Li and Huaisong Zhang and Songcheng Cai and Yubo Wang and Dongfu Jiang and Yuyu Zhang and Changqian Yu and Ping Nie and Wenhu Chen and Kelsey R Allen},
-  booktitle={Third Conference on Language Modeling},
+  booktitle={Third Annual Conference on Language Modeling (COLM 2026)},
+  pages={18849--18866},
   year={2026},
   doi={10.52202/087202-0626},
-  url={https://openreview.net/forum?id=tXv4YSeA2j}
+  url={https://doi.org/10.52202/087202-0626},
+  publisher={COLM (Conference on Language Modeling)}
 }
 ```
 
@@ -284,7 +289,7 @@ Aligning generative models with human preferences remains a central challenge. W
 - **DOI:** [`10.48550/arxiv.2606.06113`](https://doi.org/10.48550/arxiv.2606.06113)
 - **Topics:** [Multimodal Video & Image](./multimodal-video-image.md), [Post-Training & Reasoning](./post-training-reasoning.md)
 - **Keywords:** `text-to-image feedback`, `structured defect grounding`, `SDG-30K`, `BoxFlow-GRPO`, `diffusion alignment`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026and.html) · [arXiv:2606.06113](https://arxiv.org/abs/2606.06113) · [PDF](https://arxiv.org/pdf/2606.06113.pdf) · [arXiv HTML](https://arxiv.org/html/2606.06113)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026and.html) · [arXiv:2606.06113](https://arxiv.org/abs/2606.06113) · [PDF](https://arxiv.org/pdf/2606.06113.pdf) · [arXiv HTML](https://arxiv.org/html/2606.06113) · [Code Repository](https://github.com/nianbai006/SDG)
 
 **TL;DR:** Proposes Structured Defect Grounding (SDG), casting text-to-image defect diagnosis as structured (location, type, reason, importance) set prediction with the SDG-30K dataset and BoxFlow-GRPO for spatially weighted diffusion alignment.
 
@@ -319,7 +324,7 @@ Despite generating increasingly photorealistic images, text-to-image (T2I) model
 - **DOI:** [`10.48550/arxiv.2605.08703`](https://doi.org/10.48550/arxiv.2605.08703)
 - **Topics:** [Self-Evolving Agents](./self-evolving-agents.md), [Post-Training & Reasoning](./post-training-reasoning.md), [Multimodal Video & Image](./multimodal-video-image.md)
 - **Keywords:** `agentic reward modeling`, `context evolution`, `instruction-guided image editing`, `FlowGRPO`, `few-shot preference alignment`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026rewardharness.html) · [arXiv:2605.08703](https://arxiv.org/abs/2605.08703) · [PDF](https://arxiv.org/pdf/2605.08703.pdf) · [arXiv HTML](https://arxiv.org/html/2605.08703) · [Project Page](https://rewardharness.com)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026rewardharness.html) · [arXiv:2605.08703](https://arxiv.org/abs/2605.08703) · [PDF](https://arxiv.org/pdf/2605.08703.pdf) · [arXiv HTML](https://arxiv.org/html/2605.08703) · [Code Repository](https://github.com/TIGER-AI-Lab/RewardHarness) · [Project Page](https://rewardharness.com)
 
 **TL;DR:** Presents RewardHarness, a training-free self-evolving agentic reward framework that iteratively refines a tool-and-skill library from as few as 100 preference demonstrations to evaluate and RL-align instruction-guided image editing.
 
@@ -354,7 +359,7 @@ Aligning generative models with human preferences remains a central challenge. W
 - **DOI:** [`10.48550/arxiv.2604.05117`](https://doi.org/10.48550/arxiv.2604.05117)
 - **Topics:** [Multimodal Video & Image](./multimodal-video-image.md), [Post-Training & Reasoning](./post-training-reasoning.md), [Retrieval, Memory & Data](./retrieval-memory-data.md)
 - **Keywords:** `video understanding`, `visual grounding`, `post-training data curation`, `linguistic bias`, `VLM reinforcement learning`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026watch.html) · [arXiv:2604.05117](https://arxiv.org/abs/2604.05117) · [PDF](https://arxiv.org/pdf/2604.05117.pdf) · [arXiv HTML](https://arxiv.org/html/2604.05117) · [Project Page](http://vidground.etuagi.com)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026watch.html) · [arXiv:2604.05117](https://arxiv.org/abs/2604.05117) · [PDF](https://arxiv.org/pdf/2604.05117.pdf) · [arXiv HTML](https://arxiv.org/html/2604.05117) · [Code Repository](https://github.com/reacher-z/vidground) · [Project Page](https://vidground.etuagi.com/)
 
 **TL;DR:** Shows that 40-60% of questions in common long-video benchmarks can be answered from text cues alone, and introduces VidGround to curate visually grounded RL post-training data yielding up to +6.2 points with 69.1% of the original data.
 
@@ -389,7 +394,7 @@ It is critical for vision-language models (VLMs) to comprehensively understand v
 - **DOI:** [`10.48550/arxiv.2509.22799`](https://doi.org/10.48550/arxiv.2509.22799)
 - **Topics:** [Multimodal Video & Image](./multimodal-video-image.md), [Post-Training & Reasoning](./post-training-reasoning.md)
 - **Keywords:** `video quality evaluation`, `chain-of-thought reward model`, `VideoFeedback2`, `GRPO`, `Best-of-N sampling`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/he2025videoscore2.html) · [arXiv:2509.22799](https://arxiv.org/abs/2509.22799) · [PDF](https://arxiv.org/pdf/2509.22799.pdf) · [arXiv HTML](https://arxiv.org/html/2509.22799) · [Project Page](https://tiger-ai-lab.github.io/VideoScore2/)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/he2025videoscore2.html) · [arXiv:2509.22799](https://arxiv.org/abs/2509.22799) · [PDF](https://arxiv.org/pdf/2509.22799.pdf) · [arXiv HTML](https://arxiv.org/html/2509.22799) · [Code Repository](https://github.com/TIGER-AI-Lab/VideoScore2) · [Project Page](https://tiger-ai-lab.github.io/VideoScore2/)
 
 **TL;DR:** Presents VideoScore2, a multi-dimensional interpretable video evaluator trained via SFT and GRPO on 27,168 human-annotated videos (VideoFeedback2) to score visual quality, text alignment, and physical consistency with chain-of-thought rationales.
 
@@ -424,7 +429,7 @@ Recent advances in text-to-video generation have produced increasingly realistic
 - **DOI:** [`10.48550/arxiv.2506.15078`](https://doi.org/10.48550/arxiv.2506.15078)
 - **Topics:** [Multimodal Video & Image](./multimodal-video-image.md)
 - **Keywords:** `vector quantization`, `Wasserstein distance`, `codebook utilization`, `gradient mismatch`, `visual representation learning`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/fang2025enhancing.html) · [arXiv:2506.15078](https://arxiv.org/abs/2506.15078) · [PDF](https://arxiv.org/pdf/2506.15078.pdf) · [arXiv HTML](https://arxiv.org/html/2506.15078)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/fang2025enhancing.html) · [arXiv:2506.15078](https://arxiv.org/abs/2506.15078) · [PDF](https://arxiv.org/pdf/2506.15078.pdf) · [arXiv HTML](https://arxiv.org/html/2506.15078) · [Code Repository](https://github.com/VQ-Research/Wasserstein-VQ)
 
 **TL;DR:** Demonstrates theoretically and empirically that aligning feature and code vector distributions with Wasserstein distance mitigates training instability and codebook collapse in vector quantization, achieving near-100% utilization.
 
@@ -459,7 +464,7 @@ The success of autoregressive models largely depends on the effectiveness of vec
 - **DOI:** [`10.48550/arxiv.2505.12707`](https://doi.org/10.48550/arxiv.2505.12707)
 - **Topics:** [Medical, 3D & Vision](./vision-medical-3d.md), [Multimodal Video & Image](./multimodal-video-image.md), [Retrieval, Memory & Data](./retrieval-memory-data.md)
 - **Keywords:** `embodied AI`, `multimodal dataset`, `Minecraft gameplay`, `vision-speech-action`, `millisecond alignment`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/he2025plaicraft.html) · [arXiv:2505.12707](https://arxiv.org/abs/2505.12707) · [PDF](https://arxiv.org/pdf/2505.12707.pdf) · [arXiv HTML](https://arxiv.org/html/2505.12707)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/he2025plaicraft.html) · [arXiv:2505.12707](https://arxiv.org/abs/2505.12707) · [PDF](https://arxiv.org/pdf/2505.12707.pdf) · [arXiv HTML](https://arxiv.org/html/2505.12707) · [Project Page](https://plaicraft.ai/)
 
 **TL;DR:** Presents PLAICraft, a 5,525-hour multiplayer Minecraft dataset from over 232 participants capturing millisecond-aligned video, game audio, speech, mouse, and keyboard actions with an embodied-AI evaluation suite.
 

@@ -1,13 +1,14 @@
 [build-system]
-requires = ["setuptools>=61.0"]
-build-backend = "setuptools.build_meta"
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
 
 [project]
 name = "yuxuan-citation-hub"
 version = "1.0.0"
-description = "Zero-dependency MCP server and CLI for searching, verifying, and citing Yuxuan Zhang's AI research corpus (agentic benchmarks, self-evolving harnesses, GUI/web agents, multimodal & retrieval AI)."
+description = "Offline MCP server and CLI for searching Yuxuan Zhang's AI bibliography and retrieving original BibTeX."
 readme = "mcp_server/README.md"
-license = {text = "MIT"}
+license = "MIT"
+license-files = ["LICENSE", "LICENSE-DATA"]
 requires-python = ">=3.9"
 dependencies = []
 authors = [
@@ -38,7 +39,6 @@ classifiers = [
   "Environment :: Console",
   "Intended Audience :: Developers",
   "Intended Audience :: Science/Research",
-  "License :: OSI Approved :: MIT License",
   "Operating System :: OS Independent",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.9",
@@ -55,12 +55,23 @@ Homepage = "https://yuxuan.world/citation/"
 Repository = "https://github.com/reacher-z/citation"
 Documentation = "https://yuxuan.world/citation/llms-full.txt"
 API = "https://yuxuan.world/citation/api/v1/papers.json"
+BibTeX = "https://yuxuan.world/citation/CITEME.bib"
+Dataset = "https://huggingface.co/datasets/AgPerry/agentic-ai-citations"
 Issues = "https://github.com/reacher-z/citation/issues"
 
 [project.scripts]
 yuxuan-cite = "mcp_server.cli:main"
 yuxuan-cite-mcp = "mcp_server.server:main"
+yuxuan-citation-hub = "mcp_server.server:main"
 
-[tool.setuptools.packages.find]
-where = ["."]
-include = ["mcp_server*"]
+[tool.hatch.build.targets.sdist]
+only-include = ["mcp_server", "CITEME.bib", "data/papers.json", "llms-full.txt"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["mcp_server"]
+
+# Package the same files the repository serves, without maintaining a second copy.
+[tool.hatch.build.targets.wheel.force-include]
+"CITEME.bib" = "mcp_server/CITEME.bib"
+"data/papers.json" = "mcp_server/data/papers.json"
+"llms-full.txt" = "mcp_server/llms-full.txt"

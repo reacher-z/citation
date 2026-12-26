@@ -17,6 +17,10 @@ import sys
 from pathlib import Path
 from typing import Optional
 
+if __name__ == "__main__" and not __package__:
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+    __package__ = "mcp_server"
+
 from . import SERVER_NAME, __version__
 from .data_loader import CitationCorpus, Paper, load_corpus
 
@@ -164,7 +168,9 @@ def _cmd_export(corpus: CitationCorpus, args: argparse.Namespace) -> int:
     elif fmt == "json":
         content = corpus.get_papers_json() + "\n"
     elif fmt == "md":
-        content = corpus.export_markdown() + "\n"
+        content = corpus.get_llms_full()
+        if not content.endswith("\n"):
+            content += "\n"
     else:
         print(f"Unsupported export format: {fmt}", file=sys.stderr)
         return 2
@@ -172,7 +178,7 @@ def _cmd_export(corpus: CitationCorpus, args: argparse.Namespace) -> int:
     if args.output:
         out_path = Path(args.output)
         out_path.parent.mkdir(parents=True, exist_ok=True)
-        out_path.write_text(content, encoding="utf-8")
+        out_path.write_bytes(content.encode("utf-8"))
         print(f"Exported {len(corpus.papers)} papers ({fmt}) to {out_path}", file=sys.stderr)
     else:
         sys.stdout.write(content)

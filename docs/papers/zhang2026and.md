@@ -7,7 +7,10 @@
 - **arXiv:** https://arxiv.org/abs/2606.06113
 - **DOI:** https://doi.org/10.48550/arxiv.2606.06113
 - **PDF:** https://arxiv.org/pdf/2606.06113.pdf
+- **Source Code:** https://github.com/nianbai006/SDG
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zhang2026and.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/zhang2026and.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/zhang2026and.json
 - **Topics:** Multimodal Video, Image Synthesis & Visual Evaluation, Post-Training, Reward Modeling & Reasoning
 
 ## Abstract

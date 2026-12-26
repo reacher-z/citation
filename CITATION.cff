@@ -1,20 +1,14 @@
 cff-version: 1.2.0
-message: "If you cite papers from this bibliography or use its structured datasets, llms.txt catalog, or MCP citation tools, please cite the individual papers in CITEME.bib and optionally cite this catalog using the metadata below."
+message: "Cite individual papers using their original entries in CITEME.bib. Cite this dataset when referring to the catalog as a whole."
 type: dataset
-title: "Yuxuan Zhang Research Bibliography & Agent-Ready Citation Catalog"
-version: "2026.12.25"
-date-released: "2026-12-25"
+title: "Yuxuan Zhang Research Bibliography and Citation Catalog"
+version: "2026.12.26"
+date-released: "2026-12-26"
 abstract: >-
-  An open, machine-readable bibliography and structured citation dataset
-  curated by Yuxuan Zhang (University of British Columbia; Natural and
-  Artificial Intelligence Lab; TIGER-Lab). Covering 50 verified publications
-  (2021-2026) with 50/50 abstracts, 49 DOIs, and 48 arXiv identifiers across
-  agentic AI, LLM benchmarks, self-evolving agents, agent harnesses, GUI and
-  computer-use agents, multimodal post-training and evaluation, and academic
-  citation systems, distributed in BibTeX (CITEME.bib), CSL-JSON, RIS, YAML,
-  JSONL, SQLite FTS5, llms.txt / llms-full.txt, a static portal at
-  https://yuxuan.world/citation/, and zero-dependency Python & Node.js MCP
-  servers for hallucination-free citation retrieval by humans and AI agents.
+  Yuxuan Zhang curates 50 publications on agents, benchmarks, multimodal
+  learning, retrieval and scientific AI. This dataset contains the original
+  BibTeX entries, 50 abstracts, 49 DOI identifiers and 48 arXiv identifiers.
+  Search tools and MCP servers are distributed under the MIT license.
 authors:
   - family-names: "Zhang"
     given-names: "Yuxuan"
@@ -24,7 +18,8 @@ authors:
     website: "https://yuxuan.world"
 repository-code: "https://github.com/reacher-z/citation"
 url: "https://yuxuan.world/citation/"
-license: MIT
+repository-artifact: "https://huggingface.co/datasets/AgPerry/agentic-ai-citations"
+license: CC0-1.0
 keywords:
   - "agentic AI"
   - "AI agents"

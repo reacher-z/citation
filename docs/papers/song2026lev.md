@@ -7,8 +7,11 @@
 - **arXiv:** https://arxiv.org/abs/2610.20951
 - **DOI:** https://doi.org/10.48550/arxiv.2610.20951
 - **PDF:** https://arxiv.org/pdf/2610.20951.pdf
+- **Project Page:** https://openlair.github.io/lev/
 - **Source Code:** https://github.com/OpenLAIR/lev
 - **Canonical HTML:** https://yuxuan.world/citation/papers/song2026lev.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/song2026lev.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/song2026lev.json
 - **Topics:** Post-Training, Reward Modeling & Reasoning
 
 ## Abstract

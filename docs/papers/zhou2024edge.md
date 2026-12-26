@@ -5,10 +5,14 @@
 - **Date:** 2024-12-03
 - **Venue:** IEEE BIBM 2024
 - **arXiv:** https://arxiv.org/abs/2411.11799
+- **Published version:** https://ieeexplore.ieee.org/document/10821967/
+- **Pages:** 4108–4111
 - **DOI:** https://doi.org/10.1109/bibm62325.2024.10821967
 - **PDF:** https://arxiv.org/pdf/2411.11799.pdf
 - **Source Code:** https://github.com/simonZhou86/en_dran
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zhou2024edge.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/zhou2024edge.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/zhou2024edge.json
 - **Topics:** Medical Imaging, Surgical Video, 3D Graphics & Visual Representation
 
 ## Abstract
@@ -34,13 +38,14 @@ Multimodal medical image fusion is a crucial task that combines complementary in
 @inproceedings{zhou2024edge,
   title={Edge-enhanced dilated residual attention network for multimodal medical image fusion},
   author={Meng Zhou and Yuxuan Zhang and Xiaolan Xu and Jiayi Wang and Farzad Khalvati},
-  booktitle={2024 IEEE international conference on bioinformatics and biomedicine (BIBM)},
+  booktitle={2024 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)},
   pages={4108--4111},
   year={2024},
   organization={IEEE},
   eprint={2411.11799},
   archivePrefix={arXiv},
   doi={10.1109/bibm62325.2024.10821967},
-  url={https://arxiv.org/abs/2411.11799}
+  url={https://ieeexplore.ieee.org/document/10821967/},
+  publisher={IEEE}
 }
 ```

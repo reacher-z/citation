@@ -41,7 +41,9 @@ jobs:
         run: python3 scripts/build_all.py
 
       - name: Verify discoverability and output integrity
-        run: python3 scripts/verify_discoverability.py
+        run: |
+          python3 scripts/verify_discoverability.py --strict
+          python3 -B tests/test_publication.py
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5

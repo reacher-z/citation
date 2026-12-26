@@ -7,7 +7,11 @@
 - **arXiv:** https://arxiv.org/abs/2505.20139
 - **DOI:** https://doi.org/10.48550/arxiv.2505.20139
 - **PDF:** https://arxiv.org/pdf/2505.20139.pdf
+- **Project Page:** https://tiger-ai-lab.github.io/StructEval/
+- **Source Code:** https://github.com/TIGER-AI-Lab/StructEval
 - **Canonical HTML:** https://yuxuan.world/citation/papers/yang2025structeval.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/yang2025structeval.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/yang2025structeval.json
 - **Topics:** Agent Benchmarks & Real-World Evaluation
 
 ## Abstract

@@ -16,23 +16,23 @@ Contributions include reframing reward modeling as training-free agentic context
 
 | # | Paper | Date / Year | Venue / arXiv | Links | Summary (TL;DR) |
 |---:|---|---|---|---|---|
-| 1 | **[EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL](#zheng2026emoreward)** (`zheng2026emoreward`) | 2026-11-04 | arXiv preprint arXiv:2611.06518 | [arXiv](https://arxiv.org/abs/2611.06518) · [PDF](https://arxiv.org/pdf/2611.06518.pdf) · [Project](https://emoreward-project.github.io/) · [Page](https://yuxuan.world/citation/papers/zheng2026emoreward.html) | Proposes EmoReward, a self-evolving reward calibration mechanism using Reflective Reward Gating and cross-run RewardMemory to adaptively weight heterogeneous emotional cues during reinforcement learning for video generation. |
-| 2 | **[IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems](#yang2026iquest)** (`yang2026iquest`) | 2026-10-22 | arXiv preprint arXiv:2610.30949 | [arXiv](https://arxiv.org/abs/2610.30949) · [PDF](https://arxiv.org/pdf/2610.30949.pdf) · [Page](https://yuxuan.world/citation/papers/yang2026iquest.html) | Presents IQuest-Q1, an open-source 320B-parameter (15B-activated) sparse MoE agentic foundation model built through pre-training, mid-training, multi-scaffold post-training, and model merging for agentic CLI and coding systems. |
-| 3 | **[StopLoss: Teaching Agents to Predict Failure and Stop Early](#liang2026stoploss)** (`liang2026stoploss`) | 2026-10-18 | arXiv preprint arXiv:2610.25525 | [arXiv](https://arxiv.org/abs/2610.25525) · [PDF](https://arxiv.org/pdf/2610.25525.pdf) · [Page](https://yuxuan.world/citation/papers/liang2026stoploss.html) | Introduces StopLoss, a lightweight outcome-supervised external monitor that scores recent tool-step windows in a single forward pass to abort failing coding-agent runs early and substantially reduce cost per retained solve. |
-| 4 | **[LEV: Thinking Fast and Deep with Looped Decision Models](#song2026lev)** (`song2026lev`) | 2026-10-14 | arXiv preprint arXiv:2610.20951 | [arXiv](https://arxiv.org/abs/2610.20951) · [PDF](https://arxiv.org/pdf/2610.20951.pdf) · [Code](https://github.com/OpenLAIR/lev) · [Page](https://yuxuan.world/citation/papers/song2026lev.html) | Presents LEV, a looped decision model that thinks deeper by rerunning its layers without decoding tokens and uses an on-demand stopper to raise accuracy on hard questions while preserving sub-50 ms latency. |
+| 1 | **[EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL](#zheng2026emoreward)** (`zheng2026emoreward`) | 2026-11-04 | arXiv preprint arXiv:2611.06518 | [arXiv](https://arxiv.org/abs/2611.06518) · [PDF](https://arxiv.org/pdf/2611.06518.pdf) · [Code](https://github.com/Tencent-Hunyuan/EmoReward) · [Project](https://emoreward-project.github.io/) · [Page](https://yuxuan.world/citation/papers/zheng2026emoreward.html) | Proposes EmoReward, a self-evolving reward calibration mechanism using Reflective Reward Gating and cross-run RewardMemory to adaptively weight heterogeneous emotional cues during reinforcement learning for video generation. |
+| 2 | **[IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems](#yang2026iquest)** (`yang2026iquest`) | 2026-10-22 | arXiv preprint arXiv:2610.30949 | [arXiv](https://arxiv.org/abs/2610.30949) · [PDF](https://arxiv.org/pdf/2610.30949.pdf) · [Code](https://github.com/IQuestLab/IQuest-Q1) · [Page](https://yuxuan.world/citation/papers/yang2026iquest.html) | Presents IQuest-Q1, an open-source 320B-parameter (15B-activated) sparse MoE agentic foundation model built through pre-training, mid-training, multi-scaffold post-training, and model merging for agentic CLI and coding systems. |
+| 3 | **[StopLoss: Teaching Agents to Predict Failure and Stop Early](#liang2026stoploss)** (`liang2026stoploss`) | 2026-10-18 | arXiv preprint arXiv:2610.25525 | [arXiv](https://arxiv.org/abs/2610.25525) · [PDF](https://arxiv.org/pdf/2610.25525.pdf) · [Code](https://github.com/TIGER-AI-Lab/StopLoss) · [Project](https://tiger-ai-lab.github.io/StopLoss/) · [Page](https://yuxuan.world/citation/papers/liang2026stoploss.html) | Introduces StopLoss, a lightweight outcome-supervised external monitor that scores recent tool-step windows in a single forward pass to abort failing coding-agent runs early and substantially reduce cost per retained solve. |
+| 4 | **[LEV: Thinking Fast and Deep with Looped Decision Models](#song2026lev)** (`song2026lev`) | 2026-10-14 | arXiv preprint arXiv:2610.20951 | [arXiv](https://arxiv.org/abs/2610.20951) · [PDF](https://arxiv.org/pdf/2610.20951.pdf) · [Code](https://github.com/OpenLAIR/lev) · [Project](https://openlair.github.io/lev/) · [Page](https://yuxuan.world/citation/papers/song2026lev.html) | Presents LEV, a looped decision model that thinks deeper by rerunning its layers without decoding tokens and uses an on-demand stopper to raise accuracy on hard questions while preserving sub-50 ms latency. |
 | 5 | **[Harnessing LLMs as Agents: What Does It Cost?](#zhao2026harnessing)** (`zhao2026harnessing`) | 2026-10-01 | arXiv preprint arXiv:2610.02488 | [arXiv](https://arxiv.org/abs/2610.02488) · [PDF](https://arxiv.org/pdf/2610.02488.pdf) · [Page](https://yuxuan.world/citation/papers/zhao2026harnessing.html) | Introduces the Language Model Agent Machine (LAM), a resource-bounded abstraction establishing tight communication, memory-access, recomputation, and optimal verification-checkpointing bounds for LLM agent harnesses. |
 | 6 | **[Persona Dosing: Calibrated Activation Steering for Graded Trait Control](#jin2026persona)** (`jin2026persona`) | 2026-09-28 | arXiv preprint arXiv:2609.36388 | [arXiv](https://arxiv.org/abs/2609.36388) · [PDF](https://arxiv.org/pdf/2609.36388.pdf) · [Page](https://yuxuan.world/citation/papers/jin2026persona.html) | Studies graded persona dosing and introduces PersonaDose, a description-conditioned activation-steering controller calibrated against measured trait expression to hit targeted persona intensities while preserving coherence. |
-| 7 | **[RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement](#du2026rsi)** (`du2026rsi`) | 2026-09-28 | arXiv preprint arXiv:2609.35561 | [arXiv](https://arxiv.org/abs/2609.35561) · [PDF](https://arxiv.org/pdf/2609.35561.pdf) · [Page](https://yuxuan.world/citation/papers/du2026rsi.html) | Introduces RSI-Master, a recursive self-improvement framework combining a regularized Experiment OS with Reviewer-Guided Research Orchestration over a research DAG to prevent hacking and strategy lock-in during autonomous post-training. |
-| 8 | **[WebWorld: The Browser as a World Model for Self-Improving Web Code](#wu2026webworld)** (`wu2026webworld`) | 2026-08-31 | EMNLP 2026 | [arXiv](https://arxiv.org/abs/2608.30530) · [PDF](https://arxiv.org/pdf/2608.30530.pdf) · [Page](https://yuxuan.world/citation/papers/wu2026webworld.html) | Presents WebWorld, a self-improvement interface that uses an executable browser as a deterministic world model to verify typed interaction contracts and admit only certified interactive HTML transitions into SFT supervision. |
-| 9 | **[Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models](#wang2026function)** (`wang2026function`) | 2026-07-14 | arXiv preprint arXiv:2607.12463 | [arXiv](https://arxiv.org/abs/2607.12463) · [PDF](https://arxiv.org/pdf/2607.12463.pdf) · [Page](https://yuxuan.world/citation/papers/wang2026function.html) | Introduces function-aware fill-in-the-middle (FIM) mid-training using program dependency graph masking on 2.6B tokens of repository code to boost SWE-bench coding-agent performance while curbing post-training capability erosion. |
-| 10 | **[RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations](#zhangrewardharness)** (`zhangrewardharness`) | 2026-07-08 | COLM 2026 | [OpenReview](https://openreview.net/forum?id=tXv4YSeA2j) · [PDF](https://openreview.net/pdf?id=tXv4YSeA2j) · [Project](https://rewardharness.com/) · [Page](https://yuxuan.world/citation/papers/zhangrewardharness.html) | Presents the COLM 2026 publication of RewardHarness, a self-evolving agentic reward framework that reframes reward modeling as context evolution to learn human preferences for instruction-guided image editing from only 100 demonstrations. |
-| 11 | **[LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure](#wang2026lp)** (`wang2026lp`) | 2026-07-06 | arXiv preprint arXiv:2607.04733 | [arXiv](https://arxiv.org/abs/2607.04733) · [PDF](https://arxiv.org/pdf/2607.04733.pdf) · [Page](https://yuxuan.world/citation/papers/wang2026lp.html) | Proposes LP-SFT, a local-preserving supervised fine-tuning objective applying a locally normalized KL loss over non-label top-K candidates to keep plausible base-endorsed alternatives alive while improving both pass@1 and pass@k. |
-| 12 | **[Learning from the Self-future: On-policy Self-distillation for dLLMs](#luo2026learning)** (`luo2026learning`) | 2026-06-16 | NeurIPS 2026 | [arXiv](https://arxiv.org/abs/2606.18195) · [PDF](https://arxiv.org/pdf/2606.18195.pdf) · [Code](https://github.com/xingzhejun/d-OPSD) · [Page](https://yuxuan.world/citation/papers/luo2026learning.html) | Introduces d-OPSD, an on-policy self-distillation framework for diffusion LLMs using self-generated answer suffix conditioning and step-level denoising supervision that outperforms RLVR and SFT with roughly 10% of the optimization steps. |
-| 13 | **[Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback](#zhang2026and)** (`zhang2026and`) | 2026-06-04 | NeurIPS 2026 | [arXiv](https://arxiv.org/abs/2606.06113) · [PDF](https://arxiv.org/pdf/2606.06113.pdf) · [Page](https://yuxuan.world/citation/papers/zhang2026and.html) | Proposes Structured Defect Grounding (SDG), casting text-to-image defect diagnosis as structured (location, type, reason, importance) set prediction with the SDG-30K dataset and BoxFlow-GRPO for spatially weighted diffusion alignment. |
-| 14 | **[MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection](#wang2026mira)** (`wang2026mira`) | 2026-05-28 | arXiv preprint arXiv:2605.30288 | [arXiv](https://arxiv.org/abs/2605.30288) · [PDF](https://arxiv.org/pdf/2605.30288.pdf) · [Page](https://yuxuan.world/citation/papers/wang2026mira.html) | Proposes MIRA, a source-aware mid-training data-selection framework that discovers per-source rubrics and distills them into scalable student scorers, matching full-corpus code benchmark performance with half the training tokens. |
-| 15 | **[RewardHarness: Self-Evolving Agentic Post-Training](#zhang2026rewardharness)** (`zhang2026rewardharness`) | 2026-05-09 | arXiv preprint arXiv:2605.08703 | [arXiv](https://arxiv.org/abs/2605.08703) · [PDF](https://arxiv.org/pdf/2605.08703.pdf) · [Project](https://rewardharness.com) · [Page](https://yuxuan.world/citation/papers/zhang2026rewardharness.html) | Presents RewardHarness, a training-free self-evolving agentic reward framework that iteratively refines a tool-and-skill library from as few as 100 preference demonstrations to evaluate and RL-align instruction-guided image editing. |
-| 16 | **[Watch Before You Answer: Learning from Visually Grounded Post-Training](#zhang2026watch)** (`zhang2026watch`) | 2026-04-06 | arXiv preprint arXiv:2604.05117 | [arXiv](https://arxiv.org/abs/2604.05117) · [PDF](https://arxiv.org/pdf/2604.05117.pdf) · [Project](http://vidground.etuagi.com) · [Page](https://yuxuan.world/citation/papers/zhang2026watch.html) | Shows that 40-60% of questions in common long-video benchmarks can be answered from text cues alone, and introduces VidGround to curate visually grounded RL post-training data yielding up to +6.2 points with 69.1% of the original data. |
-| 17 | **[VideoScore2: Think before You Score in Generative Video Evaluation](#he2025videoscore2)** (`he2025videoscore2`) | 2025-09-26 | TMLR 2026 | [arXiv](https://arxiv.org/abs/2509.22799) · [PDF](https://arxiv.org/pdf/2509.22799.pdf) · [Project](https://tiger-ai-lab.github.io/VideoScore2/) · [Page](https://yuxuan.world/citation/papers/he2025videoscore2.html) | Presents VideoScore2, a multi-dimensional interpretable video evaluator trained via SFT and GRPO on 27,168 human-annotated videos (VideoFeedback2) to score visual quality, text alignment, and physical consistency with chain-of-thought rationales. |
+| 7 | **[RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement](#du2026rsi)** (`du2026rsi`) | 2026-09-28 | arXiv preprint arXiv:2609.35561 | [arXiv](https://arxiv.org/abs/2609.35561) · [PDF](https://arxiv.org/pdf/2609.35561.pdf) · [Code](https://github.com/DorothyDUUU/RSI-Master) · [Page](https://yuxuan.world/citation/papers/du2026rsi.html) | Introduces RSI-Master, a recursive self-improvement framework combining a regularized Experiment OS with Reviewer-Guided Research Orchestration over a research DAG to prevent hacking and strategy lock-in during autonomous post-training. |
+| 8 | **[WebWorld: The Browser as a World Model for Self-Improving Web Code](#wu2026webworld)** (`wu2026webworld`) | 2026-08-31 | EMNLP 2026 | [arXiv](https://arxiv.org/abs/2608.30530) · [PDF](https://arxiv.org/pdf/2608.30530.pdf) · [Project](https://huggingface.co/collections/Multilingual-Multimodal-NLP/webworld) · [Page](https://yuxuan.world/citation/papers/wu2026webworld.html) | Presents WebWorld, a self-improvement interface that uses an executable browser as a deterministic world model to verify typed interaction contracts and admit only certified interactive HTML transitions into SFT supervision. |
+| 9 | **[Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models](#wang2026function)** (`wang2026function`) | 2026-07-14 | arXiv preprint arXiv:2607.12463 | [arXiv](https://arxiv.org/abs/2607.12463) · [PDF](https://arxiv.org/pdf/2607.12463.pdf) · [Code](https://github.com/TIGER-AI-Lab/FIM-Midtraining) · [Page](https://yuxuan.world/citation/papers/wang2026function.html) | Introduces function-aware fill-in-the-middle (FIM) mid-training using program dependency graph masking on 2.6B tokens of repository code to boost SWE-bench coding-agent performance while curbing post-training capability erosion. |
+| 10 | **[RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations](#zhangrewardharness)** (`zhangrewardharness`) | 2026-07-08 | COLM 2026 | [OpenReview](https://openreview.net/forum?id=tXv4YSeA2j) · [PDF](https://openreview.net/pdf?id=tXv4YSeA2j) · [Code](https://github.com/TIGER-AI-Lab/RewardHarness) · [Project](https://rewardharness.com/) · [Page](https://yuxuan.world/citation/papers/zhangrewardharness.html) | Presents the COLM 2026 publication of RewardHarness, a self-evolving agentic reward framework that reframes reward modeling as context evolution to learn human preferences for instruction-guided image editing from only 100 demonstrations. |
+| 11 | **[LP-SFT: Keeping Plausible Alternatives Alive in Supervised Fine-Tuning](#wang2026lp)** (`wang2026lp`) | 2026-07-06 | arXiv preprint arXiv:2607.04733 | [arXiv](https://arxiv.org/abs/2607.04733) · [PDF](https://arxiv.org/pdf/2607.04733.pdf) · [Page](https://yuxuan.world/citation/papers/wang2026lp.html) | Proposes LP-SFT, a local-preserving supervised fine-tuning objective applying a locally normalized KL loss over non-label top-K candidates to keep plausible base-endorsed alternatives alive while improving both pass@1 and pass@k. |
+| 12 | **[Learning from the Self-future: On-policy Self-distillation for dLLMs](#luo2026learning)** (`luo2026learning`) | 2026-06-16 | NeurIPS 2026 | [arXiv](https://arxiv.org/abs/2606.18195) · [PDF](https://arxiv.org/pdf/2606.18195.pdf) · [Code](https://github.com/xingzhejun/d-opsd-code) · [Page](https://yuxuan.world/citation/papers/luo2026learning.html) | Introduces d-OPSD, an on-policy self-distillation framework for diffusion LLMs using self-generated answer suffix conditioning and step-level denoising supervision that outperforms RLVR and SFT with roughly 10% of the optimization steps. |
+| 13 | **[Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback](#zhang2026and)** (`zhang2026and`) | 2026-06-04 | NeurIPS 2026 | [arXiv](https://arxiv.org/abs/2606.06113) · [PDF](https://arxiv.org/pdf/2606.06113.pdf) · [Code](https://github.com/nianbai006/SDG) · [Page](https://yuxuan.world/citation/papers/zhang2026and.html) | Proposes Structured Defect Grounding (SDG), casting text-to-image defect diagnosis as structured (location, type, reason, importance) set prediction with the SDG-30K dataset and BoxFlow-GRPO for spatially weighted diffusion alignment. |
+| 14 | **[MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection](#wang2026mira)** (`wang2026mira`) | 2026-05-28 | arXiv preprint arXiv:2605.30288 | [arXiv](https://arxiv.org/abs/2605.30288) · [PDF](https://arxiv.org/pdf/2605.30288.pdf) · [Project](https://huggingface.co/collections/Multilingual-Multimodal-NLP/mira) · [Page](https://yuxuan.world/citation/papers/wang2026mira.html) | Proposes MIRA, a source-aware mid-training data-selection framework that discovers per-source rubrics and distills them into scalable student scorers, matching full-corpus code benchmark performance with half the training tokens. |
+| 15 | **[RewardHarness: Self-Evolving Agentic Post-Training](#zhang2026rewardharness)** (`zhang2026rewardharness`) | 2026-05-09 | arXiv preprint arXiv:2605.08703 | [arXiv](https://arxiv.org/abs/2605.08703) · [PDF](https://arxiv.org/pdf/2605.08703.pdf) · [Code](https://github.com/TIGER-AI-Lab/RewardHarness) · [Project](https://rewardharness.com) · [Page](https://yuxuan.world/citation/papers/zhang2026rewardharness.html) | Presents RewardHarness, a training-free self-evolving agentic reward framework that iteratively refines a tool-and-skill library from as few as 100 preference demonstrations to evaluate and RL-align instruction-guided image editing. |
+| 16 | **[Watch Before You Answer: Learning from Visually Grounded Post-Training](#zhang2026watch)** (`zhang2026watch`) | 2026-04-06 | arXiv preprint arXiv:2604.05117 | [arXiv](https://arxiv.org/abs/2604.05117) · [PDF](https://arxiv.org/pdf/2604.05117.pdf) · [Code](https://github.com/reacher-z/vidground) · [Project](https://vidground.etuagi.com/) · [Page](https://yuxuan.world/citation/papers/zhang2026watch.html) | Shows that 40-60% of questions in common long-video benchmarks can be answered from text cues alone, and introduces VidGround to curate visually grounded RL post-training data yielding up to +6.2 points with 69.1% of the original data. |
+| 17 | **[VideoScore2: Think before You Score in Generative Video Evaluation](#he2025videoscore2)** (`he2025videoscore2`) | 2025-09-26 | TMLR 2026 | [arXiv](https://arxiv.org/abs/2509.22799) · [PDF](https://arxiv.org/pdf/2509.22799.pdf) · [Code](https://github.com/TIGER-AI-Lab/VideoScore2) · [Project](https://tiger-ai-lab.github.io/VideoScore2/) · [Page](https://yuxuan.world/citation/papers/he2025videoscore2.html) | Presents VideoScore2, a multi-dimensional interpretable video evaluator trained via SFT and GRPO on 27,168 human-annotated videos (VideoFeedback2) to score visual quality, text alignment, and physical consistency with chain-of-thought rationales. |
 | 18 | **[IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement](#shen2025intentionreasoner)** (`shen2025intentionreasoner`) | 2025-08-27 | arXiv preprint arXiv:2508.20151 | [arXiv](https://arxiv.org/abs/2508.20151) · [PDF](https://arxiv.org/pdf/2508.20151.pdf) · [Page](https://yuxuan.world/citation/papers/shen2025intentionreasoner.html) | Introduces IntentionReasoner, a dedicated LLM safeguard model trained via SFT and multi-reward RL on 163K annotated queries for intent reasoning, safety classification, and selective query rewriting to boost safety while reducing over-refusal. |
 
 ## Annotated Bibliography
@@ -48,7 +48,7 @@ Contributions include reframing reward modeling as training-free agentic context
 - **DOI:** [`10.48550/arxiv.2611.06518`](https://doi.org/10.48550/arxiv.2611.06518)
 - **Topics:** [Post-Training & Reasoning](./post-training-reasoning.md), [Multimodal Video & Image](./multimodal-video-image.md), [Self-Evolving Agents](./self-evolving-agents.md)
 - **Keywords:** `video generation RL`, `reward calibration`, `emotional expression`, `reflective reward gating`, `GRPO`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zheng2026emoreward.html) · [arXiv:2611.06518](https://arxiv.org/abs/2611.06518) · [PDF](https://arxiv.org/pdf/2611.06518.pdf) · [arXiv HTML](https://arxiv.org/html/2611.06518) · [Project Page](https://emoreward-project.github.io/)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zheng2026emoreward.html) · [arXiv:2611.06518](https://arxiv.org/abs/2611.06518) · [PDF](https://arxiv.org/pdf/2611.06518.pdf) · [arXiv HTML](https://arxiv.org/html/2611.06518) · [Code Repository](https://github.com/Tencent-Hunyuan/EmoReward) · [Project Page](https://emoreward-project.github.io/)
 
 **TL;DR:** Proposes EmoReward, a self-evolving reward calibration mechanism using Reflective Reward Gating and cross-run RewardMemory to adaptively weight heterogeneous emotional cues during reinforcement learning for video generation.
 
@@ -83,7 +83,7 @@ Group Relative Policy Optimization (GRPO) has advanced generative model post-tra
 - **DOI:** [`10.48550/arxiv.2610.30949`](https://doi.org/10.48550/arxiv.2610.30949)
 - **Topics:** [Post-Training & Reasoning](./post-training-reasoning.md), [Self-Evolving Agents](./self-evolving-agents.md)
 - **Keywords:** `agentic foundation model`, `Mixture-of-Experts`, `CLI coding agents`, `multi-scaffold post-training`, `model merging`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/yang2026iquest.html) · [arXiv:2610.30949](https://arxiv.org/abs/2610.30949) · [PDF](https://arxiv.org/pdf/2610.30949.pdf) · [arXiv HTML](https://arxiv.org/html/2610.30949)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/yang2026iquest.html) · [arXiv:2610.30949](https://arxiv.org/abs/2610.30949) · [PDF](https://arxiv.org/pdf/2610.30949.pdf) · [arXiv HTML](https://arxiv.org/html/2610.30949) · [Code Repository](https://github.com/IQuestLab/IQuest-Q1)
 
 **TL;DR:** Presents IQuest-Q1, an open-source 320B-parameter (15B-activated) sparse MoE agentic foundation model built through pre-training, mid-training, multi-scaffold post-training, and model merging for agentic CLI and coding systems.
 
@@ -118,7 +118,7 @@ We present IQuest-Q1, a sparse Mixture-of-Experts (MoE) agentic foundation model
 - **DOI:** [`10.48550/arxiv.2610.25525`](https://doi.org/10.48550/arxiv.2610.25525)
 - **Topics:** [Self-Evolving Agents](./self-evolving-agents.md), [Post-Training & Reasoning](./post-training-reasoning.md)
 - **Keywords:** `early stopping`, `failure prediction`, `coding agents`, `outcome supervision`, `cost efficiency`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/liang2026stoploss.html) · [arXiv:2610.25525](https://arxiv.org/abs/2610.25525) · [PDF](https://arxiv.org/pdf/2610.25525.pdf) · [arXiv HTML](https://arxiv.org/html/2610.25525)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/liang2026stoploss.html) · [arXiv:2610.25525](https://arxiv.org/abs/2610.25525) · [PDF](https://arxiv.org/pdf/2610.25525.pdf) · [arXiv HTML](https://arxiv.org/html/2610.25525) · [Code Repository](https://github.com/TIGER-AI-Lab/StopLoss) · [Project Page](https://tiger-ai-lab.github.io/StopLoss/)
 
 **TL;DR:** Introduces StopLoss, a lightweight outcome-supervised external monitor that scores recent tool-step windows in a single forward pass to abort failing coding-agent runs early and substantially reduce cost per retained solve.
 
@@ -153,7 +153,7 @@ Coding agents keep working on runs that will fail verification, and asking a fro
 - **DOI:** [`10.48550/arxiv.2610.20951`](https://doi.org/10.48550/arxiv.2610.20951)
 - **Topics:** [Post-Training & Reasoning](./post-training-reasoning.md)
 - **Keywords:** `looped language models`, `decision models`, `adaptive depth`, `test-time compute`, `low-latency reasoning`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/song2026lev.html) · [arXiv:2610.20951](https://arxiv.org/abs/2610.20951) · [PDF](https://arxiv.org/pdf/2610.20951.pdf) · [arXiv HTML](https://arxiv.org/html/2610.20951) · [Code Repository](https://github.com/OpenLAIR/lev)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/song2026lev.html) · [arXiv:2610.20951](https://arxiv.org/abs/2610.20951) · [PDF](https://arxiv.org/pdf/2610.20951.pdf) · [arXiv HTML](https://arxiv.org/html/2610.20951) · [Code Repository](https://github.com/OpenLAIR/lev) · [Project Page](https://openlair.github.io/lev/)
 
 **TL;DR:** Presents LEV, a looped decision model that thinks deeper by rerunning its layers without decoding tokens and uses an on-demand stopper to raise accuracy on hard questions while preserving sub-50 ms latency.
 
@@ -258,7 +258,7 @@ An activation-steering coefficient sets intervention strength, but requesting a 
 - **DOI:** [`10.48550/arxiv.2609.35561`](https://doi.org/10.48550/arxiv.2609.35561)
 - **Topics:** [Self-Evolving Agents](./self-evolving-agents.md), [Post-Training & Reasoning](./post-training-reasoning.md), [Scientific & Academic AI](./scientific-academic-ai.md)
 - **Keywords:** `recursive self-improvement`, `autonomous post-training`, `Experiment OS`, `research DAG`, `anti-hacking`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/du2026rsi.html) · [arXiv:2609.35561](https://arxiv.org/abs/2609.35561) · [PDF](https://arxiv.org/pdf/2609.35561.pdf) · [arXiv HTML](https://arxiv.org/html/2609.35561)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/du2026rsi.html) · [arXiv:2609.35561](https://arxiv.org/abs/2609.35561) · [PDF](https://arxiv.org/pdf/2609.35561.pdf) · [arXiv HTML](https://arxiv.org/html/2609.35561) · [Code Repository](https://github.com/DorothyDUUU/RSI-Master)
 
 **TL;DR:** Introduces RSI-Master, a recursive self-improvement framework combining a regularized Experiment OS with Reviewer-Guided Research Orchestration over a research DAG to prevent hacking and strategy lock-in during autonomous post-training.
 
@@ -293,7 +293,7 @@ Recursive self-improvement (RSI) seeks to enable AI systems to participate in im
 - **DOI:** [`10.18653/2026.emnlp-main.612`](https://doi.org/10.18653/2026.emnlp-main.612)
 - **Topics:** [GUI & Web Agents](./gui-web-agents.md), [Self-Evolving Agents](./self-evolving-agents.md), [Post-Training & Reasoning](./post-training-reasoning.md)
 - **Keywords:** `browser world model`, `web code generation`, `VLM self-improvement`, `interaction contracts`, `certified SFT`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wu2026webworld.html) · [arXiv:2608.30530](https://arxiv.org/abs/2608.30530) · [PDF](https://arxiv.org/pdf/2608.30530.pdf) · [arXiv HTML](https://arxiv.org/html/2608.30530)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wu2026webworld.html) · [arXiv:2608.30530](https://arxiv.org/abs/2608.30530) · [PDF](https://arxiv.org/pdf/2608.30530.pdf) · [arXiv HTML](https://arxiv.org/html/2608.30530) · [Project Page](https://huggingface.co/collections/Multilingual-Multimodal-NLP/webworld)
 
 **TL;DR:** Presents WebWorld, a self-improvement interface that uses an executable browser as a deterministic world model to verify typed interaction contracts and admit only certified interactive HTML transitions into SFT supervision.
 
@@ -302,16 +302,19 @@ Recursive self-improvement (RSI) seeks to enable AI systems to participate in im
 VLM-driven self-improvement of web code has a structural flaw: the model that proposes the repair is the model that judges it, and visual plausibility under that judge is a poor proxy for whether the page actually works. What the loop is missing is a counterparty the VLM cannot fool, and the browser already is that counterparty: a deterministic, executable simulator of how an HTML artifact behaves under user actions, and in everything but name a world model for web code. We present WebWorld, the interface that lets a VLM prior interact with this browser-as-world-model autonomously and decides which interactions become supervision. Each round, the VLM emits a critique that the planner compiles into a typed interaction contract; the browser re-executes the candidate and issues an acceptance certificate only when both target progress and preservation of every previously verified capability hold; certified transitions accumulate as a quality ratchet that is the only thing the SFT export ever sees. Under matched training, WebWorld-27B improves Raw-27B by 5.3 points on HTMLBench-400 and 14.9 points on MiniAppBench-Val, and reaches the level of strong frontier systems such as Kimi-K2.6 and GPT-5.4 on interactive HTML generation. Equal-size ablations show that browser-backed admission carries the gain: without the certificate, the matched 9B lift nearly disappears.
 
 ```bibtex
-@article{wu2026webworld,
+@inproceedings{wu2026webworld,
   title={WebWorld: The Browser as a World Model for Self-Improving Web Code},
   author={Jiajun Wu and Jian Yang and Yaxin Du and Wei Zhang and Haowen Wang and Junhang Cheng and Yuxuan Zhang and Tuney Zheng and Xianglong Liu and Ming Zhou},
-  journal={arXiv preprint arXiv:2608.30530},
+  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
+  pages={14080--14102},
   year={2026},
   eprint={2608.30530},
   archivePrefix={arXiv},
   primaryClass={cs.CL},
   doi={10.18653/2026.emnlp-main.612},
-  url={https://arxiv.org/abs/2608.30530}
+  url={https://aclanthology.org/2026.emnlp-main.612/},
+  address={Budapest, Hungary},
+  publisher={Association for Computational Linguistics}
 }
 ```
 
@@ -328,7 +331,7 @@ VLM-driven self-improvement of web code has a structural flaw: the model that pr
 - **DOI:** [`10.48550/arxiv.2607.12463`](https://doi.org/10.48550/arxiv.2607.12463)
 - **Topics:** [Post-Training & Reasoning](./post-training-reasoning.md), [Self-Evolving Agents](./self-evolving-agents.md)
 - **Keywords:** `coding agents`, `mid-training`, `fill-in-the-middle`, `program dependency graph`, `capability preservation`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wang2026function.html) · [arXiv:2607.12463](https://arxiv.org/abs/2607.12463) · [PDF](https://arxiv.org/pdf/2607.12463.pdf) · [arXiv HTML](https://arxiv.org/html/2607.12463)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wang2026function.html) · [arXiv:2607.12463](https://arxiv.org/abs/2607.12463) · [PDF](https://arxiv.org/pdf/2607.12463.pdf) · [arXiv HTML](https://arxiv.org/html/2607.12463) · [Code Repository](https://github.com/TIGER-AI-Lab/FIM-Midtraining)
 
 **TL;DR:** Introduces function-aware fill-in-the-middle (FIM) mid-training using program dependency graph masking on 2.6B tokens of repository code to boost SWE-bench coding-agent performance while curbing post-training capability erosion.
 
@@ -362,7 +365,7 @@ Coding agents must integrate external tool returns into ongoing reasoning - a ca
 - **DOI:** [`10.52202/087202-0626`](https://doi.org/10.52202/087202-0626)
 - **Topics:** [Self-Evolving Agents](./self-evolving-agents.md), [Post-Training & Reasoning](./post-training-reasoning.md), [Multimodal Video & Image](./multimodal-video-image.md)
 - **Keywords:** `agentic reward modeling`, `instruction-guided image editing`, `few-shot preference learning`, `context evolution`, `COLM 2026`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhangrewardharness.html) · [OpenReview](https://openreview.net/forum?id=tXv4YSeA2j) · [PDF](https://openreview.net/pdf?id=tXv4YSeA2j) · [Project Page](https://rewardharness.com/)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhangrewardharness.html) · [OpenReview](https://openreview.net/forum?id=tXv4YSeA2j) · [PDF](https://openreview.net/pdf?id=tXv4YSeA2j) · [Code Repository](https://github.com/TIGER-AI-Lab/RewardHarness) · [Project Page](https://rewardharness.com/)
 
 **TL;DR:** Presents the COLM 2026 publication of RewardHarness, a self-evolving agentic reward framework that reframes reward modeling as context evolution to learn human preferences for instruction-guided image editing from only 100 demonstrations.
 
@@ -374,17 +377,19 @@ Aligning generative models with human preferences remains a central challenge. W
 @inproceedings{zhangrewardharness,
   title={RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations},
   author={Yuxuan Zhang and Cong Wei and Penghui Du and Bo Li and Huaisong Zhang and Songcheng Cai and Yubo Wang and Dongfu Jiang and Yuyu Zhang and Changqian Yu and Ping Nie and Wenhu Chen and Kelsey R Allen},
-  booktitle={Third Conference on Language Modeling},
+  booktitle={Third Annual Conference on Language Modeling (COLM 2026)},
+  pages={18849--18866},
   year={2026},
   doi={10.52202/087202-0626},
-  url={https://openreview.net/forum?id=tXv4YSeA2j}
+  url={https://doi.org/10.52202/087202-0626},
+  publisher={COLM (Conference on Language Modeling)}
 }
 ```
 
 ---
 
 <a id="wang2026lp"></a>
-### LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure
+### LP-SFT: Keeping Plausible Alternatives Alive in Supervised Fine-Tuning
 
 - **Citekey:** `wang2026lp`
 - **Authors (6):** Yueyang Wang, Baolong Bi, Shuo Lu, Jingyuan Zhang, Jiajun Shi, Yuxuan Zhang
@@ -404,7 +409,7 @@ Supervised fine-tuning (SFT) is widely used to adapt pretrained language models 
 
 ```bibtex
 @article{wang2026lp,
-  title={LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure},
+  title={LP-SFT: Keeping Plausible Alternatives Alive in Supervised Fine-Tuning},
   author={Yueyang Wang and Baolong Bi and Shuo Lu and Jingyuan Zhang and Jiajun Shi and Yuxuan Zhang},
   journal={arXiv preprint arXiv:2607.04733},
   year={2026},
@@ -429,7 +434,7 @@ Supervised fine-tuning (SFT) is widely used to adapt pretrained language models 
 - **DOI:** [`10.48550/arxiv.2606.18195`](https://doi.org/10.48550/arxiv.2606.18195)
 - **Topics:** [Post-Training & Reasoning](./post-training-reasoning.md)
 - **Keywords:** `diffusion LLMs`, `on-policy self-distillation`, `suffix conditioning`, `step-level supervision`, `reasoning post-training`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/luo2026learning.html) · [arXiv:2606.18195](https://arxiv.org/abs/2606.18195) · [PDF](https://arxiv.org/pdf/2606.18195.pdf) · [arXiv HTML](https://arxiv.org/html/2606.18195) · [Code Repository](https://github.com/xingzhejun/d-OPSD)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/luo2026learning.html) · [arXiv:2606.18195](https://arxiv.org/abs/2606.18195) · [PDF](https://arxiv.org/pdf/2606.18195.pdf) · [arXiv HTML](https://arxiv.org/html/2606.18195) · [Code Repository](https://github.com/xingzhejun/d-opsd-code)
 
 **TL;DR:** Introduces d-OPSD, an on-policy self-distillation framework for diffusion LLMs using self-generated answer suffix conditioning and step-level denoising supervision that outperforms RLVR and SFT with roughly 10% of the optimization steps.
 
@@ -464,7 +469,7 @@ On-policy self-distillation (OPSD) has proven effective for post-training large 
 - **DOI:** [`10.48550/arxiv.2606.06113`](https://doi.org/10.48550/arxiv.2606.06113)
 - **Topics:** [Multimodal Video & Image](./multimodal-video-image.md), [Post-Training & Reasoning](./post-training-reasoning.md)
 - **Keywords:** `text-to-image feedback`, `structured defect grounding`, `SDG-30K`, `BoxFlow-GRPO`, `diffusion alignment`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026and.html) · [arXiv:2606.06113](https://arxiv.org/abs/2606.06113) · [PDF](https://arxiv.org/pdf/2606.06113.pdf) · [arXiv HTML](https://arxiv.org/html/2606.06113)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026and.html) · [arXiv:2606.06113](https://arxiv.org/abs/2606.06113) · [PDF](https://arxiv.org/pdf/2606.06113.pdf) · [arXiv HTML](https://arxiv.org/html/2606.06113) · [Code Repository](https://github.com/nianbai006/SDG)
 
 **TL;DR:** Proposes Structured Defect Grounding (SDG), casting text-to-image defect diagnosis as structured (location, type, reason, importance) set prediction with the SDG-30K dataset and BoxFlow-GRPO for spatially weighted diffusion alignment.
 
@@ -499,7 +504,7 @@ Despite generating increasingly photorealistic images, text-to-image (T2I) model
 - **DOI:** [`10.48550/arxiv.2605.30288`](https://doi.org/10.48550/arxiv.2605.30288)
 - **Topics:** [Retrieval, Memory & Data](./retrieval-memory-data.md), [Post-Training & Reasoning](./post-training-reasoning.md)
 - **Keywords:** `data selection`, `mid-training`, `rubric discovery`, `student scorers`, `code corpus filtering`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wang2026mira.html) · [arXiv:2605.30288](https://arxiv.org/abs/2605.30288) · [PDF](https://arxiv.org/pdf/2605.30288.pdf) · [arXiv HTML](https://arxiv.org/html/2605.30288)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wang2026mira.html) · [arXiv:2605.30288](https://arxiv.org/abs/2605.30288) · [PDF](https://arxiv.org/pdf/2605.30288.pdf) · [arXiv HTML](https://arxiv.org/html/2605.30288) · [Project Page](https://huggingface.co/collections/Multilingual-Multimodal-NLP/mira)
 
 **TL;DR:** Proposes MIRA, a source-aware mid-training data-selection framework that discovers per-source rubrics and distills them into scalable student scorers, matching full-corpus code benchmark performance with half the training tokens.
 
@@ -534,7 +539,7 @@ Mid-training has become an important stage in modern LLM development, using larg
 - **DOI:** [`10.48550/arxiv.2605.08703`](https://doi.org/10.48550/arxiv.2605.08703)
 - **Topics:** [Self-Evolving Agents](./self-evolving-agents.md), [Post-Training & Reasoning](./post-training-reasoning.md), [Multimodal Video & Image](./multimodal-video-image.md)
 - **Keywords:** `agentic reward modeling`, `context evolution`, `instruction-guided image editing`, `FlowGRPO`, `few-shot preference alignment`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026rewardharness.html) · [arXiv:2605.08703](https://arxiv.org/abs/2605.08703) · [PDF](https://arxiv.org/pdf/2605.08703.pdf) · [arXiv HTML](https://arxiv.org/html/2605.08703) · [Project Page](https://rewardharness.com)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026rewardharness.html) · [arXiv:2605.08703](https://arxiv.org/abs/2605.08703) · [PDF](https://arxiv.org/pdf/2605.08703.pdf) · [arXiv HTML](https://arxiv.org/html/2605.08703) · [Code Repository](https://github.com/TIGER-AI-Lab/RewardHarness) · [Project Page](https://rewardharness.com)
 
 **TL;DR:** Presents RewardHarness, a training-free self-evolving agentic reward framework that iteratively refines a tool-and-skill library from as few as 100 preference demonstrations to evaluate and RL-align instruction-guided image editing.
 
@@ -569,7 +574,7 @@ Aligning generative models with human preferences remains a central challenge. W
 - **DOI:** [`10.48550/arxiv.2604.05117`](https://doi.org/10.48550/arxiv.2604.05117)
 - **Topics:** [Multimodal Video & Image](./multimodal-video-image.md), [Post-Training & Reasoning](./post-training-reasoning.md), [Retrieval, Memory & Data](./retrieval-memory-data.md)
 - **Keywords:** `video understanding`, `visual grounding`, `post-training data curation`, `linguistic bias`, `VLM reinforcement learning`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026watch.html) · [arXiv:2604.05117](https://arxiv.org/abs/2604.05117) · [PDF](https://arxiv.org/pdf/2604.05117.pdf) · [arXiv HTML](https://arxiv.org/html/2604.05117) · [Project Page](http://vidground.etuagi.com)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhang2026watch.html) · [arXiv:2604.05117](https://arxiv.org/abs/2604.05117) · [PDF](https://arxiv.org/pdf/2604.05117.pdf) · [arXiv HTML](https://arxiv.org/html/2604.05117) · [Code Repository](https://github.com/reacher-z/vidground) · [Project Page](https://vidground.etuagi.com/)
 
 **TL;DR:** Shows that 40-60% of questions in common long-video benchmarks can be answered from text cues alone, and introduces VidGround to curate visually grounded RL post-training data yielding up to +6.2 points with 69.1% of the original data.
 
@@ -604,7 +609,7 @@ It is critical for vision-language models (VLMs) to comprehensively understand v
 - **DOI:** [`10.48550/arxiv.2509.22799`](https://doi.org/10.48550/arxiv.2509.22799)
 - **Topics:** [Multimodal Video & Image](./multimodal-video-image.md), [Post-Training & Reasoning](./post-training-reasoning.md)
 - **Keywords:** `video quality evaluation`, `chain-of-thought reward model`, `VideoFeedback2`, `GRPO`, `Best-of-N sampling`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/he2025videoscore2.html) · [arXiv:2509.22799](https://arxiv.org/abs/2509.22799) · [PDF](https://arxiv.org/pdf/2509.22799.pdf) · [arXiv HTML](https://arxiv.org/html/2509.22799) · [Project Page](https://tiger-ai-lab.github.io/VideoScore2/)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/he2025videoscore2.html) · [arXiv:2509.22799](https://arxiv.org/abs/2509.22799) · [PDF](https://arxiv.org/pdf/2509.22799.pdf) · [arXiv HTML](https://arxiv.org/html/2509.22799) · [Code Repository](https://github.com/TIGER-AI-Lab/VideoScore2) · [Project Page](https://tiger-ai-lab.github.io/VideoScore2/)
 
 **TL;DR:** Presents VideoScore2, a multi-dimensional interpretable video evaluator trained via SFT and GRPO on 27,168 human-annotated videos (VideoFeedback2) to score visual quality, text alignment, and physical consistency with chain-of-thought rationales.
 

@@ -5,10 +5,15 @@
 - **Date:** 2026-06-04
 - **Venue:** EMNLP 2026
 - **arXiv:** https://arxiv.org/abs/2606.06741
+- **Published version:** https://aclanthology.org/2026.emnlp-main.1118/
+- **Pages:** 25602–25618
 - **DOI:** https://doi.org/10.18653/2026.emnlp-main.1118
 - **PDF:** https://arxiv.org/pdf/2606.06741.pdf
+- **Project Page:** https://openlair.github.io/openskill/
 - **Source Code:** https://github.com/OpenLAIR/OpenSkill
 - **Canonical HTML:** https://yuxuan.world/citation/papers/yan2026openskill.html
+- **Original BibTeX:** https://yuxuan.world/citation/papers/yan2026openskill.bib
+- **JSON:** https://yuxuan.world/citation/api/v1/papers/yan2026openskill.json
 - **Topics:** Self-Evolving Agents & Agent Harnesses
 
 ## Abstract
@@ -29,15 +34,18 @@ Self-evolving agents requires adaptation after deployment, but existing approach
 ## Enriched BibTeX
 
 ```bibtex
-@article{yan2026openskill,
+@inproceedings{yan2026openskill,
   title={OpenSkill: Open-World Self-Evolution for LLM Agents},
   author={Zhiling Yan and Dingjie Song and Hanrong Zhang and Wei Liang and Yuxuan Zhang and Yutong Dai and Lifang He and Philip S. Yu and Ran Xu and Xiang Li and Lichao Sun},
-  journal={arXiv preprint arXiv:2606.06741},
+  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
+  pages={25602--25618},
   year={2026},
   eprint={2606.06741},
   archivePrefix={arXiv},
   primaryClass={cs.AI},
   doi={10.18653/2026.emnlp-main.1118},
-  url={https://arxiv.org/abs/2606.06741}
+  url={https://aclanthology.org/2026.emnlp-main.1118/},
+  address={Budapest, Hungary},
+  publisher={Association for Computational Linguistics}
 }
 ```
