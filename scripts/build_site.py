@@ -3339,6 +3339,7 @@ def generate_sitemap_xml(
     add_url(f"{base_url}/cleaned.bib", generated_date, "weekly", "0.8")
     add_url(f"{base_url}/papers.jsonl", generated_date, "weekly", "0.8")
     add_url(f"{base_url}/codemeta.json", generated_date, "monthly", "0.7")
+    add_url(f"{base_url}/server.json", generated_date, "monthly", "0.7")
     add_url(f"{base_url}/exports/papers.csl.json", generated_date, "weekly", "0.8")
     add_url(f"{base_url}/exports/papers.ris", generated_date, "weekly", "0.7")
     add_url(f"{base_url}/exports/papers.yaml", generated_date, "weekly", "0.7")
@@ -3757,11 +3758,14 @@ def build_site(
     )
 
     copied_files: list[str] = []
-    for filename in ("CITEME.bib", "llms.txt", "llms-full.txt", "codemeta.json", "LICENSE", "LICENSE-DATA"):
+    for filename in ("CITEME.bib", "llms.txt", "llms-full.txt", "codemeta.json", "server.json", "LICENSE", "LICENSE-DATA"):
         src = repo_root / filename
         if src.exists() and src.is_file():
             shutil.copyfile(src, output_dir / filename)
             copied_files.append(filename)
+    if (repo_root / "server.json").exists():
+        shutil.copyfile(repo_root / "server.json", well_known_dir / "mcp.json")
+        copied_files.append(".well-known/mcp.json")
     if (repo_root / "llms.txt").exists():
         shutil.copyfile(repo_root / "llms.txt", well_known_dir / "llms.txt")
         copied_files.append(".well-known/llms.txt")

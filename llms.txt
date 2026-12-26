@@ -17,11 +17,14 @@
 ## Machine-Readable APIs & Datasets
 
 - [Static JSON API (api/v1/papers.json)](https://yuxuan.world/citation/api/v1/papers.json): CORS-friendly JSON endpoint served on GitHub Pages with all 50 papers and topic metadata.
+- [CSL-JSON Export (exports/papers.csl.json)](https://yuxuan.world/citation/exports/papers.csl.json): Citation Style Language 1.0 JSON export for Zotero, Pandoc, Typst, and citeproc.
+- [RIS Export (exports/papers.ris)](https://yuxuan.world/citation/exports/papers.ris): Standard RIS export for EndNote, Zotero, and Mendeley.
+- [YAML Export (exports/papers.yaml)](https://yuxuan.world/citation/exports/papers.yaml): Human- and agent-readable YAML catalog of all 50 papers.
 - [Canonical JSON Dataset (data/papers.json)](https://raw.githubusercontent.com/reacher-z/citation/main/data/papers.json): Complete normalized catalog JSON with aggregate statistics, topic taxonomy, and enriched BibTeX.
 - [JSON Lines Dataset (data/papers.jsonl)](https://raw.githubusercontent.com/reacher-z/citation/main/data/papers.jsonl): Streaming line-delimited JSON (one structured paper object per line) for RAG and Hugging Face workflows.
 - [SQLite FTS5 Database (data/papers.sqlite)](https://raw.githubusercontent.com/reacher-z/citation/main/data/papers.sqlite): Relational SQLite database (`papers`, `topics`, `paper_topics`) with BM25 FTS5 full-text search index (`papers_fts`).
 - [UTF-8 CSV Table (data/papers.csv)](https://raw.githubusercontent.com/reacher-z/citation/main/data/papers.csv): Flat tabular dataset for Pandas, R, DuckDB, and spreadsheet analysis.
-- [Zero-Dependency MCP Server (mcp_server/)](https://github.com/reacher-z/citation/blob/main/mcp_server/): Local Model Context Protocol server (`yuxuan-cite-mcp`) exposing structured paper search and BibTeX verification tools.
+- [Zero-Dependency MCP Server (mcp_server/)](https://github.com/reacher-z/citation/blob/main/mcp_server/): Local Model Context Protocol server (`yuxuan-cite-mcp`, manifest at `https://yuxuan.world/citation/server.json`) exposing structured paper search and BibTeX verification tools.
 
 ## Thematic Annotated Bibliographies
 

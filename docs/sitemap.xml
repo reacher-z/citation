@@ -1009,6 +1009,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://yuxuan.world/citation/server.json</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://yuxuan.world/citation/exports/papers.csl.json</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
