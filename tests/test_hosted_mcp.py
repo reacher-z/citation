@@ -42,6 +42,14 @@ class HostedMCPTests(unittest.TestCase):
         self.assertFalse(result.get("isError"), result["content"][0]["text"][:200])
         return result
 
+    def test_head_probes_do_not_open_a_stream(self):
+        probe = self.session.head("/mcp")
+        self.assertEqual(probe.status_code, 204)
+        self.assertEqual(probe.content, b"")
+        self.assertIn("POST", probe.headers["allow"])
+        self.assertIn("https://yuxuan.world/citation/server.json", probe.headers["link"])
+        self.assertEqual(self.session.get("/health").json()["records"], len(self.records))
+
     def test_versions_and_read_only_tools(self):
         result = self.rpc("initialize", {
             "clientInfo": {"name": "test", "version": "1"},

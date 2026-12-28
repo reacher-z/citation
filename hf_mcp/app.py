@@ -15,7 +15,7 @@ os.environ.setdefault("HF_HUB_DISABLE_TELEMETRY", "1")
 import gradio as gr
 import uvicorn
 from fastapi import FastAPI
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, Response
 from mcp.server.fastmcp import FastMCP
 from mcp.server.transport_security import TransportSecuritySettings
 from mcp.types import ToolAnnotations
@@ -218,6 +218,21 @@ async def lifespan(_app: FastAPI):
 
 
 app = FastAPI(lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
+
+
+@app.head("/mcp")
+def mcp_headers():
+    """Let link checkers probe the loaded catalog without opening an event stream."""
+    return Response(
+        status_code=204,
+        headers={
+            "Allow": "GET, HEAD, POST, DELETE",
+            "Cache-Control": "no-store",
+            "Link": f'<{BASE}/server.json>; rel="describedby"; type="application/json"',
+        },
+    )
+
+
 # Keep /mcp ahead of the Gradio mount so a connection never requires a redirect.
 app.router.routes.extend(server.streamable_http_app().routes)
 

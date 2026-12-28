@@ -1,6 +1,7 @@
 """Verify the catalog consumers actually fetch, including the per-paper APIs."""
 
 import hashlib
+from contextlib import closing
 from html.parser import HTMLParser
 import json
 from pathlib import Path
@@ -155,7 +156,7 @@ class PublicationTests(unittest.TestCase):
         for line in (DOCS / "SHA256SUMS").read_text().splitlines():
             digest, name = line.split("  ", 1)
             self.assertEqual(hashlib.sha256((DOCS / name).read_bytes()).hexdigest(), digest, name)
-        with sqlite3.connect(f"file:{DOCS / 'papers.sqlite'}?mode=ro", uri=True) as db:
+        with closing(sqlite3.connect(f"file:{DOCS / 'papers.sqlite'}?mode=ro", uri=True)) as db:
             self.assertEqual(db.execute("PRAGMA integrity_check").fetchone()[0], "ok")
             self.assertEqual(dict(db.execute("SELECT citekey, bibtex_original FROM papers")), self.source)
 
