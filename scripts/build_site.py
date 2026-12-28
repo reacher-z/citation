@@ -28,10 +28,12 @@ if __package__:
     from .openapi_catalog import write_openapi_catalog
     from .research_archive import build_research_archive
     from .skill_discovery import write_skill_discovery
+    from .public_links import live_record
 else:
     from openapi_catalog import write_openapi_catalog
     from research_archive import build_research_archive
     from skill_discovery import write_skill_discovery
+    from public_links import live_record
 
 SITE_URL = "https://yuxuan.world/citation"
 REPO_URL = "https://github.com/reacher-z/citation"
@@ -3623,7 +3625,7 @@ def generate_api_papers_json(
                     "pdf": p["pdf_url"] or None,
                     "arxiv_abs": p["abs_url"] if p["arxiv_id"] else None,
                     "arxiv_pdf": p["pdf_url"] if p["arxiv_id"] else None,
-                    "arxiv_html": p["html_url"] if p["arxiv_id"] else None,
+                    "arxiv_html": (p["html_url"] or None) if p["arxiv_id"] else None,
                     "project": p["project_url"] or None,
                     "code": p["code_url"] or None,
                     "huggingface": p["hf_url"] or None,
@@ -3730,7 +3732,7 @@ def build_site(
 
     raw_papers, topic_meta, source_topic_order, source_generated_at = load_source_data(data_path)
     normalized = [
-        normalize_paper(raw, idx, base_url, topic_meta)
+        live_record(normalize_paper(raw, idx, base_url, topic_meta))
         for idx, raw in enumerate(raw_papers, start=1)
     ]
     papers = sort_papers_newest_first(normalized)

@@ -282,7 +282,6 @@ Long-term memory enables large language model (LLM) agents to provide continuous
 - **Structured Record:** https://yuxuan.world/citation/api/v1/papers/wang2026webharbor.json
 - **arXiv Abstract URL:** https://arxiv.org/abs/2611.03634
 - **arXiv PDF URL:** https://arxiv.org/pdf/2611.03634.pdf
-- **arXiv HTML URL:** https://arxiv.org/html/2611.03634
 - **OpenAlex:** https://openalex.org/W7225151919
 - **Code URL:** https://github.com/aiming-lab/WebHarbor
 - **Project URL:** https://aiming-lab.github.io/WebHarbor/
@@ -538,7 +537,6 @@ Decision models answer typed questions about an input with one probability per o
 - **Structured Record:** https://yuxuan.world/citation/api/v1/papers/zhao2026harnessing.json
 - **arXiv Abstract URL:** https://arxiv.org/abs/2610.02488
 - **arXiv PDF URL:** https://arxiv.org/pdf/2610.02488.pdf
-- **arXiv HTML URL:** https://arxiv.org/html/2610.02488
 - **OpenAlex:** https://openalex.org/W7220471974
 
 **TL;DR:** Introduces the Language Model Agent Machine (LAM), a resource-bounded abstraction establishing tight communication, memory-access, recomputation, and optimal verification-checkpointing bounds for LLM agent harnesses.

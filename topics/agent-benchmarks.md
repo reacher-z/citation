@@ -114,7 +114,7 @@ We introduce LongBanana, to our knowledge the first expert-designed and expert-v
 - **DOI:** [`10.48550/arxiv.2611.03634`](https://doi.org/10.48550/arxiv.2611.03634)
 - **Topics:** [GUI & Web Agents](./gui-web-agents.md), [Agent Benchmarks](./agent-benchmarks.md)
 - **Keywords:** `GUI web agents`, `dockerized web environments`, `post-authentication workflows`, `reinforcement learning`, `interactive benchmarks`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wang2026webharbor.html) · [arXiv:2611.03634](https://arxiv.org/abs/2611.03634) · [PDF](https://arxiv.org/pdf/2611.03634.pdf) · [arXiv HTML](https://arxiv.org/html/2611.03634) · [Code Repository](https://github.com/aiming-lab/WebHarbor) · [Project Page](https://aiming-lab.github.io/WebHarbor/)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/wang2026webharbor.html) · [arXiv:2611.03634](https://arxiv.org/abs/2611.03634) · [PDF](https://arxiv.org/pdf/2611.03634.pdf) · [Code Repository](https://github.com/aiming-lab/WebHarbor) · [Project Page](https://aiming-lab.github.io/WebHarbor/)
 
 **TL;DR:** Presents WebHarbor, a suite of 153 executable dockerized website environments with 3,518 multi-step and post-authentication tasks built via human-agent collaboration for deterministic GUI agent evaluation and RL training.
 

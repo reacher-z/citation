@@ -58,6 +58,8 @@ Use the local package for confidential searches.
 
 Install the dependencies in `hf_mcp/requirements.txt` in a dedicated environment and run
 `python -m hf_mcp.app` from the repository root. The standalone Space copies this file,
-`app.py` and `requirements.txt` to its root alongside the public catalog and Python loader.
+`app.py` and `requirements.txt` to its root alongside the public catalog, the Python loader and `scripts/public_links.py`.
+The raw resources preserve the deposited snapshot. Live paper lookups omit
+unavailable arXiv HTML links and keep the paper’s abstract and PDF URLs.
 
 The code uses the MIT license. The [bibliographic metadata](https://github.com/reacher-z/citation/blob/main/LICENSE-DATA) is available under CC0.

@@ -45,9 +45,11 @@ from typing import Any
 if __package__:
     from .data_package import write_data_package
     from .linked_data import write_linked_data
+    from .public_links import live_record
 else:
     from data_package import write_data_package
     from linked_data import write_linked_data
+    from public_links import live_record
 
 # ---------------------------------------------------------------------------
 # Repository & Author Constants (grounded in CITEME.bib, CITATION.cff, AGENTS.md)
@@ -2820,10 +2822,13 @@ def main(argv: list[str] | None = None) -> int:
     write_csv_output(root, dataset)
     write_sqlite_output(root, dataset)
     write_cleaned_bib(root, dataset)
-    write_topic_markdowns(root, dataset)
-    write_readme(root, dataset)
-    write_llms_txt(root, dataset)
-    write_llms_full_txt(root, dataset)
+    # Static links can change after a DOI snapshot was deposited. Render a
+    # presentation copy so the original dataset remains reproducible.
+    public_view = {**dataset, "papers": [live_record(p) for p in dataset["papers"]]}
+    write_topic_markdowns(root, public_view)
+    write_readme(root, public_view)
+    write_llms_txt(root, public_view)
+    write_llms_full_txt(root, public_view)
 
     # Emit enriched scholarly interchange exports (CSL-JSON, RIS, YAML, JSON, JSONL, CSV)
     exports_dir = root / "exports"

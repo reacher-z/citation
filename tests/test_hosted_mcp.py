@@ -88,6 +88,13 @@ class HostedMCPTests(unittest.TestCase):
         unknown = self.rpc("tools/call", {"name": "fetch", "arguments": {"id": "unknown-citekey"}})
         self.assertTrue(unknown["isError"])
 
+    def test_known_missing_html_has_pdf_and_abstract(self):
+        paper = self.call("get_paper", citekey="wang2026webharbor")["structuredContent"]
+        self.assertFalse(paper["html_url"])
+        self.assertEqual(paper["abs_url"], "https://arxiv.org/abs/2611.03634")
+        self.assertTrue(paper["pdf_url"])
+        self.assertIn(paper["bibtex"].encode(), self.original)
+
     def test_exact_snapshot_and_downloads(self):
         self.assertEqual(self.session.get("/health").json()["sha256"], hashlib.sha256(self.original).hexdigest())
         for name in ("CITEME.bib", "llms.txt", "llms-full.txt"):

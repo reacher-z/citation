@@ -22,6 +22,7 @@ from mcp.types import ToolAnnotations
 from pydantic import BaseModel, Field
 
 from mcp_server import __version__, load_corpus
+from scripts.public_links import live_record
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE if (HERE / "CITEME.bib").is_file() else HERE.parent
@@ -133,7 +134,7 @@ def search_papers(
 @server.tool(**COMMON)
 def get_paper(citekey: Key) -> dict[str, Any]:
     """Return the public catalog record, including the separate original and enriched BibTeX fields."""
-    return record_for(citekey)
+    return live_record(record_for(citekey))
 
 
 @server.tool(**COMMON)

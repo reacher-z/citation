@@ -224,7 +224,7 @@ Coding agents keep working on runs that will fail verification, and asking a fro
 - **DOI:** [`10.48550/arxiv.2610.02488`](https://doi.org/10.48550/arxiv.2610.02488)
 - **Topics:** [Self-Evolving Agents](./self-evolving-agents.md), [Post-Training & Reasoning](./post-training-reasoning.md)
 - **Keywords:** `agent harness theory`, `computational cost`, `red-blue pebbling`, `memory access bounds`, `optimal checkpointing`
-- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhao2026harnessing.html) · [arXiv:2610.02488](https://arxiv.org/abs/2610.02488) · [PDF](https://arxiv.org/pdf/2610.02488.pdf) · [arXiv HTML](https://arxiv.org/html/2610.02488)
+- **Links:** [Static Paper Page](https://yuxuan.world/citation/papers/zhao2026harnessing.html) · [arXiv:2610.02488](https://arxiv.org/abs/2610.02488) · [PDF](https://arxiv.org/pdf/2610.02488.pdf)
 
 **TL;DR:** Introduces the Language Model Agent Machine (LAM), a resource-bounded abstraction establishing tight communication, memory-access, recomputation, and optimal verification-checkpointing bounds for LLM agent harnesses.
 

@@ -159,6 +159,31 @@ class PublicationTests(unittest.TestCase):
             self.assertEqual(bundle.read("server/data/CITEME.bib"), (ROOT / "CITEME.bib").read_bytes())
             self.assertEqual(bundle.read("server/data/papers.json"), (ROOT / "data/papers.json").read_bytes())
 
+    def test_optional_arxiv_links_in_live_views(self):
+        from scripts.public_links import UNAVAILABLE_ARXIV_HTML, live_record
+
+        digest = (DOCS / "llms-full.txt").read_text()
+        topics = "\n".join(p.read_text() for p in (ROOT / "topics").glob("*.md"))
+        for entry in self.api["papers"]:
+            key = entry["citekey"]
+            source = self.papers[key]
+            pair = (source["arxiv_id"], source["arxiv_version"])
+            if pair not in UNAVAILABLE_ARXIV_HTML:
+                self.assertEqual(entry["urls"]["arxiv_html"], source["html_url"] or None)
+                continue
+            url = source["html_url"]
+            page = (DOCS / f"papers/{key}.html").read_text()
+            self.assertIsNone(entry["urls"]["arxiv_html"])
+            self.assertNotIn(url, page)
+            self.assertNotIn(url, digest)
+            self.assertNotIn(url, topics)
+            self.assertIn(source["abs_url"], page)
+            self.assertIn(source["pdf_url"], page)
+            self.assertEqual(entry["bibtex"], self.source[key])
+            current = {**source, "arxiv_version": "v99"}
+            self.assertEqual(live_record(current)["html_url"], url)
+            self.assertTrue(url)
+
     def test_all_downloads_and_links(self):
         def assert_local(url):
             path = urlsplit(url).path

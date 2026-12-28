@@ -54,7 +54,7 @@
     "pdf": "https://arxiv.org/pdf/2610.02488.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2610.02488",
     "arxiv_pdf": "https://arxiv.org/pdf/2610.02488.pdf",
-    "arxiv_html": "https://arxiv.org/html/2610.02488",
+    "arxiv_html": null,
     "project": null,
     "code": null,
     "huggingface": null,

@@ -15,6 +15,15 @@ as an earlier edition or add a separately registered version. Update
 `CITATION.cff` and any snapshot-specific links together. Each paper retains
 its own citation identifiers.
 
+## Live links and archived files
+
+The website, per-paper API, topic guides, full Markdown digest and hosted
+`get_paper` lookups use `scripts/public_links.py` to exclude two unavailable
+arXiv HTML renderings. Their abstracts and PDFs remain linked. Archived
+files, downloaded releases and raw dataset resources preserve the deposited
+values. Rebuild a published package from its release tag when reproducing a
+specific checksum.
+
 ## Rebuild
 
 Set the catalog version and date in `CITATION.cff` and `codemeta.json`. Use
