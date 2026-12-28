@@ -124,6 +124,41 @@ class PublicationTests(unittest.TestCase):
                 if p["pages"]:
                     self.assertIn(p["pages"], p["bibtex_enriched"])
 
+    def test_published_data_package_and_skill_match_their_sources(self):
+        for item in read(DOCS / "datapackage.json")["resources"]:
+            with self.subTest(resource=item["name"]):
+                published = (DOCS / item["path"]).read_bytes()
+                self.assertEqual(published, (ROOT / item["path"]).read_bytes())
+                self.assertEqual("sha256:" + hashlib.sha256(published).hexdigest(), item["hash"])
+        skills = DOCS / ".well-known/agent-skills"
+        entry, = read(skills / "index.json")["skills"]
+        source = (ROOT / "skills" / entry["name"] / "SKILL.md").read_bytes()
+        self.assertEqual(entry["digest"], "sha256:" + hashlib.sha256(source).hexdigest())
+        self.assertEqual((skills / entry["name"] / "SKILL.md").read_bytes(), source)
+        self.assertEqual(entry["url"], f"{SITE_URL}/.well-known/agent-skills/{entry['name']}/SKILL.md")
+
+    def test_registered_tools_match_build_inputs(self):
+        from io import BytesIO
+        from zipfile import ZipFile
+
+        from mcp_server import __version__
+        from scripts.build_mcpb import build_bundle
+
+        manifest = read(ROOT / "server.json")
+        node = read(ROOT / "npm_package/package.json")
+        extension = read(ROOT / "gemini-extension.json")
+        self.assertEqual(node["mcpName"], manifest["name"])
+        self.assertEqual({manifest["version"], extension["version"], node["version"]}, {__version__})
+        self.assertEqual(manifest["remotes"][0]["url"], self.api["endpoints"]["mcp_endpoint"])
+        package, = [p for p in manifest["packages"] if p["registryType"] == "mcpb"]
+        # The release hash is checked by prepare_release.py. The live catalog
+        # can receive new records before the next tagged bundle is published.
+        self.assertRegex(package["fileSha256"], r"^[0-9a-f]{64}$")
+        self.assertTrue(package["identifier"].startswith("https://github.com/reacher-z/citation/releases/download/"))
+        with ZipFile(BytesIO(build_bundle())) as bundle:
+            self.assertEqual(bundle.read("server/data/CITEME.bib"), (ROOT / "CITEME.bib").read_bytes())
+            self.assertEqual(bundle.read("server/data/papers.json"), (ROOT / "data/papers.json").read_bytes())
+
     def test_all_downloads_and_links(self):
         def assert_local(url):
             path = urlsplit(url).path

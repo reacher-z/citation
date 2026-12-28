@@ -1,5 +1,6 @@
 """Check the public MCP interface locally. Install hf_mcp/requirements.txt to run."""
 
+import asyncio
 import hashlib
 from importlib.util import find_spec
 import json
@@ -21,9 +22,14 @@ class HostedMCPTests(unittest.TestCase):
         os.environ.setdefault("GRADIO_ANALYTICS_ENABLED", "False")
         os.environ.setdefault("HF_HUB_OFFLINE", "1")
         from fastapi.testclient import TestClient
-        from hf_mcp.app import app
 
-        cls.session = TestClient(app, base_url="http://127.0.0.1:7860")
+        # Gradio creates extra event loops when constructing Blocks outside
+        # a running loop. Use the same startup context as an ASGI import.
+        async def load_app():
+            from hf_mcp.app import app
+            return app
+
+        cls.session = TestClient(asyncio.run(load_app()), base_url="http://127.0.0.1:7860")
         cls.session.__enter__()
         cls.addClassCleanup(cls.session.__exit__, None, None, None)
         cls.headers = {"Accept": "application/json, text/event-stream"}
