@@ -68,7 +68,7 @@ def _cmd_search(corpus: CitationCorpus, args: argparse.Namespace) -> int:
         print(f"    Authors: {_format_authors(paper)}")
         venue_line = paper.venue or "Unknown venue"
         if paper.abs_url:
-            venue_line += f" | {paper.abs_url}"
+            venue_line += f" | {paper.abstract_label}: {paper.abs_url}"
         print(f"    Venue:   {venue_line}")
         if paper.project_urls:
             print(f"    Links:   {', '.join(paper.project_urls)}")
@@ -111,7 +111,7 @@ def _cmd_show(corpus: CitationCorpus, args: argparse.Namespace) -> int:
     print(f"Authors:  {', '.join(paper.authors)}")
     print(f"Venue:    {paper.venue}")
     if paper.abs_url:
-        print(f"arXiv:    {paper.abs_url}")
+        print(f"{paper.abstract_label}: {paper.abs_url}")
     if paper.pdf_url:
         print(f"PDF:      {paper.pdf_url}")
     if paper.project_urls:

@@ -58,7 +58,7 @@ Group Relative Policy Optimization (GRPO) has advanced generative model post-tra
 
 ```bibtex
 @article{zheng2026emoreward,
-  title={EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL},
+  title={{EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL}},
   author={Mingzhe Zheng and Yue Wu and Jing Tan and Chang Zou and Dengyang Jiang and Zeyue Tian and Xuanhua He and Ryan Xu and Yunyang Ge and Sihui Ji and Yunlong Lin and Kaihang Pan and Hongru Yan and Sixiang Chen and Dianyi Wang and Julian Zhang and Weijie Kong and Changlin Li and Lanqing Guo and Zhao Zhong and Qifeng Chen and Harry Yang},
   journal={arXiv preprint arXiv:2611.06518},
   year={2026},
@@ -93,7 +93,7 @@ We present IQuest-Q1, a sparse Mixture-of-Experts (MoE) agentic foundation model
 
 ```bibtex
 @article{yang2026iquest,
-  title={IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems},
+  title={{IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems}},
   author={A. Jian Yang and An Huang and Bo Dan and Chen Mu and Chengran Yang and Chuan Shi and Feng Chang and Hongxin Li and Hongyuan Tao and Jinxing Zhang and Jujie He and Kun Wang and Lin Jing and Ming Yang and Qicheng Hu and Renyuan Li and Shark Liu and Shawn Guo and Shi Qing and Shi Zhong and Tianyu Zheng and Wei Liu and Wei Zhang and Wenrui Cai and Wenxiao Chen and Xuxing Chen and Yan Xing and Yi Xing and Yifan Luo and Yiran Xing and Yizhi Li and Yongsheng Kang and Yucheng Ding and Yue Song and Yun Qing and Yunqi Liu and Zelong Huang and Zhengmao Ye and Zhentao Fan and Zhiteng Li and Ziling Huang and Bihong Tang and Bingli Wang and Ce Jun and Changhao Chen and Chen Hu and Chen Xiao and Chi Liu and Chunjiang Ge and Danyang Li and Deyang Kong and Dian Qi and Ding Tan and Evan Yang and Fanglin Xu and Fei Bai and Gang Liu and Guochang Li and Hao Tang and Haoran Feng and Haowen Wang and Huahao Hu and Huanjin Yao and Huatong Song and Jia Deng and Jiajun Wu and Jialiang Cheng and Jiayi Liang and Jiayi Wu and Jie Deng and Jiejun Tan and Jing Yang and Jingda Xu and Junhang Cheng and Junxiao Liu and Kai Lv and Kaixiang Pan and Kecheng Lu and Kun Zeng and Kun Zheng and Kunbo Ding and Liang Qiu and Lingyi Sun and Luan Zhang and Mengxiao Lv and Ning Dong and Pei Wang and Peng Zhang and Qingsong Cai and Qixiang Yin and Qiyao Wang and Renbiao Liu and Renfei Dang and Ruihang Li and Ruirui Huang and Shanhui Yin and Shen Jian and Shengjie Fang and Shikai Li and Shinan Zhang and Shiqi Chen and Shuai Liu and Shuangqi Li and Shuo Tang and Shuqing Deng and Sijin Hao and Siwei Wu and Siyue Wang and Tao Hai and Tao Ren and TingYang Chen and Wei Shao and Weicheng Gu and Weihan Peng and Wenlong Miao and Xavier Yu and Xiangyuan Ji and Xiaocheng Li and Xiaodong Huang and Xiaohan Ge and Xiaoxiang Shi and Xiaoyang Zhang and Xiaoyu Yang and Xidong Wang and Xin Li and Xinyu Tang and Xiyuan Yang and Xudong Ma and Ya Tong and Yachao Wang and Yang Tian and Yaxin Du and Yeli Ruan and Yi Wang and Yi Yu and Yibin Feng and Yibo Tan and Yihang Wang and Yiming Ju and Yinda Chen and Yinda Chen and Yingjie Du and Yiwei Liu and Yizhi Zhou and Yuan Wei and Yuli Chen and Yuqi Zhu and Yuwen Li and Yuxi Dong and Yuxuan Zhang and Yuyang Song and Zhange Zhang and Zhaohan Zhang and Zhaoyi Li and Zhen Zhang and Zhengbo Zhang and Zhihang Hu and Zhiwei Yu and Zhixin Xie and Zhiyu Chen and Zhizhao Luo and Zhongyuan Wu and Zhou Fang and Zhu Lin and Zhuocheng Gong and Zixi Zhao and Ziyang Zeng and Ziyi Wang and Ziyu Zhao and Ran Tao and Mingjie Tang and Chuan Hao and Peihao Wu and Jianzhou Wang and Nan Jiang and Yuan Zhi and Bryan Dai},
   journal={arXiv preprint arXiv:2610.30949},
   year={2026},
@@ -128,7 +128,7 @@ Coding agents keep working on runs that will fail verification, and asking a fro
 
 ```bibtex
 @article{liang2026stoploss,
-  title={StopLoss: Teaching Agents to Predict Failure and Stop Early},
+  title={{StopLoss: Teaching Agents to Predict Failure and Stop Early}},
   author={Jiarong Liang and Xueguang Ma and Dongfu Jiang and Yuxuan Zhang and Ping Nie and Wenhu Chen},
   journal={arXiv preprint arXiv:2610.25525},
   year={2026},
@@ -163,7 +163,7 @@ Decision models answer typed questions about an input with one probability per o
 
 ```bibtex
 @article{song2026lev,
-  title={LEV: Thinking Fast and Deep with Looped Decision Models},
+  title={{LEV: Thinking Fast and Deep with Looped Decision Models}},
   author={Dingjie Song and Zhiling Yan and Yuxuan Zhang and Lichao Sun},
   journal={arXiv preprint arXiv:2610.20951},
   year={2026},
@@ -198,7 +198,7 @@ Language-model agents increasingly rely on harnesses that manage bounded context
 
 ```bibtex
 @article{zhao2026harnessing,
-  title={Harnessing LLMs as Agents: What Does It Cost?},
+  title={{Harnessing LLMs as Agents: What Does It Cost?}},
   author={Zelin Zhao and Xinyu Guo and Jingyuan Zhang and Yuxuan Zhang and Yongxin Chen},
   journal={arXiv preprint arXiv:2610.02488},
   year={2026},
@@ -233,7 +233,7 @@ An activation-steering coefficient sets intervention strength, but requesting a 
 
 ```bibtex
 @article{jin2026persona,
-  title={Persona Dosing: Calibrated Activation Steering for Graded Trait Control},
+  title={{Persona Dosing: Calibrated Activation Steering for Graded Trait Control}},
   author={Zehao Jin and Junran Wang and Ruixuan Deng and Jiahao Chen and Jingyuan Zhang and Yuxuan Zhang and Xinjie Shen},
   journal={arXiv preprint arXiv:2609.36388},
   year={2026},
@@ -268,7 +268,7 @@ Recursive self-improvement (RSI) seeks to enable AI systems to participate in im
 
 ```bibtex
 @article{du2026rsi,
-  title={RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement},
+  title={{RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement}},
   author={Yaxin Du and Xiyuan Yang and Zhifan Zhou and Yujie Ge and Cheng Wang and Jiajun Wang and Sijie Chen and Zehui Liu and Yuxin Zhang and Weicheng Gu and Julian Zhang and Zixing Lei and Siheng Chen},
   journal={arXiv preprint arXiv:2609.35561},
   year={2026},
@@ -303,7 +303,7 @@ VLM-driven self-improvement of web code has a structural flaw: the model that pr
 
 ```bibtex
 @inproceedings{wu2026webworld,
-  title={WebWorld: The Browser as a World Model for Self-Improving Web Code},
+  title={{WebWorld: The Browser as a World Model for Self-Improving Web Code}},
   author={Jiajun Wu and Jian Yang and Yaxin Du and Wei Zhang and Haowen Wang and Junhang Cheng and Yuxuan Zhang and Tuney Zheng and Xianglong Liu and Ming Zhou},
   booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
   pages={14080--14102},
@@ -341,7 +341,7 @@ Coding agents must integrate external tool returns into ongoing reasoning - a ca
 
 ```bibtex
 @article{wang2026function,
-  title={Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models},
+  title={{Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models}},
   author={Yubo Wang and Jiarong Liang and Yuxuan Zhang and Xuye Liu and Cong Wei and Yuyu Zhang and Ping Nie and Wenhu Chen},
   journal={arXiv preprint arXiv:2607.12463},
   year={2026},
@@ -375,7 +375,7 @@ Aligning generative models with human preferences remains a central challenge. W
 
 ```bibtex
 @inproceedings{zhangrewardharness,
-  title={RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations},
+  title={{RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations}},
   author={Yuxuan Zhang and Cong Wei and Penghui Du and Bo Li and Huaisong Zhang and Songcheng Cai and Yubo Wang and Dongfu Jiang and Yuyu Zhang and Changqian Yu and Ping Nie and Wenhu Chen and Kelsey R Allen},
   booktitle={Third Annual Conference on Language Modeling (COLM 2026)},
   pages={18849--18866},
@@ -409,7 +409,7 @@ Supervised fine-tuning (SFT) is widely used to adapt pretrained language models 
 
 ```bibtex
 @article{wang2026lp,
-  title={LP-SFT: Keeping Plausible Alternatives Alive in Supervised Fine-Tuning},
+  title={{LP-SFT: Keeping Plausible Alternatives Alive in Supervised Fine-Tuning}},
   author={Yueyang Wang and Baolong Bi and Shuo Lu and Jingyuan Zhang and Jiajun Shi and Yuxuan Zhang},
   journal={arXiv preprint arXiv:2607.04733},
   year={2026},
@@ -444,7 +444,7 @@ On-policy self-distillation (OPSD) has proven effective for post-training large 
 
 ```bibtex
 @article{luo2026learning,
-  title={Learning from the Self-future: On-policy Self-distillation for dLLMs},
+  title={{Learning from the Self-future: On-policy Self-distillation for dLLMs}},
   author={Yifu Luo and Zeyu Chen and Haoyu Wang and Xinhao Hu and Yuxuan Zhang and Zhizhou Sha and Shiwei Liu},
   journal={arXiv preprint arXiv:2606.18195},
   year={2026},
@@ -479,7 +479,7 @@ Despite generating increasingly photorealistic images, text-to-image (T2I) model
 
 ```bibtex
 @article{zhang2026and,
-  title={Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback},
+  title={{Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback}},
   author={Huaisong Zhang and Hao Yu and Yuxuan Zhang and Jiahe Wang and Xinrui Chen and Haoxiang Cao and Feng Lu and Wendong Zhang and Changqian Yu and Chun Yuan},
   journal={arXiv preprint arXiv:2606.06113},
   year={2026},
@@ -514,7 +514,7 @@ Mid-training has become an important stage in modern LLM development, using larg
 
 ```bibtex
 @article{wang2026mira,
-  title={MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection},
+  title={{MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection}},
   author={Haowen Wang and Yaxin Du and Jian Yang and Jiajun Wu and Shukai Liu and Yuxuan Zhang and Pingjie Wang and Siheng Chen and Tuney Zheng and Ming Zhou and Xianglong Liu and Bryan Dai},
   journal={arXiv preprint arXiv:2605.30288},
   year={2026},
@@ -549,7 +549,7 @@ Aligning generative models with human preferences remains a central challenge. W
 
 ```bibtex
 @article{zhang2026rewardharness,
-  title={RewardHarness: Self-Evolving Agentic Post-Training},
+  title={{RewardHarness: Self-Evolving Agentic Post-Training}},
   author={Yuxuan Zhang and Cong Wei and Penghui Du and Bo Li and Junwen Miao and Huaisong Zhang and Songcheng Cai and Yubo Wang and Dongfu Jiang and Yuyu Zhang and Changqian Yu and Ping Nie and Wenhu Chen and Kelsey R. Allen},
   journal={arXiv preprint arXiv:2605.08703},
   year={2026},
@@ -584,7 +584,7 @@ It is critical for vision-language models (VLMs) to comprehensively understand v
 
 ```bibtex
 @article{zhang2026watch,
-  title={Watch Before You Answer: Learning from Visually Grounded Post-Training},
+  title={{Watch Before You Answer: Learning from Visually Grounded Post-Training}},
   author={Yuxuan Zhang and EunJeong Hwang and Huaisong Zhang and Penghui Du and Yiming Jia and Dongfu Jiang and Xuan He and Shenhui Zhang and Ping Nie and Peter West and Kelsey R. Allen},
   journal={arXiv preprint arXiv:2604.05117},
   year={2026},
@@ -619,7 +619,7 @@ Recent advances in text-to-video generation have produced increasingly realistic
 
 ```bibtex
 @article{he2025videoscore2,
-  title={VideoScore2: Think before You Score in Generative Video Evaluation},
+  title={{VideoScore2: Think before You Score in Generative Video Evaluation}},
   author={Xuan He and Dongfu Jiang and Ping Nie and Minghao Liu and Zhengxuan Jiang and Mingyi Su and Wentao Ma and Junru Lin and Chun Ye and Yi Lu and Keming Wu and Benjamin Schneider and Quy Duc Do and Zhuofeng Li and Yiming Jia and Yuxuan Zhang and Guo Cheng and Haozhe Wang and Wangchunshu Zhou and Qunshu Lin and Yuanxing Zhang and Ge Zhang and Wenhao Huang and Wenhu Chen},
   journal={arXiv preprint arXiv:2509.22799},
   year={2025},
@@ -654,7 +654,7 @@ The rapid advancement of large language models (LLMs) has driven their adoption 
 
 ```bibtex
 @article{shen2025intentionreasoner,
-  title={IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement},
+  title={{IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement}},
   author={Yuanzhe Shen and Zisu Huang and Zhengkang Guo and Yide Liu and Guanxu Chen and Ruicheng Yin and Xiaoqing Zheng and Xuanjing Huang},
   journal={arXiv preprint arXiv:2508.20151},
   year={2025},

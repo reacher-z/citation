@@ -55,6 +55,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/lu2026omni2vec.bib",
     "publication": "https://arxiv.org/abs/2612.09747",
     "metadata_source": "https://arxiv.org/abs/2612.09747",
+    "openalex": "https://openalex.org/W7248844880",
     "abstract": "https://arxiv.org/abs/2612.09747",
     "pdf": "https://arxiv.org/pdf/2612.09747.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2612.09747",
@@ -66,5 +67,5 @@
     "extra": []
   },
   "bibtex": "@article{lu2026omni2vec,\n  title={Omni2Vec: From Omni-Modal Language Models to Unified Embeddings},\n  author={Lu, Xuan and Huang, Haohang and Li, Qiang and Lin, Weixiong and Zhao, Anhao and Tong, Junlong and Zhang, Yuxuan and Meng, Rui and Shen, Xiaoyu},\n  journal={arXiv preprint arXiv:2612.09747},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{lu2026omni2vec,\n  title={Omni2Vec: From Omni-Modal Language Models to Unified Embeddings},\n  author={Xuan Lu and Haohang Huang and Qiang Li and Weixiong Lin and Anhao Zhao and Junlong Tong and Yuxuan Zhang and Rui Meng and Xiaoyu Shen},\n  journal={arXiv preprint arXiv:2612.09747},\n  year={2026},\n  eprint={2612.09747},\n  archivePrefix={arXiv},\n  primaryClass={cs.IR},\n  doi={10.48550/arxiv.2612.09747},\n  url={https://arxiv.org/abs/2612.09747}\n}"
+  "bibtex_enriched": "@article{lu2026omni2vec,\n  title={{Omni2Vec: From Omni-Modal Language Models to Unified Embeddings}},\n  author={Xuan Lu and Haohang Huang and Qiang Li and Weixiong Lin and Anhao Zhao and Junlong Tong and Yuxuan Zhang and Rui Meng and Xiaoyu Shen},\n  journal={arXiv preprint arXiv:2612.09747},\n  year={2026},\n  eprint={2612.09747},\n  archivePrefix={arXiv},\n  primaryClass={cs.IR},\n  doi={10.48550/arxiv.2612.09747},\n  url={https://arxiv.org/abs/2612.09747}\n}"
 }

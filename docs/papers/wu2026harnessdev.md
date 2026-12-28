@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2609.01437
 - **DOI:** https://doi.org/10.48550/arxiv.2609.01437
 - **PDF:** https://arxiv.org/pdf/2609.01437.pdf
+- **OpenAlex:** https://openalex.org/W7206192636
 - **Project Page:** https://self-developing-agents.github.io/
 - **Canonical HTML:** https://yuxuan.world/citation/papers/wu2026harnessdev.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/wu2026harnessdev.bib
@@ -32,7 +33,7 @@ As agents move from research prototypes to deployed tools, their capability incr
 
 ```bibtex
 @article{wu2026harnessdev,
-  title={HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?},
+  title={{HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?}},
   author={Yuhao Wu and Jingyuan Zhang and Jiajun Shi and Xinping Lei and Qingshui Gu and Yuxuan Zhang and Zexuan Wang and Chen He and Chen Huang and Maojia Song and Zhiyuan Zeng and Shaowen Wang and Jinkai Liu and Yunfeng Shi and Jiaheng Liu and Shen Yan and Wenhao Huang and Ge Zhang and Wenxuan Zhang},
   journal={arXiv preprint arXiv:2609.01437},
   year={2026},

@@ -54,6 +54,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/wang2025scholarcopilot.bib",
     "publication": "https://doi.org/10.52202/087201-0047",
     "metadata_source": "https://api.crossref.org/works/10.52202/087201-0047",
+    "openalex": "https://openalex.org/W4417228671",
     "abstract": "https://arxiv.org/abs/2504.00824",
     "pdf": "https://arxiv.org/pdf/2504.00824.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2504.00824",
@@ -65,5 +66,5 @@
     "extra": []
   },
   "bibtex": "@article{wang2025scholarcopilot,\n  title={Scholarcopilot: Training large language models for academic writing with accurate citations},\n  author={Wang, Yubo and Ma, Xueguang and Nie, Ping and Zeng, Huaye and Lyu, Zhiheng and Zhang, Yuxuan and Schneider, Benjamin and Lu, Yi and Yue, Xiang and Chen, Wenhu},\n  journal={arXiv preprint arXiv:2504.00824},\n  year={2025}\n}",
-  "bibtex_enriched": "@inproceedings{wang2025scholarcopilot,\n  title={ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations},\n  author={Yubo Wang and Xueguang Ma and Ping Nie and Huaye Zeng and Zhiheng Lyu and Yuxuan Zhang and Benjamin Schneider and Yi Lu and Xiang Yue and Wenhu Chen},\n  booktitle={Second Annual Conference on Language Modeling (COLM 2025)},\n  pages={1281--1303},\n  year={2025},\n  eprint={2504.00824},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.52202/087201-0047},\n  url={https://doi.org/10.52202/087201-0047},\n  publisher={COLM (Conference on Language Modeling)}\n}"
+  "bibtex_enriched": "@inproceedings{wang2025scholarcopilot,\n  title={{ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations}},\n  author={Yubo Wang and Xueguang Ma and Ping Nie and Huaye Zeng and Zhiheng Lyu and Yuxuan Zhang and Benjamin Schneider and Yi Lu and Xiang Yue and Wenhu Chen},\n  booktitle={Second Annual Conference on Language Modeling (COLM 2025)},\n  pages={1281--1303},\n  year={2025},\n  eprint={2504.00824},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.52202/087201-0047},\n  url={https://doi.org/10.52202/087201-0047},\n  publisher={COLM (Conference on Language Modeling)}\n}"
 }

@@ -1,0 +1,694 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Yuxuan Zhang Citation Catalog",
+    "version": "1.0",
+    "description": "Look up papers by BibTeX citekey or download the full bibliography. Use the topic index to find keys. Filter downloaded records locally. All endpoints are public and require no API key.",
+    "license": {
+      "name": "CC0 1.0 Universal",
+      "identifier": "CC0-1.0"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://yuxuan.world/citation"
+    }
+  ],
+  "externalDocs": {
+    "url": "https://yuxuan.world/citation/"
+  },
+  "security": [],
+  "paths": {
+    "/api/v1/papers.json": {
+      "get": {
+        "operationId": "listPapers",
+        "summary": "List all paper records",
+        "responses": {
+          "200": {
+            "description": "List all paper records",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PaperCatalog"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/topics.json": {
+      "get": {
+        "operationId": "listTopics",
+        "summary": "List topics and their papers",
+        "responses": {
+          "200": {
+            "description": "List topics and their papers",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TopicCatalog"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/papers/{citekey}.json": {
+      "get": {
+        "operationId": "getPaper",
+        "summary": "Get a paper record by citekey",
+        "responses": {
+          "200": {
+            "description": "Get a paper record by citekey",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Paper"
+                }
+              }
+            }
+          },
+          "404": {
+            "$ref": "#/components/responses/UnknownCitekey"
+          }
+        },
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/Citekey"
+          }
+        ]
+      }
+    },
+    "/CITEME.bib": {
+      "get": {
+        "operationId": "getBibliography",
+        "summary": "Download the complete original bibliography",
+        "responses": {
+          "200": {
+            "description": "Download the complete original bibliography",
+            "content": {
+              "application/octet-stream": {
+                "schema": {
+                  "$ref": "#/components/schemas/BibTeX"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/papers/{citekey}.bib": {
+      "get": {
+        "operationId": "getBibTeX",
+        "summary": "Download one original BibTeX entry by citekey",
+        "responses": {
+          "200": {
+            "description": "Download one original BibTeX entry by citekey",
+            "content": {
+              "application/octet-stream": {
+                "schema": {
+                  "$ref": "#/components/schemas/BibTeX"
+                }
+              }
+            }
+          },
+          "404": {
+            "$ref": "#/components/responses/UnknownCitekey"
+          }
+        },
+        "parameters": [
+          {
+            "$ref": "#/components/parameters/Citekey"
+          }
+        ]
+      }
+    }
+  },
+  "components": {
+    "parameters": {
+      "Citekey": {
+        "name": "citekey",
+        "in": "path",
+        "required": true,
+        "schema": {
+          "$ref": "#/components/schemas/Citekey"
+        },
+        "example": "zhang2026websitebench"
+      }
+    },
+    "responses": {
+      "UnknownCitekey": {
+        "description": "No file exists for this citekey.",
+        "content": {
+          "text/html": {
+            "schema": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "schemas": {
+      "Citekey": {
+        "type": "string",
+        "minLength": 1,
+        "description": "Case-sensitive BibTeX key from the papers or topics index."
+      },
+      "PaperCatalog": {
+        "type": "object",
+        "required": [
+          "schema_version",
+          "site_url",
+          "generated_at",
+          "count",
+          "author",
+          "endpoints",
+          "papers"
+        ],
+        "properties": {
+          "schema_version": {
+            "type": "string"
+          },
+          "site_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "generated_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "author": {
+            "type": "object",
+            "required": [
+              "name",
+              "job_title",
+              "alternate_name",
+              "handle",
+              "url",
+              "orcid",
+              "github",
+              "twitter",
+              "huggingface",
+              "same_as"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "job_title": {
+                "type": "string"
+              },
+              "alternate_name": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "handle": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "orcid": {
+                "type": "string",
+                "format": "uri"
+              },
+              "github": {
+                "type": "string",
+                "format": "uri"
+              },
+              "twitter": {
+                "type": "string",
+                "format": "uri"
+              },
+              "huggingface": {
+                "type": "string",
+                "format": "uri"
+              },
+              "same_as": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              }
+            }
+          },
+          "endpoints": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string"
+            },
+            "properties": {
+              "papers": {
+                "type": "string",
+                "format": "uri"
+              },
+              "paper_template": {
+                "type": "string"
+              },
+              "topics": {
+                "type": "string",
+                "format": "uri"
+              },
+              "bibtex": {
+                "type": "string",
+                "format": "uri"
+              }
+            }
+          },
+          "papers": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Paper"
+            }
+          }
+        }
+      },
+      "Paper": {
+        "type": "object",
+        "required": [
+          "citekey",
+          "title",
+          "year",
+          "published",
+          "authors",
+          "has_et_al",
+          "updated",
+          "entry_type",
+          "publication_type",
+          "title_bib",
+          "pages",
+          "publisher",
+          "conference",
+          "arxiv_version",
+          "related_doi",
+          "venue",
+          "venue_bib",
+          "accepted_venue",
+          "arxiv_id",
+          "doi",
+          "primary_category",
+          "categories",
+          "topics",
+          "abstract",
+          "urls",
+          "bibtex",
+          "bibtex_enriched"
+        ],
+        "properties": {
+          "citekey": {
+            "$ref": "#/components/schemas/Citekey"
+          },
+          "title": {
+            "type": "string"
+          },
+          "year": {
+            "type": "integer"
+          },
+          "published": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "authors": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "has_et_al": {
+            "type": "boolean"
+          },
+          "updated": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          },
+          "entry_type": {
+            "type": "string"
+          },
+          "publication_type": {
+            "type": "string"
+          },
+          "title_bib": {
+            "type": "string"
+          },
+          "pages": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "publisher": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "conference": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "arxiv_version": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "related_doi": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "venue": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "venue_bib": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "accepted_venue": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "arxiv_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "doi": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "primary_category": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "categories": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "slug",
+                "name",
+                "url"
+              ],
+              "properties": {
+                "slug": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              }
+            }
+          },
+          "abstract": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "urls": {
+            "type": "object",
+            "required": [
+              "portal",
+              "json",
+              "markdown",
+              "bibtex",
+              "publication",
+              "metadata_source",
+              "abstract",
+              "pdf",
+              "openalex",
+              "arxiv_abs",
+              "arxiv_pdf",
+              "arxiv_html",
+              "project",
+              "code",
+              "huggingface",
+              "extra"
+            ],
+            "properties": {
+              "portal": {
+                "type": "string",
+                "format": "uri"
+              },
+              "json": {
+                "type": "string",
+                "format": "uri"
+              },
+              "markdown": {
+                "type": "string",
+                "format": "uri"
+              },
+              "bibtex": {
+                "type": "string",
+                "format": "uri"
+              },
+              "publication": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "uri"
+              },
+              "metadata_source": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "uri"
+              },
+              "abstract": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "uri"
+              },
+              "pdf": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "uri"
+              },
+              "openalex": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "uri"
+              },
+              "arxiv_abs": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "uri"
+              },
+              "arxiv_pdf": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "uri"
+              },
+              "arxiv_html": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "uri"
+              },
+              "project": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "uri"
+              },
+              "code": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "uri"
+              },
+              "huggingface": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "uri"
+              },
+              "extra": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              }
+            }
+          },
+          "bibtex": {
+            "type": "string",
+            "description": "Original entry from CITEME.bib."
+          },
+          "bibtex_enriched": {
+            "type": "string",
+            "description": "Entry with additional bibliographic metadata."
+          }
+        }
+      },
+      "TopicCatalog": {
+        "type": "object",
+        "required": [
+          "schema_version",
+          "site_url",
+          "generated_at",
+          "count",
+          "topics"
+        ],
+        "properties": {
+          "schema_version": {
+            "type": "string"
+          },
+          "site_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "generated_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Topic"
+            }
+          }
+        }
+      },
+      "Topic": {
+        "type": "object",
+        "required": [
+          "slug",
+          "name",
+          "url",
+          "description",
+          "paper_count",
+          "citekeys",
+          "papers"
+        ],
+        "properties": {
+          "slug": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "description": {
+            "type": "string"
+          },
+          "paper_count": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "citekeys": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Citekey"
+            }
+          },
+          "papers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "citekey",
+                "title",
+                "year",
+                "published",
+                "url"
+              ],
+              "properties": {
+                "citekey": {
+                  "$ref": "#/components/schemas/Citekey"
+                },
+                "title": {
+                  "type": "string"
+                },
+                "year": {
+                  "type": "integer"
+                },
+                "published": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "format": "date"
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              }
+            }
+          }
+        }
+      },
+      "BibTeX": {
+        "type": "string",
+        "description": "UTF-8 BibTeX source."
+      }
+    }
+  }
+}

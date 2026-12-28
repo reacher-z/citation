@@ -31,7 +31,7 @@
   <meta name="citation_publication_date" content="2026/08/14">
   <meta name="citation_online_date" content="2026/08/14">
   <meta name="citation_arxiv_id" content="2608.14015">
-  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2608.14015.pdf">
+  <meta name="citation_abstract" content="Understanding tens-of-minutes surgical videos requires long-horizon temporal reasoning, answering what happens before, after, or across stages of a procedure by grounding the question in visual evidence spread across time. Existing approaches handle this poorly: a one-shot vision-language model (VLM) compresses the whole procedure to fit its context window and loses the detail a &quot;before&quot; or &quot;after&quot; question depends on, while video agents that train the model where to look are data-hungry and transfer poorly to out-of-domain surgery. We build an agent harness that separates reasoning from perception and improves by evolving context rather than optimizing weights. A text-only orchestrator plans which evidence to gather and issues an auditable sequence of tool calls, while frozen vision-language sub-agents execute each call over the pixels, viewing, cropping, inspecting frames, and retrieving external knowledge. We further propose a gradient-free, reward-gated Heuristic Skill Distillation loop that mines the agent&#x27;s own low-scoring traces and keeps a candidate skill only when it raises a validation reward, yielding reusable retrieval skills, notably directed re-look. Growing an external skill library rather than tuning weights, the loop adapts from only about 100 labeled examples, far fewer than supervised or reinforcement fine-tuning requires. To evaluate this agent, we introduce MedClawBench, a de-leaked, doctor-grounded benchmark of 1,123 questions over self-built long neurosurgery recordings and a held-out public lecture-video test split. Across both datasets and all four evaluation dimensions, our agent consistently outperforms one-shot VLMs and general video-agent frameworks, with the largest gains on the long, out-of-domain neurosurgery videos. Project page: https://fyycs.github.io/medclaw/.">
   <meta name="citation_abstract_html_url" content="https://yuxuan.world/citation/papers/fan2026medclaw.html">
   <meta name="citation_doi" content="10.48550/arxiv.2608.14015">
   <meta name="citation_journal_title" content="arXiv preprint arXiv:2608.14015">
@@ -201,6 +201,7 @@
   "sameAs": [
     "https://arxiv.org/abs/2608.14015",
     "https://arxiv.org/html/2608.14015",
+    "https://openalex.org/W7203603198",
     "https://doi.org/10.48550/arxiv.2608.14015"
   ],
   "encoding": {
@@ -270,7 +271,7 @@
         <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>fan2026medclaw</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Aug 14, 2026</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">arXiv preprint arXiv:2608.14015</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2608.14015" rel="noopener">arXiv:2608.14015</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.48550/arxiv.2608.14015" rel="noopener">10.48550/arxiv.2608.14015</a></div></div>
       </div>
       <div class="paper-actions">
-        <a class="btn btn-primary" href="https://arxiv.org/abs/2608.14015" rel="noopener">arXiv</a><a class="btn" href="https://arxiv.org/pdf/2608.14015.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2608.14015" rel="noopener">arXiv HTML</a><a class="btn" href="https://fyycs.github.io/medclaw/" rel="noopener">Project Page</a><a class="btn" href="fan2026medclaw.md">Markdown (.md)</a><a class="btn" href="fan2026medclaw.bib">BibTeX (.bib)</a><a class="btn" href="../api/v1/papers/fan2026medclaw.json">JSON</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2608.14015" rel="noopener">arXiv</a><a class="btn" href="https://openalex.org/W7203603198" rel="noopener">OpenAlex</a><a class="btn" href="https://arxiv.org/pdf/2608.14015.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2608.14015" rel="noopener">arXiv HTML</a><a class="btn" href="https://fyycs.github.io/medclaw/" rel="noopener">Project Page</a><a class="btn" href="fan2026medclaw.md">Markdown (.md)</a><a class="btn" href="fan2026medclaw.bib">BibTeX (.bib)</a><a class="btn" href="../api/v1/papers/fan2026medclaw.json">JSON</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
       </div>
     </header>
 
@@ -310,7 +311,7 @@
           <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
         </div>
         <pre class="code-block"><code id="bibtex-enriched">@article{fan2026medclaw,
-  title={MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning},
+  title={{MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning}},
   author={Yingying Fan and Penghui Du and Leyan Zhu and Runze He and Zimeng Wu and Yuxuan Zhang and Liang Chen and Jiahao Xie and Jiangtang Wang and Shuai Shao and Anchao Yang and Yutong Bai and Yan Wang},
   journal={arXiv preprint arXiv:2608.14015},
   year={2026},
@@ -359,7 +360,7 @@
   <div class="container footer-inner">
     <div>
       <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
-      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-26.
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-28.
     </div>
     <div class="footer-links">
       <a href="https://yuxuan.world">Homepage</a>

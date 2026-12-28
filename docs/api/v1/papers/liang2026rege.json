@@ -50,6 +50,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/liang2026rege.bib",
     "publication": "https://arxiv.org/abs/2610.33861",
     "metadata_source": "https://arxiv.org/abs/2610.33861",
+    "openalex": "https://openalex.org/W7223838716",
     "abstract": "https://arxiv.org/abs/2610.33861",
     "pdf": "https://arxiv.org/pdf/2610.33861.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2610.33861",
@@ -61,5 +62,5 @@
     "extra": []
   },
   "bibtex": "@article{liang2026rege,\n  title={ReGE: Stronger Agents through Experience Synthesis},\n  author={Liang, Jiarong and Wang, Yubo and Liu, Zijie and Zhang, Yuxuan and Nie, Ping and Chen, Wenhu},\n  journal={arXiv preprint arXiv:2610.33861},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{liang2026rege,\n  title={ReGE: Stronger Agents through Experience Synthesis},\n  author={Jiarong Liang and Yubo Wang and Zijie Liu and Yuxuan Zhang and Ping Nie and Wenhu Chen},\n  journal={arXiv preprint arXiv:2610.33861},\n  year={2026},\n  eprint={2610.33861},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2610.33861},\n  url={https://arxiv.org/abs/2610.33861}\n}"
+  "bibtex_enriched": "@article{liang2026rege,\n  title={{ReGE: Stronger Agents through Experience Synthesis}},\n  author={Jiarong Liang and Yubo Wang and Zijie Liu and Yuxuan Zhang and Ping Nie and Wenhu Chen},\n  journal={arXiv preprint arXiv:2610.33861},\n  year={2026},\n  eprint={2610.33861},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2610.33861},\n  url={https://arxiv.org/abs/2610.33861}\n}"
 }

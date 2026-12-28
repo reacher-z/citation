@@ -9,6 +9,7 @@
 - **Pages:** 868–879
 - **DOI:** https://doi.org/10.18653/2026.emnlp-demos.82
 - **PDF:** https://arxiv.org/pdf/2609.00365.pdf
+- **OpenAlex:** https://openalex.org/W7206206659
 - **Project Page:** https://openlair.github.io/dr-claw/
 - **Source Code:** https://github.com/OpenLAIR/dr-claw
 - **Canonical HTML:** https://yuxuan.world/citation/papers/song2026dr.html
@@ -35,7 +36,7 @@ Command-line coding agents (e.g., Claude Code, Gemini CLI) can already read and 
 
 ```bibtex
 @inproceedings{song2026dr,
-  title={Dr. Claw: An AI Scientist Workspace for Vibe Research},
+  title={{Dr. Claw: An AI Scientist Workspace for Vibe Research}},
   author={Dingjie Song and Hanrong Zhang and Dawei Liu and Yixin Liu and Zongxia Li and Zhengqing Yuan and Siqi Zhang and Henry Peng Zou and Zhiling Yan and Yuxuan Zhang and Yanfang Ye and Philip S. Yu and Lichao Sun},
   booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: System Demonstrations},
   pages={868--879},

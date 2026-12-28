@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2609.34151
 - **DOI:** https://doi.org/10.48550/arxiv.2609.34151
 - **PDF:** https://arxiv.org/pdf/2609.34151.pdf
+- **OpenAlex:** https://openalex.org/W7214783591
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zhang2026self.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/zhang2026self.bib
 - **JSON:** https://yuxuan.world/citation/api/v1/papers/zhang2026self.json
@@ -31,7 +32,7 @@ Self-evolving agents can continually improve their behavior, while tools define 
 
 ```bibtex
 @article{zhang2026self,
-  title={Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization},
+  title={{Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization}},
   author={Xuanqi Zhang and Ruinan Jin and Running Yang and Yuxuan Zhang and Minghui Chen and Wenlong Deng and Xiaoxiao Li},
   journal={arXiv preprint arXiv:2609.34151},
   year={2026},

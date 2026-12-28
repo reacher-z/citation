@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2509.22799
 - **DOI:** https://doi.org/10.48550/arxiv.2509.22799
 - **PDF:** https://arxiv.org/pdf/2509.22799.pdf
+- **OpenAlex:** https://openalex.org/W4415331461
 - **Project Page:** https://tiger-ai-lab.github.io/VideoScore2/
 - **Source Code:** https://github.com/TIGER-AI-Lab/VideoScore2
 - **Canonical HTML:** https://yuxuan.world/citation/papers/he2025videoscore2.html
@@ -33,7 +34,7 @@ Recent advances in text-to-video generation have produced increasingly realistic
 
 ```bibtex
 @article{he2025videoscore2,
-  title={VideoScore2: Think before You Score in Generative Video Evaluation},
+  title={{VideoScore2: Think before You Score in Generative Video Evaluation}},
   author={Xuan He and Dongfu Jiang and Ping Nie and Minghao Liu and Zhengxuan Jiang and Mingyi Su and Wentao Ma and Junru Lin and Chun Ye and Yi Lu and Keming Wu and Benjamin Schneider and Quy Duc Do and Zhuofeng Li and Yiming Jia and Yuxuan Zhang and Guo Cheng and Haozhe Wang and Wangchunshu Zhou and Qunshu Lin and Yuanxing Zhang and Ge Zhang and Wenhao Huang and Wenhu Chen},
   journal={arXiv preprint arXiv:2509.22799},
   year={2025},

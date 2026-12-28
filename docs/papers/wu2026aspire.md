@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2608.31111
 - **DOI:** https://doi.org/10.48550/arxiv.2608.31111
 - **PDF:** https://arxiv.org/pdf/2608.31111.pdf
+- **OpenAlex:** https://openalex.org/W7204903604
 - **Project Page:** https://self-developing-agents.github.io/
 - **Canonical HTML:** https://yuxuan.world/citation/papers/wu2026aspire.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/wu2026aspire.bib
@@ -32,7 +33,7 @@ Many important forms of human learning begin with a vague goal, such as "become 
 
 ```bibtex
 @article{wu2026aspire,
-  title={Aspire: Can Models Self-Evolve from Vague Goals?},
+  title={{Aspire: Can Models Self-Evolve from Vague Goals?}},
   author={Yuhao Wu and Jingyuan Zhang and Jiajun Shi and Yuxuan Zhang and Xinping Lei and Junting Zhou and Zexuan Wang and Yuchen Wu and Huan Zhou and Duo Wang and Yinzhu Piao and Yongchang Peng and Yunfeng Shi and Jin Chen and Zuo Wang and Jinkai Liu and Jiaheng Liu and Wenxuan Zhang and Shen Yan and Wenhao Huang and Ge Zhang},
   journal={arXiv preprint arXiv:2608.31111},
   year={2026},

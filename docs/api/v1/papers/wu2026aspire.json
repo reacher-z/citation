@@ -65,6 +65,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/wu2026aspire.bib",
     "publication": "https://arxiv.org/abs/2608.31111",
     "metadata_source": "https://arxiv.org/abs/2608.31111",
+    "openalex": "https://openalex.org/W7204903604",
     "abstract": "https://arxiv.org/abs/2608.31111",
     "pdf": "https://arxiv.org/pdf/2608.31111.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2608.31111",
@@ -76,5 +77,5 @@
     "extra": []
   },
   "bibtex": "@article{wu2026aspire,\n  title={Aspire: Can Models Self-Evolve from Vague Goals?},\n  author={Wu, Yuhao and Zhang, Jingyuan and Shi, Jiajun and Zhang, Yuxuan and Lei, Xinping and Zhou, Junting and Wang, Zexuan and Wu, Yuchen and Zhou, Huan and Wang, Duo and others},\n  journal={arXiv preprint arXiv:2608.31111},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{wu2026aspire,\n  title={Aspire: Can Models Self-Evolve from Vague Goals?},\n  author={Yuhao Wu and Jingyuan Zhang and Jiajun Shi and Yuxuan Zhang and Xinping Lei and Junting Zhou and Zexuan Wang and Yuchen Wu and Huan Zhou and Duo Wang and Yinzhu Piao and Yongchang Peng and Yunfeng Shi and Jin Chen and Zuo Wang and Jinkai Liu and Jiaheng Liu and Wenxuan Zhang and Shen Yan and Wenhao Huang and Ge Zhang},\n  journal={arXiv preprint arXiv:2608.31111},\n  year={2026},\n  eprint={2608.31111},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.48550/arxiv.2608.31111},\n  url={https://arxiv.org/abs/2608.31111}\n}"
+  "bibtex_enriched": "@article{wu2026aspire,\n  title={{Aspire: Can Models Self-Evolve from Vague Goals?}},\n  author={Yuhao Wu and Jingyuan Zhang and Jiajun Shi and Yuxuan Zhang and Xinping Lei and Junting Zhou and Zexuan Wang and Yuchen Wu and Huan Zhou and Duo Wang and Yinzhu Piao and Yongchang Peng and Yunfeng Shi and Jin Chen and Zuo Wang and Jinkai Liu and Jiaheng Liu and Wenxuan Zhang and Shen Yan and Wenhao Huang and Ge Zhang},\n  journal={arXiv preprint arXiv:2608.31111},\n  year={2026},\n  eprint={2608.31111},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.48550/arxiv.2608.31111},\n  url={https://arxiv.org/abs/2608.31111}\n}"
 }

@@ -1,6 +1,6 @@
 # Publishing a citation catalog snapshot
 
-A catalog release uses a date tag such as `v2026.12.26`. Installable tools have
+A catalog release uses a date tag such as `v2026.12.28`. Installable tools have
 separate semantic versions in `pyproject.toml`, `npm_package/package.json`,
 `mcp_server/__init__.py`, and `server.json`. Keep the package names, versions and
 registry namespace consistent.
@@ -14,7 +14,7 @@ The enriched entry is a separate field. After reviewing the inputs, run the
 following from the repository root with Python, Node.js, npm and uv available.
 
 ```sh
-tag=v2026.12.26
+tag=v2026.12.28
 python3 scripts/build_all.py
 uv run --no-project --python 3.12 --with pyarrow==27.0.0 python hf_dataset/prepare_hf_dataset.py --require-parquet
 python3 scripts/build_mcpb.py --tag "$tag"

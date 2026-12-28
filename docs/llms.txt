@@ -26,7 +26,14 @@ Each paper below links to a Markdown record with the abstract, original BibTeX a
 - [Parquet](https://huggingface.co/datasets/AgPerry/agentic-ai-citations/resolve/main/data/train.parquet) — Paper records with Markdown documents.
 - [Dataset metadata](https://yuxuan.world/citation/dataset.jsonld) — Schema.org description and file downloads.
 - [Discovery manifest](https://yuxuan.world/citation/.well-known/ai-citation.json) — File formats, URL templates and checksums.
-- [MCP server](https://yuxuan.world/citation/server.json) — Offline citation search and BibTeX retrieval.
+- [OpenAPI definition](https://yuxuan.world/citation/openapi.json) — Read-only JSON and BibTeX requests.
+- [Data Package](https://yuxuan.world/citation/datapackage.json) — Typed CSV fields and checksums for seven data resources.
+- [RO-Crate archive](https://yuxuan.world/citation/citation-ro-crate.zip) — A portable copy of the dataset and metadata.
+- [RDF Turtle](https://yuxuan.world/citation/exports/papers.ttl) — Ordered authors and linked topics.
+- [Croissant metadata](https://huggingface.co/api/datasets/AgPerry/agentic-ai-citations/croissant) — Hugging Face split and field definitions.
+- [MCP manifest](https://yuxuan.world/citation/server.json) — Offline package with a pinned digest and a public endpoint.
+- [Remote search](https://huggingface.co/spaces/AgPerry/citation-mcp) — Streamable HTTP at `https://agperry-citation-mcp.hf.space/mcp` for public research queries.
+- [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.reacher-z%2Fcitation/versions/latest) — Latest published configuration.
 - [Agent skill](https://raw.githubusercontent.com/reacher-z/citation/main/skills/yuxuan-citations/SKILL.md) — Citation lookup and verification.
 - [Downloads](https://github.com/reacher-z/citation/releases/latest) — Snapshot, Python and Node packages, and MCP bundle.
 
@@ -97,11 +104,16 @@ Each paper below links to a Markdown record with the abstract, original BibTeX a
 ## Optional
 
 - [GitHub repository](https://github.com/reacher-z/citation)
+- [Installable Skill](https://www.skills.sh/reacher-z/citation/yuxuan-citations)
+- [Skill discovery index](https://yuxuan.world/citation/.well-known/agent-skills/index.json)
+- [Gemini CLI manifest](https://raw.githubusercontent.com/reacher-z/citation/main/gemini-extension.json)
 - [Catalog mirror on Hugging Face](https://huggingface.co/spaces/AgPerry/agentic-ai-citations-hub)
 - [Research datasets and benchmarks](https://huggingface.co/collections/AgPerry/agentic-ai-and-multimodal-research-citations-6b2fb1777e784c03580e57f4)
 - [Hugging Face profile](https://huggingface.co/AgPerry)
 - [Research homepage](https://yuxuan.world)
+- [中文使用指南](https://yuxuan.world/citation/README.zh-CN.md)
 - [Atom feed](https://yuxuan.world/citation/feed.xml)
 - [Sitemap](https://yuxuan.world/citation/sitemap.xml)
 - [Gist mirror](https://gist.github.com/reacher-z/b0c8bbd80576ccd3e08945415091f1e4)
 - [jsDelivr BibTeX mirror](https://cdn.jsdelivr.net/gh/reacher-z/citation@main/CITEME.bib)
+- [Archived CITEME.bib](https://archive.softwareheritage.org/api/1/content/sha1_git:ef8aaf0bb2affaedfd1cd552ee1ee3bf3d1aa2ff/raw/) — Verified Software Heritage copy.

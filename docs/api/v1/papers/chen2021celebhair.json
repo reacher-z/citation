@@ -47,6 +47,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/chen2021celebhair.bib",
     "publication": "https://link.springer.com/chapter/10.1007/978-3-030-82153-1_27",
     "metadata_source": "https://api.crossref.org/works/10.1007/978-3-030-82153-1_27",
+    "openalex": "https://openalex.org/W3197914730",
     "abstract": "https://arxiv.org/abs/2104.06885",
     "pdf": "https://arxiv.org/pdf/2104.06885.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2104.06885",
@@ -58,5 +59,5 @@
     "extra": []
   },
   "bibtex": "@inproceedings{chen2021celebhair,\n  title={Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba},\n  author={Chen, Yutao and Zhang, Yuxuan and Huang, Zhongrui and Luo, Zhenyao and Chen, Jinpeng},\n  booktitle={International Conference on Knowledge Science, Engineering and Management},\n  pages={323--336},\n  year={2021},\n  organization={Springer}\n}",
-  "bibtex_enriched": "@inproceedings{chen2021celebhair,\n  title={Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba},\n  author={Yutao Chen and Yuxuan Zhang and Zhongrui Huang and Zhenyao Luo and Jinpeng Chen},\n  booktitle={Knowledge Science, Engineering and Management},\n  pages={323--336},\n  year={2021},\n  organization={Springer},\n  eprint={2104.06885},\n  archivePrefix={arXiv},\n  doi={10.1007/978-3-030-82153-1_27},\n  url={https://link.springer.com/chapter/10.1007/978-3-030-82153-1_27},\n  publisher={Springer International Publishing},\n  series={Lecture Notes in Computer Science}\n}"
+  "bibtex_enriched": "@inproceedings{chen2021celebhair,\n  title={{Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba}},\n  author={Yutao Chen and Yuxuan Zhang and Zhongrui Huang and Zhenyao Luo and Jinpeng Chen},\n  booktitle={Knowledge Science, Engineering and Management},\n  pages={323--336},\n  year={2021},\n  eprint={2104.06885},\n  archivePrefix={arXiv},\n  doi={10.1007/978-3-030-82153-1_27},\n  url={https://link.springer.com/chapter/10.1007/978-3-030-82153-1_27},\n  publisher={Springer International Publishing},\n  series={Lecture Notes in Computer Science}\n}"
 }

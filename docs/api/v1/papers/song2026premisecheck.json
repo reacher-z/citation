@@ -51,6 +51,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/song2026premisecheck.bib",
     "publication": "https://arxiv.org/abs/2610.21046",
     "metadata_source": "https://arxiv.org/abs/2610.21046",
+    "openalex": "https://openalex.org/W7222691579",
     "abstract": "https://arxiv.org/abs/2610.21046",
     "pdf": "https://arxiv.org/pdf/2610.21046.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2610.21046",
@@ -62,5 +63,5 @@
     "extra": []
   },
   "bibtex": "@article{song2026premisecheck,\n  title={PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews},\n  author={Song, Dingjie and Yan, Zhiling and Zhang, Ziqian and Zhang, Yuxuan and Sun, Lichao},\n  journal={arXiv preprint arXiv:2610.21046},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{song2026premisecheck,\n  title={PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews},\n  author={Dingjie Song and Zhiling Yan and Ziqian Zhang and Yuxuan Zhang and Lichao Sun},\n  journal={arXiv preprint arXiv:2610.21046},\n  year={2026},\n  eprint={2610.21046},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.48550/arxiv.2610.21046},\n  url={https://arxiv.org/abs/2610.21046}\n}"
+  "bibtex_enriched": "@article{song2026premisecheck,\n  title={{PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews}},\n  author={Dingjie Song and Zhiling Yan and Ziqian Zhang and Yuxuan Zhang and Lichao Sun},\n  journal={arXiv preprint arXiv:2610.21046},\n  year={2026},\n  eprint={2610.21046},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.48550/arxiv.2610.21046},\n  url={https://arxiv.org/abs/2610.21046}\n}"
 }

@@ -6,6 +6,12 @@
       "@id": "https://yuxuan.world/citation/#author",
       "name": "Yuxuan Zhang",
       "jobTitle": "Frontier Lab Research Scientist",
+      "affiliation": {
+        "@type": "Organization",
+        "@id": "https://ror.org/03rmrcq20",
+        "name": "University of British Columbia"
+      },
+      "identifier": "https://orcid.org/0009-0001-6983-5044",
       "alternateName": [
         "reacher-z",
         "Reacher Zhang",
@@ -68,8 +74,21 @@
         "https://github.com/reacher-z/citation"
       ],
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "version": "2026-12-26",
-      "dateModified": "2026-12-26",
+      "temporalCoverage": "2021/2026",
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "name": "Data Package",
+          "url": "https://yuxuan.world/citation/datapackage.json"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "API definition",
+          "url": "https://yuxuan.world/citation/openapi.json"
+        }
+      ],
+      "version": "2026-12-28",
+      "dateModified": "2026-12-28",
       "inLanguage": "en",
       "isAccessibleForFree": true,
       "creator": {
@@ -142,6 +161,18 @@
           "name": "SQLite full-text index",
           "encodingFormat": "application/vnd.sqlite3",
           "contentUrl": "https://yuxuan.world/citation/papers.sqlite"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "RDF bibliography",
+          "encodingFormat": "text/turtle",
+          "contentUrl": "https://yuxuan.world/citation/exports/papers.ttl"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "RO-Crate research archive",
+          "encodingFormat": "application/zip",
+          "contentUrl": "https://yuxuan.world/citation/citation-ro-crate.zip"
         },
         {
           "@type": "DataDownload",

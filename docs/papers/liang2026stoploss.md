@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2610.25525
 - **DOI:** https://doi.org/10.48550/arxiv.2610.25525
 - **PDF:** https://arxiv.org/pdf/2610.25525.pdf
+- **OpenAlex:** https://openalex.org/W7223071094
 - **Project Page:** https://tiger-ai-lab.github.io/StopLoss/
 - **Source Code:** https://github.com/TIGER-AI-Lab/StopLoss
 - **Canonical HTML:** https://yuxuan.world/citation/papers/liang2026stoploss.html
@@ -33,7 +34,7 @@ Coding agents keep working on runs that will fail verification, and asking a fro
 
 ```bibtex
 @article{liang2026stoploss,
-  title={StopLoss: Teaching Agents to Predict Failure and Stop Early},
+  title={{StopLoss: Teaching Agents to Predict Failure and Stop Early}},
   author={Jiarong Liang and Xueguang Ma and Dongfu Jiang and Yuxuan Zhang and Ping Nie and Wenhu Chen},
   journal={arXiv preprint arXiv:2610.25525},
   year={2026},

@@ -50,6 +50,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/fang2026distributional.bib",
     "publication": "https://arxiv.org/abs/2607.15933",
     "metadata_source": "https://arxiv.org/abs/2607.15933",
+    "openalex": "https://openalex.org/W7169804944",
     "abstract": "https://arxiv.org/abs/2607.15933",
     "pdf": "https://arxiv.org/pdf/2607.15933.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2607.15933",
@@ -61,5 +62,5 @@
     "extra": []
   },
   "bibtex": "@article{fang2026distributional,\n  title={Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework},\n  author={Fang, Xianghong and Guo, Litao and Chen, Hengchao and Zhang, Yuxuan and Song, Dingjie and Liu, Yexin and Wang, Hao and Yang, Harry and Sun, Qiang and Yuan, Yuan and others},\n  journal={arXiv preprint arXiv:2607.15933},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{fang2026distributional,\n  title={Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework},\n  author={Xianghong Fang and Litao Guo and Hengchao Chen and Yuxuan Zhang and XiaofanXia and Dingjie Song and Yexin Liu and Hao Wang and Harry Yang and Qiang Sun and Yuan Yuan},\n  journal={arXiv preprint arXiv:2607.15933},\n  year={2026},\n  eprint={2607.15933},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  doi={10.48550/arxiv.2607.15933},\n  url={https://arxiv.org/abs/2607.15933}\n}"
+  "bibtex_enriched": "@article{fang2026distributional,\n  title={{Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework}},\n  author={Xianghong Fang and Litao Guo and Hengchao Chen and Yuxuan Zhang and XiaofanXia and Dingjie Song and Yexin Liu and Hao Wang and Harry Yang and Qiang Sun and Yuan Yuan},\n  journal={arXiv preprint arXiv:2607.15933},\n  year={2026},\n  eprint={2607.15933},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  doi={10.48550/arxiv.2607.15933},\n  url={https://arxiv.org/abs/2607.15933}\n}"
 }

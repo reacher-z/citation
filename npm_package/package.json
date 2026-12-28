@@ -1,7 +1,7 @@
 {
   "name": "yuxuan-citation-hub",
   "mcpName": "io.github.reacher-z/citation",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search AI research papers by title, citekey, arXiv ID or DOI and retrieve canonical BibTeX offline with a dependency-free MCP server and Node.js library.",
   "license": "MIT",
   "type": "module",

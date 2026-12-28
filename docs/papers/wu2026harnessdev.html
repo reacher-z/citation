@@ -37,7 +37,7 @@
   <meta name="citation_publication_date" content="2026/09/01">
   <meta name="citation_online_date" content="2026/09/01">
   <meta name="citation_arxiv_id" content="2609.01437">
-  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2609.01437.pdf">
+  <meta name="citation_abstract" content="As agents move from research prototypes to deployed tools, their capability increasingly depends on model-external execution infrastructure, commonly termed the agent harness. Changing this harness while holding model weights fixed can substantially alter task performance. Current agent evaluations typically report downstream performance under a chosen harness, leaving a model&#x27;s ability to develop the harness itself comparatively underexplored. We introduce HarnessDev, a benchmark that shifts the unit of evaluation from task outputs to runnable infrastructure. HarnessDev covers two stages. In Creation, the agent starts from a minimal seed and a small number of cases, then builds a complete execution system. In Evolution, it starts from its own created harness and iteratively revises it using downstream execution feedback, with the goal of improving benchmark performance. We then evaluate each constructed harness on capability (task success on held-out benchmarks) and efficiency (execution-token cost). The reported Creation results cover six creator LLMs, four domains, and five downstream benchmarks totaling 2,207 unique downstream instances, with hidden evaluation tasks withheld from development. We find that generated harnesses remain substantially behind mature human-engineered references on code and on search and research, while matching or exceeding the selected references on writing and machine-learning experimentation, with large variation in execution cost. Evolution produces some performance gains, but they are unstable and transfer only partially to held-out tasks. Experiments with a fixed runtime model further show that the gains depend strongly on the model executing the harness, indicating limited transfer across models.">
   <meta name="citation_abstract_html_url" content="https://yuxuan.world/citation/papers/wu2026harnessdev.html">
   <meta name="citation_doi" content="10.48550/arxiv.2609.01437">
   <meta name="citation_journal_title" content="arXiv preprint arXiv:2609.01437">
@@ -236,6 +236,7 @@
   "sameAs": [
     "https://arxiv.org/abs/2609.01437",
     "https://arxiv.org/html/2609.01437",
+    "https://openalex.org/W7206192636",
     "https://doi.org/10.48550/arxiv.2609.01437"
   ],
   "encoding": {
@@ -305,7 +306,7 @@
         <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>wu2026harnessdev</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Sep 1, 2026</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">arXiv preprint arXiv:2609.01437</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2609.01437" rel="noopener">arXiv:2609.01437</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.48550/arxiv.2609.01437" rel="noopener">10.48550/arxiv.2609.01437</a></div></div><div><div class="meta-item-label">Notes</div><div class="meta-item-value">Project page: https://self-developing-agents.github.io/</div></div>
       </div>
       <div class="paper-actions">
-        <a class="btn btn-primary" href="https://arxiv.org/abs/2609.01437" rel="noopener">arXiv</a><a class="btn" href="https://arxiv.org/pdf/2609.01437.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2609.01437" rel="noopener">arXiv HTML</a><a class="btn" href="https://self-developing-agents.github.io/" rel="noopener">Project Page</a><a class="btn" href="wu2026harnessdev.md">Markdown (.md)</a><a class="btn" href="wu2026harnessdev.bib">BibTeX (.bib)</a><a class="btn" href="../api/v1/papers/wu2026harnessdev.json">JSON</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2609.01437" rel="noopener">arXiv</a><a class="btn" href="https://openalex.org/W7206192636" rel="noopener">OpenAlex</a><a class="btn" href="https://arxiv.org/pdf/2609.01437.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2609.01437" rel="noopener">arXiv HTML</a><a class="btn" href="https://self-developing-agents.github.io/" rel="noopener">Project Page</a><a class="btn" href="wu2026harnessdev.md">Markdown (.md)</a><a class="btn" href="wu2026harnessdev.bib">BibTeX (.bib)</a><a class="btn" href="../api/v1/papers/wu2026harnessdev.json">JSON</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
       </div>
     </header>
 
@@ -345,7 +346,7 @@
           <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
         </div>
         <pre class="code-block"><code id="bibtex-enriched">@article{wu2026harnessdev,
-  title={HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?},
+  title={{HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?}},
   author={Yuhao Wu and Jingyuan Zhang and Jiajun Shi and Xinping Lei and Qingshui Gu and Yuxuan Zhang and Zexuan Wang and Chen He and Chen Huang and Maojia Song and Zhiyuan Zeng and Shaowen Wang and Jinkai Liu and Yunfeng Shi and Jiaheng Liu and Shen Yan and Wenhao Huang and Ge Zhang and Wenxuan Zhang},
   journal={arXiv preprint arXiv:2609.01437},
   year={2026},
@@ -394,7 +395,7 @@
   <div class="container footer-inner">
     <div>
       <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
-      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-26.
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-28.
     </div>
     <div class="footer-links">
       <a href="https://yuxuan.world">Homepage</a>

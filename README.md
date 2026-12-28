@@ -1,5 +1,7 @@
 # Yuxuan Zhang · AI research bibliography
 
+[中文使用指南](README.zh-CN.md)
+
 [**Download CITEME.bib**](https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib) · [Search 50 papers](https://yuxuan.world/citation/) · [Hugging Face](https://huggingface.co/datasets/AgPerry/agentic-ai-citations) · [Agent index](llms.txt) · [Offline tools](https://github.com/reacher-z/citation/releases/latest)
 
 [Yuxuan Zhang, Frontier Lab Research Scientist](https://yuxuan.world) curates this collection of 50 papers (2021–2026). It includes work by collaborators. Check each paper’s author list before citing it.
@@ -7,6 +9,26 @@
 Use [`CITEME.bib`](CITEME.bib) for the original entries. The [enriched bibliography](data/cleaned.bib) keeps the same keys and adds full author lists, publication details and identifiers from the linked records. Download [CSL-JSON](https://yuxuan.world/citation/exports/papers.csl.json), [RIS](https://yuxuan.world/citation/exports/papers.ris) or [Parquet](https://huggingface.co/datasets/AgPerry/agentic-ai-citations/resolve/main/data/train.parquet) for other tools.
 
 Code is [MIT](LICENSE) and catalog metadata is [CC0](LICENSE-DATA). See [CITATION.cff](CITATION.cff) to cite the dataset.
+
+## Search, connect or download
+
+- [Search by title, author, DOI or arXiv ID](https://huggingface.co/spaces/AgPerry/citation-mcp). Connect a read-only MCP client to `https://agperry-citation-mcp.hf.space/mcp` for `search` and `fetch`. [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.reacher-z%2Fcitation/versions/latest) · [Client settings](hf_mcp/README.md)
+- [Download a research archive](https://yuxuan.world/citation/citation-ro-crate.zip) with the original citations, data tables and checksums. [Data Package](datapackage.json) · [OpenAPI](https://yuxuan.world/citation/openapi.json) · [RDF Turtle](https://yuxuan.world/citation/exports/papers.ttl)
+- Browse [MLCommons Croissant metadata](https://huggingface.co/api/datasets/AgPerry/agentic-ai-citations/croissant) or [the Agent Skill](https://www.skills.sh/reacher-z/citation/yuxuan-citations).
+
+Use the original file with Typst, Quarto or Pandoc. For styles that require a year, the enriched file supplies the conference year for `zhangrewardharness`. The two RewardHarness entries represent different versions of one project.
+
+```sh
+curl -fL https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib -o CITEME.bib
+pandoc manuscript.md --citeproc --bibliography=CITEME.bib -o manuscript.html
+```
+
+To use the local server in Gemini CLI, first review the [extension manifest](gemini-extension.json). The extension runs Python locally and uses bundled data.
+
+```sh
+gemini extensions install https://github.com/reacher-z/citation --ref=main
+gemini mcp list
+```
 
 ---
 
@@ -380,6 +402,10 @@ Several closely related papers share title prefixes. Always verify the exact Bib
 
 - **Individual papers:** Copy the exact BibTeX entry from [`CITEME.bib`](CITEME.bib) (verbatim source of truth) or [`data/cleaned.bib`](data/cleaned.bib) (enriched metadata).
 - **This citation catalog & dataset:** Machine-readable metadata is provided in [`CITATION.cff`](CITATION.cff) (supported natively by GitHub's *Cite this repository* button).
+
+### Sources and versions
+
+The publication lists use arXiv and proceedings metadata. The [publisher records](data/publication_metadata.json) include their source URLs. See the [project link checks](ops/verified-project-links.md) for code and dataset matches. OpenAlex work IDs identify the matched works. The citation counts in this snapshot were retrieved on 2026-12-26 UTC and can change. Years follow the cited versions.
 
 ### Rebuild and verify the catalog
 

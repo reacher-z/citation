@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2607.15933
 - **DOI:** https://doi.org/10.48550/arxiv.2607.15933
 - **PDF:** https://arxiv.org/pdf/2607.15933.pdf
+- **OpenAlex:** https://openalex.org/W7169804944
 - **Project Page:** https://vq-research.github.io/Wasserstein-VQ/
 - **Source Code:** https://github.com/VQ-Research/Wasserstein-VQ
 - **Canonical HTML:** https://yuxuan.world/citation/papers/fang2026distributional.html
@@ -33,7 +34,7 @@ The effectiveness of modern visual representation learning and autoregressive mo
 
 ```bibtex
 @article{fang2026distributional,
-  title={Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework},
+  title={{Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework}},
   author={Xianghong Fang and Litao Guo and Hengchao Chen and Yuxuan Zhang and XiaofanXia and Dingjie Song and Yexin Liu and Hao Wang and Harry Yang and Qiang Sun and Yuan Yuan},
   journal={arXiv preprint arXiv:2607.15933},
   year={2026},

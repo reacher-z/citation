@@ -9,6 +9,7 @@
 - **Pages:** 40335–40371
 - **DOI:** https://doi.org/10.18653/2026.emnlp-main.1770
 - **PDF:** https://arxiv.org/pdf/2608.19583.pdf
+- **OpenAlex:** https://openalex.org/W7203952726
 - **Project Page:** https://hexuan21.github.io/VGI-Bench/
 - **Source Code:** https://github.com/hexuan21/VGI-Bench
 - **Canonical HTML:** https://yuxuan.world/citation/papers/he2026vgi.html
@@ -35,7 +36,7 @@ Recent studies suggest that video generation models can exhibit certain forms of
 
 ```bibtex
 @inproceedings{he2026vgi,
-  title={VGI-Bench: Probing Visual Intelligence in Video Generation Models},
+  title={{VGI-Bench: Probing Visual Intelligence in Video Generation Models}},
   author={Xuan He and Cong Wei and Yuhao Cheng and Linrui Ma and Yuxuan Zhang and Zuojun Li and Yuhao Wen and Jize Jiang and Zeyi Liu and Yuren Hao and Songcheng Cai and Keming Wu and Penghui Du and Kai Zou and Rui Yang and Chenkai Sun and Ke Yang and Ping Nie and Kelsey R Allen and Chenglong Wang and Michel Galley and Jianfeng Gao and ChengXiang Zhai},
   booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
   pages={40335--40371},

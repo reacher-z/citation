@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2505.20139
 - **DOI:** https://doi.org/10.48550/arxiv.2505.20139
 - **PDF:** https://arxiv.org/pdf/2505.20139.pdf
+- **OpenAlex:** https://openalex.org/W4414588192
 - **Project Page:** https://tiger-ai-lab.github.io/StructEval/
 - **Source Code:** https://github.com/TIGER-AI-Lab/StructEval
 - **Canonical HTML:** https://yuxuan.world/citation/papers/yang2025structeval.html
@@ -33,7 +34,7 @@ As Large Language Models (LLMs) become integral to software development workflow
 
 ```bibtex
 @article{yang2025structeval,
-  title={StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs},
+  title={{StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs}},
   author={Jialin Yang and Dongfu Jiang and Lipeng He and Sherman Siu and Yuxuan Zhang and Disen Liao and Zhuofeng Li and Huaye Zeng and Yiming Jia and Haozhe Wang and Benjamin Schneider and Chi Ruan and Wentao Ma and Zhiheng Lyu and Yifei Wang and Yi Lu and Quy Duc Do and Ziyan Jiang and Ping Nie and Wenhu Chen},
   journal={arXiv preprint arXiv:2505.20139},
   year={2025},

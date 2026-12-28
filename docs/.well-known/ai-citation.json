@@ -6,7 +6,7 @@
   "repository_url": "https://github.com/reacher-z/citation",
   "raw_base_url": "https://raw.githubusercontent.com/reacher-z/citation/main/",
   "cdn_base_url": "https://cdn.jsdelivr.net/gh/reacher-z/citation@main/",
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "portfolio": {
     "title": "Yuxuan Zhang Research Bibliography and Citation Catalog",
     "description": "AI research papers curated by Yuxuan Zhang. Use each paper’s byline for attribution.",
@@ -19,6 +19,7 @@
       "abstracts_verified": 50,
       "arxiv_ids": 48,
       "dois": 49,
+      "openalex_ids": 50,
       "project_pages": 30,
       "code_repositories": 34
     },
@@ -59,7 +60,8 @@
       "description": "Original bibliography",
       "sha256": "b32dce5018943c629007756e5552a4209d94a16aff1d181bbca10bb8d2d3dec3",
       "bytes": 17510,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/reacher-z/citation@main/CITEME.bib"
+      "cdn_url": "https://cdn.jsdelivr.net/gh/reacher-z/citation@main/CITEME.bib",
+      "archive_url": "https://archive.softwareheritage.org/api/1/content/sha1_git:ef8aaf0bb2affaedfd1cd552ee1ee3bf3d1aa2ff/raw/"
     },
     "bibtex_enriched": {
       "url": "https://yuxuan.world/citation/cleaned.bib",
@@ -146,6 +148,41 @@
       "canonical": false,
       "description": "MCP server manifest"
     },
+    "openapi": {
+      "url": "https://yuxuan.world/citation/openapi.json",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/docs/openapi.json",
+      "media_type": "application/json",
+      "canonical": false,
+      "description": "OpenAPI 3.1 definition"
+    },
+    "datapackage": {
+      "url": "https://yuxuan.world/citation/datapackage.json",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/datapackage.json",
+      "media_type": "application/json",
+      "canonical": false,
+      "description": "Data Package 2.0"
+    },
+    "archive": {
+      "url": "https://yuxuan.world/citation/citation-ro-crate.zip",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/docs/citation-ro-crate.zip",
+      "media_type": "application/zip",
+      "canonical": false,
+      "description": "RO-Crate with checksums"
+    },
+    "turtle": {
+      "url": "https://yuxuan.world/citation/exports/papers.ttl",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/exports/papers.ttl",
+      "media_type": "text/turtle",
+      "canonical": false,
+      "description": "Linked bibliography"
+    },
+    "agent_skills": {
+      "url": "https://yuxuan.world/citation/.well-known/agent-skills/index.json",
+      "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/docs/.well-known/agent-skills/index.json",
+      "media_type": "application/json",
+      "canonical": false,
+      "description": "URL-installable skills"
+    },
     "dataset": {
       "url": "https://yuxuan.world/citation/dataset.jsonld",
       "raw_url": "https://raw.githubusercontent.com/reacher-z/citation/main/docs/dataset.jsonld",
@@ -182,10 +219,17 @@
       "description": "Paper pages and data exports"
     }
   },
+  "mcp": {
+    "registry": "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.reacher-z%2Fcitation/versions/latest",
+    "transport": "streamable-http",
+    "url": "https://agperry-citation-mcp.hf.space/mcp",
+    "app": "https://huggingface.co/spaces/AgPerry/citation-mcp"
+  },
   "mirrors": {
     "huggingface_dataset": "https://huggingface.co/datasets/AgPerry/agentic-ai-citations",
     "huggingface_space": "https://huggingface.co/spaces/AgPerry/agentic-ai-citations-hub",
     "huggingface_collection": "https://huggingface.co/collections/AgPerry/agentic-ai-and-multimodal-research-citations-6b2fb1777e784c03580e57f4",
+    "croissant": "https://huggingface.co/api/datasets/AgPerry/agentic-ai-citations/croissant",
     "huggingface_parquet": "https://huggingface.co/datasets/AgPerry/agentic-ai-citations/resolve/main/data/train.parquet",
     "github_release": "https://github.com/reacher-z/citation/releases/latest"
   },

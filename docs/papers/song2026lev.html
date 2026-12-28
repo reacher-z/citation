@@ -22,7 +22,7 @@
   <meta name="citation_publication_date" content="2026/10/14">
   <meta name="citation_online_date" content="2026/10/14">
   <meta name="citation_arxiv_id" content="2610.20951">
-  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2610.20951.pdf">
+  <meta name="citation_abstract" content="Decision models answer typed questions about an input with one probability per option, computed in a single forward pass without generating text. Like the fast System 1 of dual-process theory, they answer at once, but their depth is fixed at training time, so they spend the same computation on easy and hard questions. Models that reason in generated text can think longer, but they pay for every extra step in decoded tokens. We present LEV, a decision model that thinks deeper by rerunning its layers in a loop instead of generating tokens. LEV builds on a language model pretrained as a loop, reads the options after every loop step and trains all steps jointly, so one checkpoint can answer at any depth. On three looped backbones, accuracy rises with depth on the same weights, mostly on hard questions, and a 2.6B LEV goes from 63.2% at depth one to 76.2% at depth four on JevBench. On-demand depth, set per question by a small stopper with a threshold fitted on unlabelled requests, saves 15% to 24% of the computation at a cost of under one accuracy point, level with or slightly above a fixed mix of depths. On a locked test set, the 1.4B and 3B models are 5.4 to 8.8 points more accurate than dense (non-looped) models and cascades of the same latency below 50 ms.">
   <meta name="citation_abstract_html_url" content="https://yuxuan.world/citation/papers/song2026lev.html">
   <meta name="citation_doi" content="10.48550/arxiv.2610.20951">
   <meta name="citation_journal_title" content="arXiv preprint arXiv:2610.20951">
@@ -141,6 +141,7 @@
   "sameAs": [
     "https://arxiv.org/abs/2610.20951",
     "https://arxiv.org/html/2610.20951",
+    "https://openalex.org/W7222712179",
     "https://doi.org/10.48550/arxiv.2610.20951"
   ],
   "encoding": {
@@ -210,7 +211,7 @@
         <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>song2026lev</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Oct 14, 2026</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">arXiv preprint arXiv:2610.20951</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2610.20951" rel="noopener">arXiv:2610.20951</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.48550/arxiv.2610.20951" rel="noopener">10.48550/arxiv.2610.20951</a></div></div><div><div class="meta-item-label">Notes</div><div class="meta-item-value">28 pages. Code: https://github.com/OpenLAIR/lev</div></div>
       </div>
       <div class="paper-actions">
-        <a class="btn btn-primary" href="https://arxiv.org/abs/2610.20951" rel="noopener">arXiv</a><a class="btn" href="https://arxiv.org/pdf/2610.20951.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2610.20951" rel="noopener">arXiv HTML</a><a class="btn" href="https://openlair.github.io/lev/" rel="noopener">Project Page</a><a class="btn" href="https://github.com/OpenLAIR/lev" rel="noopener">Source Code</a><a class="btn" href="song2026lev.md">Markdown (.md)</a><a class="btn" href="song2026lev.bib">BibTeX (.bib)</a><a class="btn" href="../api/v1/papers/song2026lev.json">JSON</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2610.20951" rel="noopener">arXiv</a><a class="btn" href="https://openalex.org/W7222712179" rel="noopener">OpenAlex</a><a class="btn" href="https://arxiv.org/pdf/2610.20951.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2610.20951" rel="noopener">arXiv HTML</a><a class="btn" href="https://openlair.github.io/lev/" rel="noopener">Project Page</a><a class="btn" href="https://github.com/OpenLAIR/lev" rel="noopener">Source Code</a><a class="btn" href="song2026lev.md">Markdown (.md)</a><a class="btn" href="song2026lev.bib">BibTeX (.bib)</a><a class="btn" href="../api/v1/papers/song2026lev.json">JSON</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
       </div>
     </header>
 
@@ -250,7 +251,7 @@
           <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
         </div>
         <pre class="code-block"><code id="bibtex-enriched">@article{song2026lev,
-  title={LEV: Thinking Fast and Deep with Looped Decision Models},
+  title={{LEV: Thinking Fast and Deep with Looped Decision Models}},
   author={Dingjie Song and Zhiling Yan and Yuxuan Zhang and Lichao Sun},
   journal={arXiv preprint arXiv:2610.20951},
   year={2026},
@@ -299,7 +300,7 @@
   <div class="container footer-inner">
     <div>
       <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
-      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-26.
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-28.
     </div>
     <div class="footer-links">
       <a href="https://yuxuan.world">Homepage</a>

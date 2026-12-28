@@ -65,6 +65,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/shi2026s3gym.bib",
     "publication": "https://arxiv.org/abs/2608.31100",
     "metadata_source": "https://arxiv.org/abs/2608.31100",
+    "openalex": "https://openalex.org/W7204896194",
     "abstract": "https://arxiv.org/abs/2608.31100",
     "pdf": "https://arxiv.org/pdf/2608.31100.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2608.31100",
@@ -76,5 +77,5 @@
     "extra": []
   },
   "bibtex": "@article{shi2026s3gym,\n  title={S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?},\n  author={Shi, Jiajun and Tao, Siyuan and Wu, Yuhao and Wang, Zexuan and Zhang, Jingyuan and Liu, Jiaheng and Lei, Xinping and Zhang, Xinrong and Fang, Siyuan and Tan, Zhewen and others},\n  journal={arXiv preprint arXiv:2608.31100},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{shi2026s3gym,\n  title={S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?},\n  author={Jiajun Shi and Siyuan Tao and Yuhao Wu and Zexuan Wang and Jingyuan Zhang and Jiaheng Liu and Xinping Lei and Xinrong Zhang and Siyuan Fang and Zhewen Tan and Tianle Cai and Junhao Fang and Jiameng Huang and Yueyang Wang and Jinkai Liu and Yuxuan Zhang and Jian Yang and Zhoujun Li and Shen Yan and Wenhao Huang and Ge Zhang},\n  journal={arXiv preprint arXiv:2608.31100},\n  year={2026},\n  eprint={2608.31100},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.48550/arxiv.2608.31100},\n  url={https://arxiv.org/abs/2608.31100}\n}"
+  "bibtex_enriched": "@article{shi2026s3gym,\n  title={{S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?}},\n  author={Jiajun Shi and Siyuan Tao and Yuhao Wu and Zexuan Wang and Jingyuan Zhang and Jiaheng Liu and Xinping Lei and Xinrong Zhang and Siyuan Fang and Zhewen Tan and Tianle Cai and Junhao Fang and Jiameng Huang and Yueyang Wang and Jinkai Liu and Yuxuan Zhang and Jian Yang and Zhoujun Li and Shen Yan and Wenhao Huang and Ge Zhang},\n  journal={arXiv preprint arXiv:2608.31100},\n  year={2026},\n  eprint={2608.31100},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.48550/arxiv.2608.31100},\n  url={https://arxiv.org/abs/2608.31100}\n}"
 }

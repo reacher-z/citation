@@ -56,6 +56,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/wang2026mira.bib",
     "publication": "https://arxiv.org/abs/2605.30288",
     "metadata_source": "https://arxiv.org/abs/2605.30288",
+    "openalex": "https://openalex.org/W7162762457",
     "abstract": "https://arxiv.org/abs/2605.30288",
     "pdf": "https://arxiv.org/pdf/2605.30288.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2605.30288",
@@ -67,5 +68,5 @@
     "extra": []
   },
   "bibtex": "@article{wang2026mira,\n  title={MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection},\n  author={Wang, Haowen and Du, Yaxin and Yang, Jian and Wu, Jiajun and Liu, Shukai and Zhang, Yuxuan and Wang, Pingjie and Chen, Siheng and Zheng, Tuney and Zhou, Ming and others},\n  journal={arXiv preprint arXiv:2605.30288},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{wang2026mira,\n  title={MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection},\n  author={Haowen Wang and Yaxin Du and Jian Yang and Jiajun Wu and Shukai Liu and Yuxuan Zhang and Pingjie Wang and Siheng Chen and Tuney Zheng and Ming Zhou and Xianglong Liu and Bryan Dai},\n  journal={arXiv preprint arXiv:2605.30288},\n  year={2026},\n  eprint={2605.30288},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2605.30288},\n  url={https://arxiv.org/abs/2605.30288}\n}"
+  "bibtex_enriched": "@article{wang2026mira,\n  title={{MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection}},\n  author={Haowen Wang and Yaxin Du and Jian Yang and Jiajun Wu and Shukai Liu and Yuxuan Zhang and Pingjie Wang and Siheng Chen and Tuney Zheng and Ming Zhou and Xianglong Liu and Bryan Dai},\n  journal={arXiv preprint arXiv:2605.30288},\n  year={2026},\n  eprint={2605.30288},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2605.30288},\n  url={https://arxiv.org/abs/2605.30288}\n}"
 }

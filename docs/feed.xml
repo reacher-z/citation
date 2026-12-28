@@ -4,8 +4,9 @@
   <title>Yuxuan Zhang — Research Publications &amp; Citations</title>
   <subtitle>Latest papers, verified abstracts, and canonical BibTeX entries curated by Yuxuan Zhang.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://yuxuan.world/citation/feed.xml" />
+  <link rel="hub" href="https://pubsubhubbub.appspot.com/" />
   <link rel="alternate" type="text/html" href="https://yuxuan.world/citation/" />
-  <updated>2026-12-26T00:00:00Z</updated>
+  <updated>2026-12-28T00:00:00Z</updated>
   <author>
     <name>Yuxuan Zhang</name>
     <uri>https://yuxuan.world</uri>
@@ -19,6 +20,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/zhang2026websitebench.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2612.39766" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2612.39766.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7254340424" title="OpenAlex" />
     <published>2026-12-23T18:59:41Z</published>
     <updated>2026-12-23T00:00:00Z</updated>
     <author>
@@ -205,6 +207,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/lu2026omni2vec.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2612.09747" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2612.09747.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7248844880" title="OpenAlex" />
     <published>2026-12-06T14:10:29Z</published>
     <updated>2026-12-06T00:00:00Z</updated>
     <author>
@@ -253,6 +256,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/cao2026longbanana.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2611.06856" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2611.06856.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7225320024" title="OpenAlex" />
     <published>2026-11-04T18:11:56Z</published>
     <updated>2026-11-04T00:00:00Z</updated>
     <author>
@@ -331,6 +335,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/zheng2026emoreward.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2611.06518" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2611.06518.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7225310889" title="OpenAlex" />
     <published>2026-11-04T13:43:09Z</published>
     <updated>2026-11-17T00:00:00Z</updated>
     <author>
@@ -418,6 +423,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/xiang2026evomemstate.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2611.03743" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2611.03743.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7225093219" title="OpenAlex" />
     <published>2026-11-02T02:42:04Z</published>
     <updated>2026-12-02T00:00:00Z</updated>
     <author>
@@ -469,6 +475,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/wang2026webharbor.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2611.03634" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2611.03634.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7225151919" title="OpenAlex" />
     <published>2026-11-02T18:57:36Z</published>
     <updated>2026-11-02T00:00:00Z</updated>
     <author>
@@ -661,6 +668,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/liang2026rege.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2610.33861" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2610.33861.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7223838716" title="OpenAlex" />
     <published>2026-10-24T19:05:57Z</published>
     <updated>2026-10-24T00:00:00Z</updated>
     <author>
@@ -700,6 +708,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/yang2026iquest.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2610.30949" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2610.30949.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7223417630" title="OpenAlex" />
     <published>2026-10-22T09:01:29Z</published>
     <updated>2026-10-22T00:00:00Z</updated>
     <author>
@@ -1252,6 +1261,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/liang2026stoploss.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2610.25525" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2610.25525.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7223071094" title="OpenAlex" />
     <published>2026-10-18T20:39:02Z</published>
     <updated>2026-10-18T00:00:00Z</updated>
     <author>
@@ -1291,6 +1301,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/song2026premisecheck.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2610.21046" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2610.21046.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7222691579" title="OpenAlex" />
     <published>2026-10-15T00:42:49Z</published>
     <updated>2026-10-15T00:00:00Z</updated>
     <author>
@@ -1327,6 +1338,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/song2026lev.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2610.20951" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2610.20951.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7222712179" title="OpenAlex" />
     <published>2026-10-14T21:20:03Z</published>
     <updated>2026-10-14T00:00:00Z</updated>
     <author>
@@ -1359,6 +1371,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/zhao2026harnessing.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2610.02488" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2610.02488.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7220471974" title="OpenAlex" />
     <published>2026-10-01T21:05:49Z</published>
     <updated>2026-10-06T00:00:00Z</updated>
     <author>
@@ -1395,6 +1408,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/jin2026persona.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2609.36388" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2609.36388.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7214977243" title="OpenAlex" />
     <published>2026-09-28T23:36:15Z</published>
     <updated>2026-09-28T00:00:00Z</updated>
     <author>
@@ -1436,6 +1450,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/du2026rsi.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2609.35561" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2609.35561.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7214774070" title="OpenAlex" />
     <published>2026-09-28T16:28:45Z</published>
     <updated>2026-09-30T00:00:00Z</updated>
     <author>
@@ -1496,6 +1511,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/zhang2026self.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2609.34151" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2609.34151.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7214783591" title="OpenAlex" />
     <published>2026-09-28T02:32:05Z</published>
     <updated>2026-09-28T00:00:00Z</updated>
     <author>
@@ -1538,6 +1554,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/wu2026modularrsi.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2609.14857" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2609.14857.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7213359549" title="OpenAlex" />
     <published>2026-09-14T00:10:45Z</published>
     <updated>2026-10-09T00:00:00Z</updated>
     <author>
@@ -1603,6 +1620,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/peng2026xdailybench.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2609.07784" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2609.07784.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7212037045" title="OpenAlex" />
     <published>2026-09-07T17:30:58Z</published>
     <updated>2026-09-07T00:00:00Z</updated>
     <author>
@@ -1724,6 +1742,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/wu2026harnessdev.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2609.01437" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2609.01437.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7206192636" title="OpenAlex" />
     <published>2026-09-01T15:45:33Z</published>
     <updated>2026-09-01T00:00:00Z</updated>
     <author>
@@ -1802,6 +1821,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/song2026dr.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2609.00365" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2609.00365.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7206206659" title="OpenAlex" />
     <published>2026-08-31T20:58:47Z</published>
     <updated>2026-08-31T00:00:00Z</updated>
     <author>
@@ -1862,6 +1882,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/wu2026aspire.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2608.31111" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2608.31111.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7204903604" title="OpenAlex" />
     <published>2026-08-31T17:14:59Z</published>
     <updated>2026-08-31T00:00:00Z</updated>
     <author>
@@ -1946,6 +1967,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/shi2026s3gym.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2608.31100" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2608.31100.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7204896194" title="OpenAlex" />
     <published>2026-08-31T17:05:41Z</published>
     <updated>2026-08-31T00:00:00Z</updated>
     <author>
@@ -2030,6 +2052,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/wu2026webworld.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2608.30530" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2608.30530.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7204878731" title="OpenAlex" />
     <published>2026-08-31T10:00:12Z</published>
     <updated>2026-08-31T00:00:00Z</updated>
     <author>
@@ -2082,6 +2105,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/he2026vgi.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2608.19583" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2608.19583.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7203952726" title="OpenAlex" />
     <published>2026-08-20T02:56:56Z</published>
     <updated>2026-08-26T00:00:00Z</updated>
     <author>
@@ -2172,6 +2196,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/zhu2026startupbench.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2608.17800" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2608.17800.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7203751154" title="OpenAlex" />
     <published>2026-08-18T14:01:32Z</published>
     <updated>2026-08-18T00:00:00Z</updated>
     <author>
@@ -2305,6 +2330,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/fan2026medclaw.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2608.14015" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2608.14015.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7203603198" title="OpenAlex" />
     <published>2026-08-14T07:03:06Z</published>
     <updated>2026-08-14T00:00:00Z</updated>
     <author>
@@ -2366,6 +2392,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/fang2026distributional.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2607.15933" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2607.15933.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7169804944" title="OpenAlex" />
     <published>2026-07-17T13:18:23Z</published>
     <updated>2026-07-31T00:00:00Z</updated>
     <author>
@@ -2419,6 +2446,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/wang2026function.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2607.12463" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2607.12463.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7168372324" title="OpenAlex" />
     <published>2026-07-14T07:44:26Z</published>
     <updated>2026-07-19T00:00:00Z</updated>
     <author>
@@ -2464,6 +2492,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/zhangrewardharness.json" />
     <link rel="related" type="text/html" href="https://openreview.net/forum?id=tXv4YSeA2j" title="OpenReview" />
     <link rel="enclosure" type="application/pdf" href="https://openreview.net/pdf?id=tXv4YSeA2j" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7252443838" title="OpenAlex" />
     <published>2026-07-08T00:00:00Z</published>
     <updated>2026-07-08T00:00:00Z</updated>
     <author>
@@ -2524,6 +2553,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/wang2026lp.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2607.04733" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2607.04733.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7167580395" title="OpenAlex" />
     <published>2026-07-06T07:14:22Z</published>
     <updated>2026-10-03T00:00:00Z</updated>
     <author>
@@ -2562,6 +2592,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/luo2026learning.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2606.18195" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2606.18195.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7165002948" title="OpenAlex" />
     <published>2026-06-16T17:24:57Z</published>
     <updated>2026-11-28T00:00:00Z</updated>
     <author>
@@ -2603,6 +2634,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/lu2026comprank.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2606.11700" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2606.11700.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7164404318" title="OpenAlex" />
     <published>2026-06-10T06:23:46Z</published>
     <updated>2026-06-10T00:00:00Z</updated>
     <author>
@@ -2647,6 +2679,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/zhu2026workflow.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2606.11042" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2606.11042.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7164201053" title="OpenAlex" />
     <published>2026-06-09T16:10:16Z</published>
     <updated>2026-07-17T00:00:00Z</updated>
     <author>
@@ -2865,6 +2898,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/yan2026openskill.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2606.06741" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2606.06741.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7163920704" title="OpenAlex" />
     <published>2026-06-04T21:55:48Z</published>
     <updated>2026-06-04T00:00:00Z</updated>
     <author>
@@ -2918,6 +2952,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/zhang2026and.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2606.06113" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2606.06113.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7163668630" title="OpenAlex" />
     <published>2026-06-04T13:03:16Z</published>
     <updated>2026-11-05T00:00:00Z</updated>
     <author>
@@ -2969,6 +3004,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/wang2026mira.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2605.30288" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2605.30288.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7162762457" title="OpenAlex" />
     <published>2026-05-28T17:40:40Z</published>
     <updated>2026-05-29T00:00:00Z</updated>
     <author>
@@ -3026,6 +3062,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/zhang2026rewardharness.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2605.08703" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2605.08703.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7160953393" title="OpenAlex" />
     <published>2026-05-09T05:32:48Z</published>
     <updated>2026-10-12T00:00:00Z</updated>
     <author>
@@ -3090,6 +3127,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/zhang2026clawbench.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2604.08523" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2604.08523.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7153165172" title="OpenAlex" />
     <published>2026-04-09T17:57:13Z</published>
     <updated>2026-07-20T00:00:00Z</updated>
     <author>
@@ -3195,6 +3233,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/zhang2026watch.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2604.05117" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2604.05117.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7151851585" title="OpenAlex" />
     <published>2026-04-06T19:22:48Z</published>
     <updated>2026-04-06T00:00:00Z</updated>
     <author>
@@ -3250,6 +3289,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/yao2025dr.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2510.02190" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2510.02190.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W4414823918" title="OpenAlex" />
     <published>2025-10-02T16:40:02Z</published>
     <updated>2026-01-29T00:00:00Z</updated>
     <author>
@@ -3307,6 +3347,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/he2025videoscore2.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2509.22799" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2509.22799.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W4415331461" title="OpenAlex" />
     <published>2025-09-26T18:09:03Z</published>
     <updated>2025-09-26T00:00:00Z</updated>
     <author>
@@ -3400,6 +3441,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/shen2025intentionreasoner.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2508.20151" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2508.20151.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W4414430436" title="OpenAlex" />
     <published>2025-08-27T16:47:31Z</published>
     <updated>2025-08-27T00:00:00Z</updated>
     <author>
@@ -3443,6 +3485,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/fang2025enhancing.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2506.15078" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2506.15078.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W4415333477" title="OpenAlex" />
     <published>2025-06-18T02:43:40Z</published>
     <updated>2025-06-18T00:00:00Z</updated>
     <author>
@@ -3496,6 +3539,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/wang2025wikigap.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2505.24195" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2505.24195.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W4416255835" title="OpenAlex" />
     <published>2025-05-30T04:14:03Z</published>
     <updated>2026-01-17T00:00:00Z</updated>
     <author>
@@ -3535,6 +3579,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/yang2025structeval.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2505.20139" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2505.20139.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W4414588192" title="OpenAlex" />
     <published>2025-05-26T15:40:42Z</published>
     <updated>2026-04-02T00:00:00Z</updated>
     <author>
@@ -3615,6 +3660,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/he2025plaicraft.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2505.12707" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2505.12707.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W4417302086" title="OpenAlex" />
     <published>2025-05-19T05:00:47Z</published>
     <updated>2026-11-25T00:00:00Z</updated>
     <author>
@@ -3667,6 +3713,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/guan2025retri3d.json" />
     <link rel="related" type="text/html" href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html" title="ICLR Proceedings" />
     <link rel="enclosure" type="application/pdf" href="https://proceedings.iclr.cc/paper_files/paper/2025/file/4ec3ddc465c6d650c9c419fb91f1c00a-Paper-Conference.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W7236514856" title="OpenAlex" />
     <published>2025-05-01T00:00:00Z</published>
     <updated>2025-05-01T00:00:00Z</updated>
     <author>
@@ -3720,6 +3767,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/wang2025scholarcopilot.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2504.00824" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2504.00824.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W4417228671" title="OpenAlex" />
     <published>2025-04-01T14:12:14Z</published>
     <updated>2025-04-03T00:00:00Z</updated>
     <author>
@@ -3771,6 +3819,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/zhou2024edge.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2411.11799" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2411.11799.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W4406260983" title="OpenAlex" />
     <published>2024-12-03T00:00:00Z</published>
     <updated>2024-12-03T00:00:00Z</updated>
     <author>
@@ -3808,6 +3857,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/zhou2022attention.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2212.04661" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2212.04661.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W4311250821" title="OpenAlex" />
     <published>2022-12-09T04:19:43Z</published>
     <updated>2022-12-09T00:00:00Z</updated>
     <author>
@@ -3837,6 +3887,7 @@
     <link rel="alternate" type="application/json" href="https://yuxuan.world/citation/api/v1/papers/chen2021celebhair.json" />
     <link rel="related" type="text/html" href="https://arxiv.org/abs/2104.06885" title="arXiv" />
     <link rel="enclosure" type="application/pdf" href="https://arxiv.org/pdf/2104.06885.pdf" title="Paper PDF" />
+    <link rel="related" href="https://openalex.org/W3197914730" title="OpenAlex" />
     <published>2021-08-07T00:00:00Z</published>
     <updated>2021-08-07T00:00:00Z</updated>
     <author>

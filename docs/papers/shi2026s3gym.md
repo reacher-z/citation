@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2608.31100
 - **DOI:** https://doi.org/10.48550/arxiv.2608.31100
 - **PDF:** https://arxiv.org/pdf/2608.31100.pdf
+- **OpenAlex:** https://openalex.org/W7204896194
 - **Project Page:** https://self-developing-agents.github.io/
 - **Canonical HTML:** https://yuxuan.world/citation/papers/shi2026s3gym.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/shi2026s3gym.bib
@@ -32,7 +33,7 @@ Large language models (LLMs) increasingly interact with external environments an
 
 ```bibtex
 @article{shi2026s3gym,
-  title={S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?},
+  title={{S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?}},
   author={Jiajun Shi and Siyuan Tao and Yuhao Wu and Zexuan Wang and Jingyuan Zhang and Jiaheng Liu and Xinping Lei and Xinrong Zhang and Siyuan Fang and Zhewen Tan and Tianle Cai and Junhao Fang and Jiameng Huang and Yueyang Wang and Jinkai Liu and Yuxuan Zhang and Jian Yang and Zhoujun Li and Shen Yan and Wenhao Huang and Ge Zhang},
   journal={arXiv preprint arXiv:2608.31100},
   year={2026},

@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2505.24195
 - **DOI:** https://doi.org/10.48550/arxiv.2505.24195
 - **PDF:** https://arxiv.org/pdf/2505.24195.pdf
+- **OpenAlex:** https://openalex.org/W4416255835
 - **Source Code:** https://github.com/reacher-z/WikiGap
 - **Canonical HTML:** https://yuxuan.world/citation/papers/wang2025wikigap.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/wang2025wikigap.bib
@@ -32,7 +33,7 @@ With more than 11 times as many pageviews as the next largest edition, English W
 
 ```bibtex
 @article{wang2025wikigap,
-  title={WikiGap: Promoting Epistemic Equity by Surfacing Knowledge Gaps Between English Wikipedia and other Language Editions},
+  title={{WikiGap: Promoting Epistemic Equity by Surfacing Knowledge Gaps Between English Wikipedia and other Language Editions}},
   author={Zining Wang and Yuxuan Zhang and Dongwook Yoon and Nicholas Vincent and Farhan Samir and Vered Shwartz},
   journal={arXiv preprint arXiv:2505.24195},
   year={2025},

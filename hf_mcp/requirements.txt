@@ -1,0 +1,4 @@
+gradio[mcp]==6.34.0
+mcp==1.30.0
+fastapi==0.168.5
+uvicorn==0.58.0

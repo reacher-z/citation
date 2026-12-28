@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2508.20151
 - **DOI:** https://doi.org/10.48550/arxiv.2508.20151
 - **PDF:** https://arxiv.org/pdf/2508.20151.pdf
+- **OpenAlex:** https://openalex.org/W4414430436
 - **Canonical HTML:** https://yuxuan.world/citation/papers/shen2025intentionreasoner.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/shen2025intentionreasoner.bib
 - **JSON:** https://yuxuan.world/citation/api/v1/papers/shen2025intentionreasoner.json
@@ -31,7 +32,7 @@ The rapid advancement of large language models (LLMs) has driven their adoption 
 
 ```bibtex
 @article{shen2025intentionreasoner,
-  title={IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement},
+  title={{IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement}},
   author={Yuanzhe Shen and Zisu Huang and Zhengkang Guo and Yide Liu and Guanxu Chen and Ruicheng Yin and Xiaoqing Zheng and Xuanjing Huang},
   journal={arXiv preprint arXiv:2508.20151},
   year={2025},

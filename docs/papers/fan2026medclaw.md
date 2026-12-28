@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2608.14015
 - **DOI:** https://doi.org/10.48550/arxiv.2608.14015
 - **PDF:** https://arxiv.org/pdf/2608.14015.pdf
+- **OpenAlex:** https://openalex.org/W7203603198
 - **Project Page:** https://fyycs.github.io/medclaw/
 - **Canonical HTML:** https://yuxuan.world/citation/papers/fan2026medclaw.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/fan2026medclaw.bib
@@ -32,7 +33,7 @@ Understanding tens-of-minutes surgical videos requires long-horizon temporal rea
 
 ```bibtex
 @article{fan2026medclaw,
-  title={MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning},
+  title={{MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning}},
   author={Yingying Fan and Penghui Du and Leyan Zhu and Runze He and Zimeng Wu and Yuxuan Zhang and Liang Chen and Jiahao Xie and Jiangtang Wang and Shuai Shao and Anchao Yang and Yutong Bai and Yan Wang},
   journal={arXiv preprint arXiv:2608.14015},
   year={2026},

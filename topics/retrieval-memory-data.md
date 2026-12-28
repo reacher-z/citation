@@ -52,7 +52,7 @@ Recent advances in omni-modal large language models (Omni LLMs) offer unpreceden
 
 ```bibtex
 @article{lu2026omni2vec,
-  title={Omni2Vec: From Omni-Modal Language Models to Unified Embeddings},
+  title={{Omni2Vec: From Omni-Modal Language Models to Unified Embeddings}},
   author={Xuan Lu and Haohang Huang and Qiang Li and Weixiong Lin and Anhao Zhao and Junlong Tong and Yuxuan Zhang and Rui Meng and Xiaoyu Shen},
   journal={arXiv preprint arXiv:2612.09747},
   year={2026},
@@ -87,7 +87,7 @@ Long-term memory enables large language model (LLM) agents to provide continuous
 
 ```bibtex
 @article{xiang2026evomemstate,
-  title={EvoMemState: Evolving Memory State for Personal Agents},
+  title={{EvoMemState: Evolving Memory State for Personal Agents}},
   author={Zhishang Xiang and Yunbo Tang and Zhongqiao Liu and Junkai Chen and Zerui Chen and Qingguo Hu and Yuxuan Zhang and William Grant and Qinggang Zhang and Jinsong Su},
   journal={arXiv preprint arXiv:2611.03743},
   year={2026},
@@ -122,7 +122,7 @@ Repeated attempts at interactive tasks uncover facts, useful operations, and fai
 
 ```bibtex
 @article{liang2026rege,
-  title={ReGE: Stronger Agents through Experience Synthesis},
+  title={{ReGE: Stronger Agents through Experience Synthesis}},
   author={Jiarong Liang and Yubo Wang and Zijie Liu and Yuxuan Zhang and Ping Nie and Wenhu Chen},
   journal={arXiv preprint arXiv:2610.33861},
   year={2026},
@@ -157,7 +157,7 @@ Self-evolving agents can continually improve their behavior, while tools define 
 
 ```bibtex
 @article{zhang2026self,
-  title={Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization},
+  title={{Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization}},
   author={Xuanqi Zhang and Ruinan Jin and Running Yang and Yuxuan Zhang and Minghui Chen and Wenlong Deng and Xiaoxiao Li},
   journal={arXiv preprint arXiv:2609.34151},
   year={2026},
@@ -192,7 +192,7 @@ Large language model (LLM) rerankers have become an important component of moder
 
 ```bibtex
 @article{lu2026comprank,
-  title={CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring},
+  title={{CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring}},
   author={Xuan Lu and Haohang Huang and Yingqi Fan and Junlong Tong and Yuxuan Zhang and Ping Nie and Rui Meng and Xiaoyu Shen},
   journal={arXiv preprint arXiv:2606.11700},
   year={2026},
@@ -227,7 +227,7 @@ Mid-training has become an important stage in modern LLM development, using larg
 
 ```bibtex
 @article{wang2026mira,
-  title={MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection},
+  title={{MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection}},
   author={Haowen Wang and Yaxin Du and Jian Yang and Jiajun Wu and Shukai Liu and Yuxuan Zhang and Pingjie Wang and Siheng Chen and Tuney Zheng and Ming Zhou and Xianglong Liu and Bryan Dai},
   journal={arXiv preprint arXiv:2605.30288},
   year={2026},
@@ -262,7 +262,7 @@ It is critical for vision-language models (VLMs) to comprehensively understand v
 
 ```bibtex
 @article{zhang2026watch,
-  title={Watch Before You Answer: Learning from Visually Grounded Post-Training},
+  title={{Watch Before You Answer: Learning from Visually Grounded Post-Training}},
   author={Yuxuan Zhang and EunJeong Hwang and Huaisong Zhang and Penghui Du and Yiming Jia and Dongfu Jiang and Xuan He and Shenhui Zhang and Ping Nie and Peter West and Kelsey R. Allen},
   journal={arXiv preprint arXiv:2604.05117},
   year={2026},
@@ -297,7 +297,7 @@ With more than 11 times as many pageviews as the next largest edition, English W
 
 ```bibtex
 @article{wang2025wikigap,
-  title={WikiGap: Promoting Epistemic Equity by Surfacing Knowledge Gaps Between English Wikipedia and other Language Editions},
+  title={{WikiGap: Promoting Epistemic Equity by Surfacing Knowledge Gaps Between English Wikipedia and other Language Editions}},
   author={Zining Wang and Yuxuan Zhang and Dongwook Yoon and Nicholas Vincent and Farhan Samir and Vered Shwartz},
   journal={arXiv preprint arXiv:2505.24195},
   year={2025},
@@ -332,7 +332,7 @@ Advances in deep generative modeling have made it increasingly plausible to trai
 
 ```bibtex
 @article{he2025plaicraft,
-  title={PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI},
+  title={{PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI}},
   author={Yingchen He and Christian D. Weilbach and Martyna E. Wojciechowska and Yiyuan Sun and Jason Yoo and Yuxuan Zhang and Oluwanifemi A. Adekanye and Chia-Hong Hsu and Vasileios Lioutas and Frank Wood},
   journal={arXiv preprint arXiv:2505.12707},
   year={2025},
@@ -365,7 +365,7 @@ Learnable 3D Neural Graphics Representations (3DNGR) have emerged as promising 3
 
 ```bibtex
 @inproceedings{guan2025retri3d,
-  title={Retri3D: 3D Neural Graphics Representation Retrieval},
+  title={{Retri3D: 3D Neural Graphics Representation Retrieval}},
   author={Yushi Guan and Daniel Kwan and Jean Dandurand and Xi Yan and Ruofan Liang and Yuxuan Zhang and Nilesh Jain and Nilesh Ahuja and Selvakumar Panneer and Nandita Vijaykumar},
   booktitle={International Conference on Learning Representations},
   volume={2025},
@@ -398,7 +398,7 @@ Academic writing requires both coherent text generation and precise citation of 
 
 ```bibtex
 @inproceedings{wang2025scholarcopilot,
-  title={ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations},
+  title={{ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations}},
   author={Yubo Wang and Xueguang Ma and Ping Nie and Huaye Zeng and Zhiheng Lyu and Yuxuan Zhang and Benjamin Schneider and Yi Lu and Xiang Yue and Wenhu Chen},
   booktitle={Second Annual Conference on Language Modeling (COLM 2025)},
   pages={1281--1303},
@@ -434,12 +434,11 @@ In this paper, we present a new large-scale dataset for hairstyle recommendation
 
 ```bibtex
 @inproceedings{chen2021celebhair,
-  title={Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba},
+  title={{Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba}},
   author={Yutao Chen and Yuxuan Zhang and Zhongrui Huang and Zhenyao Luo and Jinpeng Chen},
   booktitle={Knowledge Science, Engineering and Management},
   pages={323--336},
   year={2021},
-  organization={Springer},
   eprint={2104.06885},
   archivePrefix={arXiv},
   doi={10.1007/978-3-030-82153-1_27},

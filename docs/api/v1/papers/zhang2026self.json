@@ -51,6 +51,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/zhang2026self.bib",
     "publication": "https://arxiv.org/abs/2609.34151",
     "metadata_source": "https://arxiv.org/abs/2609.34151",
+    "openalex": "https://openalex.org/W7214783591",
     "abstract": "https://arxiv.org/abs/2609.34151",
     "pdf": "https://arxiv.org/pdf/2609.34151.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2609.34151",
@@ -62,5 +63,5 @@
     "extra": []
   },
   "bibtex": "@article{zhang2026self,\n  title={Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization},\n  author={Zhang, Xuanqi and Jin, Ruinan and Yang, Running and Zhang, Yuxuan and Chen, Minghui and Deng, Wenlong and Li, Xiaoxiao},\n  journal={arXiv preprint arXiv:2609.34151},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{zhang2026self,\n  title={Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization},\n  author={Xuanqi Zhang and Ruinan Jin and Running Yang and Yuxuan Zhang and Minghui Chen and Wenlong Deng and Xiaoxiao Li},\n  journal={arXiv preprint arXiv:2609.34151},\n  year={2026},\n  eprint={2609.34151},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2609.34151},\n  url={https://arxiv.org/abs/2609.34151}\n}"
+  "bibtex_enriched": "@article{zhang2026self,\n  title={{Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization}},\n  author={Xuanqi Zhang and Ruinan Jin and Running Yang and Yuxuan Zhang and Minghui Chen and Wenlong Deng and Xiaoxiao Li},\n  journal={arXiv preprint arXiv:2609.34151},\n  year={2026},\n  eprint={2609.34151},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2609.34151},\n  url={https://arxiv.org/abs/2609.34151}\n}"
 }

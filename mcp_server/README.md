@@ -9,7 +9,8 @@ record for its author list.
 
 - Python 3.9 or later. No third-party runtime dependencies.
 - Both the wheel and source archive include [`CITEME.bib`](https://yuxuan.world/citation/CITEME.bib), [`data/papers.json`](https://github.com/reacher-z/citation/blob/main/data/papers.json) and [`llms-full.txt`](https://yuxuan.world/citation/llms-full.txt). After installation, searches and exports work offline.
-- Paste a DOI, arXiv link, exact title or citekey to retrieve a record. BM25 search ranks keyword matches in titles, abstracts, author lists, venues and topics.
+- Paste a DOI, arXiv link, exact title or citekey to retrieve a record. DOI links can include query parameters and fragments.
+- A full name found in the catalog matches that byline exactly, ignoring case and extra spaces. For example, `Julian Zhang` and `Yuxuan Zhang` have separate results. Other text queries use BM25 keyword ranking.
 - The stdio server accepts [`server/discover`](https://modelcontextprotocol.io/specification/2026-07-28/server/discover) and legacy `initialize` handshakes. Send one JSON-RPC message per line.
 - Use `--remote` before the command to request newer records from the public catalog. If the network is unavailable, the server falls back to the packaged snapshot. An explicit `--data-path` or `YUXUAN_CITATION_DATA` takes precedence.
 
@@ -154,7 +155,7 @@ command = "yuxuan-cite-mcp"
 
 | Tool | Arguments | Description |
 | --- | --- | --- |
-| `search_papers` | `query: str`, `topic?: str`, `year?: int`, `limit?: int` | BM25 token-weighted search across title, abstract, authors, venue, topics, keywords, and citekey. |
+| `search_papers` | `query: str`, `topic?: str`, `year?: int`, `limit?: int` | Look up a paper by identifier or title, find an author by full name, or search by keyword. |
 | `get_paper` | `citekey: str` | Full structured metadata, abstract, arXiv/project URLs, topics, and raw + enriched BibTeX for one paper. |
 | `get_bibtex` | `citekeys: list[str]`, `enriched?: bool` | Canonical BibTeX entries for one or more citekeys (`enriched=true` adds `eprint`, `archivePrefix`, `primaryClass`, `url`, `doi`, `note`). |
 | `list_topics` | *(none)* | All research topics sorted by paper count with sample citekeys. |
@@ -175,6 +176,7 @@ command = "yuxuan-cite-mcp"
 ```bash
 # Search papers (human-readable or JSON)
 yuxuan-cite search "browser exploration website" --limit 5
+yuxuan-cite search "Julian Zhang" --json
 yuxuan-cite search "self-evolving harness" --year 2026 --json
 yuxuan-cite search "" --topic "benchmark" --limit 15
 

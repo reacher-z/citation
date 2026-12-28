@@ -42,6 +42,13 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any
 
+if __package__:
+    from .data_package import write_data_package
+    from .linked_data import write_linked_data
+else:
+    from data_package import write_data_package
+    from linked_data import write_linked_data
+
 # ---------------------------------------------------------------------------
 # Repository & Author Constants (grounded in CITEME.bib, CITATION.cff, AGENTS.md)
 # ---------------------------------------------------------------------------
@@ -62,6 +69,13 @@ AUTHOR_TWITTER = "https://x.com/ReacherZhang"
 AUTHOR_HF = "https://huggingface.co/AgPerry"
 HF_DATASET = "https://huggingface.co/datasets/AgPerry/agentic-ai-citations"
 HF_SPACE = "https://huggingface.co/spaces/AgPerry/agentic-ai-citations-hub"
+HF_MCP = "https://huggingface.co/spaces/AgPerry/citation-mcp"
+REMOTE_MCP = "https://agperry-citation-mcp.hf.space/mcp"
+REGISTRY_URL = "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.reacher-z%2Fcitation/versions/latest"
+# File-specific archive proof. Do not point an updated bibliography at an older snapshot.
+ARCHIVED_SHA256 = "b32dce5018943c629007756e5552a4209d94a16aff1d181bbca10bb8d2d3dec3"
+ARCHIVED_BIB = "https://archive.softwareheritage.org/api/1/content/sha1_git:ef8aaf0bb2affaedfd1cd552ee1ee3bf3d1aa2ff/raw/"
+
 HF_COLLECTION = (
     "https://huggingface.co/collections/AgPerry/"
     "agentic-ai-and-multimodal-research-citations-6b2fb1777e784c03580e57f4"
@@ -936,7 +950,9 @@ def build_bibtex_enriched(
         author_field = authors_bib or " and ".join(authors)
 
     fields: list[tuple[str, str]] = [
-        ("title", title),
+        # Preserve case-sensitive benchmark and model names in BibTeX styles
+        # that sentence-case titles. The original entries are never rewritten.
+        ("title", "{" + title + "}"),
         ("author", author_field),
     ]
 
@@ -1343,7 +1359,7 @@ def build_canonical_dataset(
             year=year,
             pages=pages,
             volume=volume,
-            organization=organization,
+            organization="" if proceedings.get("publisher") else organization,
             arxiv_id=arxiv_id,
             primary_category=primary_category,
             doi=doi,
@@ -2068,6 +2084,8 @@ def write_readme(root: Path, dataset: dict[str, Any]) -> None:
     lines: list[str] = [
         f"# {AUTHOR_NAME} · AI research bibliography",
         "",
+        "[中文使用指南](README.zh-CN.md)",
+        "",
         (
             f"[**Download CITEME.bib**]({RAW_BASE_URL}/CITEME.bib) · "
             f"[Search {stats['total_papers']} papers]({SITE_URL}/) · "
@@ -2089,6 +2107,34 @@ def write_readme(root: Path, dataset: dict[str, Any]) -> None:
         ),
         "",
         f"Code is [MIT](LICENSE) and catalog metadata is [CC0](LICENSE-DATA). See [CITATION.cff](CITATION.cff) to cite the dataset.",
+        "",
+        "## Search, connect or download",
+        "",
+        f"- [Search by title, author, DOI or arXiv ID]({HF_MCP}). "
+        f"Connect a read-only MCP client to `{REMOTE_MCP}` for `search` and `fetch`. "
+        f"[MCP Registry]({REGISTRY_URL}) · [Client settings](hf_mcp/README.md)",
+        f"- [Download a research archive]({SITE_URL}/citation-ro-crate.zip) with the original citations, "
+        f"data tables and checksums. [Data Package](datapackage.json) · "
+        f"[OpenAPI]({SITE_URL}/openapi.json) · [RDF Turtle]({SITE_URL}/exports/papers.ttl)",
+        f"- Browse [MLCommons Croissant metadata]({HF_DATASET.replace('/datasets/', '/api/datasets/')}/croissant) "
+        f"or [the Agent Skill](https://www.skills.sh/reacher-z/citation/yuxuan-citations).",
+        "",
+        "Use the original file with Typst, Quarto or Pandoc. For styles that require a year, "
+        "the enriched file supplies the conference year for `zhangrewardharness`. "
+        "The two RewardHarness entries represent different versions of one project.",
+        "",
+        "```sh",
+        f"curl -fL {RAW_BASE_URL}/CITEME.bib -o CITEME.bib",
+        "pandoc manuscript.md --citeproc --bibliography=CITEME.bib -o manuscript.html",
+        "```",
+        "",
+        "To use the local server in Gemini CLI, first review the [extension manifest](gemini-extension.json). "
+        "The extension runs Python locally and uses bundled data.",
+        "",
+        "```sh",
+        f"gemini extensions install {REPO_URL} --ref=main",
+        "gemini mcp list",
+        "```",
         "",
         "---",
         "",
@@ -2309,6 +2355,14 @@ def write_readme(root: Path, dataset: dict[str, Any]) -> None:
                 "[`CITATION.cff`](CITATION.cff) (supported natively by GitHub's *Cite this repository* button)."
             ),
             "",
+            "### Sources and versions",
+            "",
+            "The publication lists use arXiv and proceedings metadata. "
+            "The [publisher records](data/publication_metadata.json) include their source URLs. "
+            "See the [project link checks](ops/verified-project-links.md) for code and dataset matches. "
+            "OpenAlex work IDs identify the matched works. The citation counts in this snapshot were retrieved on "
+            "2026-12-26 UTC and can change. Years follow the cited versions.",
+            "",
             "### Rebuild and verify the catalog",
             "",
             "The catalog, website and JSONL exporter use the Python standard library. "
@@ -2380,7 +2434,14 @@ def write_llms_txt(root: Path, dataset: dict[str, Any]) -> None:
         f"- [Parquet]({HF_DATASET}/resolve/main/data/train.parquet) — Paper records with Markdown documents.",
         f"- [Dataset metadata]({SITE_URL}/dataset.jsonld) — Schema.org description and file downloads.",
         f"- [Discovery manifest]({SITE_URL}/.well-known/ai-citation.json) — File formats, URL templates and checksums.",
-        f"- [MCP server]({SITE_URL}/server.json) — Offline citation search and BibTeX retrieval.",
+        f"- [OpenAPI definition]({SITE_URL}/openapi.json) — Read-only JSON and BibTeX requests.",
+        f"- [Data Package]({SITE_URL}/datapackage.json) — Typed CSV fields and checksums for seven data resources.",
+        f"- [RO-Crate archive]({SITE_URL}/citation-ro-crate.zip) — A portable copy of the dataset and metadata.",
+        f"- [RDF Turtle]({SITE_URL}/exports/papers.ttl) — Ordered authors and linked topics.",
+        f"- [Croissant metadata]({HF_DATASET.replace('/datasets/', '/api/datasets/')}/croissant) — Hugging Face split and field definitions.",
+        f"- [MCP manifest]({SITE_URL}/server.json) — Offline package with a pinned digest and a public endpoint.",
+        f"- [Remote search]({HF_MCP}) — Streamable HTTP at `{REMOTE_MCP}` for public research queries.",
+        f"- [Official MCP Registry]({REGISTRY_URL}) — Latest published configuration.",
         f"- [Agent skill]({RAW_BASE_URL}/skills/yuxuan-citations/SKILL.md) — Citation lookup and verification.",
         f"- [Downloads]({REPO_URL}/releases/latest) — Snapshot, Python and Node packages, and MCP bundle.",
         "",
@@ -2398,16 +2459,22 @@ def write_llms_txt(root: Path, dataset: dict[str, Any]) -> None:
         "## Optional",
         "",
         f"- [GitHub repository]({REPO_URL})",
+        f"- [Installable Skill](https://www.skills.sh/reacher-z/citation/yuxuan-citations)",
+        f"- [Skill discovery index]({SITE_URL}/.well-known/agent-skills/index.json)",
+        f"- [Gemini CLI manifest]({RAW_BASE_URL}/gemini-extension.json)",
         f"- [Catalog mirror on Hugging Face]({HF_SPACE})",
         f"- [Research datasets and benchmarks]({HF_COLLECTION})",
         f"- [Hugging Face profile]({AUTHOR_HF})",
         f"- [Research homepage]({AUTHOR_WEBSITE})",
+        f"- [中文使用指南]({SITE_URL}/README.zh-CN.md)",
         f"- [Atom feed]({SITE_URL}/feed.xml)",
         f"- [Sitemap]({SITE_URL}/sitemap.xml)",
         "- [Gist mirror](https://gist.github.com/reacher-z/b0c8bbd80576ccd3e08945415091f1e4)",
         "- [jsDelivr BibTeX mirror](https://cdn.jsdelivr.net/gh/reacher-z/citation@main/CITEME.bib)",
         "",
     ])
+    if hashlib.sha256((root / "CITEME.bib").read_bytes()).hexdigest() == ARCHIVED_SHA256:
+        lines.insert(-1, f"- [Archived CITEME.bib]({ARCHIVED_BIB}) — Verified Software Heritage copy.")
     write_text_atomic(root / "llms.txt", "\n".join(lines))
 
 
@@ -2439,6 +2506,10 @@ def write_llms_full_txt(root: Path, dataset: dict[str, Any]) -> None:
         f"- **Hugging Face Profile:** {AUTHOR_HF}",
         f"- **Hugging Face Dataset:** {HF_DATASET}",
         f"- **Hugging Face Space:** {HF_SPACE}",
+        f"- **Read-only MCP:** {REMOTE_MCP}",
+        f"- **Research archive:** {SITE_URL}/citation-ro-crate.zip",
+        f"- **Structured data:** {SITE_URL}/datapackage.json",
+        f"- **RDF:** {SITE_URL}/exports/papers.ttl",
         f"- **Related Datasets:** {HF_COLLECTION}",
         f"- **Enriched BibTeX:** {SITE_URL}/cleaned.bib",
         f"- **Catalog License:** {SITE_URL}/LICENSE-DATA",
@@ -2512,6 +2583,8 @@ def write_llms_full_txt(root: Path, dataset: dict[str, Any]) -> None:
             lines.append(f"- **{pdf_lbl}:** {p['pdf_url']}")
         if p["html_url"]:
             lines.append(f"- **arXiv HTML URL:** {p['html_url']}")
+        if p["openalex_id"]:
+            lines.append(f"- **OpenAlex:** {p['openalex_id']}")
         if p["code_url"]:
             lines.append(f"- **Code URL:** {p['code_url']}")
         if p["project_url"]:
@@ -2570,6 +2643,11 @@ def write_discovery_manifest(root: Path, dataset: dict[str, Any]) -> None:
         ("llms_full_txt", "llms-full.txt", "llms-full.txt", "text/markdown", "Abstracts and original BibTeX"),
         ("cff", "CITATION.cff", "CITATION.cff", "application/yaml", "Catalog citation"),
         ("mcp", "server.json", "server.json", "application/json", "MCP server manifest"),
+        ("openapi", "openapi.json", "docs/openapi.json", "application/json", "OpenAPI 3.1 definition"),
+        ("datapackage", "datapackage.json", "datapackage.json", "application/json", "Data Package 2.0"),
+        ("archive", "citation-ro-crate.zip", "docs/citation-ro-crate.zip", "application/zip", "RO-Crate with checksums"),
+        ("turtle", "exports/papers.ttl", "exports/papers.ttl", "text/turtle", "Linked bibliography"),
+        ("agent_skills", ".well-known/agent-skills/index.json", "docs/.well-known/agent-skills/index.json", "application/json", "URL-installable skills"),
         ("dataset", "dataset.jsonld", "docs/dataset.jsonld", "application/ld+json", "Dataset and downloads"),
         ("checksums", "SHA256SUMS", "docs/SHA256SUMS", "text/plain", "SHA-256 digests for public site downloads"),
         ("atom", "feed.xml", "docs/feed.xml", "application/atom+xml", "Atom feed"),
@@ -2589,6 +2667,8 @@ def write_discovery_manifest(root: Path, dataset: dict[str, Any]) -> None:
         "bytes": len(bib),
         "cdn_url": f"https://cdn.jsdelivr.net/gh/{REPO_OWNER}/{REPO_NAME}@main/CITEME.bib",
     })
+    if endpoints["bibtex"]["sha256"] == ARCHIVED_SHA256:
+        endpoints["bibtex"]["archive_url"] = ARCHIVED_BIB
     endpoints["llms_txt"]["well_known_url"] = f"{SITE_URL}/.well-known/llms.txt"
     manifest = {
         "schema_version": "1.2.0",
@@ -2608,6 +2688,7 @@ def write_discovery_manifest(root: Path, dataset: dict[str, Any]) -> None:
                 "abstracts_verified": stats["with_abstract"],
                 "arxiv_ids": stats["arxiv_papers"],
                 "dois": stats["with_doi"],
+                "openalex_ids": sum(bool(p["openalex_id"]) for p in dataset["papers"]),
                 "project_pages": stats["with_project_url"],
                 "code_repositories": stats["with_code_url"],
             },
@@ -2627,9 +2708,11 @@ def write_discovery_manifest(root: Path, dataset: dict[str, Any]) -> None:
             ],
         },
         "endpoints": endpoints,
+        "mcp": {"registry": REGISTRY_URL, "transport": "streamable-http", "url": REMOTE_MCP, "app": HF_MCP},
         "mirrors": {
             "huggingface_dataset": HF_DATASET, "huggingface_space": HF_SPACE,
             "huggingface_collection": HF_COLLECTION,
+            "croissant": HF_DATASET.replace("/datasets/", "/api/datasets/") + "/croissant",
             "huggingface_parquet": f"{HF_DATASET}/resolve/main/data/train.parquet",
             "github_release": f"{REPO_URL}/releases/latest",
         },
@@ -2830,6 +2913,8 @@ def main(argv: list[str] | None = None) -> int:
     (exports_dir / "papers.ris").write_text("\n\n".join(ris_blocks) + "\n", encoding="utf-8")
     (exports_dir / "papers.yaml").write_text("\n".join(yaml_lines) + "\n", encoding="utf-8")
 
+    write_data_package(root, dataset)
+    write_linked_data(root, dataset)
     write_discovery_manifest(root, dataset)
 
     # Sync canonical corpus files into npm_package/data/ when npm_package exists

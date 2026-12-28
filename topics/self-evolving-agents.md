@@ -59,7 +59,7 @@ Group Relative Policy Optimization (GRPO) has advanced generative model post-tra
 
 ```bibtex
 @article{zheng2026emoreward,
-  title={EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL},
+  title={{EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL}},
   author={Mingzhe Zheng and Yue Wu and Jing Tan and Chang Zou and Dengyang Jiang and Zeyue Tian and Xuanhua He and Ryan Xu and Yunyang Ge and Sihui Ji and Yunlong Lin and Kaihang Pan and Hongru Yan and Sixiang Chen and Dianyi Wang and Julian Zhang and Weijie Kong and Changlin Li and Lanqing Guo and Zhao Zhong and Qifeng Chen and Harry Yang},
   journal={arXiv preprint arXiv:2611.06518},
   year={2026},
@@ -94,7 +94,7 @@ Long-term memory enables large language model (LLM) agents to provide continuous
 
 ```bibtex
 @article{xiang2026evomemstate,
-  title={EvoMemState: Evolving Memory State for Personal Agents},
+  title={{EvoMemState: Evolving Memory State for Personal Agents}},
   author={Zhishang Xiang and Yunbo Tang and Zhongqiao Liu and Junkai Chen and Zerui Chen and Qingguo Hu and Yuxuan Zhang and William Grant and Qinggang Zhang and Jinsong Su},
   journal={arXiv preprint arXiv:2611.03743},
   year={2026},
@@ -129,7 +129,7 @@ Repeated attempts at interactive tasks uncover facts, useful operations, and fai
 
 ```bibtex
 @article{liang2026rege,
-  title={ReGE: Stronger Agents through Experience Synthesis},
+  title={{ReGE: Stronger Agents through Experience Synthesis}},
   author={Jiarong Liang and Yubo Wang and Zijie Liu and Yuxuan Zhang and Ping Nie and Wenhu Chen},
   journal={arXiv preprint arXiv:2610.33861},
   year={2026},
@@ -164,7 +164,7 @@ We present IQuest-Q1, a sparse Mixture-of-Experts (MoE) agentic foundation model
 
 ```bibtex
 @article{yang2026iquest,
-  title={IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems},
+  title={{IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems}},
   author={A. Jian Yang and An Huang and Bo Dan and Chen Mu and Chengran Yang and Chuan Shi and Feng Chang and Hongxin Li and Hongyuan Tao and Jinxing Zhang and Jujie He and Kun Wang and Lin Jing and Ming Yang and Qicheng Hu and Renyuan Li and Shark Liu and Shawn Guo and Shi Qing and Shi Zhong and Tianyu Zheng and Wei Liu and Wei Zhang and Wenrui Cai and Wenxiao Chen and Xuxing Chen and Yan Xing and Yi Xing and Yifan Luo and Yiran Xing and Yizhi Li and Yongsheng Kang and Yucheng Ding and Yue Song and Yun Qing and Yunqi Liu and Zelong Huang and Zhengmao Ye and Zhentao Fan and Zhiteng Li and Ziling Huang and Bihong Tang and Bingli Wang and Ce Jun and Changhao Chen and Chen Hu and Chen Xiao and Chi Liu and Chunjiang Ge and Danyang Li and Deyang Kong and Dian Qi and Ding Tan and Evan Yang and Fanglin Xu and Fei Bai and Gang Liu and Guochang Li and Hao Tang and Haoran Feng and Haowen Wang and Huahao Hu and Huanjin Yao and Huatong Song and Jia Deng and Jiajun Wu and Jialiang Cheng and Jiayi Liang and Jiayi Wu and Jie Deng and Jiejun Tan and Jing Yang and Jingda Xu and Junhang Cheng and Junxiao Liu and Kai Lv and Kaixiang Pan and Kecheng Lu and Kun Zeng and Kun Zheng and Kunbo Ding and Liang Qiu and Lingyi Sun and Luan Zhang and Mengxiao Lv and Ning Dong and Pei Wang and Peng Zhang and Qingsong Cai and Qixiang Yin and Qiyao Wang and Renbiao Liu and Renfei Dang and Ruihang Li and Ruirui Huang and Shanhui Yin and Shen Jian and Shengjie Fang and Shikai Li and Shinan Zhang and Shiqi Chen and Shuai Liu and Shuangqi Li and Shuo Tang and Shuqing Deng and Sijin Hao and Siwei Wu and Siyue Wang and Tao Hai and Tao Ren and TingYang Chen and Wei Shao and Weicheng Gu and Weihan Peng and Wenlong Miao and Xavier Yu and Xiangyuan Ji and Xiaocheng Li and Xiaodong Huang and Xiaohan Ge and Xiaoxiang Shi and Xiaoyang Zhang and Xiaoyu Yang and Xidong Wang and Xin Li and Xinyu Tang and Xiyuan Yang and Xudong Ma and Ya Tong and Yachao Wang and Yang Tian and Yaxin Du and Yeli Ruan and Yi Wang and Yi Yu and Yibin Feng and Yibo Tan and Yihang Wang and Yiming Ju and Yinda Chen and Yinda Chen and Yingjie Du and Yiwei Liu and Yizhi Zhou and Yuan Wei and Yuli Chen and Yuqi Zhu and Yuwen Li and Yuxi Dong and Yuxuan Zhang and Yuyang Song and Zhange Zhang and Zhaohan Zhang and Zhaoyi Li and Zhen Zhang and Zhengbo Zhang and Zhihang Hu and Zhiwei Yu and Zhixin Xie and Zhiyu Chen and Zhizhao Luo and Zhongyuan Wu and Zhou Fang and Zhu Lin and Zhuocheng Gong and Zixi Zhao and Ziyang Zeng and Ziyi Wang and Ziyu Zhao and Ran Tao and Mingjie Tang and Chuan Hao and Peihao Wu and Jianzhou Wang and Nan Jiang and Yuan Zhi and Bryan Dai},
   journal={arXiv preprint arXiv:2610.30949},
   year={2026},
@@ -199,7 +199,7 @@ Coding agents keep working on runs that will fail verification, and asking a fro
 
 ```bibtex
 @article{liang2026stoploss,
-  title={StopLoss: Teaching Agents to Predict Failure and Stop Early},
+  title={{StopLoss: Teaching Agents to Predict Failure and Stop Early}},
   author={Jiarong Liang and Xueguang Ma and Dongfu Jiang and Yuxuan Zhang and Ping Nie and Wenhu Chen},
   journal={arXiv preprint arXiv:2610.25525},
   year={2026},
@@ -234,7 +234,7 @@ Language-model agents increasingly rely on harnesses that manage bounded context
 
 ```bibtex
 @article{zhao2026harnessing,
-  title={Harnessing LLMs as Agents: What Does It Cost?},
+  title={{Harnessing LLMs as Agents: What Does It Cost?}},
   author={Zelin Zhao and Xinyu Guo and Jingyuan Zhang and Yuxuan Zhang and Yongxin Chen},
   journal={arXiv preprint arXiv:2610.02488},
   year={2026},
@@ -269,7 +269,7 @@ Recursive self-improvement (RSI) seeks to enable AI systems to participate in im
 
 ```bibtex
 @article{du2026rsi,
-  title={RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement},
+  title={{RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement}},
   author={Yaxin Du and Xiyuan Yang and Zhifan Zhou and Yujie Ge and Cheng Wang and Jiajun Wang and Sijie Chen and Zehui Liu and Yuxin Zhang and Weicheng Gu and Julian Zhang and Zixing Lei and Siheng Chen},
   journal={arXiv preprint arXiv:2609.35561},
   year={2026},
@@ -304,7 +304,7 @@ Self-evolving agents can continually improve their behavior, while tools define 
 
 ```bibtex
 @article{zhang2026self,
-  title={Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization},
+  title={{Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization}},
   author={Xuanqi Zhang and Ruinan Jin and Running Yang and Yuxuan Zhang and Minghui Chen and Wenlong Deng and Xiaoxiao Li},
   journal={arXiv preprint arXiv:2609.34151},
   year={2026},
@@ -339,7 +339,7 @@ Recent work extends recursive self-improvement (RSI) to agent harnesses for long
 
 ```bibtex
 @article{wu2026modularrsi,
-  title={ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement},
+  title={{ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement}},
   author={Siwei Wu and Jincheng Ren and Yizhi Li and Haau-Sing Li and Chengran Yang and Xudong Ma and Yuxuan Zhang and Weicheng Gu and Jian Yang and Riza Batista-Navarro and Chuanyi Zhang and Xianglong Liu and Ming Zhou and Bryan Dai and Chenghua Lin},
   journal={arXiv preprint arXiv:2609.14857},
   year={2026},
@@ -374,7 +374,7 @@ As agents move from research prototypes to deployed tools, their capability incr
 
 ```bibtex
 @article{wu2026harnessdev,
-  title={HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?},
+  title={{HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?}},
   author={Yuhao Wu and Jingyuan Zhang and Jiajun Shi and Xinping Lei and Qingshui Gu and Yuxuan Zhang and Zexuan Wang and Chen He and Chen Huang and Maojia Song and Zhiyuan Zeng and Shaowen Wang and Jinkai Liu and Yunfeng Shi and Jiaheng Liu and Shen Yan and Wenhao Huang and Ge Zhang and Wenxuan Zhang},
   journal={arXiv preprint arXiv:2609.01437},
   year={2026},
@@ -409,7 +409,7 @@ Command-line coding agents (e.g., Claude Code, Gemini CLI) can already read and 
 
 ```bibtex
 @inproceedings{song2026dr,
-  title={Dr. Claw: An AI Scientist Workspace for Vibe Research},
+  title={{Dr. Claw: An AI Scientist Workspace for Vibe Research}},
   author={Dingjie Song and Hanrong Zhang and Dawei Liu and Yixin Liu and Zongxia Li and Zhengqing Yuan and Siqi Zhang and Henry Peng Zou and Zhiling Yan and Yuxuan Zhang and Yanfang Ye and Philip S. Yu and Lichao Sun},
   booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: System Demonstrations},
   pages={868--879},
@@ -447,7 +447,7 @@ Many important forms of human learning begin with a vague goal, such as "become 
 
 ```bibtex
 @article{wu2026aspire,
-  title={Aspire: Can Models Self-Evolve from Vague Goals?},
+  title={{Aspire: Can Models Self-Evolve from Vague Goals?}},
   author={Yuhao Wu and Jingyuan Zhang and Jiajun Shi and Yuxuan Zhang and Xinping Lei and Junting Zhou and Zexuan Wang and Yuchen Wu and Huan Zhou and Duo Wang and Yinzhu Piao and Yongchang Peng and Yunfeng Shi and Jin Chen and Zuo Wang and Jinkai Liu and Jiaheng Liu and Wenxuan Zhang and Shen Yan and Wenhao Huang and Ge Zhang},
   journal={arXiv preprint arXiv:2608.31111},
   year={2026},
@@ -482,7 +482,7 @@ Large language models (LLMs) increasingly interact with external environments an
 
 ```bibtex
 @article{shi2026s3gym,
-  title={S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?},
+  title={{S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?}},
   author={Jiajun Shi and Siyuan Tao and Yuhao Wu and Zexuan Wang and Jingyuan Zhang and Jiaheng Liu and Xinping Lei and Xinrong Zhang and Siyuan Fang and Zhewen Tan and Tianle Cai and Junhao Fang and Jiameng Huang and Yueyang Wang and Jinkai Liu and Yuxuan Zhang and Jian Yang and Zhoujun Li and Shen Yan and Wenhao Huang and Ge Zhang},
   journal={arXiv preprint arXiv:2608.31100},
   year={2026},
@@ -517,7 +517,7 @@ VLM-driven self-improvement of web code has a structural flaw: the model that pr
 
 ```bibtex
 @inproceedings{wu2026webworld,
-  title={WebWorld: The Browser as a World Model for Self-Improving Web Code},
+  title={{WebWorld: The Browser as a World Model for Self-Improving Web Code}},
   author={Jiajun Wu and Jian Yang and Yaxin Du and Wei Zhang and Haowen Wang and Junhang Cheng and Yuxuan Zhang and Tuney Zheng and Xianglong Liu and Ming Zhou},
   booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
   pages={14080--14102},
@@ -555,7 +555,7 @@ Understanding tens-of-minutes surgical videos requires long-horizon temporal rea
 
 ```bibtex
 @article{fan2026medclaw,
-  title={MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning},
+  title={{MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning}},
   author={Yingying Fan and Penghui Du and Leyan Zhu and Runze He and Zimeng Wu and Yuxuan Zhang and Liang Chen and Jiahao Xie and Jiangtang Wang and Shuai Shao and Anchao Yang and Yutong Bai and Yan Wang},
   journal={arXiv preprint arXiv:2608.14015},
   year={2026},
@@ -590,7 +590,7 @@ Coding agents must integrate external tool returns into ongoing reasoning - a ca
 
 ```bibtex
 @article{wang2026function,
-  title={Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models},
+  title={{Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models}},
   author={Yubo Wang and Jiarong Liang and Yuxuan Zhang and Xuye Liu and Cong Wei and Yuyu Zhang and Ping Nie and Wenhu Chen},
   journal={arXiv preprint arXiv:2607.12463},
   year={2026},
@@ -624,7 +624,7 @@ Aligning generative models with human preferences remains a central challenge. W
 
 ```bibtex
 @inproceedings{zhangrewardharness,
-  title={RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations},
+  title={{RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations}},
   author={Yuxuan Zhang and Cong Wei and Penghui Du and Bo Li and Huaisong Zhang and Songcheng Cai and Yubo Wang and Dongfu Jiang and Yuyu Zhang and Changqian Yu and Ping Nie and Wenhu Chen and Kelsey R Allen},
   booktitle={Third Annual Conference on Language Modeling (COLM 2026)},
   pages={18849--18866},
@@ -658,7 +658,7 @@ Self-evolving agents requires adaptation after deployment, but existing approach
 
 ```bibtex
 @inproceedings{yan2026openskill,
-  title={OpenSkill: Open-World Self-Evolution for LLM Agents},
+  title={{OpenSkill: Open-World Self-Evolution for LLM Agents}},
   author={Zhiling Yan and Dingjie Song and Hanrong Zhang and Wei Liang and Yuxuan Zhang and Yutong Dai and Lifang He and Philip S. Yu and Ran Xu and Xiang Li and Lichao Sun},
   booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
   pages={25602--25618},
@@ -696,7 +696,7 @@ Aligning generative models with human preferences remains a central challenge. W
 
 ```bibtex
 @article{zhang2026rewardharness,
-  title={RewardHarness: Self-Evolving Agentic Post-Training},
+  title={{RewardHarness: Self-Evolving Agentic Post-Training}},
   author={Yuxuan Zhang and Cong Wei and Penghui Du and Bo Li and Junwen Miao and Huaisong Zhang and Songcheng Cai and Yubo Wang and Dongfu Jiang and Yuyu Zhang and Changqian Yu and Ping Nie and Wenhu Chen and Kelsey R. Allen},
   journal={arXiv preprint arXiv:2605.08703},
   year={2026},

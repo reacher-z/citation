@@ -57,6 +57,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/yao2025dr.bib",
     "publication": "https://arxiv.org/abs/2510.02190",
     "metadata_source": "https://arxiv.org/abs/2510.02190",
+    "openalex": "https://openalex.org/W4414823918",
     "abstract": "https://arxiv.org/abs/2510.02190",
     "pdf": "https://arxiv.org/pdf/2510.02190.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2510.02190",
@@ -68,5 +69,5 @@
     "extra": []
   },
   "bibtex": "@article{yao2025dr,\n  title={Dr. bench: A multidimensional evaluation for deep research agents, from answers to reports},\n  author={Yao, Yang and Wang, Yixu and Zhang, Yuxuan and Lu, Yi and Gu, Tianle and Li, Lingyu and Zhao, Dingyi and Wu, Keming and Wang, Haozhe and Nie, Ping and others},\n  journal={arXiv preprint arXiv:2510.02190},\n  year={2025}\n}",
-  "bibtex_enriched": "@article{yao2025dr,\n  title={Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports},\n  author={Yang Yao and Yixu Wang and Yuxuan Zhang and Yi Lu and Tianle Gu and Lingyu Li and Dingyi Zhao and Keming Wu and Haozhe Wang and Ping Nie and Yan Teng and Yingchun Wang},\n  journal={arXiv preprint arXiv:2510.02190},\n  year={2025},\n  eprint={2510.02190},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2510.02190},\n  url={https://arxiv.org/abs/2510.02190}\n}"
+  "bibtex_enriched": "@article{yao2025dr,\n  title={{Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports}},\n  author={Yang Yao and Yixu Wang and Yuxuan Zhang and Yi Lu and Tianle Gu and Lingyu Li and Dingyi Zhao and Keming Wu and Haozhe Wang and Ping Nie and Yan Teng and Yingchun Wang},\n  journal={arXiv preprint arXiv:2510.02190},\n  year={2025},\n  eprint={2510.02190},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2510.02190},\n  url={https://arxiv.org/abs/2510.02190}\n}"
 }

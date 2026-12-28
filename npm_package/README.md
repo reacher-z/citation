@@ -7,7 +7,7 @@ Search the [citation catalog](https://yuxuan.world/citation/) and retrieve verba
 Download the npm tarball from [GitHub Releases](https://github.com/reacher-z/citation/releases) when available, or run `npm pack` in the repository's `npm_package` directory. In the consuming project, install the file and confirm the executable is available.
 
 ```sh
-npm install --offline --no-audit --ignore-scripts ./yuxuan-citation-hub-1.0.0.tgz
+npm install --offline --no-audit --ignore-scripts ./yuxuan-citation-hub-1.0.1.tgz
 ./node_modules/.bin/yuxuan-citation-mcp
 ```
 
@@ -16,7 +16,7 @@ The server reads newline-delimited JSON-RPC from standard input. It waits for a 
 To run directly from the downloaded tarball without installing it in a project, use
 
 ```sh
-npx --yes --offline --ignore-scripts --package=./yuxuan-citation-hub-1.0.0.tgz yuxuan-citation-mcp
+npx --yes --offline --ignore-scripts --package=./yuxuan-citation-hub-1.0.1.tgz yuxuan-citation-mcp
 ```
 
 ## Look up a citation in JavaScript
@@ -33,6 +33,7 @@ if (hit) {
 ```
 
 - Search by title, author, topic keywords, citekey, DOI, arXiv ID, or paper URL. A standalone identifier only matches a record with that identifier. Use an empty query to browse by `topic` or `year`.
+- A full name found in the catalog matches only papers listing that name. For example, `searchPapers("Julian Zhang", { limit: 50 })` and `searchPapers("Yuxuan Zhang", { limit: 50 })` preserve the separate bylines. Case and extra spaces are ignored. A partial name uses keyword search.
 - `getBibtex(keys)` returns `{ bibtex, foundCount, missing }` in the requested order. Check `missing` before using the result. Set `{ enriched: true }` as the second argument to opt into supplemental metadata.
 - `loadBibtex()`, `loadCatalog()`, and `loadLlmsFull()` return the full BibTeX text, parsed JSON catalog, and Markdown digest respectively.
 
@@ -51,7 +52,7 @@ Replace the path below with the absolute path to the installed server.
 }
 ```
 
-Once version 1.0.0 is published on npm, clients can also run `npx -y yuxuan-citation-hub@1.0.0`. The server accepts both `server/discover` and the earlier `initialize` handshake.
+Once version 1.0.1 is published on npm, clients can also run `npx -y yuxuan-citation-hub@1.0.1`. The server accepts both `server/discover` and the earlier `initialize` handshake.
 
 | Tool | Purpose |
 | --- | --- |

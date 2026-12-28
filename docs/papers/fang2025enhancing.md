@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2506.15078
 - **DOI:** https://doi.org/10.48550/arxiv.2506.15078
 - **PDF:** https://arxiv.org/pdf/2506.15078.pdf
+- **OpenAlex:** https://openalex.org/W4415333477
 - **Source Code:** https://github.com/VQ-Research/Wasserstein-VQ
 - **Canonical HTML:** https://yuxuan.world/citation/papers/fang2025enhancing.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/fang2025enhancing.bib
@@ -32,7 +33,7 @@ The success of autoregressive models largely depends on the effectiveness of vec
 
 ```bibtex
 @article{fang2025enhancing,
-  title={Enhancing Vector Quantization with Distributional Matching: A Theoretical and Empirical Study},
+  title={{Enhancing Vector Quantization with Distributional Matching: A Theoretical and Empirical Study}},
   author={Xianghong Fang and Litao Guo and Hengchao Chen and Yuxuan Zhang and XiaofanXia and Dingjie Song and Yexin Liu and Hao Wang and Harry Yang and Yuan Yuan and Qiang Sun},
   journal={arXiv preprint arXiv:2506.15078},
   year={2025},

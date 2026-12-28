@@ -46,6 +46,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/luo2026learning.bib",
     "publication": "https://arxiv.org/abs/2606.18195",
     "metadata_source": "https://arxiv.org/abs/2606.18195",
+    "openalex": "https://openalex.org/W7165002948",
     "abstract": "https://arxiv.org/abs/2606.18195",
     "pdf": "https://arxiv.org/pdf/2606.18195.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2606.18195",
@@ -59,5 +60,5 @@
     ]
   },
   "bibtex": "@article{luo2026learning,\n  title={Learning from the Self-future: On-policy Self-distillation for dLLMs},\n  author={Luo, Yifu and Chen, Zeyu and Wang, Haoyu and Hu, Xinhao and Zhang, Yuxuan and Sha, Zhizhou and Liu, Shiwei},\n  journal={arXiv preprint arXiv:2606.18195},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{luo2026learning,\n  title={Learning from the Self-future: On-policy Self-distillation for dLLMs},\n  author={Yifu Luo and Zeyu Chen and Haoyu Wang and Xinhao Hu and Yuxuan Zhang and Zhizhou Sha and Shiwei Liu},\n  journal={arXiv preprint arXiv:2606.18195},\n  year={2026},\n  eprint={2606.18195},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.48550/arxiv.2606.18195},\n  url={https://arxiv.org/abs/2606.18195}\n}"
+  "bibtex_enriched": "@article{luo2026learning,\n  title={{Learning from the Self-future: On-policy Self-distillation for dLLMs}},\n  author={Yifu Luo and Zeyu Chen and Haoyu Wang and Xinhao Hu and Yuxuan Zhang and Zhizhou Sha and Shiwei Liu},\n  journal={arXiv preprint arXiv:2606.18195},\n  year={2026},\n  eprint={2606.18195},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.48550/arxiv.2606.18195},\n  url={https://arxiv.org/abs/2606.18195}\n}"
 }

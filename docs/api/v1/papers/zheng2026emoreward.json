@@ -72,6 +72,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/zheng2026emoreward.bib",
     "publication": "https://arxiv.org/abs/2611.06518",
     "metadata_source": "https://arxiv.org/abs/2611.06518",
+    "openalex": "https://openalex.org/W7225310889",
     "abstract": "https://arxiv.org/abs/2611.06518",
     "pdf": "https://arxiv.org/pdf/2611.06518.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2611.06518",
@@ -83,5 +84,5 @@
     "extra": []
   },
   "bibtex": "@article{zheng2026emoreward,\n  title={EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL},\n  author={Zheng, Mingzhe and Wu, Yue and Tan, Jing and Zou, Chang and Jiang, Dengyang and Tian, Zeyue and He, Xuanhua and Xu, Ryan and Ge, Yunyang and Ji, Sihui and others},\n  journal={arXiv preprint arXiv:2611.06518},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{zheng2026emoreward,\n  title={EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL},\n  author={Mingzhe Zheng and Yue Wu and Jing Tan and Chang Zou and Dengyang Jiang and Zeyue Tian and Xuanhua He and Ryan Xu and Yunyang Ge and Sihui Ji and Yunlong Lin and Kaihang Pan and Hongru Yan and Sixiang Chen and Dianyi Wang and Julian Zhang and Weijie Kong and Changlin Li and Lanqing Guo and Zhao Zhong and Qifeng Chen and Harry Yang},\n  journal={arXiv preprint arXiv:2611.06518},\n  year={2026},\n  eprint={2611.06518},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  doi={10.48550/arxiv.2611.06518},\n  url={https://arxiv.org/abs/2611.06518}\n}"
+  "bibtex_enriched": "@article{zheng2026emoreward,\n  title={{EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL}},\n  author={Mingzhe Zheng and Yue Wu and Jing Tan and Chang Zou and Dengyang Jiang and Zeyue Tian and Xuanhua He and Ryan Xu and Yunyang Ge and Sihui Ji and Yunlong Lin and Kaihang Pan and Hongru Yan and Sixiang Chen and Dianyi Wang and Julian Zhang and Weijie Kong and Changlin Li and Lanqing Guo and Zhao Zhong and Qifeng Chen and Harry Yang},\n  journal={arXiv preprint arXiv:2611.06518},\n  year={2026},\n  eprint={2611.06518},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  doi={10.48550/arxiv.2611.06518},\n  url={https://arxiv.org/abs/2611.06518}\n}"
 }

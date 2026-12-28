@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2611.06518
 - **DOI:** https://doi.org/10.48550/arxiv.2611.06518
 - **PDF:** https://arxiv.org/pdf/2611.06518.pdf
+- **OpenAlex:** https://openalex.org/W7225310889
 - **Project Page:** https://emoreward-project.github.io/
 - **Source Code:** https://github.com/Tencent-Hunyuan/EmoReward
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zheng2026emoreward.html
@@ -33,7 +34,7 @@ Group Relative Policy Optimization (GRPO) has advanced generative model post-tra
 
 ```bibtex
 @article{zheng2026emoreward,
-  title={EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL},
+  title={{EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL}},
   author={Mingzhe Zheng and Yue Wu and Jing Tan and Chang Zou and Dengyang Jiang and Zeyue Tian and Xuanhua He and Ryan Xu and Yunyang Ge and Sihui Ji and Yunlong Lin and Kaihang Pan and Hongru Yan and Sixiang Chen and Dianyi Wang and Julian Zhang and Weijie Kong and Changlin Li and Lanqing Guo and Zhao Zhong and Qifeng Chen and Harry Yang},
   journal={arXiv preprint arXiv:2611.06518},
   year={2026},

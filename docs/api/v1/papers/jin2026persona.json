@@ -46,6 +46,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/jin2026persona.bib",
     "publication": "https://arxiv.org/abs/2609.36388",
     "metadata_source": "https://arxiv.org/abs/2609.36388",
+    "openalex": "https://openalex.org/W7214977243",
     "abstract": "https://arxiv.org/abs/2609.36388",
     "pdf": "https://arxiv.org/pdf/2609.36388.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2609.36388",
@@ -57,5 +58,5 @@
     "extra": []
   },
   "bibtex": "@article{jin2026persona,\n  title={Persona Dosing: Calibrated Activation Steering for Graded Trait Control},\n  author={Jin, Zehao and Wang, Junran and Deng, Ruixuan and Chen, Jiahao and Zhang, Jingyuan and Zhang, Yuxuan and Shen, Xinjie},\n  journal={arXiv preprint arXiv:2609.36388},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{jin2026persona,\n  title={Persona Dosing: Calibrated Activation Steering for Graded Trait Control},\n  author={Zehao Jin and Junran Wang and Ruixuan Deng and Jiahao Chen and Jingyuan Zhang and Yuxuan Zhang and Xinjie Shen},\n  journal={arXiv preprint arXiv:2609.36388},\n  year={2026},\n  eprint={2609.36388},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2609.36388},\n  url={https://arxiv.org/abs/2609.36388}\n}"
+  "bibtex_enriched": "@article{jin2026persona,\n  title={{Persona Dosing: Calibrated Activation Steering for Graded Trait Control}},\n  author={Zehao Jin and Junran Wang and Ruixuan Deng and Jiahao Chen and Jingyuan Zhang and Yuxuan Zhang and Xinjie Shen},\n  journal={arXiv preprint arXiv:2609.36388},\n  year={2026},\n  eprint={2609.36388},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2609.36388},\n  url={https://arxiv.org/abs/2609.36388}\n}"
 }

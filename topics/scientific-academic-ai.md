@@ -46,7 +46,7 @@ Peer review is under strain from the growth of submissions, and review comments 
 
 ```bibtex
 @article{song2026premisecheck,
-  title={PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews},
+  title={{PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews}},
   author={Dingjie Song and Zhiling Yan and Ziqian Zhang and Yuxuan Zhang and Lichao Sun},
   journal={arXiv preprint arXiv:2610.21046},
   year={2026},
@@ -81,7 +81,7 @@ Recursive self-improvement (RSI) seeks to enable AI systems to participate in im
 
 ```bibtex
 @article{du2026rsi,
-  title={RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement},
+  title={{RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement}},
   author={Yaxin Du and Xiyuan Yang and Zhifan Zhou and Yujie Ge and Cheng Wang and Jiajun Wang and Sijie Chen and Zehui Liu and Yuxin Zhang and Weicheng Gu and Julian Zhang and Zixing Lei and Siheng Chen},
   journal={arXiv preprint arXiv:2609.35561},
   year={2026},
@@ -116,7 +116,7 @@ Command-line coding agents (e.g., Claude Code, Gemini CLI) can already read and 
 
 ```bibtex
 @inproceedings{song2026dr,
-  title={Dr. Claw: An AI Scientist Workspace for Vibe Research},
+  title={{Dr. Claw: An AI Scientist Workspace for Vibe Research}},
   author={Dingjie Song and Hanrong Zhang and Dawei Liu and Yixin Liu and Zongxia Li and Zhengqing Yuan and Siqi Zhang and Henry Peng Zou and Zhiling Yan and Yuxuan Zhang and Yanfang Ye and Philip S. Yu and Lichao Sun},
   booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: System Demonstrations},
   pages={868--879},
@@ -154,7 +154,7 @@ As an embodiment of intelligence evolution toward interconnected architectures, 
 
 ```bibtex
 @article{yao2025dr,
-  title={Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports},
+  title={{Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports}},
   author={Yang Yao and Yixu Wang and Yuxuan Zhang and Yi Lu and Tianle Gu and Lingyu Li and Dingyi Zhao and Keming Wu and Haozhe Wang and Ping Nie and Yan Teng and Yingchun Wang},
   journal={arXiv preprint arXiv:2510.02190},
   year={2025},
@@ -189,7 +189,7 @@ With more than 11 times as many pageviews as the next largest edition, English W
 
 ```bibtex
 @article{wang2025wikigap,
-  title={WikiGap: Promoting Epistemic Equity by Surfacing Knowledge Gaps Between English Wikipedia and other Language Editions},
+  title={{WikiGap: Promoting Epistemic Equity by Surfacing Knowledge Gaps Between English Wikipedia and other Language Editions}},
   author={Zining Wang and Yuxuan Zhang and Dongwook Yoon and Nicholas Vincent and Farhan Samir and Vered Shwartz},
   journal={arXiv preprint arXiv:2505.24195},
   year={2025},
@@ -224,7 +224,7 @@ Academic writing requires both coherent text generation and precise citation of 
 
 ```bibtex
 @inproceedings{wang2025scholarcopilot,
-  title={ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations},
+  title={{ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations}},
   author={Yubo Wang and Xueguang Ma and Ping Nie and Huaye Zeng and Zhiheng Lyu and Yuxuan Zhang and Benjamin Schneider and Yi Lu and Xiang Yue and Wenhu Chen},
   booktitle={Second Annual Conference on Language Modeling (COLM 2025)},
   pages={1281--1303},

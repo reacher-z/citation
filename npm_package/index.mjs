@@ -19,7 +19,9 @@ export function loadLlmsFull() {
 
 // Identifiers must never fall through to a keyword match on "arxiv" or "doi".
 function identifierFilter(query) {
-  const id = query.toLowerCase().replace(/^(?:doi:\s*|https?:\/\/(?:dx\.)?doi\.org\/)/, "");
+  const lower = query.toLowerCase();
+  const doiUrl = lower.match(/^https?:\/\/(?:dx\.)?doi\.org\/([^?#]+)/);
+  const id = doiUrl ? doiUrl[1] : lower.replace(/^doi:\s*/, "");
   const arxiv = id.match(
     /^(?:arxiv:\s*|https?:\/\/(?:www\.)?arxiv\.org\/(?:abs|pdf|html)\/|10\.48550\/arxiv\.)?(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?(?:[?#]\S*)?$/
   );
@@ -31,21 +33,29 @@ function identifierFilter(query) {
   return null;
 }
 
+function normalizeName(name) {
+  return name.trim().replace(/\s+/g, " ").toLowerCase();
+}
+
 export function searchPapers(query = "", { topic = "", year = 0, limit = 10 } = {}) {
   const catalog = loadCatalog();
   const text = String(query ?? "").trim();
   const lower = text.toLowerCase();
   const exact = (p) => [p.citekey, p.title, p.title_bib].some((v) => v?.toLowerCase() === lower);
-  const matchesId = identifierFilter(text) || (text && catalog.papers.some(exact) ? exact : null);
-  const terms = new Set(text.toLowerCase().match(/[\p{L}\p{N}_]+(?:[.-][\p{L}\p{N}_]+)*/gu));
-  if (text && !matchesId && !terms.size) return [];
+  const name = normalizeName(text);
+  const byAuthor = (p) => p.authors?.some((author) => normalizeName(author) === name);
+  // Recognize a full name before filtering. A year or topic with no hits
+  // should never turn "Julian Zhang" into a loose keyword search for Zhang.
+  const match = identifierFilter(text) || (text && [exact, byAuthor].find((test) => catalog.papers.some(test)));
+  const terms = new Set(lower.match(/[\p{L}\p{N}_]+(?:[.-][\p{L}\p{N}_]+)*/gu));
+  if (text && !match && !terms.size) return [];
 
   const scored = [];
   for (const p of catalog.papers || []) {
     if (topic && !(p.topics || []).includes(topic)) continue;
     if (year && Number(p.year) !== Number(year)) continue;
-    if (matchesId) {
-      if (matchesId(p)) scored.push({ score: 100, paper: p });
+    if (match) {
+      if (match(p)) scored.push({ score: 100, paper: p });
       continue;
     }
     if (!text) {

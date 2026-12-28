@@ -60,6 +60,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/song2026dr.bib",
     "publication": "https://aclanthology.org/2026.emnlp-demos.82/",
     "metadata_source": "https://aclanthology.org/2026.emnlp-demos.82.bib",
+    "openalex": "https://openalex.org/W7206206659",
     "abstract": "https://arxiv.org/abs/2609.00365",
     "pdf": "https://arxiv.org/pdf/2609.00365.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2609.00365",
@@ -71,5 +72,5 @@
     "extra": []
   },
   "bibtex": "@article{song2026dr,\n  title={Dr. Claw: An AI Scientist Workspace for Vibe Research},\n  author={Song, Dingjie and Zhang, Hanrong and Liu, Dawei and Liu, Yixin and Li, Zongxia and Yuan, Zhengqing and Zhang, Siqi and Zou, Henry Peng and Yan, Zhiling and Zhang, Yuxuan and others},\n  journal={arXiv preprint arXiv:2609.00365},\n  year={2026}\n}",
-  "bibtex_enriched": "@inproceedings{song2026dr,\n  title={Dr. Claw: An AI Scientist Workspace for Vibe Research},\n  author={Dingjie Song and Hanrong Zhang and Dawei Liu and Yixin Liu and Zongxia Li and Zhengqing Yuan and Siqi Zhang and Henry Peng Zou and Zhiling Yan and Yuxuan Zhang and Yanfang Ye and Philip S. Yu and Lichao Sun},\n  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: System Demonstrations},\n  pages={868--879},\n  year={2026},\n  eprint={2609.00365},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.18653/2026.emnlp-demos.82},\n  url={https://aclanthology.org/2026.emnlp-demos.82/},\n  address={Budapest, Hungary},\n  publisher={Association for Computational Linguistics}\n}"
+  "bibtex_enriched": "@inproceedings{song2026dr,\n  title={{Dr. Claw: An AI Scientist Workspace for Vibe Research}},\n  author={Dingjie Song and Hanrong Zhang and Dawei Liu and Yixin Liu and Zongxia Li and Zhengqing Yuan and Siqi Zhang and Henry Peng Zou and Zhiling Yan and Yuxuan Zhang and Yanfang Ye and Philip S. Yu and Lichao Sun},\n  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing: System Demonstrations},\n  pages={868--879},\n  year={2026},\n  eprint={2609.00365},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.18653/2026.emnlp-demos.82},\n  url={https://aclanthology.org/2026.emnlp-demos.82/},\n  address={Budapest, Hungary},\n  publisher={Association for Computational Linguistics}\n}"
 }

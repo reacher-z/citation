@@ -12,10 +12,10 @@
   "identifier": "https://github.com/reacher-z/citation",
   "name": "Yuxuan Zhang Research Bibliography and Citation Tools",
   "description": "Offline Python and Node.js tools for searching the AI bibliography curated by Yuxuan Zhang and retrieving original BibTeX entries. The repository includes the static research catalog, machine-readable datasets, citation verification tools and MCP servers. Code is MIT-licensed. Catalog metadata is available under CC0.",
-  "version": "2026.12.26",
+  "version": "2026.12.28",
   "dateCreated": "2026-07-16",
   "datePublished": "2026-12-25",
-  "dateModified": "2026-12-26",
+  "dateModified": "2026-12-28",
   "url": "https://yuxuan.world/citation/",
   "codeRepository": "https://github.com/reacher-z/citation",
   "issueTracker": "https://github.com/reacher-z/citation/issues",
@@ -60,7 +60,8 @@
         {
           "@type": "Organization",
           "name": "University of British Columbia",
-          "url": "https://www.ubc.ca/"
+          "url": "https://www.ubc.ca/",
+          "@id": "https://ror.org/03rmrcq20"
         },
         {
           "@type": "Organization",
@@ -94,7 +95,12 @@
     "https://huggingface.co/datasets/AgPerry/agentic-ai-citations",
     "https://huggingface.co/spaces/AgPerry/agentic-ai-citations-hub",
     "https://yuxuan.world/citation/CITEME.bib",
-    "https://yuxuan.world/citation/dataset.jsonld"
+    "https://yuxuan.world/citation/dataset.jsonld",
+    "https://huggingface.co/spaces/AgPerry/citation-mcp",
+    "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.reacher-z%2Fcitation/versions/latest",
+    "https://yuxuan.world/citation/datapackage.json",
+    "https://yuxuan.world/citation/openapi.json",
+    "https://www.skills.sh/reacher-z/citation/yuxuan-citations"
   ],
   "keywords": [
     "bibliography",

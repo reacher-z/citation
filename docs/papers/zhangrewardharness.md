@@ -9,6 +9,7 @@
 - **Pages:** 18849–18866
 - **DOI:** https://doi.org/10.52202/087202-0626
 - **PDF:** https://openreview.net/pdf?id=tXv4YSeA2j
+- **OpenAlex:** https://openalex.org/W7252443838
 - **Project Page:** https://rewardharness.com/
 - **Source Code:** https://github.com/TIGER-AI-Lab/RewardHarness
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zhangrewardharness.html
@@ -34,7 +35,7 @@ Aligning generative models with human preferences remains a central challenge. W
 
 ```bibtex
 @inproceedings{zhangrewardharness,
-  title={RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations},
+  title={{RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations}},
   author={Yuxuan Zhang and Cong Wei and Penghui Du and Bo Li and Huaisong Zhang and Songcheng Cai and Yubo Wang and Dongfu Jiang and Yuyu Zhang and Changqian Yu and Ping Nie and Wenhu Chen and Kelsey R Allen},
   booktitle={Third Annual Conference on Language Modeling (COLM 2026)},
   pages={18849--18866},

@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2606.18195
 - **DOI:** https://doi.org/10.48550/arxiv.2606.18195
 - **PDF:** https://arxiv.org/pdf/2606.18195.pdf
+- **OpenAlex:** https://openalex.org/W7165002948
 - **Source Code:** https://github.com/xingzhejun/d-opsd-code
 - **Canonical HTML:** https://yuxuan.world/citation/papers/luo2026learning.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/luo2026learning.bib
@@ -32,7 +33,7 @@ On-policy self-distillation (OPSD) has proven effective for post-training large 
 
 ```bibtex
 @article{luo2026learning,
-  title={Learning from the Self-future: On-policy Self-distillation for dLLMs},
+  title={{Learning from the Self-future: On-policy Self-distillation for dLLMs}},
   author={Yifu Luo and Zeyu Chen and Haoyu Wang and Xinhao Hu and Yuxuan Zhang and Zhizhou Sha and Shiwei Liu},
   journal={arXiv preprint arXiv:2606.18195},
   year={2026},

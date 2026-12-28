@@ -2,21 +2,27 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.reacher-z/citation",
   "title": "Yuxuan Zhang Citation Hub",
-  "description": "Search an offline AI research catalog and retrieve original BibTeX, abstracts and paper links.",
+  "description": "Search AI papers by author, topic, DOI or arXiv ID and fetch abstracts and original BibTeX.",
   "repository": {
     "url": "https://github.com/reacher-z/citation",
     "source": "github"
   },
   "websiteUrl": "https://yuxuan.world/citation/",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/reacher-z/citation/releases/download/v2026.12.26/yuxuan-citation-hub.mcpb",
-      "fileSha256": "df139ea1958d44be9b93537a999466783757c988f640ee0037c95614b2d6e591",
+      "identifier": "https://github.com/reacher-z/citation/releases/download/v2026.12.28/yuxuan-citation-hub.mcpb",
+      "fileSha256": "96945a7192d517290007cdbb73a380f0c5426c9099e27ca86fe6f84b5fc8ee53",
       "transport": {
         "type": "stdio"
       }
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://agperry-citation-mcp.hf.space/mcp"
     }
   ]
 }

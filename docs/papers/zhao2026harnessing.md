@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2610.02488
 - **DOI:** https://doi.org/10.48550/arxiv.2610.02488
 - **PDF:** https://arxiv.org/pdf/2610.02488.pdf
+- **OpenAlex:** https://openalex.org/W7220471974
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zhao2026harnessing.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/zhao2026harnessing.bib
 - **JSON:** https://yuxuan.world/citation/api/v1/papers/zhao2026harnessing.json
@@ -31,7 +32,7 @@ Language-model agents increasingly rely on harnesses that manage bounded context
 
 ```bibtex
 @article{zhao2026harnessing,
-  title={Harnessing LLMs as Agents: What Does It Cost?},
+  title={{Harnessing LLMs as Agents: What Does It Cost?}},
   author={Zelin Zhao and Xinyu Guo and Jingyuan Zhang and Yuxuan Zhang and Yongxin Chen},
   journal={arXiv preprint arXiv:2610.02488},
   year={2026},

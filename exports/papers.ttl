@@ -1,0 +1,1625 @@
+@prefix bibo: <http://purl.org/ontology/bibo/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://yuxuan.world/citation/topics/agent-benchmarks.html#concept> a skos:Concept ;
+    skos:prefLabel "Agent Benchmarks & Real-World Evaluation" ;
+    foaf:page <https://yuxuan.world/citation/topics/agent-benchmarks.html> .
+
+<https://yuxuan.world/citation/topics/self-evolving-agents.html#concept> a skos:Concept ;
+    skos:prefLabel "Self-Evolving Agents & Agent Harnesses" ;
+    foaf:page <https://yuxuan.world/citation/topics/self-evolving-agents.html> .
+
+<https://yuxuan.world/citation/topics/gui-web-agents.html#concept> a skos:Concept ;
+    skos:prefLabel "GUI, Browser & Web Agent Environments" ;
+    foaf:page <https://yuxuan.world/citation/topics/gui-web-agents.html> .
+
+<https://yuxuan.world/citation/topics/post-training-reasoning.html#concept> a skos:Concept ;
+    skos:prefLabel "Post-Training, Reward Modeling & Reasoning" ;
+    foaf:page <https://yuxuan.world/citation/topics/post-training-reasoning.html> .
+
+<https://yuxuan.world/citation/topics/multimodal-video-image.html#concept> a skos:Concept ;
+    skos:prefLabel "Multimodal Video, Image Synthesis & Visual Evaluation" ;
+    foaf:page <https://yuxuan.world/citation/topics/multimodal-video-image.html> .
+
+<https://yuxuan.world/citation/topics/retrieval-memory-data.html#concept> a skos:Concept ;
+    skos:prefLabel "Retrieval, Embeddings, Agent Memory & Data Curation" ;
+    foaf:page <https://yuxuan.world/citation/topics/retrieval-memory-data.html> .
+
+<https://yuxuan.world/citation/topics/scientific-academic-ai.html#concept> a skos:Concept ;
+    skos:prefLabel "Scientific AI, Peer Review & Academic Workflows" ;
+    foaf:page <https://yuxuan.world/citation/topics/scientific-academic-ai.html> .
+
+<https://yuxuan.world/citation/topics/vision-medical-3d.html#concept> a skos:Concept ;
+    skos:prefLabel "Medical Imaging, Surgical Video, 3D Graphics & Visual Representation" ;
+    foaf:page <https://yuxuan.world/citation/topics/vision-medical-3d.html> .
+
+<https://yuxuan.world/citation/papers/zhang2026websitebench.html#article> a bibo:Article ;
+    dcterms:identifier "zhang2026websitebench" ;
+    dcterms:title "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?" ;
+    foaf:page <https://yuxuan.world/citation/papers/zhang2026websitebench.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/zhang2026websitebench.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arXiv.2612.39766" ;
+    dcterms:abstract "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/" ;
+    dcterms:subject <https://yuxuan.world/citation/topics/agent-benchmarks.html#concept>, <https://yuxuan.world/citation/topics/gui-web-agents.html#concept> ;
+    dcterms:creator _:p1a1, _:p1a2, _:p1a3, _:p1a4, _:p1a5, _:p1a6, _:p1a7, _:p1a8, _:p1a9, _:p1a10, _:p1a11, _:p1a12, _:p1a13, _:p1a14, _:p1a15, _:p1a16, _:p1a17, _:p1a18, _:p1a19, _:p1a20, _:p1a21, _:p1a22, _:p1a23, _:p1a24, _:p1a25, _:p1a26, _:p1a27, _:p1a28, _:p1a29, _:p1a30, _:p1a31, _:p1a32, _:p1a33, _:p1a34, _:p1a35, _:p1a36, _:p1a37, _:p1a38, _:p1a39, _:p1a40, _:p1a41, _:p1a42, _:p1a43, _:p1a44, _:p1a45, _:p1a46, _:p1a47, _:p1a48, _:p1a49, _:p1a50, _:p1a51, _:p1a52, _:p1a53, _:p1a54, _:p1a55 ;
+    bibo:authorList ( _:p1a1 _:p1a2 _:p1a3 _:p1a4 _:p1a5 _:p1a6 _:p1a7 _:p1a8 _:p1a9 _:p1a10 _:p1a11 _:p1a12 _:p1a13 _:p1a14 _:p1a15 _:p1a16 _:p1a17 _:p1a18 _:p1a19 _:p1a20 _:p1a21 _:p1a22 _:p1a23 _:p1a24 _:p1a25 _:p1a26 _:p1a27 _:p1a28 _:p1a29 _:p1a30 _:p1a31 _:p1a32 _:p1a33 _:p1a34 _:p1a35 _:p1a36 _:p1a37 _:p1a38 _:p1a39 _:p1a40 _:p1a41 _:p1a42 _:p1a43 _:p1a44 _:p1a45 _:p1a46 _:p1a47 _:p1a48 _:p1a49 _:p1a50 _:p1a51 _:p1a52 _:p1a53 _:p1a54 _:p1a55 ) .
+
+_:p1a1 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p1a2 a foaf:Person ; foaf:name "Yiwen Xie" .
+_:p1a3 a foaf:Person ; foaf:name "Haoxiang Cao" .
+_:p1a4 a foaf:Person ; foaf:name "Shaoyong Li" .
+_:p1a5 a foaf:Person ; foaf:name "Hao Zhang" .
+_:p1a6 a foaf:Person ; foaf:name "Dingjie Song" .
+_:p1a7 a foaf:Person ; foaf:name "Junwen Miao" .
+_:p1a8 a foaf:Person ; foaf:name "Tianlin Qu" .
+_:p1a9 a foaf:Person ; foaf:name "Xinyang Bai" .
+_:p1a10 a foaf:Person ; foaf:name "Yuxuan Wu" .
+_:p1a11 a foaf:Person ; foaf:name "Jiarong Liang" .
+_:p1a12 a foaf:Person ; foaf:name "Songcheng Cai" .
+_:p1a13 a foaf:Person ; foaf:name "Qiulin Shang" .
+_:p1a14 a foaf:Person ; foaf:name "Qiqi Lin" .
+_:p1a15 a foaf:Person ; foaf:name "Rui-Jie Zhu" .
+_:p1a16 a foaf:Person ; foaf:name "Cong Wei" .
+_:p1a17 a foaf:Person ; foaf:name "Ruoxi Ning" .
+_:p1a18 a foaf:Person ; foaf:name "Ziyang Wu" .
+_:p1a19 a foaf:Person ; foaf:name "Yubo Wang" .
+_:p1a20 a foaf:Person ; foaf:name "Cheng Luo" .
+_:p1a21 a foaf:Person ; foaf:name "Haowen Xue" .
+_:p1a22 a foaf:Person ; foaf:name "Yanfu Chen" .
+_:p1a23 a foaf:Person ; foaf:name "Yulin Qiu" .
+_:p1a24 a foaf:Person ; foaf:name "Liya Zhu" .
+_:p1a25 a foaf:Person ; foaf:name "Zonglin Wu" .
+_:p1a26 a foaf:Person ; foaf:name "Yipeng Zhu" .
+_:p1a27 a foaf:Person ; foaf:name "Xinrui Qin" .
+_:p1a28 a foaf:Person ; foaf:name "Xiangchao Chen" .
+_:p1a29 a foaf:Person ; foaf:name "Zelin Zhao" .
+_:p1a30 a foaf:Person ; foaf:name "Zining Huang" .
+_:p1a31 a foaf:Person ; foaf:name "Yueyang Wang" .
+_:p1a32 a foaf:Person ; foaf:name "Zehao Jin" .
+_:p1a33 a foaf:Person ; foaf:name "Wenlong Deng" .
+_:p1a34 a foaf:Person ; foaf:name "Jingyuan Zhang" .
+_:p1a35 a foaf:Person ; foaf:name "Mingyang Gao" .
+_:p1a36 a foaf:Person ; foaf:name "Jingzhe Ding" .
+_:p1a37 a foaf:Person ; foaf:name "Xingwei Qu" .
+_:p1a38 a foaf:Person ; foaf:name "Jiajun Shi" .
+_:p1a39 a foaf:Person ; foaf:name "Keming Wu" .
+_:p1a40 a foaf:Person ; foaf:name "Ziyan Jiang" .
+_:p1a41 a foaf:Person ; foaf:name "Weicheng Gu" .
+_:p1a42 a foaf:Person ; foaf:name "Xian Wu" .
+_:p1a43 a foaf:Person ; foaf:name "Xueguang Ma" .
+_:p1a44 a foaf:Person ; foaf:name "Wentao Ma" .
+_:p1a45 a foaf:Person ; foaf:name "Yi Lu" .
+_:p1a46 a foaf:Person ; foaf:name "Yuyu Zhang" .
+_:p1a47 a foaf:Person ; foaf:name "Jimmy Lin" .
+_:p1a48 a foaf:Person ; foaf:name "Haodong Duan" .
+_:p1a49 a foaf:Person ; foaf:name "Rui Meng" .
+_:p1a50 a foaf:Person ; foaf:name "Ge Zhang" .
+_:p1a51 a foaf:Person ; foaf:name "Dongfu Jiang" .
+_:p1a52 a foaf:Person ; foaf:name "Wenhu Chen" .
+_:p1a53 a foaf:Person ; foaf:name "Ping Nie" .
+_:p1a54 a foaf:Person ; foaf:name "Shen Yan" .
+_:p1a55 a foaf:Person ; foaf:name "Kelsey R. Allen" .
+
+<https://yuxuan.world/citation/papers/lu2026omni2vec.html#article> a bibo:Article ;
+    dcterms:identifier "lu2026omni2vec" ;
+    dcterms:title "Omni2Vec: From Omni-Modal Language Models to Unified Embeddings" ;
+    foaf:page <https://yuxuan.world/citation/papers/lu2026omni2vec.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/lu2026omni2vec.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2612.09747" ;
+    dcterms:abstract "Recent advances in omni-modal large language models (Omni LLMs) offer unprecedented opportunities for learning unified representations across text, images, videos, and audio. However, how to effectively transfer their capabilities into general-purpose embedding models remains underexplored. We introduce Omni2Vec, the first fully open framework for transforming Omni LLMs into unified embedding models for any-to-any multimodal retrieval. Our training recipe combines balanced data exposure, source-homogeneous batching, and multi-positive contrastive learning to accommodate heterogeneous retrieval tasks. Using approximately three million training exposures exclusively from public datasets, Omni2Vec achieves an overall score of 54.7 across 190 tasks on MMEB-V3, outperforming all baselines in our public-data and comparable-scale evaluation. Through systematic experiments, we characterize the interplay between data and model scaling and identify effective strategies for training omni-modal embeddings, including KL distillation, which yields a 3.27-point improvement on video tasks under a matched training budget. Comparisons with models trained on substantially larger corpora suggest considerable potential for further scaling. Beyond semantic alignment, we demonstrate that target-modality preferences can be effectively controlled through lightweight query calibration without modifying the encoder or candidate index. We release the complete training and evaluation pipeline, including data construction recipes, training data, training logs, intermediate checkpoints, model weights, and comprehensive evaluation results, providing a fully reproducible foundation for future research on omni-modal embeddings. Code and models are available at https://github.com/EIT-NLP/Omni2Vec" ;
+    dcterms:subject <https://yuxuan.world/citation/topics/retrieval-memory-data.html#concept>, <https://yuxuan.world/citation/topics/multimodal-video-image.html#concept> ;
+    dcterms:creator _:p2a1, _:p2a2, _:p2a3, _:p2a4, _:p2a5, _:p2a6, _:p2a7, _:p2a8, _:p2a9 ;
+    bibo:authorList ( _:p2a1 _:p2a2 _:p2a3 _:p2a4 _:p2a5 _:p2a6 _:p2a7 _:p2a8 _:p2a9 ) .
+
+_:p2a1 a foaf:Person ; foaf:name "Xuan Lu" .
+_:p2a2 a foaf:Person ; foaf:name "Haohang Huang" .
+_:p2a3 a foaf:Person ; foaf:name "Qiang Li" .
+_:p2a4 a foaf:Person ; foaf:name "Weixiong Lin" .
+_:p2a5 a foaf:Person ; foaf:name "Anhao Zhao" .
+_:p2a6 a foaf:Person ; foaf:name "Junlong Tong" .
+_:p2a7 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p2a8 a foaf:Person ; foaf:name "Rui Meng" .
+_:p2a9 a foaf:Person ; foaf:name "Xiaoyu Shen" .
+
+<https://yuxuan.world/citation/papers/cao2026longbanana.html#article> a bibo:Article ;
+    dcterms:identifier "cao2026longbanana" ;
+    dcterms:title "LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis" ;
+    foaf:page <https://yuxuan.world/citation/papers/cao2026longbanana.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/cao2026longbanana.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2611.06856" ;
+    dcterms:abstract "We introduce LongBanana, to our knowledge the first expert-designed and expert-verified benchmark for long-context multi-reference image synthesis in the age of agent-driven image generation. The task requires retrieving dispersed visual evidence, rejecting distractors, binding entities and relations, and composing one coherent final image from multiple references. LongBanana contains 90 carefully designed tasks organized by a 3-by-3 taxonomy; each task includes about 32 reference images, 20 constraints, and 50 evaluation items, yielding 4,670 expert-specified atomic evaluation items in total. Its graph-grounded evaluation design instantiates each task with reference images and an entity-relation graph, then converts node, edge, and whole-graph obligations into checklist items for Content Fidelity, Relational Binding, and Global Constraint Satisfaction. Reviewed expert labels include a 15% double-labeled subset with 89.4% exact agreement and 0.83 quadratic weighted kappa. We further introduce LongBanana-Gen, an agent-harness framework for long-horizon image generation; experiments show that minimal agent harnesses improve over direct generation, while a ReAct-Plan-Exec-Reflect (RPR) workflow yields harness-dependent gains by strengthening evidence grounding and repair. Together, LongBanana provides an auditable testbed for measuring dense visual evidence use and a shared target for developing stronger agent-driven image-generation systems. Code and data are available at the project page: https://long-banana.com/." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/agent-benchmarks.html#concept>, <https://yuxuan.world/citation/topics/multimodal-video-image.html#concept> ;
+    dcterms:creator _:p3a1, _:p3a2, _:p3a3, _:p3a4, _:p3a5, _:p3a6, _:p3a7, _:p3a8, _:p3a9, _:p3a10, _:p3a11, _:p3a12, _:p3a13, _:p3a14, _:p3a15, _:p3a16, _:p3a17, _:p3a18, _:p3a19 ;
+    bibo:authorList ( _:p3a1 _:p3a2 _:p3a3 _:p3a4 _:p3a5 _:p3a6 _:p3a7 _:p3a8 _:p3a9 _:p3a10 _:p3a11 _:p3a12 _:p3a13 _:p3a14 _:p3a15 _:p3a16 _:p3a17 _:p3a18 _:p3a19 ) .
+
+_:p3a1 a foaf:Person ; foaf:name "Haoxiang Cao" .
+_:p3a2 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p3a3 a foaf:Person ; foaf:name "Penghui Du" .
+_:p3a4 a foaf:Person ; foaf:name "Bo Li" .
+_:p3a5 a foaf:Person ; foaf:name "Jiajiong Cao" .
+_:p3a6 a foaf:Person ; foaf:name "Yingying Fan" .
+_:p3a7 a foaf:Person ; foaf:name "Zimeng Wu" .
+_:p3a8 a foaf:Person ; foaf:name "Yifu Luo" .
+_:p3a9 a foaf:Person ; foaf:name "Mingzhe Zheng" .
+_:p3a10 a foaf:Person ; foaf:name "Junwen Miao" .
+_:p3a11 a foaf:Person ; foaf:name "Huaisong Zhang" .
+_:p3a12 a foaf:Person ; foaf:name "Yang Yao" .
+_:p3a13 a foaf:Person ; foaf:name "Yu Wang" .
+_:p3a14 a foaf:Person ; foaf:name "Dongfu Jiang" .
+_:p3a15 a foaf:Person ; foaf:name "Ping Nie" .
+_:p3a16 a foaf:Person ; foaf:name "Wenhu Chen" .
+_:p3a17 a foaf:Person ; foaf:name "Chaoqun Wang" .
+_:p3a18 a foaf:Person ; foaf:name "Changqian Yu" .
+_:p3a19 a foaf:Person ; foaf:name "Kelsey R. Allen" .
+
+<https://yuxuan.world/citation/papers/zheng2026emoreward.html#article> a bibo:Article ;
+    dcterms:identifier "zheng2026emoreward" ;
+    dcterms:title "EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL" ;
+    foaf:page <https://yuxuan.world/citation/papers/zheng2026emoreward.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/zheng2026emoreward.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2611.06518" ;
+    dcterms:abstract "Group Relative Policy Optimization (GRPO) has advanced generative model post-training in verifiable domains such as code and mathematics, but evaluating video quality, especially emotional expression, often depends on subjective aesthetics and has no uniquely correct target. Existing approaches typically rely on fixed rewards for visual quality, motion quality, and text alignment that poorly capture emotional intent and can invite reward hacking, while RLHF is difficult to scale and subject to individual aesthetic differences that complicate the calibration of facial, body motion, and chromatic cues across narrative contexts. We introduce EmoReward, a new self-evolving training mechanism that distills evidence reliability from reward traces collected during an actual training run to adaptively guide multi-reward weight allocation in subsequent training by determining which emotional evidence to trust and how much to weight it. EmoReward first plans specific grounding cues from the emotional prompt to guide evaluation, then uses heterogeneous signal primitives to score the generated video during the act stage. Reflective Reward Gating calibrates their contributions through instance-level gates for phase, face confidence, conflict, and subtlety, then renormalizes weights over the active set to produce the sample's fused reward. RewardMemory then estimates each primitive's reliability from rollout scores and outcomes within each emotional regime in the finished training run, then fixes bounded multipliers that calibrate fusion weights in the next training run without updating reward models. Experiments on HunyuanVideo 1.5 show improvements across multiple RL algorithms and compare EmoReward with other agentic reward methods under SAGE-GRPO. Ablations and transfer experiments on SD 3.5 and FLUX further support adaptive reward calibration for visual generation." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/post-training-reasoning.html#concept>, <https://yuxuan.world/citation/topics/multimodal-video-image.html#concept>, <https://yuxuan.world/citation/topics/self-evolving-agents.html#concept> ;
+    dcterms:creator _:p4a1, _:p4a2, _:p4a3, _:p4a4, _:p4a5, _:p4a6, _:p4a7, _:p4a8, _:p4a9, _:p4a10, _:p4a11, _:p4a12, _:p4a13, _:p4a14, _:p4a15, _:p4a16, _:p4a17, _:p4a18, _:p4a19, _:p4a20, _:p4a21, _:p4a22 ;
+    bibo:authorList ( _:p4a1 _:p4a2 _:p4a3 _:p4a4 _:p4a5 _:p4a6 _:p4a7 _:p4a8 _:p4a9 _:p4a10 _:p4a11 _:p4a12 _:p4a13 _:p4a14 _:p4a15 _:p4a16 _:p4a17 _:p4a18 _:p4a19 _:p4a20 _:p4a21 _:p4a22 ) .
+
+_:p4a1 a foaf:Person ; foaf:name "Mingzhe Zheng" .
+_:p4a2 a foaf:Person ; foaf:name "Yue Wu" .
+_:p4a3 a foaf:Person ; foaf:name "Jing Tan" .
+_:p4a4 a foaf:Person ; foaf:name "Chang Zou" .
+_:p4a5 a foaf:Person ; foaf:name "Dengyang Jiang" .
+_:p4a6 a foaf:Person ; foaf:name "Zeyue Tian" .
+_:p4a7 a foaf:Person ; foaf:name "Xuanhua He" .
+_:p4a8 a foaf:Person ; foaf:name "Ryan Xu" .
+_:p4a9 a foaf:Person ; foaf:name "Yunyang Ge" .
+_:p4a10 a foaf:Person ; foaf:name "Sihui Ji" .
+_:p4a11 a foaf:Person ; foaf:name "Yunlong Lin" .
+_:p4a12 a foaf:Person ; foaf:name "Kaihang Pan" .
+_:p4a13 a foaf:Person ; foaf:name "Hongru Yan" .
+_:p4a14 a foaf:Person ; foaf:name "Sixiang Chen" .
+_:p4a15 a foaf:Person ; foaf:name "Dianyi Wang" .
+_:p4a16 a foaf:Person ; foaf:name "Julian Zhang" .
+_:p4a17 a foaf:Person ; foaf:name "Weijie Kong" .
+_:p4a18 a foaf:Person ; foaf:name "Changlin Li" .
+_:p4a19 a foaf:Person ; foaf:name "Lanqing Guo" .
+_:p4a20 a foaf:Person ; foaf:name "Zhao Zhong" .
+_:p4a21 a foaf:Person ; foaf:name "Qifeng Chen" .
+_:p4a22 a foaf:Person ; foaf:name "Harry Yang" .
+
+<https://yuxuan.world/citation/papers/xiang2026evomemstate.html#article> a bibo:Article ;
+    dcterms:identifier "xiang2026evomemstate" ;
+    dcterms:title "EvoMemState: Evolving Memory State for Personal Agents" ;
+    foaf:page <https://yuxuan.world/citation/papers/xiang2026evomemstate.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/xiang2026evomemstate.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arXiv.2611.03743" ;
+    dcterms:abstract "Long-term memory enables large language model (LLM) agents to provide continuous personalized assistance by retaining user information across interactions. Existing systems support this process through fact extraction, organization, updating, and retrieval, but largely maintain memories as independent facts. This fact-centric paradigm may overlook how new facts update, constrain, or conflict with earlier ones, while leaving their applicability, role, and priority for the current request implicit. In this paper, we introduce EvoMemState, a state-centric framework that augments persistent facts with two complementary states: Relational States that capture how facts remain valid and relate to one another as memory evolves, and a Reasoning State that determines how these facts should be applied to the current request. Specifically, EvoMemState consists of three key components: (i) Ontology-Guided Memory State Induction extracts Persistent Facts and constructs Relational States that maintain their validity, scope, and evolving relations. (ii) RL-Based State Evolution internalizes memory-use experience into a policy through reinforcement learning to generate a request-specific Reasoning State. (iii) State-Aware Reasoning then combines the relevant facts with their Relational States and the generated Reasoning State to guide the personal agent. Extensive experiments on long-term dialogue and memory-use benchmarks demonstrate consistent improvements over existing memory systems in retrieval completeness and memory-grounded response accuracy. Our code and implementation details are available at https://github.com/XMUDeepLIT/EvoMemState.git." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/retrieval-memory-data.html#concept>, <https://yuxuan.world/citation/topics/self-evolving-agents.html#concept> ;
+    dcterms:creator _:p5a1, _:p5a2, _:p5a3, _:p5a4, _:p5a5, _:p5a6, _:p5a7, _:p5a8, _:p5a9, _:p5a10 ;
+    bibo:authorList ( _:p5a1 _:p5a2 _:p5a3 _:p5a4 _:p5a5 _:p5a6 _:p5a7 _:p5a8 _:p5a9 _:p5a10 ) .
+
+_:p5a1 a foaf:Person ; foaf:name "Zhishang Xiang" .
+_:p5a2 a foaf:Person ; foaf:name "Yunbo Tang" .
+_:p5a3 a foaf:Person ; foaf:name "Zhongqiao Liu" .
+_:p5a4 a foaf:Person ; foaf:name "Junkai Chen" .
+_:p5a5 a foaf:Person ; foaf:name "Zerui Chen" .
+_:p5a6 a foaf:Person ; foaf:name "Qingguo Hu" .
+_:p5a7 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p5a8 a foaf:Person ; foaf:name "William Grant" .
+_:p5a9 a foaf:Person ; foaf:name "Qinggang Zhang" .
+_:p5a10 a foaf:Person ; foaf:name "Jinsong Su" .
+
+<https://yuxuan.world/citation/papers/wang2026webharbor.html#article> a bibo:Article ;
+    dcterms:identifier "wang2026webharbor" ;
+    dcterms:title "WebHarbor: Docking Real Websites for Evolving GUI Agent Environments" ;
+    foaf:page <https://yuxuan.world/citation/papers/wang2026webharbor.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/wang2026webharbor.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2611.03634" ;
+    dcterms:abstract "GUI web agents require realistic and interactive environments that remain stable during both evaluation and training. Live website evaluation suffers from changing content, access restrictions, and limited coverage of authenticated workflows, while existing synthetic environments for training often lack functional depth and visual fidelity. We propose WebHarbor, a suite of 153 executable and dockerized website environments that faithfully reconstruct the visual interfaces, content, and functional workflows of real-world web services under deterministic control. We build WebHarbor through task-driven human-agent collaboration, where environments evolve as new tasks expand their functional scope, coding agents implement the required changes, and human contributors audit visual fidelity, functional correctness, and task validity. The resulting suite comprises 3,518 tasks spanning multi-step and post-authentication workflows, where existing works often fail to cover. Beyond reliable evaluation, WebHarbor provides high-fidelity synthetic web environments for cost-efficient reinforcement learning (RL). We demonstrate that a Qwen 4B-level GUI agent trained with RL in WebHarbor generalizes to unseen tasks and performs competitively with leading open-source GUI web agents across four benchmarks. The code and data are publicly available at https://github.com/aiming-lab/WebHarbor." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/gui-web-agents.html#concept>, <https://yuxuan.world/citation/topics/agent-benchmarks.html#concept> ;
+    dcterms:creator _:p6a1, _:p6a2, _:p6a3, _:p6a4, _:p6a5, _:p6a6, _:p6a7, _:p6a8, _:p6a9, _:p6a10, _:p6a11, _:p6a12, _:p6a13, _:p6a14, _:p6a15, _:p6a16, _:p6a17, _:p6a18, _:p6a19, _:p6a20, _:p6a21, _:p6a22, _:p6a23, _:p6a24, _:p6a25, _:p6a26, _:p6a27, _:p6a28, _:p6a29, _:p6a30, _:p6a31, _:p6a32, _:p6a33, _:p6a34, _:p6a35, _:p6a36, _:p6a37, _:p6a38, _:p6a39, _:p6a40, _:p6a41, _:p6a42, _:p6a43, _:p6a44, _:p6a45, _:p6a46, _:p6a47, _:p6a48, _:p6a49, _:p6a50, _:p6a51, _:p6a52, _:p6a53, _:p6a54, _:p6a55, _:p6a56, _:p6a57 ;
+    bibo:authorList ( _:p6a1 _:p6a2 _:p6a3 _:p6a4 _:p6a5 _:p6a6 _:p6a7 _:p6a8 _:p6a9 _:p6a10 _:p6a11 _:p6a12 _:p6a13 _:p6a14 _:p6a15 _:p6a16 _:p6a17 _:p6a18 _:p6a19 _:p6a20 _:p6a21 _:p6a22 _:p6a23 _:p6a24 _:p6a25 _:p6a26 _:p6a27 _:p6a28 _:p6a29 _:p6a30 _:p6a31 _:p6a32 _:p6a33 _:p6a34 _:p6a35 _:p6a36 _:p6a37 _:p6a38 _:p6a39 _:p6a40 _:p6a41 _:p6a42 _:p6a43 _:p6a44 _:p6a45 _:p6a46 _:p6a47 _:p6a48 _:p6a49 _:p6a50 _:p6a51 _:p6a52 _:p6a53 _:p6a54 _:p6a55 _:p6a56 _:p6a57 ) .
+
+_:p6a1 a foaf:Person ; foaf:name "Zhaoyang Wang" .
+_:p6a2 a foaf:Person ; foaf:name "Qianhui Wu" .
+_:p6a3 a foaf:Person ; foaf:name "Boyu Gou" .
+_:p6a4 a foaf:Person ; foaf:name "Demi Wang" .
+_:p6a5 a foaf:Person ; foaf:name "Jiacheng Zhang" .
+_:p6a6 a foaf:Person ; foaf:name "Peichun Hua" .
+_:p6a7 a foaf:Person ; foaf:name "Qize Li" .
+_:p6a8 a foaf:Person ; foaf:name "Shi Qiu" .
+_:p6a9 a foaf:Person ; foaf:name "Yifan Jiang" .
+_:p6a10 a foaf:Person ; foaf:name "Yifan Zhang" .
+_:p6a11 a foaf:Person ; foaf:name "Zexu Jin" .
+_:p6a12 a foaf:Person ; foaf:name "Baolin Peng" .
+_:p6a13 a foaf:Person ; foaf:name "Bolin Shen" .
+_:p6a14 a foaf:Person ; foaf:name "Chetan Bansal" .
+_:p6a15 a foaf:Person ; foaf:name "Dehan Kong" .
+_:p6a16 a foaf:Person ; foaf:name "Deren Lei" .
+_:p6a17 a foaf:Person ; foaf:name "Dongshen Peng" .
+_:p6a18 a foaf:Person ; foaf:name "Fengqing Jiang" .
+_:p6a19 a foaf:Person ; foaf:name "Hao Cheng" .
+_:p6a20 a foaf:Person ; foaf:name "Haoqing Wang" .
+_:p6a21 a foaf:Person ; foaf:name "Jiaming Shan" .
+_:p6a22 a foaf:Person ; foaf:name "Jicheng Wang" .
+_:p6a23 a foaf:Person ; foaf:name "Jingguang Zhou" .
+_:p6a24 a foaf:Person ; foaf:name "Jixuan He" .
+_:p6a25 a foaf:Person ; foaf:name "Kaide Zeng" .
+_:p6a26 a foaf:Person ; foaf:name "Kangyu Zhu" .
+_:p6a27 a foaf:Person ; foaf:name "Lama Moukheiber" .
+_:p6a28 a foaf:Person ; foaf:name "Mufan Qiu" .
+_:p6a29 a foaf:Person ; foaf:name "Peng Xia" .
+_:p6a30 a foaf:Person ; foaf:name "Qihan Sun" .
+_:p6a31 a foaf:Person ; foaf:name "Qingwei Lin" .
+_:p6a32 a foaf:Person ; foaf:name "Qiushi Sun" .
+_:p6a33 a foaf:Person ; foaf:name "Ruichen Zhang" .
+_:p6a34 a foaf:Person ; foaf:name "Shuqing Luo" .
+_:p6a35 a foaf:Person ; foaf:name "Si Qin" .
+_:p6a36 a foaf:Person ; foaf:name "Sicheng Fan" .
+_:p6a37 a foaf:Person ; foaf:name "Tao Xiong" .
+_:p6a38 a foaf:Person ; foaf:name "Wenlin Yao" .
+_:p6a39 a foaf:Person ; foaf:name "Xinyu Zhang" .
+_:p6a40 a foaf:Person ; foaf:name "Xinyue Zeng" .
+_:p6a41 a foaf:Person ; foaf:name "Xuanrui Li" .
+_:p6a42 a foaf:Person ; foaf:name "Xuchao Zhang" .
+_:p6a43 a foaf:Person ; foaf:name "Yian Wang" .
+_:p6a44 a foaf:Person ; foaf:name "Yichao Liu" .
+_:p6a45 a foaf:Person ; foaf:name "Yiming Liang" .
+_:p6a46 a foaf:Person ; foaf:name "Yiyang Zhou" .
+_:p6a47 a foaf:Person ; foaf:name "Yizhu Jiao" .
+_:p6a48 a foaf:Person ; foaf:name "Yuetai Li" .
+_:p6a49 a foaf:Person ; foaf:name "Yurun Chen" .
+_:p6a50 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p6a51 a foaf:Person ; foaf:name "Zheyuan Yang" .
+_:p6a52 a foaf:Person ; foaf:name "Zhiyuan Yao" .
+_:p6a53 a foaf:Person ; foaf:name "Zhongyang Li" .
+_:p6a54 a foaf:Person ; foaf:name "Zihao Li" .
+_:p6a55 a foaf:Person ; foaf:name "Zili Wang" .
+_:p6a56 a foaf:Person ; foaf:name "Jianfeng Gao" .
+_:p6a57 a foaf:Person ; foaf:name "Huaxiu Yao" .
+
+<https://yuxuan.world/citation/papers/liang2026rege.html#article> a bibo:Article ;
+    dcterms:identifier "liang2026rege" ;
+    dcterms:title "ReGE: Stronger Agents through Experience Synthesis" ;
+    foaf:page <https://yuxuan.world/citation/papers/liang2026rege.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/liang2026rege.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2610.33861" ;
+    dcterms:abstract "Repeated attempts at interactive tasks uncover facts, useful operations, and failures that can inform subsequent execution. We introduce ReGE, a framework for turning this recorded experience into guidance for a fresh attempt. Its main implementation, ReGE-Syn, uses a single coach call to jointly synthesize bounded execution records and available artifacts into self-contained guidance, connecting task-specific findings with proposed actions and relevant pitfalls. A student starts from the task's initial environment state and adapts this guidance to current observations. Source generation, synthesis, and student execution use the same base model, without parameter updates or a stronger teacher. Across four benchmarks, ReGE improves accuracy by an average of 9.9 percentage points for GPT and 8.8 percentage points for Claude compared with unguided execution. On matched BrowseComp-Plus subsets, ReGE-Syn reduces guidance-construction tokens by 98.2% on GPT and 95.5% on Claude relative to adapted AggAgent, with observed success. Combined construction and execution tokens decrease by 15.7% and 35.4%, respectively, counting input plus output and excluding source generation. BrowseComp-Plus ablations further associate access to process information with fewer student steps and show that joint synthesis produces substantially shorter guidance than Direct history or Independent summaries, with observed success. These results demonstrate how agents can use their own recorded experience to improve subsequent task completion, and suggest a low-cost way to consolidate the execution records of parallel agent systems such as agent swarms." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/self-evolving-agents.html#concept>, <https://yuxuan.world/citation/topics/retrieval-memory-data.html#concept> ;
+    dcterms:creator _:p7a1, _:p7a2, _:p7a3, _:p7a4, _:p7a5, _:p7a6 ;
+    bibo:authorList ( _:p7a1 _:p7a2 _:p7a3 _:p7a4 _:p7a5 _:p7a6 ) .
+
+_:p7a1 a foaf:Person ; foaf:name "Jiarong Liang" .
+_:p7a2 a foaf:Person ; foaf:name "Yubo Wang" .
+_:p7a3 a foaf:Person ; foaf:name "Zijie Liu" .
+_:p7a4 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p7a5 a foaf:Person ; foaf:name "Ping Nie" .
+_:p7a6 a foaf:Person ; foaf:name "Wenhu Chen" .
+
+<https://yuxuan.world/citation/papers/yang2026iquest.html#article> a bibo:Article ;
+    dcterms:identifier "yang2026iquest" ;
+    dcterms:title "IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems" ;
+    foaf:page <https://yuxuan.world/citation/papers/yang2026iquest.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/yang2026iquest.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2610.30949" ;
+    dcterms:abstract "We present IQuest-Q1, a sparse Mixture-of-Experts (MoE) agentic foundation model with 320B total parameters (15B activated). IQuest-Q1 is developed through a three-stage process: (1) stable and efficient pre-training, combining Stable SplitNorm, Muon, and muP with a two-stage curriculum whose second stage increases the coding-data mixture, preserving a wide stability margin between safe and optimal learning rates; (2) fine-grained mid-training, expanding the data mixture across domains and formats and progressively extending the context; and (3) multi-scaffold with multi-version post-training, combining SFT, domain-specialized RL, and MOPD across various scaffolds to integrate complementary training signals and strengthen agentic coding capabilities. Furthermore, model merging combines different experts and checkpoints from different stages while mitigating conflicts among their parameter updates. The resulting IQuest-Q1 demonstrates capabilities in both coding and general tasks. We release IQuest-Q1 as an open-source model to support community research and development." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/post-training-reasoning.html#concept>, <https://yuxuan.world/citation/topics/self-evolving-agents.html#concept> ;
+    dcterms:creator _:p8a1, _:p8a2, _:p8a3, _:p8a4, _:p8a5, _:p8a6, _:p8a7, _:p8a8, _:p8a9, _:p8a10, _:p8a11, _:p8a12, _:p8a13, _:p8a14, _:p8a15, _:p8a16, _:p8a17, _:p8a18, _:p8a19, _:p8a20, _:p8a21, _:p8a22, _:p8a23, _:p8a24, _:p8a25, _:p8a26, _:p8a27, _:p8a28, _:p8a29, _:p8a30, _:p8a31, _:p8a32, _:p8a33, _:p8a34, _:p8a35, _:p8a36, _:p8a37, _:p8a38, _:p8a39, _:p8a40, _:p8a41, _:p8a42, _:p8a43, _:p8a44, _:p8a45, _:p8a46, _:p8a47, _:p8a48, _:p8a49, _:p8a50, _:p8a51, _:p8a52, _:p8a53, _:p8a54, _:p8a55, _:p8a56, _:p8a57, _:p8a58, _:p8a59, _:p8a60, _:p8a61, _:p8a62, _:p8a63, _:p8a64, _:p8a65, _:p8a66, _:p8a67, _:p8a68, _:p8a69, _:p8a70, _:p8a71, _:p8a72, _:p8a73, _:p8a74, _:p8a75, _:p8a76, _:p8a77, _:p8a78, _:p8a79, _:p8a80, _:p8a81, _:p8a82, _:p8a83, _:p8a84, _:p8a85, _:p8a86, _:p8a87, _:p8a88, _:p8a89, _:p8a90, _:p8a91, _:p8a92, _:p8a93, _:p8a94, _:p8a95, _:p8a96, _:p8a97, _:p8a98, _:p8a99, _:p8a100, _:p8a101, _:p8a102, _:p8a103, _:p8a104, _:p8a105, _:p8a106, _:p8a107, _:p8a108, _:p8a109, _:p8a110, _:p8a111, _:p8a112, _:p8a113, _:p8a114, _:p8a115, _:p8a116, _:p8a117, _:p8a118, _:p8a119, _:p8a120, _:p8a121, _:p8a122, _:p8a123, _:p8a124, _:p8a125, _:p8a126, _:p8a127, _:p8a128, _:p8a129, _:p8a130, _:p8a131, _:p8a132, _:p8a133, _:p8a134, _:p8a135, _:p8a136, _:p8a137, _:p8a138, _:p8a139, _:p8a140, _:p8a141, _:p8a142, _:p8a143, _:p8a144, _:p8a145, _:p8a146, _:p8a147, _:p8a148, _:p8a149, _:p8a150, _:p8a151, _:p8a152, _:p8a153, _:p8a154, _:p8a155, _:p8a156, _:p8a157, _:p8a158, _:p8a159, _:p8a160, _:p8a161, _:p8a162, _:p8a163, _:p8a164, _:p8a165, _:p8a166, _:p8a167, _:p8a168, _:p8a169, _:p8a170, _:p8a171, _:p8a172, _:p8a173, _:p8a174, _:p8a175, _:p8a176, _:p8a177 ;
+    bibo:authorList ( _:p8a1 _:p8a2 _:p8a3 _:p8a4 _:p8a5 _:p8a6 _:p8a7 _:p8a8 _:p8a9 _:p8a10 _:p8a11 _:p8a12 _:p8a13 _:p8a14 _:p8a15 _:p8a16 _:p8a17 _:p8a18 _:p8a19 _:p8a20 _:p8a21 _:p8a22 _:p8a23 _:p8a24 _:p8a25 _:p8a26 _:p8a27 _:p8a28 _:p8a29 _:p8a30 _:p8a31 _:p8a32 _:p8a33 _:p8a34 _:p8a35 _:p8a36 _:p8a37 _:p8a38 _:p8a39 _:p8a40 _:p8a41 _:p8a42 _:p8a43 _:p8a44 _:p8a45 _:p8a46 _:p8a47 _:p8a48 _:p8a49 _:p8a50 _:p8a51 _:p8a52 _:p8a53 _:p8a54 _:p8a55 _:p8a56 _:p8a57 _:p8a58 _:p8a59 _:p8a60 _:p8a61 _:p8a62 _:p8a63 _:p8a64 _:p8a65 _:p8a66 _:p8a67 _:p8a68 _:p8a69 _:p8a70 _:p8a71 _:p8a72 _:p8a73 _:p8a74 _:p8a75 _:p8a76 _:p8a77 _:p8a78 _:p8a79 _:p8a80 _:p8a81 _:p8a82 _:p8a83 _:p8a84 _:p8a85 _:p8a86 _:p8a87 _:p8a88 _:p8a89 _:p8a90 _:p8a91 _:p8a92 _:p8a93 _:p8a94 _:p8a95 _:p8a96 _:p8a97 _:p8a98 _:p8a99 _:p8a100 _:p8a101 _:p8a102 _:p8a103 _:p8a104 _:p8a105 _:p8a106 _:p8a107 _:p8a108 _:p8a109 _:p8a110 _:p8a111 _:p8a112 _:p8a113 _:p8a114 _:p8a115 _:p8a116 _:p8a117 _:p8a118 _:p8a119 _:p8a120 _:p8a121 _:p8a122 _:p8a123 _:p8a124 _:p8a125 _:p8a126 _:p8a127 _:p8a128 _:p8a129 _:p8a130 _:p8a131 _:p8a132 _:p8a133 _:p8a134 _:p8a135 _:p8a136 _:p8a137 _:p8a138 _:p8a139 _:p8a140 _:p8a141 _:p8a142 _:p8a143 _:p8a144 _:p8a145 _:p8a146 _:p8a147 _:p8a148 _:p8a149 _:p8a150 _:p8a151 _:p8a152 _:p8a153 _:p8a154 _:p8a155 _:p8a156 _:p8a157 _:p8a158 _:p8a159 _:p8a160 _:p8a161 _:p8a162 _:p8a163 _:p8a164 _:p8a165 _:p8a166 _:p8a167 _:p8a168 _:p8a169 _:p8a170 _:p8a171 _:p8a172 _:p8a173 _:p8a174 _:p8a175 _:p8a176 _:p8a177 ) .
+
+_:p8a1 a foaf:Person ; foaf:name "A. Jian Yang" .
+_:p8a2 a foaf:Person ; foaf:name "An Huang" .
+_:p8a3 a foaf:Person ; foaf:name "Bo Dan" .
+_:p8a4 a foaf:Person ; foaf:name "Chen Mu" .
+_:p8a5 a foaf:Person ; foaf:name "Chengran Yang" .
+_:p8a6 a foaf:Person ; foaf:name "Chuan Shi" .
+_:p8a7 a foaf:Person ; foaf:name "Feng Chang" .
+_:p8a8 a foaf:Person ; foaf:name "Hongxin Li" .
+_:p8a9 a foaf:Person ; foaf:name "Hongyuan Tao" .
+_:p8a10 a foaf:Person ; foaf:name "Jinxing Zhang" .
+_:p8a11 a foaf:Person ; foaf:name "Jujie He" .
+_:p8a12 a foaf:Person ; foaf:name "Kun Wang" .
+_:p8a13 a foaf:Person ; foaf:name "Lin Jing" .
+_:p8a14 a foaf:Person ; foaf:name "Ming Yang" .
+_:p8a15 a foaf:Person ; foaf:name "Qicheng Hu" .
+_:p8a16 a foaf:Person ; foaf:name "Renyuan Li" .
+_:p8a17 a foaf:Person ; foaf:name "Shark Liu" .
+_:p8a18 a foaf:Person ; foaf:name "Shawn Guo" .
+_:p8a19 a foaf:Person ; foaf:name "Shi Qing" .
+_:p8a20 a foaf:Person ; foaf:name "Shi Zhong" .
+_:p8a21 a foaf:Person ; foaf:name "Tianyu Zheng" .
+_:p8a22 a foaf:Person ; foaf:name "Wei Liu" .
+_:p8a23 a foaf:Person ; foaf:name "Wei Zhang" .
+_:p8a24 a foaf:Person ; foaf:name "Wenrui Cai" .
+_:p8a25 a foaf:Person ; foaf:name "Wenxiao Chen" .
+_:p8a26 a foaf:Person ; foaf:name "Xuxing Chen" .
+_:p8a27 a foaf:Person ; foaf:name "Yan Xing" .
+_:p8a28 a foaf:Person ; foaf:name "Yi Xing" .
+_:p8a29 a foaf:Person ; foaf:name "Yifan Luo" .
+_:p8a30 a foaf:Person ; foaf:name "Yiran Xing" .
+_:p8a31 a foaf:Person ; foaf:name "Yizhi Li" .
+_:p8a32 a foaf:Person ; foaf:name "Yongsheng Kang" .
+_:p8a33 a foaf:Person ; foaf:name "Yucheng Ding" .
+_:p8a34 a foaf:Person ; foaf:name "Yue Song" .
+_:p8a35 a foaf:Person ; foaf:name "Yun Qing" .
+_:p8a36 a foaf:Person ; foaf:name "Yunqi Liu" .
+_:p8a37 a foaf:Person ; foaf:name "Zelong Huang" .
+_:p8a38 a foaf:Person ; foaf:name "Zhengmao Ye" .
+_:p8a39 a foaf:Person ; foaf:name "Zhentao Fan" .
+_:p8a40 a foaf:Person ; foaf:name "Zhiteng Li" .
+_:p8a41 a foaf:Person ; foaf:name "Ziling Huang" .
+_:p8a42 a foaf:Person ; foaf:name "Bihong Tang" .
+_:p8a43 a foaf:Person ; foaf:name "Bingli Wang" .
+_:p8a44 a foaf:Person ; foaf:name "Ce Jun" .
+_:p8a45 a foaf:Person ; foaf:name "Changhao Chen" .
+_:p8a46 a foaf:Person ; foaf:name "Chen Hu" .
+_:p8a47 a foaf:Person ; foaf:name "Chen Xiao" .
+_:p8a48 a foaf:Person ; foaf:name "Chi Liu" .
+_:p8a49 a foaf:Person ; foaf:name "Chunjiang Ge" .
+_:p8a50 a foaf:Person ; foaf:name "Danyang Li" .
+_:p8a51 a foaf:Person ; foaf:name "Deyang Kong" .
+_:p8a52 a foaf:Person ; foaf:name "Dian Qi" .
+_:p8a53 a foaf:Person ; foaf:name "Ding Tan" .
+_:p8a54 a foaf:Person ; foaf:name "Evan Yang" .
+_:p8a55 a foaf:Person ; foaf:name "Fanglin Xu" .
+_:p8a56 a foaf:Person ; foaf:name "Fei Bai" .
+_:p8a57 a foaf:Person ; foaf:name "Gang Liu" .
+_:p8a58 a foaf:Person ; foaf:name "Guochang Li" .
+_:p8a59 a foaf:Person ; foaf:name "Hao Tang" .
+_:p8a60 a foaf:Person ; foaf:name "Haoran Feng" .
+_:p8a61 a foaf:Person ; foaf:name "Haowen Wang" .
+_:p8a62 a foaf:Person ; foaf:name "Huahao Hu" .
+_:p8a63 a foaf:Person ; foaf:name "Huanjin Yao" .
+_:p8a64 a foaf:Person ; foaf:name "Huatong Song" .
+_:p8a65 a foaf:Person ; foaf:name "Jia Deng" .
+_:p8a66 a foaf:Person ; foaf:name "Jiajun Wu" .
+_:p8a67 a foaf:Person ; foaf:name "Jialiang Cheng" .
+_:p8a68 a foaf:Person ; foaf:name "Jiayi Liang" .
+_:p8a69 a foaf:Person ; foaf:name "Jiayi Wu" .
+_:p8a70 a foaf:Person ; foaf:name "Jie Deng" .
+_:p8a71 a foaf:Person ; foaf:name "Jiejun Tan" .
+_:p8a72 a foaf:Person ; foaf:name "Jing Yang" .
+_:p8a73 a foaf:Person ; foaf:name "Jingda Xu" .
+_:p8a74 a foaf:Person ; foaf:name "Junhang Cheng" .
+_:p8a75 a foaf:Person ; foaf:name "Junxiao Liu" .
+_:p8a76 a foaf:Person ; foaf:name "Kai Lv" .
+_:p8a77 a foaf:Person ; foaf:name "Kaixiang Pan" .
+_:p8a78 a foaf:Person ; foaf:name "Kecheng Lu" .
+_:p8a79 a foaf:Person ; foaf:name "Kun Zeng" .
+_:p8a80 a foaf:Person ; foaf:name "Kun Zheng" .
+_:p8a81 a foaf:Person ; foaf:name "Kunbo Ding" .
+_:p8a82 a foaf:Person ; foaf:name "Liang Qiu" .
+_:p8a83 a foaf:Person ; foaf:name "Lingyi Sun" .
+_:p8a84 a foaf:Person ; foaf:name "Luan Zhang" .
+_:p8a85 a foaf:Person ; foaf:name "Mengxiao Lv" .
+_:p8a86 a foaf:Person ; foaf:name "Ning Dong" .
+_:p8a87 a foaf:Person ; foaf:name "Pei Wang" .
+_:p8a88 a foaf:Person ; foaf:name "Peng Zhang" .
+_:p8a89 a foaf:Person ; foaf:name "Qingsong Cai" .
+_:p8a90 a foaf:Person ; foaf:name "Qixiang Yin" .
+_:p8a91 a foaf:Person ; foaf:name "Qiyao Wang" .
+_:p8a92 a foaf:Person ; foaf:name "Renbiao Liu" .
+_:p8a93 a foaf:Person ; foaf:name "Renfei Dang" .
+_:p8a94 a foaf:Person ; foaf:name "Ruihang Li" .
+_:p8a95 a foaf:Person ; foaf:name "Ruirui Huang" .
+_:p8a96 a foaf:Person ; foaf:name "Shanhui Yin" .
+_:p8a97 a foaf:Person ; foaf:name "Shen Jian" .
+_:p8a98 a foaf:Person ; foaf:name "Shengjie Fang" .
+_:p8a99 a foaf:Person ; foaf:name "Shikai Li" .
+_:p8a100 a foaf:Person ; foaf:name "Shinan Zhang" .
+_:p8a101 a foaf:Person ; foaf:name "Shiqi Chen" .
+_:p8a102 a foaf:Person ; foaf:name "Shuai Liu" .
+_:p8a103 a foaf:Person ; foaf:name "Shuangqi Li" .
+_:p8a104 a foaf:Person ; foaf:name "Shuo Tang" .
+_:p8a105 a foaf:Person ; foaf:name "Shuqing Deng" .
+_:p8a106 a foaf:Person ; foaf:name "Sijin Hao" .
+_:p8a107 a foaf:Person ; foaf:name "Siwei Wu" .
+_:p8a108 a foaf:Person ; foaf:name "Siyue Wang" .
+_:p8a109 a foaf:Person ; foaf:name "Tao Hai" .
+_:p8a110 a foaf:Person ; foaf:name "Tao Ren" .
+_:p8a111 a foaf:Person ; foaf:name "TingYang Chen" .
+_:p8a112 a foaf:Person ; foaf:name "Wei Shao" .
+_:p8a113 a foaf:Person ; foaf:name "Weicheng Gu" .
+_:p8a114 a foaf:Person ; foaf:name "Weihan Peng" .
+_:p8a115 a foaf:Person ; foaf:name "Wenlong Miao" .
+_:p8a116 a foaf:Person ; foaf:name "Xavier Yu" .
+_:p8a117 a foaf:Person ; foaf:name "Xiangyuan Ji" .
+_:p8a118 a foaf:Person ; foaf:name "Xiaocheng Li" .
+_:p8a119 a foaf:Person ; foaf:name "Xiaodong Huang" .
+_:p8a120 a foaf:Person ; foaf:name "Xiaohan Ge" .
+_:p8a121 a foaf:Person ; foaf:name "Xiaoxiang Shi" .
+_:p8a122 a foaf:Person ; foaf:name "Xiaoyang Zhang" .
+_:p8a123 a foaf:Person ; foaf:name "Xiaoyu Yang" .
+_:p8a124 a foaf:Person ; foaf:name "Xidong Wang" .
+_:p8a125 a foaf:Person ; foaf:name "Xin Li" .
+_:p8a126 a foaf:Person ; foaf:name "Xinyu Tang" .
+_:p8a127 a foaf:Person ; foaf:name "Xiyuan Yang" .
+_:p8a128 a foaf:Person ; foaf:name "Xudong Ma" .
+_:p8a129 a foaf:Person ; foaf:name "Ya Tong" .
+_:p8a130 a foaf:Person ; foaf:name "Yachao Wang" .
+_:p8a131 a foaf:Person ; foaf:name "Yang Tian" .
+_:p8a132 a foaf:Person ; foaf:name "Yaxin Du" .
+_:p8a133 a foaf:Person ; foaf:name "Yeli Ruan" .
+_:p8a134 a foaf:Person ; foaf:name "Yi Wang" .
+_:p8a135 a foaf:Person ; foaf:name "Yi Yu" .
+_:p8a136 a foaf:Person ; foaf:name "Yibin Feng" .
+_:p8a137 a foaf:Person ; foaf:name "Yibo Tan" .
+_:p8a138 a foaf:Person ; foaf:name "Yihang Wang" .
+_:p8a139 a foaf:Person ; foaf:name "Yiming Ju" .
+_:p8a140 a foaf:Person ; foaf:name "Yinda Chen" .
+_:p8a141 a foaf:Person ; foaf:name "Yinda Chen" .
+_:p8a142 a foaf:Person ; foaf:name "Yingjie Du" .
+_:p8a143 a foaf:Person ; foaf:name "Yiwei Liu" .
+_:p8a144 a foaf:Person ; foaf:name "Yizhi Zhou" .
+_:p8a145 a foaf:Person ; foaf:name "Yuan Wei" .
+_:p8a146 a foaf:Person ; foaf:name "Yuli Chen" .
+_:p8a147 a foaf:Person ; foaf:name "Yuqi Zhu" .
+_:p8a148 a foaf:Person ; foaf:name "Yuwen Li" .
+_:p8a149 a foaf:Person ; foaf:name "Yuxi Dong" .
+_:p8a150 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p8a151 a foaf:Person ; foaf:name "Yuyang Song" .
+_:p8a152 a foaf:Person ; foaf:name "Zhange Zhang" .
+_:p8a153 a foaf:Person ; foaf:name "Zhaohan Zhang" .
+_:p8a154 a foaf:Person ; foaf:name "Zhaoyi Li" .
+_:p8a155 a foaf:Person ; foaf:name "Zhen Zhang" .
+_:p8a156 a foaf:Person ; foaf:name "Zhengbo Zhang" .
+_:p8a157 a foaf:Person ; foaf:name "Zhihang Hu" .
+_:p8a158 a foaf:Person ; foaf:name "Zhiwei Yu" .
+_:p8a159 a foaf:Person ; foaf:name "Zhixin Xie" .
+_:p8a160 a foaf:Person ; foaf:name "Zhiyu Chen" .
+_:p8a161 a foaf:Person ; foaf:name "Zhizhao Luo" .
+_:p8a162 a foaf:Person ; foaf:name "Zhongyuan Wu" .
+_:p8a163 a foaf:Person ; foaf:name "Zhou Fang" .
+_:p8a164 a foaf:Person ; foaf:name "Zhu Lin" .
+_:p8a165 a foaf:Person ; foaf:name "Zhuocheng Gong" .
+_:p8a166 a foaf:Person ; foaf:name "Zixi Zhao" .
+_:p8a167 a foaf:Person ; foaf:name "Ziyang Zeng" .
+_:p8a168 a foaf:Person ; foaf:name "Ziyi Wang" .
+_:p8a169 a foaf:Person ; foaf:name "Ziyu Zhao" .
+_:p8a170 a foaf:Person ; foaf:name "Ran Tao" .
+_:p8a171 a foaf:Person ; foaf:name "Mingjie Tang" .
+_:p8a172 a foaf:Person ; foaf:name "Chuan Hao" .
+_:p8a173 a foaf:Person ; foaf:name "Peihao Wu" .
+_:p8a174 a foaf:Person ; foaf:name "Jianzhou Wang" .
+_:p8a175 a foaf:Person ; foaf:name "Nan Jiang" .
+_:p8a176 a foaf:Person ; foaf:name "Yuan Zhi" .
+_:p8a177 a foaf:Person ; foaf:name "Bryan Dai" .
+
+<https://yuxuan.world/citation/papers/liang2026stoploss.html#article> a bibo:Article ;
+    dcterms:identifier "liang2026stoploss" ;
+    dcterms:title "StopLoss: Teaching Agents to Predict Failure and Stop Early" ;
+    foaf:page <https://yuxuan.world/citation/papers/liang2026stoploss.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/liang2026stoploss.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2610.25525" ;
+    dcterms:abstract "Coding agents keep working on runs that will fail verification, and asking a frontier model to watch for this is expensive in its own right. We introduce StopLoss, a small external monitor that learns failure recognition from completed trajectories and their verifier outcomes. The name is inspired by the stop-loss order in finance: StopLoss ends a run early when the run is likely to fail, which saves resources. Final outcomes label earlier local windows, so a fine-tuned language model can score the most recent tool steps in a single forward pass, and a threshold calibrated on successful runs turns that score into an abort decision without changing the executor. Trained on GPT-family SWE-rebench trajectories and evaluated on SWE-bench Verified and a SWE-bench Pro subset with GPT and Claude executors, StopLoss is compared against six general-purpose judges reading identical windows. Outcome supervision lifts failure prediction from near chance to a useful signal at the first check, at one to two orders of magnitude lower cost per check than any tested judge. This translates into savings: relative to completing every task, StopLoss lowers cost per retained solve by 4.5% on Verified while preserving 99% of successful runs, and by up to 31% on the costlier Pro subset, reaching 48% with a Qwen3-8B backbone, and in all four settings its cost per retained solve is below that of every judge policy. Outcome-trained small monitors can make failure recognition cheap enough for early stopping to pay for itself." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/self-evolving-agents.html#concept>, <https://yuxuan.world/citation/topics/post-training-reasoning.html#concept> ;
+    dcterms:creator _:p9a1, _:p9a2, _:p9a3, _:p9a4, _:p9a5, _:p9a6 ;
+    bibo:authorList ( _:p9a1 _:p9a2 _:p9a3 _:p9a4 _:p9a5 _:p9a6 ) .
+
+_:p9a1 a foaf:Person ; foaf:name "Jiarong Liang" .
+_:p9a2 a foaf:Person ; foaf:name "Xueguang Ma" .
+_:p9a3 a foaf:Person ; foaf:name "Dongfu Jiang" .
+_:p9a4 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p9a5 a foaf:Person ; foaf:name "Ping Nie" .
+_:p9a6 a foaf:Person ; foaf:name "Wenhu Chen" .
+
+<https://yuxuan.world/citation/papers/song2026premisecheck.html#article> a bibo:Article ;
+    dcterms:identifier "song2026premisecheck" ;
+    dcterms:title "PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews" ;
+    foaf:page <https://yuxuan.world/citation/papers/song2026premisecheck.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/song2026premisecheck.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2610.21046" ;
+    dcterms:abstract "Peer review is under strain from the growth of submissions, and review comments written by humans or AI can misstate what a paper says. We introduce ReviewFact, a benchmark that labels such factual errors in review comments under one definition across NLP, machine learning, and the natural sciences, and that measures cost and latency alongside accuracy. A frontier LLM checks comments well but must read the whole paper for each check, while cheap decision models, which score whether a statement holds in a text, fall far short on whole comments that mix several implicit assertions. PremiseCheck is a framework that combines the two. An LLM rewrites each comment as explicit premises without reading the paper, and a decision model checks each premise against the paper. When each comment is checked on its own, PremiseCheck reaches accuracy comparable to GPT-5.5 across all three fields at about half its cost, and on NLP reviews at a quarter of its cost and less than half its latency." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/scientific-academic-ai.html#concept>, <https://yuxuan.world/citation/topics/agent-benchmarks.html#concept> ;
+    dcterms:creator _:p10a1, _:p10a2, _:p10a3, _:p10a4, _:p10a5 ;
+    bibo:authorList ( _:p10a1 _:p10a2 _:p10a3 _:p10a4 _:p10a5 ) .
+
+_:p10a1 a foaf:Person ; foaf:name "Dingjie Song" .
+_:p10a2 a foaf:Person ; foaf:name "Zhiling Yan" .
+_:p10a3 a foaf:Person ; foaf:name "Ziqian Zhang" .
+_:p10a4 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p10a5 a foaf:Person ; foaf:name "Lichao Sun" .
+
+<https://yuxuan.world/citation/papers/song2026lev.html#article> a bibo:Article ;
+    dcterms:identifier "song2026lev" ;
+    dcterms:title "LEV: Thinking Fast and Deep with Looped Decision Models" ;
+    foaf:page <https://yuxuan.world/citation/papers/song2026lev.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/song2026lev.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2610.20951" ;
+    dcterms:abstract "Decision models answer typed questions about an input with one probability per option, computed in a single forward pass without generating text. Like the fast System 1 of dual-process theory, they answer at once, but their depth is fixed at training time, so they spend the same computation on easy and hard questions. Models that reason in generated text can think longer, but they pay for every extra step in decoded tokens. We present LEV, a decision model that thinks deeper by rerunning its layers in a loop instead of generating tokens. LEV builds on a language model pretrained as a loop, reads the options after every loop step and trains all steps jointly, so one checkpoint can answer at any depth. On three looped backbones, accuracy rises with depth on the same weights, mostly on hard questions, and a 2.6B LEV goes from 63.2% at depth one to 76.2% at depth four on JevBench. On-demand depth, set per question by a small stopper with a threshold fitted on unlabelled requests, saves 15% to 24% of the computation at a cost of under one accuracy point, level with or slightly above a fixed mix of depths. On a locked test set, the 1.4B and 3B models are 5.4 to 8.8 points more accurate than dense (non-looped) models and cascades of the same latency below 50 ms." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/post-training-reasoning.html#concept> ;
+    dcterms:creator _:p11a1, _:p11a2, _:p11a3, _:p11a4 ;
+    bibo:authorList ( _:p11a1 _:p11a2 _:p11a3 _:p11a4 ) .
+
+_:p11a1 a foaf:Person ; foaf:name "Dingjie Song" .
+_:p11a2 a foaf:Person ; foaf:name "Zhiling Yan" .
+_:p11a3 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p11a4 a foaf:Person ; foaf:name "Lichao Sun" .
+
+<https://yuxuan.world/citation/papers/zhao2026harnessing.html#article> a bibo:Article ;
+    dcterms:identifier "zhao2026harnessing" ;
+    dcterms:title "Harnessing LLMs as Agents: What Does It Cost?" ;
+    foaf:page <https://yuxuan.world/citation/papers/zhao2026harnessing.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/zhao2026harnessing.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2610.02488" ;
+    dcterms:abstract "Language-model agents increasingly rely on harnesses that manage bounded context, persistent memory, tools, verification, and repeated execution, yet existing notions of model capability do not quantify the computational resources these mechanisms consume. We introduce the Language Model Agent Machine (LAM), a resource-bounded abstraction that fixes the underlying semantic model while explicitly charging harness-level resources. We establish four classes of results. Communication: LAM execution is instancewise equivalent to red–blue pebbling under simultaneous call–transfer budgets, transferring classical I/O lower bounds to context–memory traffic. Access: memory interfaces induce asymptotic separations, including a $Θ(n)$ gap between random and non-speculative sequential access on pointer chasing. Recomputation: bit-reversal DAGs require $Θ(n^2/(C+S)+n)$ model calls with context capacity C and persistent-memory capacity S, quantifying when stored intermediate state avoids repeated semantic computation. Reliability: we derive tight stage-local sampling bounds, exact imperfect-verification costs, and a Young–Daly-type checkpoint law with a closed-form optimal verification interval. Controlled and held-out experiments on GPT-6 Astra test communication and reliability predictions, including checkpoint optima, policy selection under programmatic checking, and tradeoffs among call granularity, logical input traffic, and reliability on chained MATH tasks. Together, these results provide a resource theory for the computational cost of language-model agent harnesses." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/self-evolving-agents.html#concept>, <https://yuxuan.world/citation/topics/post-training-reasoning.html#concept> ;
+    dcterms:creator _:p12a1, _:p12a2, _:p12a3, _:p12a4, _:p12a5 ;
+    bibo:authorList ( _:p12a1 _:p12a2 _:p12a3 _:p12a4 _:p12a5 ) .
+
+_:p12a1 a foaf:Person ; foaf:name "Zelin Zhao" .
+_:p12a2 a foaf:Person ; foaf:name "Xinyu Guo" .
+_:p12a3 a foaf:Person ; foaf:name "Jingyuan Zhang" .
+_:p12a4 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p12a5 a foaf:Person ; foaf:name "Yongxin Chen" .
+
+<https://yuxuan.world/citation/papers/jin2026persona.html#article> a bibo:Article ;
+    dcterms:identifier "jin2026persona" ;
+    dcterms:title "Persona Dosing: Calibrated Activation Steering for Graded Trait Control" ;
+    foaf:page <https://yuxuan.world/citation/papers/jin2026persona.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/jin2026persona.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2609.36388" ;
+    dcterms:abstract "An activation-steering coefficient sets intervention strength, but requesting a particular degree of persona expression requires a behavioral scale. We study persona dosing: controlling a language model through a trait description and a requested mean intensity. PersonaDose specializes a shared, description-conditioned FLAS controller on persona responses, then calibrates its flow time against measured trait expression. Training responses are not paired with requested target intensities. Across Llama-3.1-8B, Qwen3-8B, and Gemma-3-4B, PersonaDose raises core-trait expression at the Persona Vectors coherence floor of 75 by 33.2, 18.3, and 17.8 points over contrastive activation addition. Calibration-selected settings retain an expression advantage on held-out questions, although the coherence floor does not hold for every trait there. Across seven trained traits, calibrated requests yield mean targeting errors of 4.7-6.2 points over 14-22 calibration-reachable targets out of 28 per model. These results separate the behavioral range learned by a controller from the accuracy of requests within that range." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/post-training-reasoning.html#concept> ;
+    dcterms:creator _:p13a1, _:p13a2, _:p13a3, _:p13a4, _:p13a5, _:p13a6, _:p13a7 ;
+    bibo:authorList ( _:p13a1 _:p13a2 _:p13a3 _:p13a4 _:p13a5 _:p13a6 _:p13a7 ) .
+
+_:p13a1 a foaf:Person ; foaf:name "Zehao Jin" .
+_:p13a2 a foaf:Person ; foaf:name "Junran Wang" .
+_:p13a3 a foaf:Person ; foaf:name "Ruixuan Deng" .
+_:p13a4 a foaf:Person ; foaf:name "Jiahao Chen" .
+_:p13a5 a foaf:Person ; foaf:name "Jingyuan Zhang" .
+_:p13a6 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p13a7 a foaf:Person ; foaf:name "Xinjie Shen" .
+
+<https://yuxuan.world/citation/papers/du2026rsi.html#article> a bibo:Article ;
+    dcterms:identifier "du2026rsi" ;
+    dcterms:title "RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement" ;
+    foaf:page <https://yuxuan.world/citation/papers/du2026rsi.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/du2026rsi.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2609.35561" ;
+    dcterms:abstract "Recursive self-improvement (RSI) seeks to enable AI systems to participate in improving their own capabilities. A concrete pathway is autonomous model development, where agents iteratively explore post-training strategies to improve a base model. This setting faces two challenges: agents may exploit open-ended experimental actions through hacking, and repeated experimentation may lead to strategy lock-in, where an early direction is refined rather than reconsidered. We introduce RSI-Master, which addresses the two challenges at two levels: regularize step-wise actions, avoiding hacking behaviors, and promote well-structured exploration of research directions, avoiding strategy lock-in. RSI-Master consists of an Experiment OS, which enables regularized experimental actions and maintains persistent, traceable experimental records, and Reviewer-Guided Research Orchestration, which organizes Workers and Reviewers in a dynamically growing research DAG. Workers explore diverse research directions and Reviewers compare evidence across related experiments for subsequent explorations. On PostTrainBench with Qwen3-4B-Base, it averages 54.49 versus 46.53 for the strongest agent baseline, with a 0.0% hacking rate. Scaling to 35B model, RSI-Master surpasses the human-developed Instruct model on LiveCodeBench-v6 (41.21 vs. 37.36) and SciCode, and reaches a nonzero score on HorizonMath, a benchmark of unsolved research problems on which most frontier models score near zero." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/self-evolving-agents.html#concept>, <https://yuxuan.world/citation/topics/post-training-reasoning.html#concept>, <https://yuxuan.world/citation/topics/scientific-academic-ai.html#concept> ;
+    dcterms:creator _:p14a1, _:p14a2, _:p14a3, _:p14a4, _:p14a5, _:p14a6, _:p14a7, _:p14a8, _:p14a9, _:p14a10, _:p14a11, _:p14a12, _:p14a13 ;
+    bibo:authorList ( _:p14a1 _:p14a2 _:p14a3 _:p14a4 _:p14a5 _:p14a6 _:p14a7 _:p14a8 _:p14a9 _:p14a10 _:p14a11 _:p14a12 _:p14a13 ) .
+
+_:p14a1 a foaf:Person ; foaf:name "Yaxin Du" .
+_:p14a2 a foaf:Person ; foaf:name "Xiyuan Yang" .
+_:p14a3 a foaf:Person ; foaf:name "Zhifan Zhou" .
+_:p14a4 a foaf:Person ; foaf:name "Yujie Ge" .
+_:p14a5 a foaf:Person ; foaf:name "Cheng Wang" .
+_:p14a6 a foaf:Person ; foaf:name "Jiajun Wang" .
+_:p14a7 a foaf:Person ; foaf:name "Sijie Chen" .
+_:p14a8 a foaf:Person ; foaf:name "Zehui Liu" .
+_:p14a9 a foaf:Person ; foaf:name "Yuxin Zhang" .
+_:p14a10 a foaf:Person ; foaf:name "Weicheng Gu" .
+_:p14a11 a foaf:Person ; foaf:name "Julian Zhang" .
+_:p14a12 a foaf:Person ; foaf:name "Zixing Lei" .
+_:p14a13 a foaf:Person ; foaf:name "Siheng Chen" .
+
+<https://yuxuan.world/citation/papers/zhang2026self.html#article> a bibo:Article ;
+    dcterms:identifier "zhang2026self" ;
+    dcterms:title "Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization" ;
+    foaf:page <https://yuxuan.world/citation/papers/zhang2026self.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/zhang2026self.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2609.34151" ;
+    dcterms:abstract "Self-evolving agents can continually improve their behavior, while tools define the executable action space through which they interact with the environment. However, exposing the full tool library to model introduces substantial irrelevant context and can impair tool-use decisions. We study tool-space self-evolution, where each recurring task type maintains a persistent tool space which is constructed from accumulated output experience. We identify three limitations of existing methods: (1) output-unaware selection: they rely primarily on tool descriptions or model priors rather than observed tool outputs; (2) statelessness across request: they select tools independently for each request without consolidating prior output experience into persistent task-specific state; (3) inference cost: they repeatedly search, rank, or reason over candidate tools for subsequent requests of the same task. We address these limitations through output-aware tool scoring, persistent task-specific tool spaces, amortized tool selection, and reusable configurations across models. We introduce LOTS (Likelihood-Only Tool Scoring), which evolves an agent's tool space from accumulated output experience while keeping model parameters fixed. After each request, LOTS holds the model's generated answer and estimates each tool's contribution by measuring how much the answer likelihood changes when its observed output is removed. These contributions are aggregated within each recurring task to rank tools and update its persistent space. Across three benchmarks, LOTS improves task performance while substantially reducing tool context. More importantly, sequential experiments demonstrate that task-specific spaces persist and continue to improve over time, while cross-model experiments show that learned configurations transfer across different models." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/self-evolving-agents.html#concept>, <https://yuxuan.world/citation/topics/retrieval-memory-data.html#concept> ;
+    dcterms:creator _:p15a1, _:p15a2, _:p15a3, _:p15a4, _:p15a5, _:p15a6, _:p15a7 ;
+    bibo:authorList ( _:p15a1 _:p15a2 _:p15a3 _:p15a4 _:p15a5 _:p15a6 _:p15a7 ) .
+
+_:p15a1 a foaf:Person ; foaf:name "Xuanqi Zhang" .
+_:p15a2 a foaf:Person ; foaf:name "Ruinan Jin" .
+_:p15a3 a foaf:Person ; foaf:name "Running Yang" .
+_:p15a4 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p15a5 a foaf:Person ; foaf:name "Minghui Chen" .
+_:p15a6 a foaf:Person ; foaf:name "Wenlong Deng" .
+_:p15a7 a foaf:Person ; foaf:name "Xiaoxiao Li" .
+
+<https://yuxuan.world/citation/papers/wu2026modularrsi.html#article> a bibo:Article ;
+    dcterms:identifier "wu2026modularrsi" ;
+    dcterms:title "ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement" ;
+    foaf:page <https://yuxuan.world/citation/papers/wu2026modularrsi.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/wu2026modularrsi.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2609.14857" ;
+    dcterms:abstract "Recent work extends recursive self-improvement (RSI) to agent harnesses for long-horizon coding and terminal tasks, enabling agents to improve execution mechanisms from experience. However, generalizable harness RSI remains challenging. First, evolving harnesses on evaluation benchmarks or their subsets makes it difficult to distinguish reusable improvements from benchmark-specific adaptation. Second, single-trajectory updates can conflate systematic harness deficiencies with instance-specific reasoning and solution details, producing modifications that transfer poorly to unseen tasks. Third, localizing recurring behavioral deficiencies within monolithic harnesses is difficult, while whole-harness optimization can entangle unrelated mechanisms and complicate attribution and validation. We propose ModularRSI, a benchmark-disjoint, contrastive, and modular framework for generalizable harness evolution. ModularRSI contrasts successful and failed trajectories for the same task and aggregates evidence across tasks to identify recurring behavioral deficiencies. It decomposes the evolvable harness into five functional modules: Agent Loop, Tool Use, Observation Management, Context Management, and Task Completion Detection. Each module evolves independently within a restricted modification scope, followed by an integration stage that combines the evolved modules into a unified harness and resolves potential conflicts. To support benchmark-disjoint evolution, we curate 2,000 executable evolution tasks from external sources that are disjoint from downstream evaluation benchmarks. Experiments on TB2.0 and SWE-Bench Verified show consistent improvements on unseen in-domain and cross-domain tasks, with the evolved harness also transferring across different foundation models." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/self-evolving-agents.html#concept> ;
+    dcterms:creator _:p16a1, _:p16a2, _:p16a3, _:p16a4, _:p16a5, _:p16a6, _:p16a7, _:p16a8, _:p16a9, _:p16a10, _:p16a11, _:p16a12, _:p16a13, _:p16a14, _:p16a15 ;
+    bibo:authorList ( _:p16a1 _:p16a2 _:p16a3 _:p16a4 _:p16a5 _:p16a6 _:p16a7 _:p16a8 _:p16a9 _:p16a10 _:p16a11 _:p16a12 _:p16a13 _:p16a14 _:p16a15 ) .
+
+_:p16a1 a foaf:Person ; foaf:name "Siwei Wu" .
+_:p16a2 a foaf:Person ; foaf:name "Jincheng Ren" .
+_:p16a3 a foaf:Person ; foaf:name "Yizhi Li" .
+_:p16a4 a foaf:Person ; foaf:name "Haau-Sing Li" .
+_:p16a5 a foaf:Person ; foaf:name "Chengran Yang" .
+_:p16a6 a foaf:Person ; foaf:name "Xudong Ma" .
+_:p16a7 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p16a8 a foaf:Person ; foaf:name "Weicheng Gu" .
+_:p16a9 a foaf:Person ; foaf:name "Jian Yang" .
+_:p16a10 a foaf:Person ; foaf:name "Riza Batista-Navarro" .
+_:p16a11 a foaf:Person ; foaf:name "Chuanyi Zhang" .
+_:p16a12 a foaf:Person ; foaf:name "Xianglong Liu" .
+_:p16a13 a foaf:Person ; foaf:name "Ming Zhou" .
+_:p16a14 a foaf:Person ; foaf:name "Bryan Dai" .
+_:p16a15 a foaf:Person ; foaf:name "Chenghua Lin" .
+
+<https://yuxuan.world/citation/papers/peng2026xdailybench.html#article> a bibo:Article ;
+    dcterms:identifier "peng2026xdailybench" ;
+    dcterms:title "xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems" ;
+    foaf:page <https://yuxuan.world/citation/papers/peng2026xdailybench.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/peng2026xdailybench.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2609.07784" ;
+    dcterms:abstract "Large language models (LLMs) are increasingly used for everyday assistance, yet existing benchmarks only partially reflect the requests users naturally make in practice. Real-world requests are often open-ended, casually specified, and context-dependent, requiring models not only to follow explicit instructions but also to infer unstated needs from user background and situational context. We introduce xDailyBench, a benchmark of 248 carefully curated tasks spanning 51 scenarios across personal life, white-collar work, learning and research, and cross-domain activities. The tasks are grounded in requests that users have actually completed or genuinely intended to accomplish with AI, and are evaluated with fine-grained binary rubrics covering both explicit and implicit requirements. We evaluate 11 frontier models under standardized agentic settings. The best models achieve a task-level score of 75.6%, while all models perform substantially worse on implicit than explicit requirements, with gaps no less than 9 percentage points. These results reveal implicit requirement inference as a persistent bottleneck for reliably satisfying real-world everyday user needs." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/agent-benchmarks.html#concept> ;
+    dcterms:creator _:p17a1, _:p17a2, _:p17a3, _:p17a4, _:p17a5, _:p17a6, _:p17a7, _:p17a8, _:p17a9, _:p17a10, _:p17a11, _:p17a12, _:p17a13, _:p17a14, _:p17a15, _:p17a16, _:p17a17, _:p17a18, _:p17a19, _:p17a20, _:p17a21, _:p17a22, _:p17a23, _:p17a24, _:p17a25, _:p17a26, _:p17a27, _:p17a28, _:p17a29, _:p17a30, _:p17a31, _:p17a32, _:p17a33, _:p17a34 ;
+    bibo:authorList ( _:p17a1 _:p17a2 _:p17a3 _:p17a4 _:p17a5 _:p17a6 _:p17a7 _:p17a8 _:p17a9 _:p17a10 _:p17a11 _:p17a12 _:p17a13 _:p17a14 _:p17a15 _:p17a16 _:p17a17 _:p17a18 _:p17a19 _:p17a20 _:p17a21 _:p17a22 _:p17a23 _:p17a24 _:p17a25 _:p17a26 _:p17a27 _:p17a28 _:p17a29 _:p17a30 _:p17a31 _:p17a32 _:p17a33 _:p17a34 ) .
+
+_:p17a1 a foaf:Person ; foaf:name "Yongchang Peng" .
+_:p17a2 a foaf:Person ; foaf:name "Qingshui Gu" .
+_:p17a3 a foaf:Person ; foaf:name "Liya Zhu" .
+_:p17a4 a foaf:Person ; foaf:name "Ge Zhang" .
+_:p17a5 a foaf:Person ; foaf:name "Duo Wang" .
+_:p17a6 a foaf:Person ; foaf:name "Haodong Wang" .
+_:p17a7 a foaf:Person ; foaf:name "Jingzhe Ding" .
+_:p17a8 a foaf:Person ; foaf:name "Tianhao Yu" .
+_:p17a9 a foaf:Person ; foaf:name "Letian Gao" .
+_:p17a10 a foaf:Person ; foaf:name "Yongjie Zhong" .
+_:p17a11 a foaf:Person ; foaf:name "Chaoxin Li" .
+_:p17a12 a foaf:Person ; foaf:name "Zixin Su" .
+_:p17a13 a foaf:Person ; foaf:name "Jinchao Tao" .
+_:p17a14 a foaf:Person ; foaf:name "Xingyu Ma" .
+_:p17a15 a foaf:Person ; foaf:name "Xin'ao Guo" .
+_:p17a16 a foaf:Person ; foaf:name "Feng Tian" .
+_:p17a17 a foaf:Person ; foaf:name "Shiyuan Dong" .
+_:p17a18 a foaf:Person ; foaf:name "Xiaoyan He" .
+_:p17a19 a foaf:Person ; foaf:name "Sen Liu" .
+_:p17a20 a foaf:Person ; foaf:name "Xin Chen" .
+_:p17a21 a foaf:Person ; foaf:name "Jiajun Li" .
+_:p17a22 a foaf:Person ; foaf:name "Zejia Zhang" .
+_:p17a23 a foaf:Person ; foaf:name "Xi Lin" .
+_:p17a24 a foaf:Person ; foaf:name "Wen Zhang" .
+_:p17a25 a foaf:Person ; foaf:name "Yi Zhu" .
+_:p17a26 a foaf:Person ; foaf:name "Duju Zeng" .
+_:p17a27 a foaf:Person ; foaf:name "Xiang Gao" .
+_:p17a28 a foaf:Person ; foaf:name "Yunyang Wang" .
+_:p17a29 a foaf:Person ; foaf:name "Jiahao Wang" .
+_:p17a30 a foaf:Person ; foaf:name "Yujia Qin" .
+_:p17a31 a foaf:Person ; foaf:name "Jiaheng Liu" .
+_:p17a32 a foaf:Person ; foaf:name "Shen Yan" .
+_:p17a33 a foaf:Person ; foaf:name "Xiaolong Chang" .
+_:p17a34 a foaf:Person ; foaf:name "Wenhao Huang" .
+
+<https://yuxuan.world/citation/papers/wu2026harnessdev.html#article> a bibo:Article ;
+    dcterms:identifier "wu2026harnessdev" ;
+    dcterms:title "HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?" ;
+    foaf:page <https://yuxuan.world/citation/papers/wu2026harnessdev.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/wu2026harnessdev.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2609.01437" ;
+    dcterms:abstract "As agents move from research prototypes to deployed tools, their capability increasingly depends on model-external execution infrastructure, commonly termed the agent harness. Changing this harness while holding model weights fixed can substantially alter task performance. Current agent evaluations typically report downstream performance under a chosen harness, leaving a model's ability to develop the harness itself comparatively underexplored. We introduce HarnessDev, a benchmark that shifts the unit of evaluation from task outputs to runnable infrastructure. HarnessDev covers two stages. In Creation, the agent starts from a minimal seed and a small number of cases, then builds a complete execution system. In Evolution, it starts from its own created harness and iteratively revises it using downstream execution feedback, with the goal of improving benchmark performance. We then evaluate each constructed harness on capability (task success on held-out benchmarks) and efficiency (execution-token cost). The reported Creation results cover six creator LLMs, four domains, and five downstream benchmarks totaling 2,207 unique downstream instances, with hidden evaluation tasks withheld from development. We find that generated harnesses remain substantially behind mature human-engineered references on code and on search and research, while matching or exceeding the selected references on writing and machine-learning experimentation, with large variation in execution cost. Evolution produces some performance gains, but they are unstable and transfer only partially to held-out tasks. Experiments with a fixed runtime model further show that the gains depend strongly on the model executing the harness, indicating limited transfer across models." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/agent-benchmarks.html#concept>, <https://yuxuan.world/citation/topics/self-evolving-agents.html#concept> ;
+    dcterms:creator _:p18a1, _:p18a2, _:p18a3, _:p18a4, _:p18a5, _:p18a6, _:p18a7, _:p18a8, _:p18a9, _:p18a10, _:p18a11, _:p18a12, _:p18a13, _:p18a14, _:p18a15, _:p18a16, _:p18a17, _:p18a18, _:p18a19 ;
+    bibo:authorList ( _:p18a1 _:p18a2 _:p18a3 _:p18a4 _:p18a5 _:p18a6 _:p18a7 _:p18a8 _:p18a9 _:p18a10 _:p18a11 _:p18a12 _:p18a13 _:p18a14 _:p18a15 _:p18a16 _:p18a17 _:p18a18 _:p18a19 ) .
+
+_:p18a1 a foaf:Person ; foaf:name "Yuhao Wu" .
+_:p18a2 a foaf:Person ; foaf:name "Jingyuan Zhang" .
+_:p18a3 a foaf:Person ; foaf:name "Jiajun Shi" .
+_:p18a4 a foaf:Person ; foaf:name "Xinping Lei" .
+_:p18a5 a foaf:Person ; foaf:name "Qingshui Gu" .
+_:p18a6 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p18a7 a foaf:Person ; foaf:name "Zexuan Wang" .
+_:p18a8 a foaf:Person ; foaf:name "Chen He" .
+_:p18a9 a foaf:Person ; foaf:name "Chen Huang" .
+_:p18a10 a foaf:Person ; foaf:name "Maojia Song" .
+_:p18a11 a foaf:Person ; foaf:name "Zhiyuan Zeng" .
+_:p18a12 a foaf:Person ; foaf:name "Shaowen Wang" .
+_:p18a13 a foaf:Person ; foaf:name "Jinkai Liu" .
+_:p18a14 a foaf:Person ; foaf:name "Yunfeng Shi" .
+_:p18a15 a foaf:Person ; foaf:name "Jiaheng Liu" .
+_:p18a16 a foaf:Person ; foaf:name "Shen Yan" .
+_:p18a17 a foaf:Person ; foaf:name "Wenhao Huang" .
+_:p18a18 a foaf:Person ; foaf:name "Ge Zhang" .
+_:p18a19 a foaf:Person ; foaf:name "Wenxuan Zhang" .
+
+<https://yuxuan.world/citation/papers/song2026dr.html#article> a bibo:Article ;
+    dcterms:identifier "song2026dr" ;
+    dcterms:title "Dr. Claw: An AI Scientist Workspace for Vibe Research" ;
+    foaf:page <https://yuxuan.world/citation/papers/song2026dr.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/song2026dr.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.18653/2026.emnlp-demos.82" ;
+    dcterms:abstract "Command-line coding agents (e.g., Claude Code, Gemini CLI) can already read and write files and sustain long sessions, yet end-to-end research still fragments across chat tools, IDEs, terminals, and writing environments, and the decisions that make it auditable are rarely preserved. We present Dr. Claw, an open-source workspace that wraps existing coding-agent executors in a controllable and auditable human-in-the-loop workflow rather than introducing another autonomous agent. Persistent state objects, a reusable skill library, and multi-executor coordination link human decisions to AI execution, turning planning, execution, and writing into one traceable, recoverable loop. We demonstrate Dr. Claw through an interactive three-view scenario and a failure-recovery walkthrough, and evaluate it against a bare command-line agent sharing the same backend executor, so the comparison contrasts the whole orchestration layer (task graph, state objects, and skill library) with the agent it wraps. Holding the executor fixed, Dr. Claw scores higher on research completeness while persisting an auditable, recoverable process trail. Demo access: repository https://github.com/OpenLAIR/dr-claw, released under AGPL-3.0 with GPL-3.0 upstream components." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/scientific-academic-ai.html#concept>, <https://yuxuan.world/citation/topics/self-evolving-agents.html#concept> ;
+    dcterms:creator _:p19a1, _:p19a2, _:p19a3, _:p19a4, _:p19a5, _:p19a6, _:p19a7, _:p19a8, _:p19a9, _:p19a10, _:p19a11, _:p19a12, _:p19a13 ;
+    bibo:authorList ( _:p19a1 _:p19a2 _:p19a3 _:p19a4 _:p19a5 _:p19a6 _:p19a7 _:p19a8 _:p19a9 _:p19a10 _:p19a11 _:p19a12 _:p19a13 ) .
+
+_:p19a1 a foaf:Person ; foaf:name "Dingjie Song" .
+_:p19a2 a foaf:Person ; foaf:name "Hanrong Zhang" .
+_:p19a3 a foaf:Person ; foaf:name "Dawei Liu" .
+_:p19a4 a foaf:Person ; foaf:name "Yixin Liu" .
+_:p19a5 a foaf:Person ; foaf:name "Zongxia Li" .
+_:p19a6 a foaf:Person ; foaf:name "Zhengqing Yuan" .
+_:p19a7 a foaf:Person ; foaf:name "Siqi Zhang" .
+_:p19a8 a foaf:Person ; foaf:name "Henry Peng Zou" .
+_:p19a9 a foaf:Person ; foaf:name "Zhiling Yan" .
+_:p19a10 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p19a11 a foaf:Person ; foaf:name "Yanfang Ye" .
+_:p19a12 a foaf:Person ; foaf:name "Philip S. Yu" .
+_:p19a13 a foaf:Person ; foaf:name "Lichao Sun" .
+
+<https://yuxuan.world/citation/papers/wu2026aspire.html#article> a bibo:Article ;
+    dcterms:identifier "wu2026aspire" ;
+    dcterms:title "Aspire: Can Models Self-Evolve from Vague Goals?" ;
+    foaf:page <https://yuxuan.world/citation/papers/wu2026aspire.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/wu2026aspire.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2608.31111" ;
+    dcterms:abstract "Many important forms of human learning begin with a vague goal, such as \"become a better physicist\" or \"improve at research.\" Learners must interpret the goal, identify capability gaps, decide how to learn, and determine whether they have actually improved. In contrast, existing work on LLM self-evolution typically begins with tasks and evaluation metrics specified by humans, reducing self-evolution to optimizing an explicit objective rather than deciding what and how to learn. We introduce ASPIRE, a benchmark for vague-goal-driven self-evolution. ASPIRE provides only a natural-language capability goal while downstream evaluation tasks remain hidden. The agent must operationalize the goal by choosing data and update methods, constructing training and validation signals, and deciding when to evaluate. ASPIRE supports both model-weight and agent-harness evolution in a unified interactive environment and evaluates the resulting systems on a hidden, expert-authored set of 520 items spanning six goals. Our experiments show that vague goals redirect search effort toward goal interpretation. Current agents routinely complete training and harness-editing loops, but weight-level gains remain sparse and unstable, and the strongest evolved harness remains below the engineered Qwen-Agent reference. Agents often train on mismatched data and trust narrow self-evaluations, so local gains fail to transfer to hidden evaluation and continued search and training can erase earlier improvements." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/agent-benchmarks.html#concept>, <https://yuxuan.world/citation/topics/self-evolving-agents.html#concept> ;
+    dcterms:creator _:p20a1, _:p20a2, _:p20a3, _:p20a4, _:p20a5, _:p20a6, _:p20a7, _:p20a8, _:p20a9, _:p20a10, _:p20a11, _:p20a12, _:p20a13, _:p20a14, _:p20a15, _:p20a16, _:p20a17, _:p20a18, _:p20a19, _:p20a20, _:p20a21 ;
+    bibo:authorList ( _:p20a1 _:p20a2 _:p20a3 _:p20a4 _:p20a5 _:p20a6 _:p20a7 _:p20a8 _:p20a9 _:p20a10 _:p20a11 _:p20a12 _:p20a13 _:p20a14 _:p20a15 _:p20a16 _:p20a17 _:p20a18 _:p20a19 _:p20a20 _:p20a21 ) .
+
+_:p20a1 a foaf:Person ; foaf:name "Yuhao Wu" .
+_:p20a2 a foaf:Person ; foaf:name "Jingyuan Zhang" .
+_:p20a3 a foaf:Person ; foaf:name "Jiajun Shi" .
+_:p20a4 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p20a5 a foaf:Person ; foaf:name "Xinping Lei" .
+_:p20a6 a foaf:Person ; foaf:name "Junting Zhou" .
+_:p20a7 a foaf:Person ; foaf:name "Zexuan Wang" .
+_:p20a8 a foaf:Person ; foaf:name "Yuchen Wu" .
+_:p20a9 a foaf:Person ; foaf:name "Huan Zhou" .
+_:p20a10 a foaf:Person ; foaf:name "Duo Wang" .
+_:p20a11 a foaf:Person ; foaf:name "Yinzhu Piao" .
+_:p20a12 a foaf:Person ; foaf:name "Yongchang Peng" .
+_:p20a13 a foaf:Person ; foaf:name "Yunfeng Shi" .
+_:p20a14 a foaf:Person ; foaf:name "Jin Chen" .
+_:p20a15 a foaf:Person ; foaf:name "Zuo Wang" .
+_:p20a16 a foaf:Person ; foaf:name "Jinkai Liu" .
+_:p20a17 a foaf:Person ; foaf:name "Jiaheng Liu" .
+_:p20a18 a foaf:Person ; foaf:name "Wenxuan Zhang" .
+_:p20a19 a foaf:Person ; foaf:name "Shen Yan" .
+_:p20a20 a foaf:Person ; foaf:name "Wenhao Huang" .
+_:p20a21 a foaf:Person ; foaf:name "Ge Zhang" .
+
+<https://yuxuan.world/citation/papers/shi2026s3gym.html#article> a bibo:Article ;
+    dcterms:identifier "shi2026s3gym" ;
+    dcterms:title "S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?" ;
+    foaf:page <https://yuxuan.world/citation/papers/shi2026s3gym.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/shi2026s3gym.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2608.31100" ;
+    dcterms:abstract "Large language models (LLMs) increasingly interact with external environments and accumulate substantial behavioral experience, yet existing agent benchmarks largely evaluate them as fixed policies. It therefore remains unclear whether an agent can actively test its behavior, judge the resulting experience, and use that experience to improve future decisions. We introduce S3Gym, an interactive benchmark for evaluating LLM self-improvement through three coupled capabilities: Self-Testing, Self-Judging, and Self-Improvement. S3Gym separates permissive exploration from strict held-out evaluation and instantiates this protocol in seven text-based games with executable environment verifiers. We evaluate three pathways for incorporating interaction experience: direct History ICL, score-conditioned Summary Memory, and parameter Training. Our experiments reveal that self-improvement is neither automatic nor uniform. Context-level experience improves performance for several model–game pairs, but the most effective pathway depends strongly on the task structure: summaries are beneficial when experience can be compressed into reusable strategic rules, yet often underperform raw history when success depends on precise, state-contingent information. Parameter training produces substantial gains on some tasks, but also exhibits unstable improvement and severe negative transfer on others. These findings show that recognizing successful actions is insufficient; agents must also transform feedback into executable and transferable policies. S3Gym provides a unified framework for diagnosing this process and identifying the bottlenecks that prevent agents from translating interaction experience into reliable self-improvement." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/agent-benchmarks.html#concept>, <https://yuxuan.world/citation/topics/self-evolving-agents.html#concept> ;
+    dcterms:creator _:p21a1, _:p21a2, _:p21a3, _:p21a4, _:p21a5, _:p21a6, _:p21a7, _:p21a8, _:p21a9, _:p21a10, _:p21a11, _:p21a12, _:p21a13, _:p21a14, _:p21a15, _:p21a16, _:p21a17, _:p21a18, _:p21a19, _:p21a20, _:p21a21 ;
+    bibo:authorList ( _:p21a1 _:p21a2 _:p21a3 _:p21a4 _:p21a5 _:p21a6 _:p21a7 _:p21a8 _:p21a9 _:p21a10 _:p21a11 _:p21a12 _:p21a13 _:p21a14 _:p21a15 _:p21a16 _:p21a17 _:p21a18 _:p21a19 _:p21a20 _:p21a21 ) .
+
+_:p21a1 a foaf:Person ; foaf:name "Jiajun Shi" .
+_:p21a2 a foaf:Person ; foaf:name "Siyuan Tao" .
+_:p21a3 a foaf:Person ; foaf:name "Yuhao Wu" .
+_:p21a4 a foaf:Person ; foaf:name "Zexuan Wang" .
+_:p21a5 a foaf:Person ; foaf:name "Jingyuan Zhang" .
+_:p21a6 a foaf:Person ; foaf:name "Jiaheng Liu" .
+_:p21a7 a foaf:Person ; foaf:name "Xinping Lei" .
+_:p21a8 a foaf:Person ; foaf:name "Xinrong Zhang" .
+_:p21a9 a foaf:Person ; foaf:name "Siyuan Fang" .
+_:p21a10 a foaf:Person ; foaf:name "Zhewen Tan" .
+_:p21a11 a foaf:Person ; foaf:name "Tianle Cai" .
+_:p21a12 a foaf:Person ; foaf:name "Junhao Fang" .
+_:p21a13 a foaf:Person ; foaf:name "Jiameng Huang" .
+_:p21a14 a foaf:Person ; foaf:name "Yueyang Wang" .
+_:p21a15 a foaf:Person ; foaf:name "Jinkai Liu" .
+_:p21a16 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p21a17 a foaf:Person ; foaf:name "Jian Yang" .
+_:p21a18 a foaf:Person ; foaf:name "Zhoujun Li" .
+_:p21a19 a foaf:Person ; foaf:name "Shen Yan" .
+_:p21a20 a foaf:Person ; foaf:name "Wenhao Huang" .
+_:p21a21 a foaf:Person ; foaf:name "Ge Zhang" .
+
+<https://yuxuan.world/citation/papers/wu2026webworld.html#article> a bibo:Article ;
+    dcterms:identifier "wu2026webworld" ;
+    dcterms:title "WebWorld: The Browser as a World Model for Self-Improving Web Code" ;
+    foaf:page <https://yuxuan.world/citation/papers/wu2026webworld.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/wu2026webworld.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.18653/2026.emnlp-main.612" ;
+    dcterms:abstract "VLM-driven self-improvement of web code has a structural flaw: the model that proposes the repair is the model that judges it, and visual plausibility under that judge is a poor proxy for whether the page actually works. What the loop is missing is a counterparty the VLM cannot fool, and the browser already is that counterparty: a deterministic, executable simulator of how an HTML artifact behaves under user actions, and in everything but name a world model for web code. We present WebWorld, the interface that lets a VLM prior interact with this browser-as-world-model autonomously and decides which interactions become supervision. Each round, the VLM emits a critique that the planner compiles into a typed interaction contract; the browser re-executes the candidate and issues an acceptance certificate only when both target progress and preservation of every previously verified capability hold; certified transitions accumulate as a quality ratchet that is the only thing the SFT export ever sees. Under matched training, WebWorld-27B improves Raw-27B by 5.3 points on HTMLBench-400 and 14.9 points on MiniAppBench-Val, and reaches the level of strong frontier systems such as Kimi-K2.6 and GPT-5.4 on interactive HTML generation. Equal-size ablations show that browser-backed admission carries the gain: without the certificate, the matched 9B lift nearly disappears." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/gui-web-agents.html#concept>, <https://yuxuan.world/citation/topics/self-evolving-agents.html#concept>, <https://yuxuan.world/citation/topics/post-training-reasoning.html#concept> ;
+    dcterms:creator _:p22a1, _:p22a2, _:p22a3, _:p22a4, _:p22a5, _:p22a6, _:p22a7, _:p22a8, _:p22a9, _:p22a10 ;
+    bibo:authorList ( _:p22a1 _:p22a2 _:p22a3 _:p22a4 _:p22a5 _:p22a6 _:p22a7 _:p22a8 _:p22a9 _:p22a10 ) .
+
+_:p22a1 a foaf:Person ; foaf:name "Jiajun Wu" .
+_:p22a2 a foaf:Person ; foaf:name "Jian Yang" .
+_:p22a3 a foaf:Person ; foaf:name "Yaxin Du" .
+_:p22a4 a foaf:Person ; foaf:name "Wei Zhang" .
+_:p22a5 a foaf:Person ; foaf:name "Haowen Wang" .
+_:p22a6 a foaf:Person ; foaf:name "Junhang Cheng" .
+_:p22a7 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p22a8 a foaf:Person ; foaf:name "Tuney Zheng" .
+_:p22a9 a foaf:Person ; foaf:name "Xianglong Liu" .
+_:p22a10 a foaf:Person ; foaf:name "Ming Zhou" .
+
+<https://yuxuan.world/citation/papers/he2026vgi.html#article> a bibo:Article ;
+    dcterms:identifier "he2026vgi" ;
+    dcterms:title "VGI-Bench: Probing Visual Intelligence in Video Generation Models" ;
+    foaf:page <https://yuxuan.world/citation/papers/he2026vgi.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/he2026vgi.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.18653/2026.emnlp-main.1770" ;
+    dcterms:abstract "Recent studies suggest that video generation models can exhibit certain forms of zero-shot visual reasoning through generated frames. Yet reliable evaluation remains challenging: benchmarks should adopt inputs aligned with the visual priors of current video models, require valid evolving processes rather than only plausible final states, and calibrate task difficulty to remain challenging yet partly feasible. To this end, we introduce VGI-bench, containing 27 tasks and 810 instances, organized by a two-level taxonomy of task domains and skill tags for fine-grained evaluation of visual reasoning capabilities of video generation models. Our evaluations show that current generative systems can solve a subset of visually grounded reasoning tasks, but remain far from reliable, with even the strongest model, Seedance 2.0, achieving only 51.0% under our evaluation criteria. Our analysis further explore the output failure modes, input condition sensitivity, performance transfer boundary from synthetic fine-tuning, and internal denoising perspective revealing limited self-correction, where later steps mainly refine early hypotheses rather than correct reasoning errors. We hope VGI-bench will help stimulate the development of next-generation video generation models. Website: https://hexuan21.github.io/VGI-Bench/" ;
+    dcterms:subject <https://yuxuan.world/citation/topics/agent-benchmarks.html#concept>, <https://yuxuan.world/citation/topics/multimodal-video-image.html#concept> ;
+    dcterms:creator _:p23a1, _:p23a2, _:p23a3, _:p23a4, _:p23a5, _:p23a6, _:p23a7, _:p23a8, _:p23a9, _:p23a10, _:p23a11, _:p23a12, _:p23a13, _:p23a14, _:p23a15, _:p23a16, _:p23a17, _:p23a18, _:p23a19, _:p23a20, _:p23a21, _:p23a22, _:p23a23 ;
+    bibo:authorList ( _:p23a1 _:p23a2 _:p23a3 _:p23a4 _:p23a5 _:p23a6 _:p23a7 _:p23a8 _:p23a9 _:p23a10 _:p23a11 _:p23a12 _:p23a13 _:p23a14 _:p23a15 _:p23a16 _:p23a17 _:p23a18 _:p23a19 _:p23a20 _:p23a21 _:p23a22 _:p23a23 ) .
+
+_:p23a1 a foaf:Person ; foaf:name "Xuan He" .
+_:p23a2 a foaf:Person ; foaf:name "Cong Wei" .
+_:p23a3 a foaf:Person ; foaf:name "Yuhao Cheng" .
+_:p23a4 a foaf:Person ; foaf:name "Linrui Ma" .
+_:p23a5 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p23a6 a foaf:Person ; foaf:name "Zuojun Li" .
+_:p23a7 a foaf:Person ; foaf:name "Yuhao Wen" .
+_:p23a8 a foaf:Person ; foaf:name "Jize Jiang" .
+_:p23a9 a foaf:Person ; foaf:name "Zeyi Liu" .
+_:p23a10 a foaf:Person ; foaf:name "Yuren Hao" .
+_:p23a11 a foaf:Person ; foaf:name "Songcheng Cai" .
+_:p23a12 a foaf:Person ; foaf:name "Keming Wu" .
+_:p23a13 a foaf:Person ; foaf:name "Penghui Du" .
+_:p23a14 a foaf:Person ; foaf:name "Kai Zou" .
+_:p23a15 a foaf:Person ; foaf:name "Rui Yang" .
+_:p23a16 a foaf:Person ; foaf:name "Chenkai Sun" .
+_:p23a17 a foaf:Person ; foaf:name "Ke Yang" .
+_:p23a18 a foaf:Person ; foaf:name "Ping Nie" .
+_:p23a19 a foaf:Person ; foaf:name "Kelsey R Allen" .
+_:p23a20 a foaf:Person ; foaf:name "Chenglong Wang" .
+_:p23a21 a foaf:Person ; foaf:name "Michel Galley" .
+_:p23a22 a foaf:Person ; foaf:name "Jianfeng Gao" .
+_:p23a23 a foaf:Person ; foaf:name "ChengXiang Zhai" .
+
+<https://yuxuan.world/citation/papers/zhu2026startupbench.html#article> a bibo:Article ;
+    dcterms:identifier "zhu2026startupbench" ;
+    dcterms:title "StartupBench: Benchmarking General-Purpose Agents on Market-Validated End-to-End Workflows" ;
+    foaf:page <https://yuxuan.world/citation/papers/zhu2026startupbench.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/zhu2026startupbench.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2608.17800" ;
+    dcterms:abstract "Recent advances in Large Language Models(LLMs) and agents have substantially improved the ability of AI systems to execute complex tasks. Yet existing benchmarks largely rely on researcher-selected tasks, leaving uncertain whether such progress extends to the work that real-world users actually demand from AI systems. We introduce StartupBench, an E2E agent benchmark grounded in market-validated AI startup products. Rather than defining tasks from pre-defined assumptions about useful agent capabilities, we systematically study AI products with demonstrated adoption, together with their product workflows and users, to identify real-world tasks for which AI has established practical demand across diverse professional domains. We translate these workflows into complete deliverable-oriented tasks and evaluate them with fine-grained rubrics capturing their complex requirements. Across representative models evaluated under a unified agent harness, even the strongest model successfully completes only approximately 30% of StartupBench, despite making substantial partial progress on many tasks. Further analysis identifies aspects like complex instruction following and domain-specific expertise as major sources of failure. Our results reveal that many market-validated workflows remain beyond the reliable capabilities of current general-purpose agents, establishing StartupBench as an empirical measure of progress toward E2E completions of real-world user tasks." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/agent-benchmarks.html#concept> ;
+    dcterms:creator _:p24a1, _:p24a2, _:p24a3, _:p24a4, _:p24a5, _:p24a6, _:p24a7, _:p24a8, _:p24a9, _:p24a10, _:p24a11, _:p24a12, _:p24a13, _:p24a14, _:p24a15, _:p24a16, _:p24a17, _:p24a18, _:p24a19, _:p24a20, _:p24a21, _:p24a22, _:p24a23, _:p24a24, _:p24a25, _:p24a26, _:p24a27, _:p24a28, _:p24a29, _:p24a30, _:p24a31, _:p24a32, _:p24a33, _:p24a34, _:p24a35, _:p24a36, _:p24a37, _:p24a38 ;
+    bibo:authorList ( _:p24a1 _:p24a2 _:p24a3 _:p24a4 _:p24a5 _:p24a6 _:p24a7 _:p24a8 _:p24a9 _:p24a10 _:p24a11 _:p24a12 _:p24a13 _:p24a14 _:p24a15 _:p24a16 _:p24a17 _:p24a18 _:p24a19 _:p24a20 _:p24a21 _:p24a22 _:p24a23 _:p24a24 _:p24a25 _:p24a26 _:p24a27 _:p24a28 _:p24a29 _:p24a30 _:p24a31 _:p24a32 _:p24a33 _:p24a34 _:p24a35 _:p24a36 _:p24a37 _:p24a38 ) .
+
+_:p24a1 a foaf:Person ; foaf:name "Liya Zhu" .
+_:p24a2 a foaf:Person ; foaf:name "Xin Ma" .
+_:p24a3 a foaf:Person ; foaf:name "Tao Liu" .
+_:p24a4 a foaf:Person ; foaf:name "Haodong Wang" .
+_:p24a5 a foaf:Person ; foaf:name "Ge Zhang" .
+_:p24a6 a foaf:Person ; foaf:name "Jingzhe Ding" .
+_:p24a7 a foaf:Person ; foaf:name "Qingshui Gu" .
+_:p24a8 a foaf:Person ; foaf:name "Yongjie Zhong" .
+_:p24a9 a foaf:Person ; foaf:name "Jinxiang Meng" .
+_:p24a10 a foaf:Person ; foaf:name "Yuan Gao" .
+_:p24a11 a foaf:Person ; foaf:name "Yunqiu Zhou" .
+_:p24a12 a foaf:Person ; foaf:name "Hao Zhu" .
+_:p24a13 a foaf:Person ; foaf:name "Jifeng He" .
+_:p24a14 a foaf:Person ; foaf:name "Yongzhi Liao" .
+_:p24a15 a foaf:Person ; foaf:name "Xinyi Zhang" .
+_:p24a16 a foaf:Person ; foaf:name "Chaoxin Li" .
+_:p24a17 a foaf:Person ; foaf:name "Yi Zhu" .
+_:p24a18 a foaf:Person ; foaf:name "Xi Lin" .
+_:p24a19 a foaf:Person ; foaf:name "Duju Zeng" .
+_:p24a20 a foaf:Person ; foaf:name "Xiang Gao" .
+_:p24a21 a foaf:Person ; foaf:name "Wen Zhang" .
+_:p24a22 a foaf:Person ; foaf:name "Yunyang Wang" .
+_:p24a23 a foaf:Person ; foaf:name "Duo Wang" .
+_:p24a24 a foaf:Person ; foaf:name "Huan Zhou" .
+_:p24a25 a foaf:Person ; foaf:name "Zuo Wang" .
+_:p24a26 a foaf:Person ; foaf:name "Jin Chen" .
+_:p24a27 a foaf:Person ; foaf:name "Kaiyuan Zhang" .
+_:p24a28 a foaf:Person ; foaf:name "Chuqian Yu" .
+_:p24a29 a foaf:Person ; foaf:name "Tianhao Yu" .
+_:p24a30 a foaf:Person ; foaf:name "Longxiang Liu" .
+_:p24a31 a foaf:Person ; foaf:name "Jianbo Xue" .
+_:p24a32 a foaf:Person ; foaf:name "Huimin Che" .
+_:p24a33 a foaf:Person ; foaf:name "Jiahao Wang" .
+_:p24a34 a foaf:Person ; foaf:name "Yujia Qin" .
+_:p24a35 a foaf:Person ; foaf:name "Jiaheng Liu" .
+_:p24a36 a foaf:Person ; foaf:name "Shen Yan" .
+_:p24a37 a foaf:Person ; foaf:name "Xiaolong Chang" .
+_:p24a38 a foaf:Person ; foaf:name "Wenhao Huang" .
+
+<https://yuxuan.world/citation/papers/fan2026medclaw.html#article> a bibo:Article ;
+    dcterms:identifier "fan2026medclaw" ;
+    dcterms:title "MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning" ;
+    foaf:page <https://yuxuan.world/citation/papers/fan2026medclaw.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/fan2026medclaw.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2608.14015" ;
+    dcterms:abstract "Understanding tens-of-minutes surgical videos requires long-horizon temporal reasoning, answering what happens before, after, or across stages of a procedure by grounding the question in visual evidence spread across time. Existing approaches handle this poorly: a one-shot vision-language model (VLM) compresses the whole procedure to fit its context window and loses the detail a \"before\" or \"after\" question depends on, while video agents that train the model where to look are data-hungry and transfer poorly to out-of-domain surgery. We build an agent harness that separates reasoning from perception and improves by evolving context rather than optimizing weights. A text-only orchestrator plans which evidence to gather and issues an auditable sequence of tool calls, while frozen vision-language sub-agents execute each call over the pixels, viewing, cropping, inspecting frames, and retrieving external knowledge. We further propose a gradient-free, reward-gated Heuristic Skill Distillation loop that mines the agent's own low-scoring traces and keeps a candidate skill only when it raises a validation reward, yielding reusable retrieval skills, notably directed re-look. Growing an external skill library rather than tuning weights, the loop adapts from only about 100 labeled examples, far fewer than supervised or reinforcement fine-tuning requires. To evaluate this agent, we introduce MedClawBench, a de-leaked, doctor-grounded benchmark of 1,123 questions over self-built long neurosurgery recordings and a held-out public lecture-video test split. Across both datasets and all four evaluation dimensions, our agent consistently outperforms one-shot VLMs and general video-agent frameworks, with the largest gains on the long, out-of-domain neurosurgery videos. Project page: https://fyycs.github.io/medclaw/." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/vision-medical-3d.html#concept>, <https://yuxuan.world/citation/topics/self-evolving-agents.html#concept>, <https://yuxuan.world/citation/topics/multimodal-video-image.html#concept> ;
+    dcterms:creator _:p25a1, _:p25a2, _:p25a3, _:p25a4, _:p25a5, _:p25a6, _:p25a7, _:p25a8, _:p25a9, _:p25a10, _:p25a11, _:p25a12, _:p25a13 ;
+    bibo:authorList ( _:p25a1 _:p25a2 _:p25a3 _:p25a4 _:p25a5 _:p25a6 _:p25a7 _:p25a8 _:p25a9 _:p25a10 _:p25a11 _:p25a12 _:p25a13 ) .
+
+_:p25a1 a foaf:Person ; foaf:name "Yingying Fan" .
+_:p25a2 a foaf:Person ; foaf:name "Penghui Du" .
+_:p25a3 a foaf:Person ; foaf:name "Leyan Zhu" .
+_:p25a4 a foaf:Person ; foaf:name "Runze He" .
+_:p25a5 a foaf:Person ; foaf:name "Zimeng Wu" .
+_:p25a6 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p25a7 a foaf:Person ; foaf:name "Liang Chen" .
+_:p25a8 a foaf:Person ; foaf:name "Jiahao Xie" .
+_:p25a9 a foaf:Person ; foaf:name "Jiangtang Wang" .
+_:p25a10 a foaf:Person ; foaf:name "Shuai Shao" .
+_:p25a11 a foaf:Person ; foaf:name "Anchao Yang" .
+_:p25a12 a foaf:Person ; foaf:name "Yutong Bai" .
+_:p25a13 a foaf:Person ; foaf:name "Yan Wang" .
+
+<https://yuxuan.world/citation/papers/fang2026distributional.html#article> a bibo:Article ;
+    dcterms:identifier "fang2026distributional" ;
+    dcterms:title "Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework" ;
+    foaf:page <https://yuxuan.world/citation/papers/fang2026distributional.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/fang2026distributional.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2607.15933" ;
+    dcterms:abstract "The effectiveness of modern visual representation learning and autoregressive models critically depends on vector quantization (VQ), which discretizes continuous feature representations using a learnable codebook. Despite its widespread use, existing VQ methods often suffer from training instability and codebook collapse, arising from gradient mismatch induced by the straight-through estimator and the under-utilization of code vectors. In this work, we show that both issues can be traced to a fundamental mismatch between the distributions of feature vectors and code vectors, leading to inefficient representation and information loss. Building on this observation, we propose a distributional matching framework for vector quantization. We introduce principled criteria for desirable VQ behavior and demonstrate through theoretical analysis and empirical evaluation that aligning feature and code vector distributions provides a unifying mechanism for mitigating training instability and codebook collapse. We instantiate this framework using a Wasserstein-based objective with an efficient closed-form under a mild Gaussian approximation, and further show that a nonparametric alternative based on maximum mean discrepancy yields comparable performance. Extensive experiments on visual tokenization benchmarks support the effectiveness and robustness of the proposed approach." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/multimodal-video-image.html#concept> ;
+    dcterms:creator _:p26a1, _:p26a2, _:p26a3, _:p26a4, _:p26a5, _:p26a6, _:p26a7, _:p26a8, _:p26a9, _:p26a10, _:p26a11 ;
+    bibo:authorList ( _:p26a1 _:p26a2 _:p26a3 _:p26a4 _:p26a5 _:p26a6 _:p26a7 _:p26a8 _:p26a9 _:p26a10 _:p26a11 ) .
+
+_:p26a1 a foaf:Person ; foaf:name "Xianghong Fang" .
+_:p26a2 a foaf:Person ; foaf:name "Litao Guo" .
+_:p26a3 a foaf:Person ; foaf:name "Hengchao Chen" .
+_:p26a4 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p26a5 a foaf:Person ; foaf:name "XiaofanXia" .
+_:p26a6 a foaf:Person ; foaf:name "Dingjie Song" .
+_:p26a7 a foaf:Person ; foaf:name "Yexin Liu" .
+_:p26a8 a foaf:Person ; foaf:name "Hao Wang" .
+_:p26a9 a foaf:Person ; foaf:name "Harry Yang" .
+_:p26a10 a foaf:Person ; foaf:name "Qiang Sun" .
+_:p26a11 a foaf:Person ; foaf:name "Yuan Yuan" .
+
+<https://yuxuan.world/citation/papers/wang2026function.html#article> a bibo:Article ;
+    dcterms:identifier "wang2026function" ;
+    dcterms:title "Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models" ;
+    foaf:page <https://yuxuan.world/citation/papers/wang2026function.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/wang2026function.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2607.12463" ;
+    dcterms:abstract "Coding agents must integrate external tool returns into ongoing reasoning - a capability that standard left-to-right pretraining on code exposes only in its forward direction. We observe that the action-observation-continuation loop of a coding agent is structurally isomorphic to a function call site, where a caller binds arguments, a callee returns a value computed elsewhere, and downstream code consumes that value. This conditioning structure exists at internet scale in ordinary code. We exploit it through function-aware fill-in-the-middle (FIM) mid-training: a self-supervised objective that masks functions selected via program dependency graph analysis and a complexity-inferability double criterion. We mid-train Qwen2.5-Coder-Instruct (7B/14B) and Qwen3-8B on a 2.6B-token decontaminated corpus drawn from 968 GitHub repositories, then apply existing agentic post-training pipelines. Mid-training improves SWE-Bench-Verified by +2.8/+3.0 at 7B/14B and by +3.2 on Qwen3-8B; SWE-Bench-Lite gains are +3.7/+4.0/+5.4 on the same models. The improvement holds across two post-training pipelines (R2E-Gym, SWE-Smith) and on a non-Qwen2.5 base (Qwen3-8B with SWE-Lego). Beyond in-domain gains, mid-training also mitigates the capability erosion that agentic post-training otherwise inflicts on non-agent coding (e.g., LiveCodeBench) and non-coding tool-use benchmarks (tau-bench, BFCL): although the mid-training corpus contains Python code only, the function-call inductive bias survives post-training and yields consistent gains." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/post-training-reasoning.html#concept>, <https://yuxuan.world/citation/topics/self-evolving-agents.html#concept> ;
+    dcterms:creator _:p27a1, _:p27a2, _:p27a3, _:p27a4, _:p27a5, _:p27a6, _:p27a7, _:p27a8 ;
+    bibo:authorList ( _:p27a1 _:p27a2 _:p27a3 _:p27a4 _:p27a5 _:p27a6 _:p27a7 _:p27a8 ) .
+
+_:p27a1 a foaf:Person ; foaf:name "Yubo Wang" .
+_:p27a2 a foaf:Person ; foaf:name "Jiarong Liang" .
+_:p27a3 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p27a4 a foaf:Person ; foaf:name "Xuye Liu" .
+_:p27a5 a foaf:Person ; foaf:name "Cong Wei" .
+_:p27a6 a foaf:Person ; foaf:name "Yuyu Zhang" .
+_:p27a7 a foaf:Person ; foaf:name "Ping Nie" .
+_:p27a8 a foaf:Person ; foaf:name "Wenhu Chen" .
+
+<https://yuxuan.world/citation/papers/zhangrewardharness.html#article> a bibo:Article ;
+    dcterms:identifier "zhangrewardharness" ;
+    dcterms:title "RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations" ;
+    foaf:page <https://yuxuan.world/citation/papers/zhangrewardharness.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/zhangrewardharness.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.52202/087202-0626" ;
+    dcterms:abstract "Aligning generative models with human preferences remains a central challenge. While RLHF is widely adopted, it relies on large-scale preference data. This limitation is particularly evident in evaluating instruction-guided image edits, even though humans can often learn such preferences from only a few examples. We present RewardHarness, a self-evolving agentic reward framework that reframes reward modeling as context evolution rather than weight optimization. Instead of learning from large-scale annotations, RewardHarness aligns with human preferences by iteratively evolving a library of tools and skills from as few as 100 preference demonstrations. Given a source image, an edited image, and an editing instruction, an orchestrator agent selects the most relevant subset of tools and skills from the maintained library, and sub-agents invoke them to construct a reasoning chain that produces a reward score. By comparing predicted scores with ground-truth preferences and analyzing successes and failures in the reasoning process, the orchestrator automatically refines the library of tools and skills without additional human annotation. Using only 0.05% of the EditReward preference data, RewardHarness achieves 47.4% average accuracy on EditReward-Bench K=2/3/4 and GenAI-Bench, surpassing GPT-5 by 5.3 points. When used as a reward signal in FlowGRPO, RL-tuned models achieve 3.52 on ImgEdit-Bench. Project page: https://rewardharness.com/" ;
+    dcterms:subject <https://yuxuan.world/citation/topics/self-evolving-agents.html#concept>, <https://yuxuan.world/citation/topics/post-training-reasoning.html#concept>, <https://yuxuan.world/citation/topics/multimodal-video-image.html#concept> ;
+    dcterms:creator _:p28a1, _:p28a2, _:p28a3, _:p28a4, _:p28a5, _:p28a6, _:p28a7, _:p28a8, _:p28a9, _:p28a10, _:p28a11, _:p28a12, _:p28a13 ;
+    bibo:authorList ( _:p28a1 _:p28a2 _:p28a3 _:p28a4 _:p28a5 _:p28a6 _:p28a7 _:p28a8 _:p28a9 _:p28a10 _:p28a11 _:p28a12 _:p28a13 ) .
+
+_:p28a1 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p28a2 a foaf:Person ; foaf:name "Cong Wei" .
+_:p28a3 a foaf:Person ; foaf:name "Penghui Du" .
+_:p28a4 a foaf:Person ; foaf:name "Bo Li" .
+_:p28a5 a foaf:Person ; foaf:name "Huaisong Zhang" .
+_:p28a6 a foaf:Person ; foaf:name "Songcheng Cai" .
+_:p28a7 a foaf:Person ; foaf:name "Yubo Wang" .
+_:p28a8 a foaf:Person ; foaf:name "Dongfu Jiang" .
+_:p28a9 a foaf:Person ; foaf:name "Yuyu Zhang" .
+_:p28a10 a foaf:Person ; foaf:name "Changqian Yu" .
+_:p28a11 a foaf:Person ; foaf:name "Ping Nie" .
+_:p28a12 a foaf:Person ; foaf:name "Wenhu Chen" .
+_:p28a13 a foaf:Person ; foaf:name "Kelsey R Allen" .
+
+<https://yuxuan.world/citation/papers/wang2026lp.html#article> a bibo:Article ;
+    dcterms:identifier "wang2026lp" ;
+    dcterms:title "LP-SFT: Keeping Plausible Alternatives Alive in Supervised Fine-Tuning" ;
+    foaf:page <https://yuxuan.world/citation/papers/wang2026lp.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/wang2026lp.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2607.04733" ;
+    dcterms:abstract "Supervised fine-tuning (SFT) is widely used to adapt pretrained language models to downstream domains, but can over-specialize the model and degrade its pre-existing capabilities. Standard cross-entropy drives probability mass onto the observed target token and can make plausible alternatives that the pretrained model itself endorsed vanish. Using Shannon and Renyi entropies, we show that pretrained next-token distributions exhibit a regular multimodal structure, with entropy peaks corresponding to different numbers of plausible alternatives. Motivated by this observation, we propose LP-SFT, a Local-Preserving Supervised Fine-Tuning objective with two key design principles: it removes the supervised token from a local top-K candidate set to avoid conflict with cross-entropy, and applies a locally normalized KL loss to preserve relative preferences among the remaining non-label alternatives. Across mixed-domain and domain-specific fine-tuning experiments, LP-SFT consistently outperforms standard SFT and recent baselines in aggregate performance while keeping base-endorsed alternatives from vanishing, achieving a favorable balance between single-sample accuracy and finite-budget solution accessibility, as measured by pass@1 and pass@k, respectively, with only a modest increase in training cost." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/post-training-reasoning.html#concept> ;
+    dcterms:creator _:p29a1, _:p29a2, _:p29a3, _:p29a4, _:p29a5, _:p29a6 ;
+    bibo:authorList ( _:p29a1 _:p29a2 _:p29a3 _:p29a4 _:p29a5 _:p29a6 ) .
+
+_:p29a1 a foaf:Person ; foaf:name "Yueyang Wang" .
+_:p29a2 a foaf:Person ; foaf:name "Baolong Bi" .
+_:p29a3 a foaf:Person ; foaf:name "Shuo Lu" .
+_:p29a4 a foaf:Person ; foaf:name "Jingyuan Zhang" .
+_:p29a5 a foaf:Person ; foaf:name "Jiajun Shi" .
+_:p29a6 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+
+<https://yuxuan.world/citation/papers/luo2026learning.html#article> a bibo:Article ;
+    dcterms:identifier "luo2026learning" ;
+    dcterms:title "Learning from the Self-future: On-policy Self-distillation for dLLMs" ;
+    foaf:page <https://yuxuan.world/citation/papers/luo2026learning.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/luo2026learning.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2606.18195" ;
+    dcterms:abstract "On-policy self-distillation (OPSD) has proven effective for post-training large language models (LLMs), yet its application to diffusion LLMs (dLLMs) remains unexplored. Existing OPSD methods are inherently autoregressive-centric. They inject privileged information via left-to-right prefix conditioning with token-level divergence supervision, a design that fundamentally conflicts with the arbitraryorder generation of dLLMs. We introduce d-OPSD, the first OPSD framework tailored for dLLMs. Our approach makes two core contributions. First, we reframe self-teacher construction by using self-generated answers as suffix conditioning, enabling the student model to learn from \"self future-experience\" rather than privileged prefixes. Second, we shift supervision from token-level to step-level, aligning training with the iterative denoising process of dLLMs. Experiments across four reasoning benchmarks show that d-OPSD consistently outperforms RLVR and SFT baselines with superior sample efficiency, requiring only around 10% of the optimization steps by RLVR and opening a promising pathway for dLLM posttraining. The code is available at https://github.com/xingzhejun/d-OPSD." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/post-training-reasoning.html#concept> ;
+    dcterms:creator _:p30a1, _:p30a2, _:p30a3, _:p30a4, _:p30a5, _:p30a6, _:p30a7 ;
+    bibo:authorList ( _:p30a1 _:p30a2 _:p30a3 _:p30a4 _:p30a5 _:p30a6 _:p30a7 ) .
+
+_:p30a1 a foaf:Person ; foaf:name "Yifu Luo" .
+_:p30a2 a foaf:Person ; foaf:name "Zeyu Chen" .
+_:p30a3 a foaf:Person ; foaf:name "Haoyu Wang" .
+_:p30a4 a foaf:Person ; foaf:name "Xinhao Hu" .
+_:p30a5 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p30a6 a foaf:Person ; foaf:name "Zhizhou Sha" .
+_:p30a7 a foaf:Person ; foaf:name "Shiwei Liu" .
+
+<https://yuxuan.world/citation/papers/lu2026comprank.html#article> a bibo:Article ;
+    dcterms:identifier "lu2026comprank" ;
+    dcterms:title "CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring" ;
+    foaf:page <https://yuxuan.world/citation/papers/lu2026comprank.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/lu2026comprank.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2606.11700" ;
+    dcterms:abstract "Large language model (LLM) rerankers have become an important component of modern retrieval and retrieval-augmented generation pipelines, but their high computational cost limits their applicability to long candidate lists. In this paper, we propose CompRank, a token-efficient reranking framework that reduces redundant computation by aligning reranker design with the sparsity of ranking signals. CompRank decouples document representations from candidate order and query context, enabling reusable document-side states; applies segment-wise token compression to reduce query–document interaction cost; and introduces a CopyNet-style objective that directly aligns attention-based document scoring with training supervision. Experiments on seven BEIR datasets show that CompRank achieves strong reranking performance while retaining only 10.2% of document tokens, reaching an average NDCG@10 of 39.2 compared with 39.7 under full-token attention. Further scaling experiments on TREC-COVID show that CompRank remains stable when evaluated on candidate lists of up to 500 documents after training on 30-document lists, while achieving 4.9×–9.5× end-to-end speedup over generation-based listwise reranking and approximately 1.3× speedup over the full-token CompRank variant. These results suggest that token-level compression and decoding-free attention scoring provide an effective path toward scalable LLM-based reranking." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/retrieval-memory-data.html#concept> ;
+    dcterms:creator _:p31a1, _:p31a2, _:p31a3, _:p31a4, _:p31a5, _:p31a6, _:p31a7, _:p31a8 ;
+    bibo:authorList ( _:p31a1 _:p31a2 _:p31a3 _:p31a4 _:p31a5 _:p31a6 _:p31a7 _:p31a8 ) .
+
+_:p31a1 a foaf:Person ; foaf:name "Xuan Lu" .
+_:p31a2 a foaf:Person ; foaf:name "Haohang Huang" .
+_:p31a3 a foaf:Person ; foaf:name "Yingqi Fan" .
+_:p31a4 a foaf:Person ; foaf:name "Junlong Tong" .
+_:p31a5 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p31a6 a foaf:Person ; foaf:name "Ping Nie" .
+_:p31a7 a foaf:Person ; foaf:name "Rui Meng" .
+_:p31a8 a foaf:Person ; foaf:name "Xiaoyu Shen" .
+
+<https://yuxuan.world/citation/papers/zhu2026workflow.html#article> a bibo:Article ;
+    dcterms:identifier "zhu2026workflow" ;
+    dcterms:title "Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields" ;
+    foaf:page <https://yuxuan.world/citation/papers/zhu2026workflow.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/zhu2026workflow.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2606.11042" ;
+    dcterms:abstract "Recent years have witnessed the rapid evolution of AI agents toward handling increasingly complex, real-world tasks. However, existing benchmarks rarely evaluate whether agents can operate graphical user interfaces to complete long-horizon, high-value professional workflows across diverse domains. Current GUI benchmarks still predominantly focus on general-purpose software, relatively simple applications, and short-horizon tasks, leaving it largely unknown whether modern agents can follow user instructions to autonomously operate domain-specific professional software and accomplish economically valuable work in an end-to-end manner. To bridge this gap, we introduce Workflow-GYM, a benchmark for long-horizon GUI tasks centered on professional domains and specialized software environments. Through extensive experiments on state-of-the-art models, we find that even the strongest models achieve only slightly above 30% success rates, highlighting that professional long-horizon GUI workflows remain highly challenging for current GUI agents. Further analysis reveals that current agents struggle to maintain long-horizon workflow consistency, frequently exhibiting workflow stage omission, error propagation, objective drift, and insufficient understanding of professional software environments. Our findings provide important insights into the limitations of current agent systems and suggest key directions for the next generation of GUI-agent research." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/agent-benchmarks.html#concept>, <https://yuxuan.world/citation/topics/gui-web-agents.html#concept> ;
+    dcterms:creator _:p32a1, _:p32a2, _:p32a3, _:p32a4, _:p32a5, _:p32a6, _:p32a7, _:p32a8, _:p32a9, _:p32a10, _:p32a11, _:p32a12, _:p32a13, _:p32a14, _:p32a15, _:p32a16, _:p32a17, _:p32a18, _:p32a19, _:p32a20, _:p32a21, _:p32a22, _:p32a23, _:p32a24, _:p32a25, _:p32a26, _:p32a27, _:p32a28, _:p32a29, _:p32a30, _:p32a31, _:p32a32, _:p32a33, _:p32a34, _:p32a35, _:p32a36, _:p32a37, _:p32a38, _:p32a39, _:p32a40, _:p32a41, _:p32a42, _:p32a43, _:p32a44, _:p32a45, _:p32a46, _:p32a47, _:p32a48, _:p32a49, _:p32a50, _:p32a51, _:p32a52, _:p32a53, _:p32a54, _:p32a55, _:p32a56, _:p32a57, _:p32a58, _:p32a59, _:p32a60, _:p32a61, _:p32a62, _:p32a63, _:p32a64, _:p32a65, _:p32a66 ;
+    bibo:authorList ( _:p32a1 _:p32a2 _:p32a3 _:p32a4 _:p32a5 _:p32a6 _:p32a7 _:p32a8 _:p32a9 _:p32a10 _:p32a11 _:p32a12 _:p32a13 _:p32a14 _:p32a15 _:p32a16 _:p32a17 _:p32a18 _:p32a19 _:p32a20 _:p32a21 _:p32a22 _:p32a23 _:p32a24 _:p32a25 _:p32a26 _:p32a27 _:p32a28 _:p32a29 _:p32a30 _:p32a31 _:p32a32 _:p32a33 _:p32a34 _:p32a35 _:p32a36 _:p32a37 _:p32a38 _:p32a39 _:p32a40 _:p32a41 _:p32a42 _:p32a43 _:p32a44 _:p32a45 _:p32a46 _:p32a47 _:p32a48 _:p32a49 _:p32a50 _:p32a51 _:p32a52 _:p32a53 _:p32a54 _:p32a55 _:p32a56 _:p32a57 _:p32a58 _:p32a59 _:p32a60 _:p32a61 _:p32a62 _:p32a63 _:p32a64 _:p32a65 _:p32a66 ) .
+
+_:p32a1 a foaf:Person ; foaf:name "Liya Zhu" .
+_:p32a2 a foaf:Person ; foaf:name "Jingzhe Ding" .
+_:p32a3 a foaf:Person ; foaf:name "Jian Zhang" .
+_:p32a4 a foaf:Person ; foaf:name "Jianbo Xue" .
+_:p32a5 a foaf:Person ; foaf:name "Shihao Liang" .
+_:p32a6 a foaf:Person ; foaf:name "Ge Zhang" .
+_:p32a7 a foaf:Person ; foaf:name "Yi Zhu" .
+_:p32a8 a foaf:Person ; foaf:name "Duju Zeng" .
+_:p32a9 a foaf:Person ; foaf:name "Xiang Gao" .
+_:p32a10 a foaf:Person ; foaf:name "Qingshui Gu" .
+_:p32a11 a foaf:Person ; foaf:name "Mailun Gao" .
+_:p32a12 a foaf:Person ; foaf:name "Huimin Che" .
+_:p32a13 a foaf:Person ; foaf:name "Yan Zhao" .
+_:p32a14 a foaf:Person ; foaf:name "Peiheng Zhou" .
+_:p32a15 a foaf:Person ; foaf:name "Haojun Wang" .
+_:p32a16 a foaf:Person ; foaf:name "Chaobo Xian" .
+_:p32a17 a foaf:Person ; foaf:name "Lili Le" .
+_:p32a18 a foaf:Person ; foaf:name "Chi Wu" .
+_:p32a19 a foaf:Person ; foaf:name "Yiwei Liu" .
+_:p32a20 a foaf:Person ; foaf:name "Shengda Long" .
+_:p32a21 a foaf:Person ; foaf:name "Jiale Yang" .
+_:p32a22 a foaf:Person ; foaf:name "Fangzhi Xu" .
+_:p32a23 a foaf:Person ; foaf:name "Sijin Wu" .
+_:p32a24 a foaf:Person ; foaf:name "Haodong Duan" .
+_:p32a25 a foaf:Person ; foaf:name "Chao He" .
+_:p32a26 a foaf:Person ; foaf:name "Zhaojian Li" .
+_:p32a27 a foaf:Person ; foaf:name "Minchao Wang" .
+_:p32a28 a foaf:Person ; foaf:name "Huan Zhou" .
+_:p32a29 a foaf:Person ; foaf:name "Jiani Hou" .
+_:p32a30 a foaf:Person ; foaf:name "Chuqian Yu" .
+_:p32a31 a foaf:Person ; foaf:name "Weiran Shi" .
+_:p32a32 a foaf:Person ; foaf:name "Hongwan Gao" .
+_:p32a33 a foaf:Person ; foaf:name "Jiamin Chen" .
+_:p32a34 a foaf:Person ; foaf:name "Guanhong Chen" .
+_:p32a35 a foaf:Person ; foaf:name "Tingqin Luo" .
+_:p32a36 a foaf:Person ; foaf:name "Kaiyuan Zhang" .
+_:p32a37 a foaf:Person ; foaf:name "Zhixin Yao" .
+_:p32a38 a foaf:Person ; foaf:name "Qing Hua" .
+_:p32a39 a foaf:Person ; foaf:name "Yuhao Jiang" .
+_:p32a40 a foaf:Person ; foaf:name "Jin Chen" .
+_:p32a41 a foaf:Person ; foaf:name "Pu Chen" .
+_:p32a42 a foaf:Person ; foaf:name "Zhenyu Hu" .
+_:p32a43 a foaf:Person ; foaf:name "Xingyu Li" .
+_:p32a44 a foaf:Person ; foaf:name "Zhengxuan Jiang" .
+_:p32a45 a foaf:Person ; foaf:name "Meng Cao" .
+_:p32a46 a foaf:Person ; foaf:name "Tianfeng Long" .
+_:p32a47 a foaf:Person ; foaf:name "Haozhe Wang" .
+_:p32a48 a foaf:Person ; foaf:name "Mingzhang Wang" .
+_:p32a49 a foaf:Person ; foaf:name "Yichen Zhang" .
+_:p32a50 a foaf:Person ; foaf:name "Yiming Dai" .
+_:p32a51 a foaf:Person ; foaf:name "Chenchen Zhang" .
+_:p32a52 a foaf:Person ; foaf:name "Jiaying Wang" .
+_:p32a53 a foaf:Person ; foaf:name "Xinying Liu" .
+_:p32a54 a foaf:Person ; foaf:name "Xingzu Liu" .
+_:p32a55 a foaf:Person ; foaf:name "Lingling Zhang" .
+_:p32a56 a foaf:Person ; foaf:name "Xinjie Chen" .
+_:p32a57 a foaf:Person ; foaf:name "Yujia Qin" .
+_:p32a58 a foaf:Person ; foaf:name "Wangchunshu Zhou" .
+_:p32a59 a foaf:Person ; foaf:name "Zhiyong Wu" .
+_:p32a60 a foaf:Person ; foaf:name "Yang Liu" .
+_:p32a61 a foaf:Person ; foaf:name "Jiaheng Liu" .
+_:p32a62 a foaf:Person ; foaf:name "Lei Zhang" .
+_:p32a63 a foaf:Person ; foaf:name "Shen Yan" .
+_:p32a64 a foaf:Person ; foaf:name "Wenhao Huang" .
+_:p32a65 a foaf:Person ; foaf:name "Zaiyuan Wang" .
+_:p32a66 a foaf:Person ; foaf:name "Xiaolong Chang" .
+
+<https://yuxuan.world/citation/papers/yan2026openskill.html#article> a bibo:Article ;
+    dcterms:identifier "yan2026openskill" ;
+    dcterms:title "OpenSkill: Open-World Self-Evolution for LLM Agents" ;
+    foaf:page <https://yuxuan.world/citation/papers/yan2026openskill.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/yan2026openskill.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.18653/2026.emnlp-main.1118" ;
+    dcterms:abstract "Self-evolving agents requires adaptation after deployment, but existing approaches assume a usable learning loop, such as curated skills, successful trajectories, or verifier signals. Real open-world deployments may provide none of these, offering only a task prompt. In this work, we study open-world self-evolution, where an agent must build both its skills and its own verification signals from scratch, using open-world resources but no target-task supervision. We propose OpenSkill, a framework that bootstraps this loop: it acquires grounded knowledge and verification anchors from documentation, repositories, and the web, synthesizes them into transferable skills, and refines those skills against self-built virtual tasks grounded in the anchors rather than in target answers. The open world thus supplies both the knowledge to be learned and a supervision-independent practice environment, with target-task supervision reserved for final evaluation. Across three benchmarks and two target agents, OpenSkill attains the best automated pass rate while satisfying the no-supervision constraint. Analysis shows its skills transfer across models without model-specific adaptation, and its self-built verifier aligns with ground-truth outcomes despite never accessing them." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/self-evolving-agents.html#concept> ;
+    dcterms:creator _:p33a1, _:p33a2, _:p33a3, _:p33a4, _:p33a5, _:p33a6, _:p33a7, _:p33a8, _:p33a9, _:p33a10, _:p33a11 ;
+    bibo:authorList ( _:p33a1 _:p33a2 _:p33a3 _:p33a4 _:p33a5 _:p33a6 _:p33a7 _:p33a8 _:p33a9 _:p33a10 _:p33a11 ) .
+
+_:p33a1 a foaf:Person ; foaf:name "Zhiling Yan" .
+_:p33a2 a foaf:Person ; foaf:name "Dingjie Song" .
+_:p33a3 a foaf:Person ; foaf:name "Hanrong Zhang" .
+_:p33a4 a foaf:Person ; foaf:name "Wei Liang" .
+_:p33a5 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p33a6 a foaf:Person ; foaf:name "Yutong Dai" .
+_:p33a7 a foaf:Person ; foaf:name "Lifang He" .
+_:p33a8 a foaf:Person ; foaf:name "Philip S. Yu" .
+_:p33a9 a foaf:Person ; foaf:name "Ran Xu" .
+_:p33a10 a foaf:Person ; foaf:name "Xiang Li" .
+_:p33a11 a foaf:Person ; foaf:name "Lichao Sun" .
+
+<https://yuxuan.world/citation/papers/zhang2026and.html#article> a bibo:Article ;
+    dcterms:identifier "zhang2026and" ;
+    dcterms:title "Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback" ;
+    foaf:page <https://yuxuan.world/citation/papers/zhang2026and.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/zhang2026and.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2606.06113" ;
+    dcterms:abstract "Despite generating increasingly photorealistic images, text-to-image (T2I) models still exhibit localized, subtle, and structurally complex failures. Diagnosing these failures requires instance-level feedback that answers where a defect occurs, what type it is, why it is defective, and its importance to overall image quality. While recent dense-feedback methods move beyond scalar supervision, their heatmap-centric representations still formulate diagnosis as pixel-field regression, making it difficult to localize variable-cardinality defects and bind semantic reasons to individual failures. To address this representation bottleneck, we propose Structured Defect Grounding (SDG), which casts T2I diagnosis as structured set prediction by modeling each defect as a (location, type, reason, importance) tuple. To make this formulation trainable and measurable, we introduce SDG-30K, a 30K-image dataset with box-grounded annotations across four modern T2I generators, together with a dedicated evaluation protocol, SDG-Eval. Building on this structured representation, we further present a diagnosis-to-alignment framework in which a Vision-Language Model (VLM) serves as the SDG detector, and BoxFlow-GRPO converts predicted defect sets into box-derived, importance-weighted spatial rewards for diffusion model alignment. Extensive experiments show that our SDG detector outperforms leading proprietary VLMs on structured defect grounding, while SDG-guided rewards consistently improve T2I alignment and support localized image refinement. These results establish SDG as a unified, instance-level interface for diagnosing, evaluating, and enhancing modern generative models." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/multimodal-video-image.html#concept>, <https://yuxuan.world/citation/topics/post-training-reasoning.html#concept> ;
+    dcterms:creator _:p34a1, _:p34a2, _:p34a3, _:p34a4, _:p34a5, _:p34a6, _:p34a7, _:p34a8, _:p34a9, _:p34a10 ;
+    bibo:authorList ( _:p34a1 _:p34a2 _:p34a3 _:p34a4 _:p34a5 _:p34a6 _:p34a7 _:p34a8 _:p34a9 _:p34a10 ) .
+
+_:p34a1 a foaf:Person ; foaf:name "Huaisong Zhang" .
+_:p34a2 a foaf:Person ; foaf:name "Hao Yu" .
+_:p34a3 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p34a4 a foaf:Person ; foaf:name "Jiahe Wang" .
+_:p34a5 a foaf:Person ; foaf:name "Xinrui Chen" .
+_:p34a6 a foaf:Person ; foaf:name "Haoxiang Cao" .
+_:p34a7 a foaf:Person ; foaf:name "Feng Lu" .
+_:p34a8 a foaf:Person ; foaf:name "Wendong Zhang" .
+_:p34a9 a foaf:Person ; foaf:name "Changqian Yu" .
+_:p34a10 a foaf:Person ; foaf:name "Chun Yuan" .
+
+<https://yuxuan.world/citation/papers/wang2026mira.html#article> a bibo:Article ;
+    dcterms:identifier "wang2026mira" ;
+    dcterms:title "MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection" ;
+    foaf:page <https://yuxuan.world/citation/papers/wang2026mira.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/wang2026mira.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2605.30288" ;
+    dcterms:abstract "Mid-training has become an important stage in modern LLM development, using large-scale curated mixtures to strengthen capabilities before final post-training. Its data selection problem is distinct: the data are optimized under a pretraining-style objective at near-pretraining scale, but are curated toward downstream capabilities and drawn from heterogeneous sources with different formats and training roles. As a result, effective selection requires both scalability and source-adaptive semantic criteria. Existing model-based methods scale well, but provide only implicit quality signals. Semantic selection methods offer stronger judgments, but usually assume fixed rubrics or standardized data formats. To address this mismatch, we propose MIRA, a source-aware filtering framework based on self-anchored rubric discovery. The key idea is to make rubric construction part of data selection: MIRA first discovers what should be evaluated for each source group, then distills those judgments into scalable student scorers for full-corpus filtering. On code-oriented mid-training with 21 sources and 5 source groups, MIRA outperforms selection baselines across nine code benchmarks and matches the full-corpus run while using only half the tokens." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/retrieval-memory-data.html#concept>, <https://yuxuan.world/citation/topics/post-training-reasoning.html#concept> ;
+    dcterms:creator _:p35a1, _:p35a2, _:p35a3, _:p35a4, _:p35a5, _:p35a6, _:p35a7, _:p35a8, _:p35a9, _:p35a10, _:p35a11, _:p35a12 ;
+    bibo:authorList ( _:p35a1 _:p35a2 _:p35a3 _:p35a4 _:p35a5 _:p35a6 _:p35a7 _:p35a8 _:p35a9 _:p35a10 _:p35a11 _:p35a12 ) .
+
+_:p35a1 a foaf:Person ; foaf:name "Haowen Wang" .
+_:p35a2 a foaf:Person ; foaf:name "Yaxin Du" .
+_:p35a3 a foaf:Person ; foaf:name "Jian Yang" .
+_:p35a4 a foaf:Person ; foaf:name "Jiajun Wu" .
+_:p35a5 a foaf:Person ; foaf:name "Shukai Liu" .
+_:p35a6 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p35a7 a foaf:Person ; foaf:name "Pingjie Wang" .
+_:p35a8 a foaf:Person ; foaf:name "Siheng Chen" .
+_:p35a9 a foaf:Person ; foaf:name "Tuney Zheng" .
+_:p35a10 a foaf:Person ; foaf:name "Ming Zhou" .
+_:p35a11 a foaf:Person ; foaf:name "Xianglong Liu" .
+_:p35a12 a foaf:Person ; foaf:name "Bryan Dai" .
+
+<https://yuxuan.world/citation/papers/zhang2026rewardharness.html#article> a bibo:Article ;
+    dcterms:identifier "zhang2026rewardharness" ;
+    dcterms:title "RewardHarness: Self-Evolving Agentic Post-Training" ;
+    foaf:page <https://yuxuan.world/citation/papers/zhang2026rewardharness.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/zhang2026rewardharness.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2605.08703" ;
+    dcterms:abstract "Aligning generative models with human preferences remains a central challenge. While RLHF is widely adopted, it relies on large-scale preference data. This limitation is particularly evident in evaluating instruction-guided image edits, even though humans can often learn such preferences from only a few examples. We present RewardHarness, a training-free, self-evolving agentic reward framework that reframes reward modeling as context evolution rather than weight optimization. Instead of learning from large-scale annotations, RewardHarness aligns with human preferences by iteratively evolving a library of tools and skills from as few as 100 preference demonstrations. Given a source image, an edited image, and an editing instruction, an orchestrator agent selects the most relevant subset of tools and skills from the maintained library, and sub-agents invoke them to construct a reasoning chain that produces a reward score. By comparing predicted scores with ground-truth preferences and analyzing successes and failures in the reasoning process, the orchestrator automatically refines its library of tools and skills without additional human annotation. Using only 0.05% of the EditReward preference data, RewardHarness achieves 47.4% average accuracy on EditReward-Bench K=2/3/4 and GenAI-Bench, surpassing GPT-5 by 5.3 points. When used as a reward signal in FlowGRPO, RL-tuned models achieve 3.52 on ImgEdit-Bench. Code and model are available at the project page: https://rewardharness.com/" ;
+    dcterms:subject <https://yuxuan.world/citation/topics/self-evolving-agents.html#concept>, <https://yuxuan.world/citation/topics/post-training-reasoning.html#concept>, <https://yuxuan.world/citation/topics/multimodal-video-image.html#concept> ;
+    dcterms:creator _:p36a1, _:p36a2, _:p36a3, _:p36a4, _:p36a5, _:p36a6, _:p36a7, _:p36a8, _:p36a9, _:p36a10, _:p36a11, _:p36a12, _:p36a13, _:p36a14 ;
+    bibo:authorList ( _:p36a1 _:p36a2 _:p36a3 _:p36a4 _:p36a5 _:p36a6 _:p36a7 _:p36a8 _:p36a9 _:p36a10 _:p36a11 _:p36a12 _:p36a13 _:p36a14 ) .
+
+_:p36a1 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p36a2 a foaf:Person ; foaf:name "Cong Wei" .
+_:p36a3 a foaf:Person ; foaf:name "Penghui Du" .
+_:p36a4 a foaf:Person ; foaf:name "Bo Li" .
+_:p36a5 a foaf:Person ; foaf:name "Junwen Miao" .
+_:p36a6 a foaf:Person ; foaf:name "Huaisong Zhang" .
+_:p36a7 a foaf:Person ; foaf:name "Songcheng Cai" .
+_:p36a8 a foaf:Person ; foaf:name "Yubo Wang" .
+_:p36a9 a foaf:Person ; foaf:name "Dongfu Jiang" .
+_:p36a10 a foaf:Person ; foaf:name "Yuyu Zhang" .
+_:p36a11 a foaf:Person ; foaf:name "Changqian Yu" .
+_:p36a12 a foaf:Person ; foaf:name "Ping Nie" .
+_:p36a13 a foaf:Person ; foaf:name "Wenhu Chen" .
+_:p36a14 a foaf:Person ; foaf:name "Kelsey R. Allen" .
+
+<https://yuxuan.world/citation/papers/zhang2026clawbench.html#article> a bibo:Article ;
+    dcterms:identifier "zhang2026clawbench" ;
+    dcterms:title "ClawBench: Can AI Agents Complete Everyday Online Tasks?" ;
+    foaf:page <https://yuxuan.world/citation/papers/zhang2026clawbench.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/zhang2026clawbench.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.18653/2026.findings-emnlp.447" ;
+    dcterms:abstract "AI agents may be able to assist with emails and documents, but can they reliably complete everyday online workflows on real websites? Everyday online tasks offer a realistic yet unsolved testbed for evaluating the next generation of AI agents. To this end, we introduce ClawBench, an evaluation framework comprising 153 everyday online tasks that people need to accomplish regularly in their lives and work, spanning 144 platforms across 15 categories, from completing purchases and booking appointments to submitting job applications. These tasks require capabilities beyond existing benchmarks, such as obtaining relevant information from user-provided documents, navigating multi-step workflows across diverse platforms, and write-heavy operations like filling in many detailed forms correctly. Unlike existing benchmarks that evaluate agents in offline sandboxes with static pages, ClawBench operates on production websites, preserving the full complexity, dynamic nature, and interaction challenges of real-world web environments. An interception layer captures and blocks the final submission request, ensuring safe evaluation without real-world side effects. Our evaluations of 8 frontier models show that both proprietary and open-source models complete only a small portion of these tasks. For example, Claude Sonnet 4.6 achieves only 33.3%, which exposes gaps in current AI agents. Progress on ClawBench brings us closer to AI agents that can function as general-purpose assistants." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/agent-benchmarks.html#concept>, <https://yuxuan.world/citation/topics/gui-web-agents.html#concept> ;
+    dcterms:creator _:p37a1, _:p37a2, _:p37a3, _:p37a4, _:p37a5, _:p37a6, _:p37a7, _:p37a8, _:p37a9, _:p37a10, _:p37a11, _:p37a12, _:p37a13, _:p37a14, _:p37a15, _:p37a16, _:p37a17, _:p37a18, _:p37a19, _:p37a20, _:p37a21, _:p37a22, _:p37a23, _:p37a24, _:p37a25, _:p37a26, _:p37a27, _:p37a28 ;
+    bibo:authorList ( _:p37a1 _:p37a2 _:p37a3 _:p37a4 _:p37a5 _:p37a6 _:p37a7 _:p37a8 _:p37a9 _:p37a10 _:p37a11 _:p37a12 _:p37a13 _:p37a14 _:p37a15 _:p37a16 _:p37a17 _:p37a18 _:p37a19 _:p37a20 _:p37a21 _:p37a22 _:p37a23 _:p37a24 _:p37a25 _:p37a26 _:p37a27 _:p37a28 ) .
+
+_:p37a1 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p37a2 a foaf:Person ; foaf:name "Yubo Wang" .
+_:p37a3 a foaf:Person ; foaf:name "Yipeng Zhu" .
+_:p37a4 a foaf:Person ; foaf:name "Penghui Du" .
+_:p37a5 a foaf:Person ; foaf:name "Junwen Miao" .
+_:p37a6 a foaf:Person ; foaf:name "Xuan Lu" .
+_:p37a7 a foaf:Person ; foaf:name "Zhuofeng Li" .
+_:p37a8 a foaf:Person ; foaf:name "Xingwei Qu" .
+_:p37a9 a foaf:Person ; foaf:name "Zhengkang Guo" .
+_:p37a10 a foaf:Person ; foaf:name "Yuanzhe Shen" .
+_:p37a11 a foaf:Person ; foaf:name "Dingjie Song" .
+_:p37a12 a foaf:Person ; foaf:name "Han Zhou" .
+_:p37a13 a foaf:Person ; foaf:name "Tuney Zheng" .
+_:p37a14 a foaf:Person ; foaf:name "Xian Wu" .
+_:p37a15 a foaf:Person ; foaf:name "Hao Yu" .
+_:p37a16 a foaf:Person ; foaf:name "Songcheng Cai" .
+_:p37a17 a foaf:Person ; foaf:name "Yi Lu" .
+_:p37a18 a foaf:Person ; foaf:name "Yunzhuo Hao" .
+_:p37a19 a foaf:Person ; foaf:name "Minyi Lei" .
+_:p37a20 a foaf:Person ; foaf:name "Liang Chen" .
+_:p37a21 a foaf:Person ; foaf:name "Kai Zou" .
+_:p37a22 a foaf:Person ; foaf:name "Huifeng Yin" .
+_:p37a23 a foaf:Person ; foaf:name "Wendong Xu" .
+_:p37a24 a foaf:Person ; foaf:name "Dongfu Jiang" .
+_:p37a25 a foaf:Person ; foaf:name "Ping Nie" .
+_:p37a26 a foaf:Person ; foaf:name "Jiaheng Liu" .
+_:p37a27 a foaf:Person ; foaf:name "Wenhu Chen" .
+_:p37a28 a foaf:Person ; foaf:name "Kelsey R. Allen" .
+
+<https://yuxuan.world/citation/papers/zhang2026watch.html#article> a bibo:Article ;
+    dcterms:identifier "zhang2026watch" ;
+    dcterms:title "Watch Before You Answer: Learning from Visually Grounded Post-Training" ;
+    foaf:page <https://yuxuan.world/citation/papers/zhang2026watch.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/zhang2026watch.bib> ;
+    dcterms:issued "2026"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2604.05117" ;
+    dcterms:abstract "It is critical for vision-language models (VLMs) to comprehensively understand visual, temporal, and textual cues. However, despite rapid progress in multimodal modeling, video understanding performance still lags behind text-based reasoning. In this work, we find that progress is even worse than previously assumed: commonly reported long video understanding benchmarks contain 40-60% of questions that can be answered using text cues alone. Furthermore, we find that these issues are also pervasive in widely used post-training datasets, potentially undercutting the ability of post-training to improve VLM video understanding performance. Guided by this observation, we introduce VidGround as a simple yet effective solution: using only the actual visually grounded questions without any linguistic biases for post-training. When used in tandem with RL-based post-training algorithms, this simple technique improves performance by up to 6.2 points relative to using the full dataset, while using only 69.1% of the original post-training data. Moreover, we show that data curation with a simple post-training algorithm outperforms several more complex post-training techniques, highlighting that data quality is a major bottleneck for improving video understanding in VLMs. These results underscore the importance of curating post-training data and evaluation benchmarks that truly require visual grounding to advance the development of more capable VLMs. Project page: http://vidground.etuagi.com." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/multimodal-video-image.html#concept>, <https://yuxuan.world/citation/topics/post-training-reasoning.html#concept>, <https://yuxuan.world/citation/topics/retrieval-memory-data.html#concept> ;
+    dcterms:creator _:p38a1, _:p38a2, _:p38a3, _:p38a4, _:p38a5, _:p38a6, _:p38a7, _:p38a8, _:p38a9, _:p38a10, _:p38a11 ;
+    bibo:authorList ( _:p38a1 _:p38a2 _:p38a3 _:p38a4 _:p38a5 _:p38a6 _:p38a7 _:p38a8 _:p38a9 _:p38a10 _:p38a11 ) .
+
+_:p38a1 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p38a2 a foaf:Person ; foaf:name "EunJeong Hwang" .
+_:p38a3 a foaf:Person ; foaf:name "Huaisong Zhang" .
+_:p38a4 a foaf:Person ; foaf:name "Penghui Du" .
+_:p38a5 a foaf:Person ; foaf:name "Yiming Jia" .
+_:p38a6 a foaf:Person ; foaf:name "Dongfu Jiang" .
+_:p38a7 a foaf:Person ; foaf:name "Xuan He" .
+_:p38a8 a foaf:Person ; foaf:name "Shenhui Zhang" .
+_:p38a9 a foaf:Person ; foaf:name "Ping Nie" .
+_:p38a10 a foaf:Person ; foaf:name "Peter West" .
+_:p38a11 a foaf:Person ; foaf:name "Kelsey R. Allen" .
+
+<https://yuxuan.world/citation/papers/yao2025dr.html#article> a bibo:Article ;
+    dcterms:identifier "yao2025dr" ;
+    dcterms:title "Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports" ;
+    foaf:page <https://yuxuan.world/citation/papers/yao2025dr.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/yao2025dr.bib> ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2510.02190" ;
+    dcterms:abstract "As an embodiment of intelligence evolution toward interconnected architectures, Deep Research Agents (DRAs) systematically exhibit the capabilities in task decomposition, cross-source retrieval, multi-stage reasoning, information integration, and structured output, which markedly enhance performance on complex and open-ended tasks. However, existing benchmarks remain deficient in evaluation dimensions, response format, and scoring mechanisms, limiting their effectiveness in assessing such agents. This paper introduces Dr. Bench, a multidimensional evaluation framework tailored to DRAs and long-form report-style responses. The benchmark comprises 214 expert-curated challenging tasks across 10 broad domains, each accompanied by manually constructed reference bundles to support composite evaluation. This framework incorporates metrics for semantic quality, topical focus, and retrieval trustworthiness, enabling a comprehensive evaluation of long reports generated by DRAs. Extensive experimentation confirms the superior performance of mainstream DRAs over web-search-tool-augmented reasoning models, yet reveals considerable scope for further improvement. This study provides a robust foundation for capability assessment, architectural refinement, and paradigm advancement of DRAs." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/agent-benchmarks.html#concept>, <https://yuxuan.world/citation/topics/scientific-academic-ai.html#concept> ;
+    dcterms:creator _:p39a1, _:p39a2, _:p39a3, _:p39a4, _:p39a5, _:p39a6, _:p39a7, _:p39a8, _:p39a9, _:p39a10, _:p39a11, _:p39a12 ;
+    bibo:authorList ( _:p39a1 _:p39a2 _:p39a3 _:p39a4 _:p39a5 _:p39a6 _:p39a7 _:p39a8 _:p39a9 _:p39a10 _:p39a11 _:p39a12 ) .
+
+_:p39a1 a foaf:Person ; foaf:name "Yang Yao" .
+_:p39a2 a foaf:Person ; foaf:name "Yixu Wang" .
+_:p39a3 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p39a4 a foaf:Person ; foaf:name "Yi Lu" .
+_:p39a5 a foaf:Person ; foaf:name "Tianle Gu" .
+_:p39a6 a foaf:Person ; foaf:name "Lingyu Li" .
+_:p39a7 a foaf:Person ; foaf:name "Dingyi Zhao" .
+_:p39a8 a foaf:Person ; foaf:name "Keming Wu" .
+_:p39a9 a foaf:Person ; foaf:name "Haozhe Wang" .
+_:p39a10 a foaf:Person ; foaf:name "Ping Nie" .
+_:p39a11 a foaf:Person ; foaf:name "Yan Teng" .
+_:p39a12 a foaf:Person ; foaf:name "Yingchun Wang" .
+
+<https://yuxuan.world/citation/papers/he2025videoscore2.html#article> a bibo:Article ;
+    dcterms:identifier "he2025videoscore2" ;
+    dcterms:title "VideoScore2: Think before You Score in Generative Video Evaluation" ;
+    foaf:page <https://yuxuan.world/citation/papers/he2025videoscore2.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/he2025videoscore2.bib> ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2509.22799" ;
+    dcterms:abstract "Recent advances in text-to-video generation have produced increasingly realistic and diverse content, yet evaluating such videos remains a fundamental challenge due to their multi-faceted nature encompassing visual quality, semantic alignment, and physical consistency. Existing evaluators and reward models are limited to single opaque scores, lack interpretability, or provide only coarse analysis, making them insufficient for capturing the comprehensive nature of video quality assessment. We present VideoScore2, a multi-dimensional, interpretable, and human-aligned framework that explicitly evaluates visual quality, text-to-video alignment, and physical/common-sense consistency while producing detailed chain-of-thought rationales. Our model is trained on a large-scale dataset VideoFeedback2 containing 27,168 human-annotated videos with both scores and reasoning traces across three dimensions, using a two-stage pipeline of supervised fine-tuning followed by reinforcement learning with Group Relative Policy Optimization (GRPO) to enhance analytical robustness. Extensive experiments demonstrate that VideoScore2 achieves superior performance with 44.35 (+5.94) accuracy on our in-domain benchmark VideoScore-Bench-v2 and 50.37 (+4.32) average performance across four out-of-domain benchmarks (VideoGenReward-Bench, VideoPhy2, etc), while providing interpretable assessments that bridge the gap between evaluation and controllable generation through effective reward modeling for Best-of-N sampling. Project Page: https://tiger-ai-lab.github.io/VideoScore2/" ;
+    dcterms:subject <https://yuxuan.world/citation/topics/multimodal-video-image.html#concept>, <https://yuxuan.world/citation/topics/post-training-reasoning.html#concept> ;
+    dcterms:creator _:p40a1, _:p40a2, _:p40a3, _:p40a4, _:p40a5, _:p40a6, _:p40a7, _:p40a8, _:p40a9, _:p40a10, _:p40a11, _:p40a12, _:p40a13, _:p40a14, _:p40a15, _:p40a16, _:p40a17, _:p40a18, _:p40a19, _:p40a20, _:p40a21, _:p40a22, _:p40a23, _:p40a24 ;
+    bibo:authorList ( _:p40a1 _:p40a2 _:p40a3 _:p40a4 _:p40a5 _:p40a6 _:p40a7 _:p40a8 _:p40a9 _:p40a10 _:p40a11 _:p40a12 _:p40a13 _:p40a14 _:p40a15 _:p40a16 _:p40a17 _:p40a18 _:p40a19 _:p40a20 _:p40a21 _:p40a22 _:p40a23 _:p40a24 ) .
+
+_:p40a1 a foaf:Person ; foaf:name "Xuan He" .
+_:p40a2 a foaf:Person ; foaf:name "Dongfu Jiang" .
+_:p40a3 a foaf:Person ; foaf:name "Ping Nie" .
+_:p40a4 a foaf:Person ; foaf:name "Minghao Liu" .
+_:p40a5 a foaf:Person ; foaf:name "Zhengxuan Jiang" .
+_:p40a6 a foaf:Person ; foaf:name "Mingyi Su" .
+_:p40a7 a foaf:Person ; foaf:name "Wentao Ma" .
+_:p40a8 a foaf:Person ; foaf:name "Junru Lin" .
+_:p40a9 a foaf:Person ; foaf:name "Chun Ye" .
+_:p40a10 a foaf:Person ; foaf:name "Yi Lu" .
+_:p40a11 a foaf:Person ; foaf:name "Keming Wu" .
+_:p40a12 a foaf:Person ; foaf:name "Benjamin Schneider" .
+_:p40a13 a foaf:Person ; foaf:name "Quy Duc Do" .
+_:p40a14 a foaf:Person ; foaf:name "Zhuofeng Li" .
+_:p40a15 a foaf:Person ; foaf:name "Yiming Jia" .
+_:p40a16 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p40a17 a foaf:Person ; foaf:name "Guo Cheng" .
+_:p40a18 a foaf:Person ; foaf:name "Haozhe Wang" .
+_:p40a19 a foaf:Person ; foaf:name "Wangchunshu Zhou" .
+_:p40a20 a foaf:Person ; foaf:name "Qunshu Lin" .
+_:p40a21 a foaf:Person ; foaf:name "Yuanxing Zhang" .
+_:p40a22 a foaf:Person ; foaf:name "Ge Zhang" .
+_:p40a23 a foaf:Person ; foaf:name "Wenhao Huang" .
+_:p40a24 a foaf:Person ; foaf:name "Wenhu Chen" .
+
+<https://yuxuan.world/citation/papers/shen2025intentionreasoner.html#article> a bibo:Article ;
+    dcterms:identifier "shen2025intentionreasoner" ;
+    dcterms:title "IntentionReasoner: Facilitating Adaptive LLM Safeguards through Intent Reasoning and Selective Query Refinement" ;
+    foaf:page <https://yuxuan.world/citation/papers/shen2025intentionreasoner.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/shen2025intentionreasoner.bib> ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2508.20151" ;
+    dcterms:abstract "The rapid advancement of large language models (LLMs) has driven their adoption across diverse domains, yet their ability to generate harmful content poses significant safety challenges. While extensive research has focused on mitigating harmful outputs, such efforts often come at the cost of excessively rejecting harmless prompts. Striking a balance among safety, over-refusal, and utility remains a critical challenge. In this work, we introduce IntentionReasoner, a novel safeguard mechanism that leverages a dedicated guard model to perform intent reasoning, multi-level safety classification, and query rewriting to neutralize potentially harmful intent in edge-case queries. Specifically, we first construct a comprehensive dataset comprising approximately 163,000 queries, each annotated with intent reasoning, safety labels, and rewritten versions. Supervised fine-tuning is then applied to equip the guard model with foundational capabilities in format adherence, intent analysis, and safe rewriting. Finally, we apply a tailored multi-reward optimization strategy that integrates rule-based heuristics and reward model signals within a reinforcement learning framework to further enhance performance. Extensive experiments show that IntentionReasoner excels in multiple safeguard benchmarks, generation quality evaluations, and jailbreak attack scenarios, significantly enhancing safety while effectively reducing over-refusal rates and improving the quality of responses." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/post-training-reasoning.html#concept> ;
+    dcterms:creator _:p41a1, _:p41a2, _:p41a3, _:p41a4, _:p41a5, _:p41a6, _:p41a7, _:p41a8 ;
+    bibo:authorList ( _:p41a1 _:p41a2 _:p41a3 _:p41a4 _:p41a5 _:p41a6 _:p41a7 _:p41a8 ) .
+
+_:p41a1 a foaf:Person ; foaf:name "Yuanzhe Shen" .
+_:p41a2 a foaf:Person ; foaf:name "Zisu Huang" .
+_:p41a3 a foaf:Person ; foaf:name "Zhengkang Guo" .
+_:p41a4 a foaf:Person ; foaf:name "Yide Liu" .
+_:p41a5 a foaf:Person ; foaf:name "Guanxu Chen" .
+_:p41a6 a foaf:Person ; foaf:name "Ruicheng Yin" .
+_:p41a7 a foaf:Person ; foaf:name "Xiaoqing Zheng" .
+_:p41a8 a foaf:Person ; foaf:name "Xuanjing Huang" .
+
+<https://yuxuan.world/citation/papers/fang2025enhancing.html#article> a bibo:Article ;
+    dcterms:identifier "fang2025enhancing" ;
+    dcterms:title "Enhancing Vector Quantization with Distributional Matching: A Theoretical and Empirical Study" ;
+    foaf:page <https://yuxuan.world/citation/papers/fang2025enhancing.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/fang2025enhancing.bib> ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2506.15078" ;
+    dcterms:abstract "The success of autoregressive models largely depends on the effectiveness of vector quantization, a technique that discretizes continuous features by mapping them to the nearest code vectors within a learnable codebook. Two critical issues in existing vector quantization methods are training instability and codebook collapse. Training instability arises from the gradient discrepancy introduced by the straight-through estimator, especially in the presence of significant quantization errors, while codebook collapse occurs when only a small subset of code vectors are utilized during training. A closer examination of these issues reveals that they are primarily driven by a mismatch between the distributions of the features and code vectors, leading to unrepresentative code vectors and significant data information loss during compression. To address this, we employ the Wasserstein distance to align these two distributions, achieving near 100% codebook utilization and significantly reducing the quantization error. Both empirical and theoretical analyses validate the effectiveness of the proposed approach." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/multimodal-video-image.html#concept> ;
+    dcterms:creator _:p42a1, _:p42a2, _:p42a3, _:p42a4, _:p42a5, _:p42a6, _:p42a7, _:p42a8, _:p42a9, _:p42a10, _:p42a11 ;
+    bibo:authorList ( _:p42a1 _:p42a2 _:p42a3 _:p42a4 _:p42a5 _:p42a6 _:p42a7 _:p42a8 _:p42a9 _:p42a10 _:p42a11 ) .
+
+_:p42a1 a foaf:Person ; foaf:name "Xianghong Fang" .
+_:p42a2 a foaf:Person ; foaf:name "Litao Guo" .
+_:p42a3 a foaf:Person ; foaf:name "Hengchao Chen" .
+_:p42a4 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p42a5 a foaf:Person ; foaf:name "XiaofanXia" .
+_:p42a6 a foaf:Person ; foaf:name "Dingjie Song" .
+_:p42a7 a foaf:Person ; foaf:name "Yexin Liu" .
+_:p42a8 a foaf:Person ; foaf:name "Hao Wang" .
+_:p42a9 a foaf:Person ; foaf:name "Harry Yang" .
+_:p42a10 a foaf:Person ; foaf:name "Yuan Yuan" .
+_:p42a11 a foaf:Person ; foaf:name "Qiang Sun" .
+
+<https://yuxuan.world/citation/papers/wang2025wikigap.html#article> a bibo:Article ;
+    dcterms:identifier "wang2025wikigap" ;
+    dcterms:title "WikiGap: Promoting Epistemic Equity by Surfacing Knowledge Gaps Between English Wikipedia and other Language Editions" ;
+    foaf:page <https://yuxuan.world/citation/papers/wang2025wikigap.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/wang2025wikigap.bib> ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2505.24195" ;
+    dcterms:abstract "With more than 11 times as many pageviews as the next largest edition, English Wikipedia dominates global knowledge access relative to other language editions. Readers are prone to assuming English Wikipedia as a superset of all language editions, leading many to prefer it even when their primary language is not English. Other language editions, however, comprise complementary facts rooted in their respective cultures and media environments, which are marginalized in English Wikipedia. While Wikipedia's user interface enables switching between language editions through its Interlanguage Link (ILL) system, it does not reveal to readers that other language editions contain valuable, complementary information. We present WikiGap, a system that surfaces complementary facts sourced from other Wikipedias within the English Wikipedia interface. Specifically, by combining a recent multilingual information-gap discovery method with a user-centered design, WikiGap enables access to complementary information from French, Russian, and Chinese Wikipedia. In a mixed-methods study (n=21), WikiGap significantly improved fact-finding accuracy, reduced task time, and received a 32-point higher usability score relative to Wikipedia's current ILL-based navigation system. Participants reported increased awareness of the availability of complementary information in non-English editions and reconsidered the completeness of English Wikipedia. WikiGap thus paves the way for improved epistemic equity across language editions." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/scientific-academic-ai.html#concept>, <https://yuxuan.world/citation/topics/retrieval-memory-data.html#concept> ;
+    dcterms:creator _:p43a1, _:p43a2, _:p43a3, _:p43a4, _:p43a5, _:p43a6 ;
+    bibo:authorList ( _:p43a1 _:p43a2 _:p43a3 _:p43a4 _:p43a5 _:p43a6 ) .
+
+_:p43a1 a foaf:Person ; foaf:name "Zining Wang" .
+_:p43a2 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p43a3 a foaf:Person ; foaf:name "Dongwook Yoon" .
+_:p43a4 a foaf:Person ; foaf:name "Nicholas Vincent" .
+_:p43a5 a foaf:Person ; foaf:name "Farhan Samir" .
+_:p43a6 a foaf:Person ; foaf:name "Vered Shwartz" .
+
+<https://yuxuan.world/citation/papers/yang2025structeval.html#article> a bibo:Article ;
+    dcterms:identifier "yang2025structeval" ;
+    dcterms:title "StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs" ;
+    foaf:page <https://yuxuan.world/citation/papers/yang2025structeval.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/yang2025structeval.bib> ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2505.20139" ;
+    dcterms:abstract "As Large Language Models (LLMs) become integral to software development workflows, their ability to generate structured outputs has become critically important. We introduce StructEval, a comprehensive benchmark for evaluating LLMs' capabilities in producing both non-renderable (JSON, YAML, CSV) and renderable (HTML, React, SVG) structured formats. Unlike prior benchmarks, StructEval systematically evaluates structural fidelity across diverse formats through two paradigms: 1) generation tasks, producing structured output from natural language prompts, and 2) conversion tasks, translating between structured formats. Our benchmark encompasses 18 formats and 44 types of task, with novel metrics for format adherence and structural correctness. Results reveal significant performance gaps-even state-of-the-art models like o1-mini achieve only 75.58 average score, with open-source alternatives lagging approximately 10 points behind. We find generation tasks more challenging than conversion tasks, and producing correct visual content more difficult than generating text-only structures." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/agent-benchmarks.html#concept> ;
+    dcterms:creator _:p44a1, _:p44a2, _:p44a3, _:p44a4, _:p44a5, _:p44a6, _:p44a7, _:p44a8, _:p44a9, _:p44a10, _:p44a11, _:p44a12, _:p44a13, _:p44a14, _:p44a15, _:p44a16, _:p44a17, _:p44a18, _:p44a19, _:p44a20 ;
+    bibo:authorList ( _:p44a1 _:p44a2 _:p44a3 _:p44a4 _:p44a5 _:p44a6 _:p44a7 _:p44a8 _:p44a9 _:p44a10 _:p44a11 _:p44a12 _:p44a13 _:p44a14 _:p44a15 _:p44a16 _:p44a17 _:p44a18 _:p44a19 _:p44a20 ) .
+
+_:p44a1 a foaf:Person ; foaf:name "Jialin Yang" .
+_:p44a2 a foaf:Person ; foaf:name "Dongfu Jiang" .
+_:p44a3 a foaf:Person ; foaf:name "Lipeng He" .
+_:p44a4 a foaf:Person ; foaf:name "Sherman Siu" .
+_:p44a5 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p44a6 a foaf:Person ; foaf:name "Disen Liao" .
+_:p44a7 a foaf:Person ; foaf:name "Zhuofeng Li" .
+_:p44a8 a foaf:Person ; foaf:name "Huaye Zeng" .
+_:p44a9 a foaf:Person ; foaf:name "Yiming Jia" .
+_:p44a10 a foaf:Person ; foaf:name "Haozhe Wang" .
+_:p44a11 a foaf:Person ; foaf:name "Benjamin Schneider" .
+_:p44a12 a foaf:Person ; foaf:name "Chi Ruan" .
+_:p44a13 a foaf:Person ; foaf:name "Wentao Ma" .
+_:p44a14 a foaf:Person ; foaf:name "Zhiheng Lyu" .
+_:p44a15 a foaf:Person ; foaf:name "Yifei Wang" .
+_:p44a16 a foaf:Person ; foaf:name "Yi Lu" .
+_:p44a17 a foaf:Person ; foaf:name "Quy Duc Do" .
+_:p44a18 a foaf:Person ; foaf:name "Ziyan Jiang" .
+_:p44a19 a foaf:Person ; foaf:name "Ping Nie" .
+_:p44a20 a foaf:Person ; foaf:name "Wenhu Chen" .
+
+<https://yuxuan.world/citation/papers/he2025plaicraft.html#article> a bibo:Article ;
+    dcterms:identifier "he2025plaicraft" ;
+    dcterms:title "PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI" ;
+    foaf:page <https://yuxuan.world/citation/papers/he2025plaicraft.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/he2025plaicraft.bib> ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2505.12707" ;
+    dcterms:abstract "Advances in deep generative modeling have made it increasingly plausible to train human-level embodied agents. Yet progress has been limited by the absence of large-scale, real-time, multi-modal, and socially interactive datasets that reflect the sensory-motor complexity of natural environments. To address this, we present PLAICraft, a novel data collection platform and dataset capturing multiplayer Minecraft interactions across five time-aligned modalities: video, game output audio, microphone input audio, mouse, and keyboard actions. Each modality is logged with millisecond time precision, enabling the study of synchronous, embodied behaviour in a rich, open-ended world. The dataset comprises 5525 hours of interactive gameplay from more than 232 participants. Alongside the dataset, we provide an evaluation suite for benchmarking model capabilities in object recognition, spatial awareness, language grounding, and long-term memory. PLAICraft opens a path toward training and evaluating agents that act fluently and purposefully in real time, paving the way for truly embodied artificial intelligence." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/vision-medical-3d.html#concept>, <https://yuxuan.world/citation/topics/multimodal-video-image.html#concept>, <https://yuxuan.world/citation/topics/retrieval-memory-data.html#concept> ;
+    dcterms:creator _:p45a1, _:p45a2, _:p45a3, _:p45a4, _:p45a5, _:p45a6, _:p45a7, _:p45a8, _:p45a9, _:p45a10 ;
+    bibo:authorList ( _:p45a1 _:p45a2 _:p45a3 _:p45a4 _:p45a5 _:p45a6 _:p45a7 _:p45a8 _:p45a9 _:p45a10 ) .
+
+_:p45a1 a foaf:Person ; foaf:name "Yingchen He" .
+_:p45a2 a foaf:Person ; foaf:name "Christian D. Weilbach" .
+_:p45a3 a foaf:Person ; foaf:name "Martyna E. Wojciechowska" .
+_:p45a4 a foaf:Person ; foaf:name "Yiyuan Sun" .
+_:p45a5 a foaf:Person ; foaf:name "Jason Yoo" .
+_:p45a6 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p45a7 a foaf:Person ; foaf:name "Oluwanifemi A. Adekanye" .
+_:p45a8 a foaf:Person ; foaf:name "Chia-Hong Hsu" .
+_:p45a9 a foaf:Person ; foaf:name "Vasileios Lioutas" .
+_:p45a10 a foaf:Person ; foaf:name "Frank Wood" .
+
+<https://yuxuan.world/citation/papers/guan2025retri3d.html#article> a bibo:Article ;
+    dcterms:identifier "guan2025retri3d" ;
+    dcterms:title "Retri3D: 3D Neural Graphics Representation Retrieval" ;
+    foaf:page <https://yuxuan.world/citation/papers/guan2025retri3d.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/guan2025retri3d.bib> ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    dcterms:abstract "Learnable 3D Neural Graphics Representations (3DNGR) have emerged as promising 3D representations for reconstructing 3D scenes from 2D images. Numerous works, including Neural Radiance Fields (NeRF), 3D Gaussian Splatting (3DGS), and their variants, have significantly enhanced the quality of these representations. The ease of construction from 2D images, suitability for online viewing/sharing, and applications in game/art design downstream tasks make it a vital 3D representation, with potential creation of large numbers of such 3D models. This necessitates large data stores, local or online, to save 3D visual data in these formats. However, no existing framework enables accurate retrieval of stored 3DNGRs. In this work, we propose, Retri3D, a framework that enables accurate and efficient retrieval of 3D scenes represented as NGRs from large data stores using text queries. We introduce a novel Neural Field Artifact Analysis technique, combined with a Smart Camera Movement Module, to select clean views and navigate pre-trained 3DNGRs. These techniques enable accurate retrieval by selecting the best viewing directions in the 3D scene for high-quality visual feature embeddings. We demonstrate that Retri3D is compatible with any NGR representation. On the LERF and ScanNet++ datasets, we show significant improvement in retrieval accuracy compared to existing techniques, while being orders of magnitude faster and storage efficient." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/vision-medical-3d.html#concept>, <https://yuxuan.world/citation/topics/retrieval-memory-data.html#concept> ;
+    dcterms:creator _:p46a1, _:p46a2, _:p46a3, _:p46a4, _:p46a5, _:p46a6, _:p46a7, _:p46a8, _:p46a9, _:p46a10 ;
+    bibo:authorList ( _:p46a1 _:p46a2 _:p46a3 _:p46a4 _:p46a5 _:p46a6 _:p46a7 _:p46a8 _:p46a9 _:p46a10 ) .
+
+_:p46a1 a foaf:Person ; foaf:name "Yushi Guan" .
+_:p46a2 a foaf:Person ; foaf:name "Daniel Kwan" .
+_:p46a3 a foaf:Person ; foaf:name "Jean Dandurand" .
+_:p46a4 a foaf:Person ; foaf:name "Xi Yan" .
+_:p46a5 a foaf:Person ; foaf:name "Ruofan Liang" .
+_:p46a6 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p46a7 a foaf:Person ; foaf:name "Nilesh Jain" .
+_:p46a8 a foaf:Person ; foaf:name "Nilesh Ahuja" .
+_:p46a9 a foaf:Person ; foaf:name "Selvakumar Panneer" .
+_:p46a10 a foaf:Person ; foaf:name "Nandita Vijaykumar" .
+
+<https://yuxuan.world/citation/papers/wang2025scholarcopilot.html#article> a bibo:Article ;
+    dcterms:identifier "wang2025scholarcopilot" ;
+    dcterms:title "ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations" ;
+    foaf:page <https://yuxuan.world/citation/papers/wang2025scholarcopilot.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/wang2025scholarcopilot.bib> ;
+    dcterms:issued "2025"^^xsd:gYear ;
+    bibo:doi "10.52202/087201-0047" ;
+    dcterms:abstract "Academic writing requires both coherent text generation and precise citation of relevant literature. Although recent Retrieval-Augmented Generation (RAG) systems have significantly improved factual accuracy in general-purpose text generation, their ability to support professional academic writing remains limited. In this work, we introduce ScholarCopilot, a unified framework designed to enhance existing large language models for generating professional academic articles with accurate and contextually relevant citations. ScholarCopilot dynamically determines when to retrieve scholarly references by generating a retrieval token [RET], which is then used to query a citation database. The retrieved references are fed into the model to augment the generation process. We jointly optimize both the generation and citation tasks within a single framework to improve efficiency. Our model is built upon Qwen-2.5-7B and trained on 500K papers from arXiv. It achieves a top-1 retrieval accuracy of 40.1% on our evaluation dataset, outperforming baselines such as E5-Mistral-7B-Instruct (15.0%) and BM25 (9.8%). On a dataset of 1,000 academic writing samples, ScholarCopilot scores 16.2/25 in generation quality – measured across relevance, coherence, academic rigor, completeness, and innovation – significantly surpassing all existing models, including much larger ones like the Retrieval-Augmented Qwen2.5-72B-Instruct. Human studies further demonstrate that ScholarCopilot, despite being a 7B model, significantly outperforms ChatGPT, achieving 100% preference in citation quality and over 70% in overall usefulness." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/scientific-academic-ai.html#concept>, <https://yuxuan.world/citation/topics/retrieval-memory-data.html#concept> ;
+    dcterms:creator _:p47a1, _:p47a2, _:p47a3, _:p47a4, _:p47a5, _:p47a6, _:p47a7, _:p47a8, _:p47a9, _:p47a10 ;
+    bibo:authorList ( _:p47a1 _:p47a2 _:p47a3 _:p47a4 _:p47a5 _:p47a6 _:p47a7 _:p47a8 _:p47a9 _:p47a10 ) .
+
+_:p47a1 a foaf:Person ; foaf:name "Yubo Wang" .
+_:p47a2 a foaf:Person ; foaf:name "Xueguang Ma" .
+_:p47a3 a foaf:Person ; foaf:name "Ping Nie" .
+_:p47a4 a foaf:Person ; foaf:name "Huaye Zeng" .
+_:p47a5 a foaf:Person ; foaf:name "Zhiheng Lyu" .
+_:p47a6 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p47a7 a foaf:Person ; foaf:name "Benjamin Schneider" .
+_:p47a8 a foaf:Person ; foaf:name "Yi Lu" .
+_:p47a9 a foaf:Person ; foaf:name "Xiang Yue" .
+_:p47a10 a foaf:Person ; foaf:name "Wenhu Chen" .
+
+<https://yuxuan.world/citation/papers/zhou2024edge.html#article> a bibo:Article ;
+    dcterms:identifier "zhou2024edge" ;
+    dcterms:title "Edge-enhanced dilated residual attention network for multimodal medical image fusion" ;
+    foaf:page <https://yuxuan.world/citation/papers/zhou2024edge.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/zhou2024edge.bib> ;
+    dcterms:issued "2024"^^xsd:gYear ;
+    bibo:doi "10.1109/bibm62325.2024.10821967" ;
+    dcterms:abstract "Multimodal medical image fusion is a crucial task that combines complementary information from different imaging modalities into a unified representation, thereby enhancing diagnostic accuracy and treatment planning. While deep learning methods, particularly Convolutional Neural Networks (CNNs) and Transformers, have significantly advanced fusion performance, some of the existing CNN-based methods fall short in capturing fine-grained multiscale and edge features, leading to suboptimal feature integration. Transformer-based models, on the other hand, are computationally intensive in both the training and fusion stages, making them impractical for real-time clinical use. Moreover, the clinical application of fused images remains unexplored. In this paper, we propose a novel CNN-based architecture that addresses these limitations by introducing a Dilated Residual Attention Network Module for effective multiscale feature extraction, coupled with a gradient operator to enhance edge detail learning. To ensure fast and efficient fusion, we present a parameter-free fusion strategy based on the weighted nuclear norm of softmax, which requires no additional computations during training or inference. Extensive experiments, including a downstream brain tumor classification task, demonstrate that our approach outperforms various baseline methods in terms of visual quality, texture preservation, and fusion speed, making it a possible practical solution for real-world clinical applications. The code will be released at https://github.com/simonZhou86/en_dran." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/vision-medical-3d.html#concept> ;
+    dcterms:creator _:p48a1, _:p48a2, _:p48a3, _:p48a4, _:p48a5 ;
+    bibo:authorList ( _:p48a1 _:p48a2 _:p48a3 _:p48a4 _:p48a5 ) .
+
+_:p48a1 a foaf:Person ; foaf:name "Meng Zhou" .
+_:p48a2 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p48a3 a foaf:Person ; foaf:name "Xiaolan Xu" .
+_:p48a4 a foaf:Person ; foaf:name "Jiayi Wang" .
+_:p48a5 a foaf:Person ; foaf:name "Farzad Khalvati" .
+
+<https://yuxuan.world/citation/papers/zhou2022attention.html#article> a bibo:Article ;
+    dcterms:identifier "zhou2022attention" ;
+    dcterms:title "An Attention-based Multi-Scale Feature Learning Network for Multimodal Medical Image Fusion" ;
+    foaf:page <https://yuxuan.world/citation/papers/zhou2022attention.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/zhou2022attention.bib> ;
+    dcterms:issued "2022"^^xsd:gYear ;
+    bibo:doi "10.48550/arxiv.2212.04661" ;
+    dcterms:abstract "Medical images play an important role in clinical applications. Multimodal medical images could provide rich information about patients for physicians to diagnose. The image fusion technique is able to synthesize complementary information from multimodal images into a single image. This technique will prevent radiologists switch back and forth between different images and save lots of time in the diagnostic process. In this paper, we introduce a novel Dilated Residual Attention Network for the medical image fusion task. Our network is capable to extract multi-scale deep semantic features. Furthermore, we propose a novel fixed fusion strategy termed Softmax-based weighted strategy based on the Softmax weights and matrix nuclear norm. Extensive experiments show our proposed network and fusion strategy exceed the state-of-the-art performance compared with reference image fusion methods on four commonly used fusion metrics." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/vision-medical-3d.html#concept> ;
+    dcterms:creator _:p49a1, _:p49a2, _:p49a3 ;
+    bibo:authorList ( _:p49a1 _:p49a2 _:p49a3 ) .
+
+_:p49a1 a foaf:Person ; foaf:name "Meng Zhou" .
+_:p49a2 a foaf:Person ; foaf:name "Xiaolan Xu" .
+_:p49a3 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+
+<https://yuxuan.world/citation/papers/chen2021celebhair.html#article> a bibo:Article ;
+    dcterms:identifier "chen2021celebhair" ;
+    dcterms:title "Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba" ;
+    foaf:page <https://yuxuan.world/citation/papers/chen2021celebhair.html> ;
+    rdfs:seeAlso <https://yuxuan.world/citation/papers/chen2021celebhair.bib> ;
+    dcterms:issued "2021"^^xsd:gYear ;
+    bibo:doi "10.1007/978-3-030-82153-1_27" ;
+    dcterms:abstract "In this paper, we present a new large-scale dataset for hairstyle recommendation, CelebHair, based on the celebrity facial attributes dataset, CelebA. Our dataset inherited the majority of facial images along with some beauty-related facial attributes from CelebA. Additionally, we employed facial landmark detection techniques to extract extra features such as nose length and pupillary distance, and deep convolutional neural networks for face shape and hairstyle classification. Empirical comparison has demonstrated the superiority of our dataset to other existing hairstyle-related datasets regarding variety, veracity, and volume. Analysis and experiments have been conducted on the dataset in order to evaluate its robustness and usability." ;
+    dcterms:subject <https://yuxuan.world/citation/topics/vision-medical-3d.html#concept>, <https://yuxuan.world/citation/topics/retrieval-memory-data.html#concept> ;
+    dcterms:creator _:p50a1, _:p50a2, _:p50a3, _:p50a4, _:p50a5 ;
+    bibo:authorList ( _:p50a1 _:p50a2 _:p50a3 _:p50a4 _:p50a5 ) .
+
+_:p50a1 a foaf:Person ; foaf:name "Yutao Chen" .
+_:p50a2 a foaf:Person ; foaf:name "Yuxuan Zhang" .
+_:p50a3 a foaf:Person ; foaf:name "Zhongrui Huang" .
+_:p50a4 a foaf:Person ; foaf:name "Zhenyao Luo" .
+_:p50a5 a foaf:Person ; foaf:name "Jinpeng Chen" .

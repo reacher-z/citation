@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2510.02190
 - **DOI:** https://doi.org/10.48550/arxiv.2510.02190
 - **PDF:** https://arxiv.org/pdf/2510.02190.pdf
+- **OpenAlex:** https://openalex.org/W4414823918
 - **Source Code:** https://github.com/EVIGBYEN/DrBench
 - **Canonical HTML:** https://yuxuan.world/citation/papers/yao2025dr.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/yao2025dr.bib
@@ -32,7 +33,7 @@ As an embodiment of intelligence evolution toward interconnected architectures, 
 
 ```bibtex
 @article{yao2025dr,
-  title={Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports},
+  title={{Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports}},
   author={Yang Yao and Yixu Wang and Yuxuan Zhang and Yi Lu and Tianle Gu and Lingyu Li and Dingyi Zhao and Keming Wu and Haozhe Wang and Ping Nie and Yan Teng and Yingchun Wang},
   journal={arXiv preprint arXiv:2510.02190},
   year={2025},

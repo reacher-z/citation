@@ -73,6 +73,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/zhang2026clawbench.bib",
     "publication": "https://aclanthology.org/2026.findings-emnlp.447/",
     "metadata_source": "https://aclanthology.org/2026.findings-emnlp.447.bib",
+    "openalex": "https://openalex.org/W7153165172",
     "abstract": "https://arxiv.org/abs/2604.08523",
     "pdf": "https://arxiv.org/pdf/2604.08523.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2604.08523",
@@ -84,5 +85,5 @@
     "extra": []
   },
   "bibtex": "@article{zhang2026clawbench,\n  title={ClawBench: Can AI Agents Complete Everyday Online Tasks?},\n  author={Zhang, Yuxuan and Wang, Yubo and Zhu, Yipeng and Du, Penghui and Miao, Junwen and Lu, Xuan and Xu, Wendong and Hao, Yunzhuo and Cai, Songcheng and Wang, Xiaochen and others},\n  journal={arXiv preprint arXiv:2604.08523},\n  year={2026}\n}",
-  "bibtex_enriched": "@inproceedings{zhang2026clawbench,\n  title={ClawBench: Can AI Agents Complete Everyday Online Tasks?},\n  author={Yuxuan Zhang and Yubo Wang and Yipeng Zhu and Penghui Du and Junwen Miao and Xuan Lu and Zhuofeng Li and Xingwei Qu and Zhengkang Guo and Yuanzhe Shen and Dingjie Song and Han Zhou and Tuney Zheng and Xian Wu and Hao Yu and Songcheng Cai and Yi Lu and Yunzhuo Hao and Minyi Lei and Liang Chen and Kai Zou and Huifeng Yin and Wendong Xu and Dongfu Jiang and Ping Nie and Jiaheng Liu and Wenhu Chen and Kelsey R. Allen},\n  booktitle={Findings of the Association for Computational Linguistics: EMNLP 2026},\n  pages={9386--9408},\n  year={2026},\n  eprint={2604.08523},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.18653/2026.findings-emnlp.447},\n  url={https://aclanthology.org/2026.findings-emnlp.447/},\n  address={Budapest, Hungary},\n  publisher={Association for Computational Linguistics}\n}"
+  "bibtex_enriched": "@inproceedings{zhang2026clawbench,\n  title={{ClawBench: Can AI Agents Complete Everyday Online Tasks?}},\n  author={Yuxuan Zhang and Yubo Wang and Yipeng Zhu and Penghui Du and Junwen Miao and Xuan Lu and Zhuofeng Li and Xingwei Qu and Zhengkang Guo and Yuanzhe Shen and Dingjie Song and Han Zhou and Tuney Zheng and Xian Wu and Hao Yu and Songcheng Cai and Yi Lu and Yunzhuo Hao and Minyi Lei and Liang Chen and Kai Zou and Huifeng Yin and Wendong Xu and Dongfu Jiang and Ping Nie and Jiaheng Liu and Wenhu Chen and Kelsey R. Allen},\n  booktitle={Findings of the Association for Computational Linguistics: EMNLP 2026},\n  pages={9386--9408},\n  year={2026},\n  eprint={2604.08523},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.18653/2026.findings-emnlp.447},\n  url={https://aclanthology.org/2026.findings-emnlp.447/},\n  address={Budapest, Hungary},\n  publisher={Association for Computational Linguistics}\n}"
 }

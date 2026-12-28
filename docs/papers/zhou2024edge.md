@@ -9,6 +9,7 @@
 - **Pages:** 4108–4111
 - **DOI:** https://doi.org/10.1109/bibm62325.2024.10821967
 - **PDF:** https://arxiv.org/pdf/2411.11799.pdf
+- **OpenAlex:** https://openalex.org/W4406260983
 - **Source Code:** https://github.com/simonZhou86/en_dran
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zhou2024edge.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/zhou2024edge.bib
@@ -36,12 +37,11 @@ Multimodal medical image fusion is a crucial task that combines complementary in
 
 ```bibtex
 @inproceedings{zhou2024edge,
-  title={Edge-enhanced dilated residual attention network for multimodal medical image fusion},
+  title={{Edge-enhanced dilated residual attention network for multimodal medical image fusion}},
   author={Meng Zhou and Yuxuan Zhang and Xiaolan Xu and Jiayi Wang and Farzad Khalvati},
   booktitle={2024 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)},
   pages={4108--4111},
   year={2024},
-  organization={IEEE},
   eprint={2411.11799},
   archivePrefix={arXiv},
   doi={10.1109/bibm62325.2024.10821967},

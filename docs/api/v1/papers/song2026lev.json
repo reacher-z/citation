@@ -45,6 +45,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/song2026lev.bib",
     "publication": "https://arxiv.org/abs/2610.20951",
     "metadata_source": "https://arxiv.org/abs/2610.20951",
+    "openalex": "https://openalex.org/W7222712179",
     "abstract": "https://arxiv.org/abs/2610.20951",
     "pdf": "https://arxiv.org/pdf/2610.20951.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2610.20951",
@@ -56,5 +57,5 @@
     "extra": []
   },
   "bibtex": "@article{song2026lev,\n  title={LEV: Thinking Fast and Deep with Looped Decision Models},\n  author={Song, Dingjie and Yan, Zhiling and Zhang, Yuxuan and Sun, Lichao},\n  journal={arXiv preprint arXiv:2610.20951},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{song2026lev,\n  title={LEV: Thinking Fast and Deep with Looped Decision Models},\n  author={Dingjie Song and Zhiling Yan and Yuxuan Zhang and Lichao Sun},\n  journal={arXiv preprint arXiv:2610.20951},\n  year={2026},\n  eprint={2610.20951},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2610.20951},\n  url={https://arxiv.org/abs/2610.20951}\n}"
+  "bibtex_enriched": "@article{song2026lev,\n  title={{LEV: Thinking Fast and Deep with Looped Decision Models}},\n  author={Dingjie Song and Zhiling Yan and Yuxuan Zhang and Lichao Sun},\n  journal={arXiv preprint arXiv:2610.20951},\n  year={2026},\n  eprint={2610.20951},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2610.20951},\n  url={https://arxiv.org/abs/2610.20951}\n}"
 }

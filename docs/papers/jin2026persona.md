@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2609.36388
 - **DOI:** https://doi.org/10.48550/arxiv.2609.36388
 - **PDF:** https://arxiv.org/pdf/2609.36388.pdf
+- **OpenAlex:** https://openalex.org/W7214977243
 - **Canonical HTML:** https://yuxuan.world/citation/papers/jin2026persona.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/jin2026persona.bib
 - **JSON:** https://yuxuan.world/citation/api/v1/papers/jin2026persona.json
@@ -31,7 +32,7 @@ An activation-steering coefficient sets intervention strength, but requesting a 
 
 ```bibtex
 @article{jin2026persona,
-  title={Persona Dosing: Calibrated Activation Steering for Graded Trait Control},
+  title={{Persona Dosing: Calibrated Activation Steering for Graded Trait Control}},
   author={Zehao Jin and Junran Wang and Ruixuan Deng and Jiahao Chen and Jingyuan Zhang and Yuxuan Zhang and Xinjie Shen},
   journal={arXiv preprint arXiv:2609.36388},
   year={2026},

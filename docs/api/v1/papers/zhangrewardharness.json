@@ -60,6 +60,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/zhangrewardharness.bib",
     "publication": "https://doi.org/10.52202/087202-0626",
     "metadata_source": "https://api.crossref.org/works/10.52202/087202-0626",
+    "openalex": "https://openalex.org/W7252443838",
     "abstract": "https://openreview.net/forum?id=tXv4YSeA2j",
     "pdf": "https://openreview.net/pdf?id=tXv4YSeA2j",
     "arxiv_abs": null,
@@ -71,5 +72,5 @@
     "extra": []
   },
   "bibtex": "@inproceedings{zhangrewardharness,\n  title={RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations},\n  author={Zhang, Yuxuan and Wei, Cong and Du, Penghui and Li, Bo and Zhang, Huaisong and Cai, Songcheng and Wang, Yubo and Jiang, Dongfu and Zhang, Yuyu and Yu, Changqian and others},\n  booktitle={Third Conference on Language Modeling}\n}",
-  "bibtex_enriched": "@inproceedings{zhangrewardharness,\n  title={RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations},\n  author={Yuxuan Zhang and Cong Wei and Penghui Du and Bo Li and Huaisong Zhang and Songcheng Cai and Yubo Wang and Dongfu Jiang and Yuyu Zhang and Changqian Yu and Ping Nie and Wenhu Chen and Kelsey R Allen},\n  booktitle={Third Annual Conference on Language Modeling (COLM 2026)},\n  pages={18849--18866},\n  year={2026},\n  doi={10.52202/087202-0626},\n  url={https://doi.org/10.52202/087202-0626},\n  publisher={COLM (Conference on Language Modeling)}\n}"
+  "bibtex_enriched": "@inproceedings{zhangrewardharness,\n  title={{RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations}},\n  author={Yuxuan Zhang and Cong Wei and Penghui Du and Bo Li and Huaisong Zhang and Songcheng Cai and Yubo Wang and Dongfu Jiang and Yuyu Zhang and Changqian Yu and Ping Nie and Wenhu Chen and Kelsey R Allen},\n  booktitle={Third Annual Conference on Language Modeling (COLM 2026)},\n  pages={18849--18866},\n  year={2026},\n  doi={10.52202/087202-0626},\n  url={https://doi.org/10.52202/087202-0626},\n  publisher={COLM (Conference on Language Modeling)}\n}"
 }

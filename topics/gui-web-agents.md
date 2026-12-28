@@ -45,7 +45,7 @@ Can AI agents rebuild a website simply by interacting with it? We introduce Webs
 
 ```bibtex
 @article{zhang2026websitebench,
-  title={WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?},
+  title={{WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?}},
   author={Yuxuan Zhang and Yiwen Xie and Haoxiang Cao and Shaoyong Li and Hao Zhang and Dingjie Song and Junwen Miao and Tianlin Qu and Xinyang Bai and Yuxuan Wu and Jiarong Liang and Songcheng Cai and Qiulin Shang and Qiqi Lin and Rui-Jie Zhu and Cong Wei and Ruoxi Ning and Ziyang Wu and Yubo Wang and Cheng Luo and Haowen Xue and Yanfu Chen and Yulin Qiu and Liya Zhu and Zonglin Wu and Yipeng Zhu and Xinrui Qin and Xiangchao Chen and Zelin Zhao and Zining Huang and Yueyang Wang and Zehao Jin and Wenlong Deng and Jingyuan Zhang and Mingyang Gao and Jingzhe Ding and Xingwei Qu and Jiajun Shi and Keming Wu and Ziyan Jiang and Weicheng Gu and Xian Wu and Xueguang Ma and Wentao Ma and Yi Lu and Yuyu Zhang and Jimmy Lin and Haodong Duan and Rui Meng and Ge Zhang and Dongfu Jiang and Wenhu Chen and Ping Nie and Shen Yan and Kelsey R. Allen},
   journal={arXiv preprint arXiv:2612.39766},
   year={2026},
@@ -80,7 +80,7 @@ GUI web agents require realistic and interactive environments that remain stable
 
 ```bibtex
 @article{wang2026webharbor,
-  title={WebHarbor: Docking Real Websites for Evolving GUI Agent Environments},
+  title={{WebHarbor: Docking Real Websites for Evolving GUI Agent Environments}},
   author={Zhaoyang Wang and Qianhui Wu and Boyu Gou and Demi Wang and Jiacheng Zhang and Peichun Hua and Qize Li and Shi Qiu and Yifan Jiang and Yifan Zhang and Zexu Jin and Baolin Peng and Bolin Shen and Chetan Bansal and Dehan Kong and Deren Lei and Dongshen Peng and Fengqing Jiang and Hao Cheng and Haoqing Wang and Jiaming Shan and Jicheng Wang and Jingguang Zhou and Jixuan He and Kaide Zeng and Kangyu Zhu and Lama Moukheiber and Mufan Qiu and Peng Xia and Qihan Sun and Qingwei Lin and Qiushi Sun and Ruichen Zhang and Shuqing Luo and Si Qin and Sicheng Fan and Tao Xiong and Wenlin Yao and Xinyu Zhang and Xinyue Zeng and Xuanrui Li and Xuchao Zhang and Yian Wang and Yichao Liu and Yiming Liang and Yiyang Zhou and Yizhu Jiao and Yuetai Li and Yurun Chen and Yuxuan Zhang and Zheyuan Yang and Zhiyuan Yao and Zhongyang Li and Zihao Li and Zili Wang and Jianfeng Gao and Huaxiu Yao},
   journal={arXiv preprint arXiv:2611.03634},
   year={2026},
@@ -115,7 +115,7 @@ VLM-driven self-improvement of web code has a structural flaw: the model that pr
 
 ```bibtex
 @inproceedings{wu2026webworld,
-  title={WebWorld: The Browser as a World Model for Self-Improving Web Code},
+  title={{WebWorld: The Browser as a World Model for Self-Improving Web Code}},
   author={Jiajun Wu and Jian Yang and Yaxin Du and Wei Zhang and Haowen Wang and Junhang Cheng and Yuxuan Zhang and Tuney Zheng and Xianglong Liu and Ming Zhou},
   booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
   pages={14080--14102},
@@ -153,7 +153,7 @@ Recent years have witnessed the rapid evolution of AI agents toward handling inc
 
 ```bibtex
 @article{zhu2026workflow,
-  title={Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields},
+  title={{Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields}},
   author={Liya Zhu and Jingzhe Ding and Jian Zhang and Jianbo Xue and Shihao Liang and Ge Zhang and Yi Zhu and Duju Zeng and Xiang Gao and Qingshui Gu and Mailun Gao and Huimin Che and Yan Zhao and Peiheng Zhou and Haojun Wang and Chaobo Xian and Lili Le and Chi Wu and Yiwei Liu and Shengda Long and Jiale Yang and Fangzhi Xu and Sijin Wu and Haodong Duan and Chao He and Zhaojian Li and Minchao Wang and Huan Zhou and Jiani Hou and Chuqian Yu and Weiran Shi and Hongwan Gao and Jiamin Chen and Guanhong Chen and Tingqin Luo and Kaiyuan Zhang and Zhixin Yao and Qing Hua and Yuhao Jiang and Jin Chen and Pu Chen and Zhenyu Hu and Xingyu Li and Zhengxuan Jiang and Meng Cao and Tianfeng Long and Haozhe Wang and Mingzhang Wang and Yichen Zhang and Yiming Dai and Chenchen Zhang and Jiaying Wang and Xinying Liu and Xingzu Liu and Lingling Zhang and Xinjie Chen and Yujia Qin and Wangchunshu Zhou and Zhiyong Wu and Yang Liu and Jiaheng Liu and Lei Zhang and Shen Yan and Wenhao Huang and Zaiyuan Wang and Xiaolong Chang},
   journal={arXiv preprint arXiv:2606.11042},
   year={2026},
@@ -188,7 +188,7 @@ AI agents may be able to assist with emails and documents, but can they reliably
 
 ```bibtex
 @inproceedings{zhang2026clawbench,
-  title={ClawBench: Can AI Agents Complete Everyday Online Tasks?},
+  title={{ClawBench: Can AI Agents Complete Everyday Online Tasks?}},
   author={Yuxuan Zhang and Yubo Wang and Yipeng Zhu and Penghui Du and Junwen Miao and Xuan Lu and Zhuofeng Li and Xingwei Qu and Zhengkang Guo and Yuanzhe Shen and Dingjie Song and Han Zhou and Tuney Zheng and Xian Wu and Hao Yu and Songcheng Cai and Yi Lu and Yunzhuo Hao and Minyi Lei and Liang Chen and Kai Zou and Huifeng Yin and Wendong Xu and Dongfu Jiang and Ping Nie and Jiaheng Liu and Wenhu Chen and Kelsey R. Allen},
   booktitle={Findings of the Association for Computational Linguistics: EMNLP 2026},
   pages={9386--9408},

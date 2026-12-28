@@ -64,6 +64,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/cao2026longbanana.bib",
     "publication": "https://arxiv.org/abs/2611.06856",
     "metadata_source": "https://arxiv.org/abs/2611.06856",
+    "openalex": "https://openalex.org/W7225320024",
     "abstract": "https://arxiv.org/abs/2611.06856",
     "pdf": "https://arxiv.org/pdf/2611.06856.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2611.06856",
@@ -75,5 +76,5 @@
     "extra": []
   },
   "bibtex": "@article{cao2026longbanana,\n  title={LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis},\n  author={Cao, Haoxiang and Zhang, Yuxuan and Du, Penghui and Li, Bo and Cao, Jiajiong and Fan, Yingying and Wu, Zimeng and Luo, Yifu and Zheng, Mingzhe and Miao, Junwen and others},\n  journal={arXiv preprint arXiv:2611.06856},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{cao2026longbanana,\n  title={LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis},\n  author={Haoxiang Cao and Yuxuan Zhang and Penghui Du and Bo Li and Jiajiong Cao and Yingying Fan and Zimeng Wu and Yifu Luo and Mingzhe Zheng and Junwen Miao and Huaisong Zhang and Yang Yao and Yu Wang and Dongfu Jiang and Ping Nie and Wenhu Chen and Chaoqun Wang and Changqian Yu and Kelsey R. Allen},\n  journal={arXiv preprint arXiv:2611.06856},\n  year={2026},\n  eprint={2611.06856},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  doi={10.48550/arxiv.2611.06856},\n  url={https://arxiv.org/abs/2611.06856}\n}"
+  "bibtex_enriched": "@article{cao2026longbanana,\n  title={{LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis}},\n  author={Haoxiang Cao and Yuxuan Zhang and Penghui Du and Bo Li and Jiajiong Cao and Yingying Fan and Zimeng Wu and Yifu Luo and Mingzhe Zheng and Junwen Miao and Huaisong Zhang and Yang Yao and Yu Wang and Dongfu Jiang and Ping Nie and Wenhu Chen and Chaoqun Wang and Changqian Yu and Kelsey R. Allen},\n  journal={arXiv preprint arXiv:2611.06856},\n  year={2026},\n  eprint={2611.06856},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  doi={10.48550/arxiv.2611.06856},\n  url={https://arxiv.org/abs/2611.06856}\n}"
 }

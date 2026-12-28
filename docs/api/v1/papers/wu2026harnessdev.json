@@ -64,6 +64,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/wu2026harnessdev.bib",
     "publication": "https://arxiv.org/abs/2609.01437",
     "metadata_source": "https://arxiv.org/abs/2609.01437",
+    "openalex": "https://openalex.org/W7206192636",
     "abstract": "https://arxiv.org/abs/2609.01437",
     "pdf": "https://arxiv.org/pdf/2609.01437.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2609.01437",
@@ -75,5 +76,5 @@
     "extra": []
   },
   "bibtex": "@article{wu2026harnessdev,\n  title={HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?},\n  author={Wu, Yuhao and Zhang, Jingyuan and Shi, Jiajun and Lei, Xinping and Gu, Qingshui and Zhang, Yuxuan and Wang, Zexuan and He, Chen and Huang, Chen and Song, Maojia and others},\n  journal={arXiv preprint arXiv:2609.01437},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{wu2026harnessdev,\n  title={HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?},\n  author={Yuhao Wu and Jingyuan Zhang and Jiajun Shi and Xinping Lei and Qingshui Gu and Yuxuan Zhang and Zexuan Wang and Chen He and Chen Huang and Maojia Song and Zhiyuan Zeng and Shaowen Wang and Jinkai Liu and Yunfeng Shi and Jiaheng Liu and Shen Yan and Wenhao Huang and Ge Zhang and Wenxuan Zhang},\n  journal={arXiv preprint arXiv:2609.01437},\n  year={2026},\n  eprint={2609.01437},\n  archivePrefix={arXiv},\n  primaryClass={cs.SE},\n  doi={10.48550/arxiv.2609.01437},\n  url={https://arxiv.org/abs/2609.01437}\n}"
+  "bibtex_enriched": "@article{wu2026harnessdev,\n  title={{HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?}},\n  author={Yuhao Wu and Jingyuan Zhang and Jiajun Shi and Xinping Lei and Qingshui Gu and Yuxuan Zhang and Zexuan Wang and Chen He and Chen Huang and Maojia Song and Zhiyuan Zeng and Shaowen Wang and Jinkai Liu and Yunfeng Shi and Jiaheng Liu and Shen Yan and Wenhao Huang and Ge Zhang and Wenxuan Zhang},\n  journal={arXiv preprint arXiv:2609.01437},\n  year={2026},\n  eprint={2609.01437},\n  archivePrefix={arXiv},\n  primaryClass={cs.SE},\n  doi={10.48550/arxiv.2609.01437},\n  url={https://arxiv.org/abs/2609.01437}\n}"
 }

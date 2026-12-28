@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2612.39766
 - **DOI:** https://doi.org/10.48550/arXiv.2612.39766
 - **PDF:** https://arxiv.org/pdf/2612.39766.pdf
+- **OpenAlex:** https://openalex.org/W7254340424
 - **Project Page:** https://website-bench.com/
 - **Source Code:** https://github.com/TIGER-AI-Lab/WebsiteBench
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zhang2026websitebench.html
@@ -33,7 +34,7 @@ Can AI agents rebuild a website simply by interacting with it? We introduce Webs
 
 ```bibtex
 @article{zhang2026websitebench,
-  title={WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?},
+  title={{WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?}},
   author={Yuxuan Zhang and Yiwen Xie and Haoxiang Cao and Shaoyong Li and Hao Zhang and Dingjie Song and Junwen Miao and Tianlin Qu and Xinyang Bai and Yuxuan Wu and Jiarong Liang and Songcheng Cai and Qiulin Shang and Qiqi Lin and Rui-Jie Zhu and Cong Wei and Ruoxi Ning and Ziyang Wu and Yubo Wang and Cheng Luo and Haowen Xue and Yanfu Chen and Yulin Qiu and Liya Zhu and Zonglin Wu and Yipeng Zhu and Xinrui Qin and Xiangchao Chen and Zelin Zhao and Zining Huang and Yueyang Wang and Zehao Jin and Wenlong Deng and Jingyuan Zhang and Mingyang Gao and Jingzhe Ding and Xingwei Qu and Jiajun Shi and Keming Wu and Ziyan Jiang and Weicheng Gu and Xian Wu and Xueguang Ma and Wentao Ma and Yi Lu and Yuyu Zhang and Jimmy Lin and Haodong Duan and Rui Meng and Ge Zhang and Dongfu Jiang and Wenhu Chen and Ping Nie and Shen Yan and Kelsey R. Allen},
   journal={arXiv preprint arXiv:2612.39766},
   year={2026},

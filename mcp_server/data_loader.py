@@ -17,6 +17,7 @@ import math
 import os
 import re
 import urllib.error
+import urllib.parse
 import urllib.request
 from collections import Counter, defaultdict
 from dataclasses import dataclass, field
@@ -178,6 +179,17 @@ class Paper:
     bibtex: str = ""
     bibtex_enriched: str = ""
     is_first_author: bool = False
+
+    @property
+    def abstract_label(self) -> str:
+        """Identify the abstract host independently of the publication venue."""
+        host = urllib.parse.urlsplit(self.abs_url).hostname
+        return {
+            "arxiv.org": "arXiv",
+            "www.arxiv.org": "arXiv",
+            "openreview.net": "OpenReview",
+            "proceedings.iclr.cc": "Proceedings",
+        }.get(host, "Paper")
 
     def to_dict(
         self,
@@ -878,6 +890,7 @@ class CitationCorpus:
         }
 
     def _build_index(self) -> None:
+        self._by_author: dict[str, list[Paper]] = defaultdict(list)
         self._doc_field_tf: list[dict[str, Counter[str]]] = []
         self._doc_field_len: list[dict[str, int]] = []
         self._avg_field_len: dict[str, float] = {}
@@ -885,6 +898,11 @@ class CitationCorpus:
 
         field_totals: dict[str, int] = defaultdict(int)
         for paper in self.papers:
+            # Keep the published byline intact. A repeated name on one paper
+            # still counts as a single search hit for that paper.
+            for name in {_clean_whitespace(a).casefold() for a in paper.authors}:
+                if name not in ("", "others", "et al."):
+                    self._by_author[name].append(paper)
             fields = self._paper_fields(paper)
             tf_map: dict[str, Counter[str]] = {}
             len_map: dict[str, int] = {}
@@ -944,7 +962,8 @@ class CitationCorpus:
         q_lower = clean_query.lower()
         # Treat identifiers as lookups. A missing DOI must never match unrelated
         # papers merely because their identifiers share a publisher prefix.
-        key = re.sub(r"^(?:doi:\s*|https?://(?:dx\.)?doi\.org/)", "", q_lower)
+        doi_url = re.match(r"https?://(?:dx\.)?doi\.org/([^?#]+)", q_lower)
+        key = doi_url[1] if doi_url else re.sub(r"^doi:\s*", "", q_lower)
         arxiv = re.fullmatch(
             r"(?:arxiv:\s*|https?://(?:www\.)?arxiv\.org/(?:abs|pdf|html)/|10\.48550/arxiv\.)?"
             r"(\d{4}\.\d{4,5})(?:v\d+)?(?:\.pdf)?(?:[?#]\S*)?", key
@@ -962,7 +981,7 @@ class CitationCorpus:
         else:
             exact = [p for p in self.papers if q_lower in (p.title.lower(), p.title_bib.lower())]
             if not exact:
-                exact = None
+                exact = self._by_author.get(clean_query.casefold())
         if exact is not None:
             return [(p, 100.0) for p in exact if self._matches_filters(p, topic, year)][:limit]
 
@@ -1163,7 +1182,7 @@ class CitationCorpus:
         """Return the full structured JSON payload of the normalized corpus."""
         payload = {
             "name": "yuxuan-citation-hub",
-            "version": "1.0.0",
+            "version": "1.0.1",
             "homepage": "https://yuxuan.world/citation/",
             "repository": "https://github.com/reacher-z/citation",
             "source": self.source,
@@ -1209,7 +1228,7 @@ class CitationCorpus:
             if p.venue:
                 lines.append(f"- **Venue**: {p.venue}")
             if p.abs_url:
-                lines.append(f"- **Paper**: {p.abs_url}")
+                lines.append(f"- **{p.abstract_label}**: {p.abs_url}")
             if p.project_urls:
                 lines.append(f"- **Project/Code**: {', '.join(p.project_urls)}")
             if p.topics:
@@ -1262,7 +1281,7 @@ def _fetch_remote(
     cache_path: Optional[Path] = DEFAULT_CACHE_PATH,
 ) -> tuple[list[Paper], str]:
     last_err: Optional[Exception] = None
-    headers = {"User-Agent": "yuxuan-citation-hub/1.0.0 (+https://github.com/reacher-z/citation)"}
+    headers = {"User-Agent": "yuxuan-citation-hub/1.0.1 (+https://github.com/reacher-z/citation)"}
     for url in REMOTE_PAPERS_URLS:
         req = urllib.request.Request(url, headers=headers)
         try:

@@ -54,6 +54,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/wu2026modularrsi.bib",
     "publication": "https://arxiv.org/abs/2609.14857",
     "metadata_source": "https://arxiv.org/abs/2609.14857",
+    "openalex": "https://openalex.org/W7213359549",
     "abstract": "https://arxiv.org/abs/2609.14857",
     "pdf": "https://arxiv.org/pdf/2609.14857.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2609.14857",
@@ -65,5 +66,5 @@
     "extra": []
   },
   "bibtex": "@article{wu2026modularrsi,\n  title={ModularRSI: Modular and generalizable recursive harness self-improvement},\n  author={Wu, Siwei and Ren, Jincheng and Li, Yizhi and Li, Haau-Sing and Yang, Chengran and Ma, Xudong and Zhang, Yuxuan and Gu, Weicheng and Yang, Jian and Batista-Navarro, Riza and others},\n  journal={arXiv preprint arXiv:2609.14857},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{wu2026modularrsi,\n  title={ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement},\n  author={Siwei Wu and Jincheng Ren and Yizhi Li and Haau-Sing Li and Chengran Yang and Xudong Ma and Yuxuan Zhang and Weicheng Gu and Jian Yang and Riza Batista-Navarro and Chuanyi Zhang and Xianglong Liu and Ming Zhou and Bryan Dai and Chenghua Lin},\n  journal={arXiv preprint arXiv:2609.14857},\n  year={2026},\n  eprint={2609.14857},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.48550/arxiv.2609.14857},\n  url={https://arxiv.org/abs/2609.14857}\n}"
+  "bibtex_enriched": "@article{wu2026modularrsi,\n  title={{ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement}},\n  author={Siwei Wu and Jincheng Ren and Yizhi Li and Haau-Sing Li and Chengran Yang and Xudong Ma and Yuxuan Zhang and Weicheng Gu and Jian Yang and Riza Batista-Navarro and Chuanyi Zhang and Xianglong Liu and Ming Zhou and Bryan Dai and Chenghua Lin},\n  journal={arXiv preprint arXiv:2609.14857},\n  year={2026},\n  eprint={2609.14857},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.48550/arxiv.2609.14857},\n  url={https://arxiv.org/abs/2609.14857}\n}"
 }

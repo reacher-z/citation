@@ -49,6 +49,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/zhao2026harnessing.bib",
     "publication": "https://arxiv.org/abs/2610.02488",
     "metadata_source": "https://arxiv.org/abs/2610.02488",
+    "openalex": "https://openalex.org/W7220471974",
     "abstract": "https://arxiv.org/abs/2610.02488",
     "pdf": "https://arxiv.org/pdf/2610.02488.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2610.02488",
@@ -60,5 +61,5 @@
     "extra": []
   },
   "bibtex": "@article{zhao2026harnessing,\n  title={Harnessing LLMs as Agents: What Does It Cost?},\n  author={Zhao, Zelin and Guo, Xinyu and Zhang, Jingyuan and Zhang, Yuxuan and Chen, Yongxin},\n  journal={arXiv preprint arXiv:2610.02488},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{zhao2026harnessing,\n  title={Harnessing LLMs as Agents: What Does It Cost?},\n  author={Zelin Zhao and Xinyu Guo and Jingyuan Zhang and Yuxuan Zhang and Yongxin Chen},\n  journal={arXiv preprint arXiv:2610.02488},\n  year={2026},\n  eprint={2610.02488},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  doi={10.48550/arxiv.2610.02488},\n  url={https://arxiv.org/abs/2610.02488}\n}"
+  "bibtex_enriched": "@article{zhao2026harnessing,\n  title={{Harnessing LLMs as Agents: What Does It Cost?}},\n  author={Zelin Zhao and Xinyu Guo and Jingyuan Zhang and Yuxuan Zhang and Yongxin Chen},\n  journal={arXiv preprint arXiv:2610.02488},\n  year={2026},\n  eprint={2610.02488},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  doi={10.48550/arxiv.2610.02488},\n  url={https://arxiv.org/abs/2610.02488}\n}"
 }

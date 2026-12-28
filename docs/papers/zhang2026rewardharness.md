@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2605.08703
 - **DOI:** https://doi.org/10.48550/arxiv.2605.08703
 - **PDF:** https://arxiv.org/pdf/2605.08703.pdf
+- **OpenAlex:** https://openalex.org/W7160953393
 - **Project Page:** https://rewardharness.com
 - **Source Code:** https://github.com/TIGER-AI-Lab/RewardHarness
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zhang2026rewardharness.html
@@ -33,7 +34,7 @@ Aligning generative models with human preferences remains a central challenge. W
 
 ```bibtex
 @article{zhang2026rewardharness,
-  title={RewardHarness: Self-Evolving Agentic Post-Training},
+  title={{RewardHarness: Self-Evolving Agentic Post-Training}},
   author={Yuxuan Zhang and Cong Wei and Penghui Du and Bo Li and Junwen Miao and Huaisong Zhang and Songcheng Cai and Yubo Wang and Dongfu Jiang and Yuyu Zhang and Changqian Yu and Ping Nie and Wenhu Chen and Kelsey R. Allen},
   journal={arXiv preprint arXiv:2605.08703},
   year={2026},

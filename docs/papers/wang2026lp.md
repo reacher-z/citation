@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2607.04733
 - **DOI:** https://doi.org/10.48550/arxiv.2607.04733
 - **PDF:** https://arxiv.org/pdf/2607.04733.pdf
+- **OpenAlex:** https://openalex.org/W7167580395
 - **Canonical HTML:** https://yuxuan.world/citation/papers/wang2026lp.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/wang2026lp.bib
 - **JSON:** https://yuxuan.world/citation/api/v1/papers/wang2026lp.json
@@ -31,7 +32,7 @@ Supervised fine-tuning (SFT) is widely used to adapt pretrained language models 
 
 ```bibtex
 @article{wang2026lp,
-  title={LP-SFT: Keeping Plausible Alternatives Alive in Supervised Fine-Tuning},
+  title={{LP-SFT: Keeping Plausible Alternatives Alive in Supervised Fine-Tuning}},
   author={Yueyang Wang and Baolong Bi and Shuo Lu and Jingyuan Zhang and Jiajun Shi and Yuxuan Zhang},
   journal={arXiv preprint arXiv:2607.04733},
   year={2026},

@@ -62,6 +62,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/du2026rsi.bib",
     "publication": "https://arxiv.org/abs/2609.35561",
     "metadata_source": "https://arxiv.org/abs/2609.35561",
+    "openalex": "https://openalex.org/W7214774070",
     "abstract": "https://arxiv.org/abs/2609.35561",
     "pdf": "https://arxiv.org/pdf/2609.35561.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2609.35561",
@@ -73,5 +74,5 @@
     "extra": []
   },
   "bibtex": "@article{du2026rsi,\n  title={RSI-Master: Structuring experiments to guide autonomous model improvement},\n  author={Du, Yaxin and Yang, Xiyuan and Zhou, Zhifan and Ge, Yujie and Wang, Cheng and Wang, Jiajun and Chen, Sijie and Liu, Zehui and Zhang, Yuxin and Gu, Weicheng and others},\n  journal={arXiv preprint arXiv:2609.35561},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{du2026rsi,\n  title={RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement},\n  author={Yaxin Du and Xiyuan Yang and Zhifan Zhou and Yujie Ge and Cheng Wang and Jiajun Wang and Sijie Chen and Zehui Liu and Yuxin Zhang and Weicheng Gu and Julian Zhang and Zixing Lei and Siheng Chen},\n  journal={arXiv preprint arXiv:2609.35561},\n  year={2026},\n  eprint={2609.35561},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2609.35561},\n  url={https://arxiv.org/abs/2609.35561}\n}"
+  "bibtex_enriched": "@article{du2026rsi,\n  title={{RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement}},\n  author={Yaxin Du and Xiyuan Yang and Zhifan Zhou and Yujie Ge and Cheng Wang and Jiajun Wang and Sijie Chen and Zehui Liu and Yuxin Zhang and Weicheng Gu and Julian Zhang and Zixing Lei and Siheng Chen},\n  journal={arXiv preprint arXiv:2609.35561},\n  year={2026},\n  eprint={2609.35561},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2609.35561},\n  url={https://arxiv.org/abs/2609.35561}\n}"
 }

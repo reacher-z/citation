@@ -52,6 +52,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/guan2025retri3d.bib",
     "publication": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html",
     "metadata_source": "https://proceedings.iclr.cc/paper_files/paper/2032-/bibtex",
+    "openalex": "https://openalex.org/W7236514856",
     "abstract": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html",
     "pdf": "https://proceedings.iclr.cc/paper_files/paper/2025/file/4ec3ddc465c6d650c9c419fb91f1c00a-Paper-Conference.pdf",
     "arxiv_abs": null,
@@ -63,5 +64,5 @@
     "extra": []
   },
   "bibtex": "@inproceedings{guan2025retri3d,\n  title={Retri3D: 3D Neural Graphics Representation Retrieval},\n  author={Guan, Yushi and Kwan, Daniel and Dandurand, Jean and Yan, Xi and Liang, Ruofan and Zhang, Yuxuan and Jain, Nilesh and Ahuja, Nilesh and Panneer, Selvakumar and Vijaykumar, Nandita},\n  booktitle={International Conference on Learning Representations},\n  volume={2025},\n  pages={31771--31813},\n  year={2025}\n}",
-  "bibtex_enriched": "@inproceedings{guan2025retri3d,\n  title={Retri3D: 3D Neural Graphics Representation Retrieval},\n  author={Yushi Guan and Daniel Kwan and Jean Dandurand and Xi Yan and Ruofan Liang and Yuxuan Zhang and Nilesh Jain and Nilesh Ahuja and Selvakumar Panneer and Nandita Vijaykumar},\n  booktitle={International Conference on Learning Representations},\n  volume={2025},\n  pages={31771--31813},\n  year={2025},\n  url={https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html}\n}"
+  "bibtex_enriched": "@inproceedings{guan2025retri3d,\n  title={{Retri3D: 3D Neural Graphics Representation Retrieval}},\n  author={Yushi Guan and Daniel Kwan and Jean Dandurand and Xi Yan and Ruofan Liang and Yuxuan Zhang and Nilesh Jain and Nilesh Ahuja and Selvakumar Panneer and Nandita Vijaykumar},\n  booktitle={International Conference on Learning Representations},\n  volume={2025},\n  pages={31771--31813},\n  year={2025},\n  url={https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html}\n}"
 }

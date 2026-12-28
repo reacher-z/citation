@@ -1,0 +1,228 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "agentic-ai-citations",
+  "id": "https://yuxuan.world/citation/#dataset",
+  "title": "Yuxuan Zhang Research Bibliography and Citation Catalog",
+  "description": "50 citation records curated by Yuxuan Zhang. Join the CSV and JSON Lines records by citekey. Use CITEME.bib for original entries.",
+  "homepage": "https://yuxuan.world/citation/",
+  "created": "2026-12-28T00:00:00Z",
+  "contributors": [
+    {
+      "title": "Yuxuan Zhang",
+      "path": "https://yuxuan.world",
+      "roles": [
+        "dataCurator"
+      ]
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC0-1.0",
+      "path": "https://creativecommons.org/publicdomain/zero/1.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bibliography source repository",
+      "path": "https://github.com/reacher-z/citation"
+    }
+  ],
+  "resources": [
+    {
+      "name": "papers",
+      "title": "Citation table",
+      "path": "exports/papers.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 124178,
+      "hash": "sha256:1aecb65edf49a4b3f8fae8150e6dbbd7e8f44725f7b76636077bf4903f566566",
+      "type": "table",
+      "schema": {
+        "fields": [
+          {
+            "name": "index",
+            "type": "integer"
+          },
+          {
+            "name": "citekey",
+            "type": "string",
+            "description": "Unique BibTeX key shared with CITEME.bib and the JSON Lines records."
+          },
+          {
+            "name": "entry_type",
+            "type": "string"
+          },
+          {
+            "name": "title",
+            "type": "string",
+            "description": "Catalog title. See CITEME.bib for the original capitalization."
+          },
+          {
+            "name": "authors",
+            "type": "string",
+            "description": "Author names in byline order, separated by a semicolon and a space."
+          },
+          {
+            "name": "author_count",
+            "type": "integer"
+          },
+          {
+            "name": "year",
+            "type": "integer"
+          },
+          {
+            "name": "published",
+            "type": "string",
+            "description": "Publication or posting date at the precision available in the source."
+          },
+          {
+            "name": "venue",
+            "type": "string"
+          },
+          {
+            "name": "arxiv_id",
+            "type": "string",
+            "description": "arXiv identifier kept as text to preserve all digits."
+          },
+          {
+            "name": "doi",
+            "type": "string",
+            "description": "DOI of the publication or preprint, without the resolver URL."
+          },
+          {
+            "name": "primary_category",
+            "type": "string"
+          },
+          {
+            "name": "categories",
+            "type": "string",
+            "description": "arXiv categories separated by a semicolon and a space."
+          },
+          {
+            "name": "primary_topic",
+            "type": "string"
+          },
+          {
+            "name": "topics",
+            "type": "string",
+            "description": "Catalog topic slugs separated by a semicolon and a space."
+          },
+          {
+            "name": "keywords",
+            "type": "string",
+            "description": "Search terms separated by a semicolon and a space."
+          },
+          {
+            "name": "abs_url",
+            "type": "string",
+            "format": "uri"
+          },
+          {
+            "name": "pdf_url",
+            "type": "string",
+            "format": "uri"
+          },
+          {
+            "name": "code_url",
+            "type": "string",
+            "format": "uri"
+          },
+          {
+            "name": "project_url",
+            "type": "string",
+            "format": "uri"
+          },
+          {
+            "name": "page_url",
+            "type": "string",
+            "format": "uri"
+          },
+          {
+            "name": "citation_count",
+            "type": "integer"
+          },
+          {
+            "name": "openalex_id",
+            "type": "string"
+          },
+          {
+            "name": "tldr",
+            "type": "string",
+            "description": "Editorial summary of the paper."
+          },
+          {
+            "name": "abstract",
+            "type": "string"
+          }
+        ],
+        "primaryKey": [
+          "citekey"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "bibtex",
+      "title": "Original BibTeX entries",
+      "path": "CITEME.bib",
+      "format": "bib",
+      "mediatype": "application/x-bibtex",
+      "encoding": "utf-8",
+      "bytes": 17510,
+      "hash": "sha256:b32dce5018943c629007756e5552a4209d94a16aff1d181bbca10bb8d2d3dec3"
+    },
+    {
+      "name": "papers-jsonl",
+      "title": "One record per line",
+      "path": "exports/papers.jsonl",
+      "format": "jsonl",
+      "mediatype": "application/x-ndjson",
+      "encoding": "utf-8",
+      "bytes": 262515,
+      "hash": "sha256:710739d8978a29ae5d7186de3c9e323c001358c45355f85c7215d0265956e9a3"
+    },
+    {
+      "name": "catalog",
+      "title": "Records, topics and statistics",
+      "path": "exports/papers.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 315194,
+      "hash": "sha256:6eb0b5c2069b48c98146f557794600e0f7e8ed8bab3b3d09f2e4d7c0b75a9b2e"
+    },
+    {
+      "name": "csl-json",
+      "title": "CSL-JSON citations",
+      "path": "exports/papers.csl.json",
+      "format": "json",
+      "mediatype": "application/vnd.citationstyles.csl+json",
+      "encoding": "utf-8",
+      "bytes": 158595,
+      "hash": "sha256:0738dea0182b59308f966f2f92044b0130b08a16b5532f6695e6fb7a53ba4d05"
+    },
+    {
+      "name": "ris",
+      "title": "RIS citations",
+      "path": "exports/papers.ris",
+      "format": "ris",
+      "mediatype": "application/x-research-info-systems",
+      "encoding": "utf-8",
+      "bytes": 108625,
+      "hash": "sha256:1a9260e856c5751044a5074395cacc20b4080c7312904878f6b512e5b59ecbf5"
+    },
+    {
+      "name": "yaml",
+      "title": "Publication summaries",
+      "path": "exports/papers.yaml",
+      "format": "yaml",
+      "mediatype": "application/yaml",
+      "encoding": "utf-8",
+      "bytes": 45973,
+      "hash": "sha256:0f2590d8420bc6eab893e37f3a30de69589c22fe31cf0c6d787e077151e3c70b"
+    }
+  ]
+}

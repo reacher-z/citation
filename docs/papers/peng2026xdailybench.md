@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2609.07784
 - **DOI:** https://doi.org/10.48550/arxiv.2609.07784
 - **PDF:** https://arxiv.org/pdf/2609.07784.pdf
+- **OpenAlex:** https://openalex.org/W7212037045
 - **Project Page:** https://susan0803.github.io/xdaily/
 - **Canonical HTML:** https://yuxuan.world/citation/papers/peng2026xdailybench.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/peng2026xdailybench.bib
@@ -32,7 +33,7 @@ Large language models (LLMs) are increasingly used for everyday assistance, yet 
 
 ```bibtex
 @article{peng2026xdailybench,
-  title={xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems},
+  title={{xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems}},
   author={Yongchang Peng and Qingshui Gu and Liya Zhu and Ge Zhang and Duo Wang and Haodong Wang and Jingzhe Ding and Tianhao Yu and Letian Gao and Yongjie Zhong and Chaoxin Li and Zixin Su and Jinchao Tao and Xingyu Ma and Xin'ao Guo and Feng Tian and Shiyuan Dong and Xiaoyan He and Sen Liu and Xin Chen and Jiajun Li and Zejia Zhang and Xi Lin and Wen Zhang and Yi Zhu and Duju Zeng and Xiang Gao and Yunyang Wang and Jiahao Wang and Yujia Qin and Jiaheng Liu and Shen Yan and Xiaolong Chang and Wenhao Huang},
   journal={arXiv preprint arXiv:2609.07784},
   year={2026},

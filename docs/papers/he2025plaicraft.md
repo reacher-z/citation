@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2505.12707
 - **DOI:** https://doi.org/10.48550/arxiv.2505.12707
 - **PDF:** https://arxiv.org/pdf/2505.12707.pdf
+- **OpenAlex:** https://openalex.org/W4417302086
 - **Project Page:** https://plaicraft.ai/
 - **Canonical HTML:** https://yuxuan.world/citation/papers/he2025plaicraft.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/he2025plaicraft.bib
@@ -32,7 +33,7 @@ Advances in deep generative modeling have made it increasingly plausible to trai
 
 ```bibtex
 @article{he2025plaicraft,
-  title={PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI},
+  title={{PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI}},
   author={Yingchen He and Christian D. Weilbach and Martyna E. Wojciechowska and Yiyuan Sun and Jason Yoo and Yuxuan Zhang and Oluwanifemi A. Adekanye and Chia-Hong Hsu and Vasileios Lioutas and Frank Wood},
   journal={arXiv preprint arXiv:2505.12707},
   year={2025},

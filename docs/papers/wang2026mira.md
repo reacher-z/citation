@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2605.30288
 - **DOI:** https://doi.org/10.48550/arxiv.2605.30288
 - **PDF:** https://arxiv.org/pdf/2605.30288.pdf
+- **OpenAlex:** https://openalex.org/W7162762457
 - **Project Page:** https://huggingface.co/collections/Multilingual-Multimodal-NLP/mira
 - **Canonical HTML:** https://yuxuan.world/citation/papers/wang2026mira.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/wang2026mira.bib
@@ -32,7 +33,7 @@ Mid-training has become an important stage in modern LLM development, using larg
 
 ```bibtex
 @article{wang2026mira,
-  title={MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection},
+  title={{MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection}},
   author={Haowen Wang and Yaxin Du and Jian Yang and Jiajun Wu and Shukai Liu and Yuxuan Zhang and Pingjie Wang and Siheng Chen and Tuney Zheng and Ming Zhou and Xianglong Liu and Bryan Dai},
   journal={arXiv preprint arXiv:2605.30288},
   year={2026},

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "yuxuan-citations",
+      "description": "Look up titles, authors, DOIs, arXiv identifiers and original BibTeX in the AI research bibliography curated by Yuxuan Zhang. Use this for relevant citation and metadata checks in this collection.",
+      "type": "skill-md",
+      "url": "https://yuxuan.world/citation/.well-known/agent-skills/yuxuan-citations/SKILL.md",
+      "digest": "sha256:b7b2aa433c592aecbf84551435a8c31bbb44050c7dbc30242762f929d91719c9"
+    }
+  ]
+}

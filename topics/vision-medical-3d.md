@@ -46,7 +46,7 @@ Understanding tens-of-minutes surgical videos requires long-horizon temporal rea
 
 ```bibtex
 @article{fan2026medclaw,
-  title={MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning},
+  title={{MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning}},
   author={Yingying Fan and Penghui Du and Leyan Zhu and Runze He and Zimeng Wu and Yuxuan Zhang and Liang Chen and Jiahao Xie and Jiangtang Wang and Shuai Shao and Anchao Yang and Yutong Bai and Yan Wang},
   journal={arXiv preprint arXiv:2608.14015},
   year={2026},
@@ -81,7 +81,7 @@ Advances in deep generative modeling have made it increasingly plausible to trai
 
 ```bibtex
 @article{he2025plaicraft,
-  title={PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI},
+  title={{PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI}},
   author={Yingchen He and Christian D. Weilbach and Martyna E. Wojciechowska and Yiyuan Sun and Jason Yoo and Yuxuan Zhang and Oluwanifemi A. Adekanye and Chia-Hong Hsu and Vasileios Lioutas and Frank Wood},
   journal={arXiv preprint arXiv:2505.12707},
   year={2025},
@@ -114,7 +114,7 @@ Learnable 3D Neural Graphics Representations (3DNGR) have emerged as promising 3
 
 ```bibtex
 @inproceedings{guan2025retri3d,
-  title={Retri3D: 3D Neural Graphics Representation Retrieval},
+  title={{Retri3D: 3D Neural Graphics Representation Retrieval}},
   author={Yushi Guan and Daniel Kwan and Jean Dandurand and Xi Yan and Ruofan Liang and Yuxuan Zhang and Nilesh Jain and Nilesh Ahuja and Selvakumar Panneer and Nandita Vijaykumar},
   booktitle={International Conference on Learning Representations},
   volume={2025},
@@ -146,12 +146,11 @@ Multimodal medical image fusion is a crucial task that combines complementary in
 
 ```bibtex
 @inproceedings{zhou2024edge,
-  title={Edge-enhanced dilated residual attention network for multimodal medical image fusion},
+  title={{Edge-enhanced dilated residual attention network for multimodal medical image fusion}},
   author={Meng Zhou and Yuxuan Zhang and Xiaolan Xu and Jiayi Wang and Farzad Khalvati},
   booktitle={2024 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)},
   pages={4108--4111},
   year={2024},
-  organization={IEEE},
   eprint={2411.11799},
   archivePrefix={arXiv},
   doi={10.1109/bibm62325.2024.10821967},
@@ -183,7 +182,7 @@ Medical images play an important role in clinical applications. Multimodal medic
 
 ```bibtex
 @article{zhou2022attention,
-  title={An Attention-based Multi-Scale Feature Learning Network for Multimodal Medical Image Fusion},
+  title={{An Attention-based Multi-Scale Feature Learning Network for Multimodal Medical Image Fusion}},
   author={Meng Zhou and Xiaolan Xu and Yuxuan Zhang},
   journal={arXiv preprint arXiv:2212.04661},
   year={2022},
@@ -217,12 +216,11 @@ In this paper, we present a new large-scale dataset for hairstyle recommendation
 
 ```bibtex
 @inproceedings{chen2021celebhair,
-  title={Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba},
+  title={{Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba}},
   author={Yutao Chen and Yuxuan Zhang and Zhongrui Huang and Zhenyao Luo and Jinpeng Chen},
   booktitle={Knowledge Science, Engineering and Management},
   pages={323--336},
   year={2021},
-  organization={Springer},
   eprint={2104.06885},
   archivePrefix={arXiv},
   doi={10.1007/978-3-030-82153-1_27},

@@ -78,8 +78,8 @@
       "stateful workflows"
     ],
     "tldr": "Introduces WebsiteBench, a benchmark of 70 expert-built full-stack websites with 46,916 hidden tests evaluating whether AI agents can explore a website via a browser and rebuild a functional offline replica without source-code access.",
-    "citation_count": null,
-    "openalex_id": ""
+    "citation_count": 0,
+    "openalex_id": "https://openalex.org/W7254340424"
   },
   "lu2026omni2vec": {
     "abstract": "Recent advances in omni-modal large language models (Omni LLMs) offer unprecedented opportunities for learning unified representations across text, images, videos, and audio. However, how to effectively transfer their capabilities into general-purpose embedding models remains underexplored. We introduce Omni2Vec, the first fully open framework for transforming Omni LLMs into unified embedding models for any-to-any multimodal retrieval. Our training recipe combines balanced data exposure, source-homogeneous batching, and multi-positive contrastive learning to accommodate heterogeneous retrieval tasks. Using approximately three million training exposures exclusively from public datasets, Omni2Vec achieves an overall score of 54.7 across 190 tasks on MMEB-V3, outperforming all baselines in our public-data and comparable-scale evaluation. Through systematic experiments, we characterize the interplay between data and model scaling and identify effective strategies for training omni-modal embeddings, including KL distillation, which yields a 3.27-point improvement on video tasks under a matched training budget. Comparisons with models trained on substantially larger corpora suggest considerable potential for further scaling. Beyond semantic alignment, we demonstrate that target-modality preferences can be effectively controlled through lightweight query calibration without modifying the encoder or candidate index. We release the complete training and evaluation pipeline, including data construction recipes, training data, training logs, intermediate checkpoints, model weights, and comprehensive evaluation results, providing a fully reproducible foundation for future research on omni-modal embeddings. Code and models are available at https://github.com/EIT-NLP/Omni2Vec",
@@ -331,7 +331,7 @@
       "interactive benchmarks"
     ],
     "tldr": "Presents WebHarbor, a suite of 153 executable dockerized website environments with 3,518 multi-step and post-authentication tasks built via human-agent collaboration for deterministic GUI agent evaluation and RL training.",
-    "citation_count": 3,
+    "citation_count": 4,
     "openalex_id": "https://openalex.org/W7225151919"
   },
   "liang2026rege": {
@@ -844,7 +844,7 @@
       "benchmark-disjoint evolution"
     ],
     "tldr": "Presents ModularRSI, a benchmark-disjoint contrastive framework that decomposes an agent harness into five functional modules, evolves each independently on 2,000 external tasks, and integrates them for generalizable cross-model gains.",
-    "citation_count": 46,
+    "citation_count": 48,
     "openalex_id": "https://openalex.org/W7213359549"
   },
   "peng2026xdailybench": {
@@ -950,7 +950,7 @@
       "execution efficiency"
     ],
     "tldr": "Introduces HarnessDev, a benchmark shifting evaluation from task outputs to runnable infrastructure by testing whether LLMs can create and iteratively evolve agent harnesses across four domains and 2,207 downstream instances.",
-    "citation_count": 37,
+    "citation_count": 38,
     "openalex_id": "https://openalex.org/W7206192636"
   },
   "song2026dr": {
@@ -1543,7 +1543,7 @@
       "error propagation"
     ],
     "tldr": "Introduces Workflow-GYM, a benchmark for long-horizon computer-use GUI tasks in specialized professional software environments, revealing that even the strongest models only slightly exceed 30% end-to-end success.",
-    "citation_count": 10,
+    "citation_count": 11,
     "openalex_id": "https://openalex.org/W7164201053"
   },
   "yan2026openskill": {
@@ -1753,7 +1753,7 @@
       "submission interception"
     ],
     "tldr": "Introduces ClawBench, an evaluation framework of 153 everyday online tasks across 144 live production platforms with a safe submission-interception layer, showing frontier AI agents still complete only a small fraction of tasks.",
-    "citation_count": 57,
+    "citation_count": 60,
     "openalex_id": "https://openalex.org/W7153165172"
   },
   "zhang2026watch": {
@@ -1882,7 +1882,7 @@
       "Best-of-N sampling"
     ],
     "tldr": "Presents VideoScore2, a multi-dimensional interpretable video evaluator trained via SFT and GRPO on 27,168 human-annotated videos (VideoFeedback2) to score visual quality, text alignment, and physical consistency with chain-of-thought rationales.",
-    "citation_count": 91,
+    "citation_count": 93,
     "openalex_id": "https://openalex.org/W4415331461"
   },
   "shen2025intentionreasoner": {

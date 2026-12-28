@@ -42,6 +42,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/zhou2024edge.bib",
     "publication": "https://ieeexplore.ieee.org/document/10821967/",
     "metadata_source": "https://api.crossref.org/works/10.1109/bibm62325.2024.10821967",
+    "openalex": "https://openalex.org/W4406260983",
     "abstract": "https://arxiv.org/abs/2411.11799",
     "pdf": "https://arxiv.org/pdf/2411.11799.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2411.11799",
@@ -53,5 +54,5 @@
     "extra": []
   },
   "bibtex": "@inproceedings{zhou2024edge,\n  title={Edge-enhanced dilated residual attention network for multimodal medical image fusion},\n  author={Zhou, Meng and Zhang, Yuxuan and Xu, Xiaolan and Wang, Jiayi and Khalvati, Farzad},\n  booktitle={2024 IEEE international conference on bioinformatics and biomedicine (BIBM)},\n  pages={4108--4111},\n  year={2024},\n  organization={IEEE}\n}",
-  "bibtex_enriched": "@inproceedings{zhou2024edge,\n  title={Edge-enhanced dilated residual attention network for multimodal medical image fusion},\n  author={Meng Zhou and Yuxuan Zhang and Xiaolan Xu and Jiayi Wang and Farzad Khalvati},\n  booktitle={2024 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)},\n  pages={4108--4111},\n  year={2024},\n  organization={IEEE},\n  eprint={2411.11799},\n  archivePrefix={arXiv},\n  doi={10.1109/bibm62325.2024.10821967},\n  url={https://ieeexplore.ieee.org/document/10821967/},\n  publisher={IEEE}\n}"
+  "bibtex_enriched": "@inproceedings{zhou2024edge,\n  title={{Edge-enhanced dilated residual attention network for multimodal medical image fusion}},\n  author={Meng Zhou and Yuxuan Zhang and Xiaolan Xu and Jiayi Wang and Farzad Khalvati},\n  booktitle={2024 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)},\n  pages={4108--4111},\n  year={2024},\n  eprint={2411.11799},\n  archivePrefix={arXiv},\n  doi={10.1109/bibm62325.2024.10821967},\n  url={https://ieeexplore.ieee.org/document/10821967/},\n  publisher={IEEE}\n}"
 }

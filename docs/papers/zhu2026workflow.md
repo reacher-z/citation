@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2606.11042
 - **DOI:** https://doi.org/10.48550/arxiv.2606.11042
 - **PDF:** https://arxiv.org/pdf/2606.11042.pdf
+- **OpenAlex:** https://openalex.org/W7164201053
 - **Project Page:** https://workflow-gym.github.io/
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zhu2026workflow.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/zhu2026workflow.bib
@@ -32,7 +33,7 @@ Recent years have witnessed the rapid evolution of AI agents toward handling inc
 
 ```bibtex
 @article{zhu2026workflow,
-  title={Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields},
+  title={{Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields}},
   author={Liya Zhu and Jingzhe Ding and Jian Zhang and Jianbo Xue and Shihao Liang and Ge Zhang and Yi Zhu and Duju Zeng and Xiang Gao and Qingshui Gu and Mailun Gao and Huimin Che and Yan Zhao and Peiheng Zhou and Haojun Wang and Chaobo Xian and Lili Le and Chi Wu and Yiwei Liu and Shengda Long and Jiale Yang and Fangzhi Xu and Sijin Wu and Haodong Duan and Chao He and Zhaojian Li and Minchao Wang and Huan Zhou and Jiani Hou and Chuqian Yu and Weiran Shi and Hongwan Gao and Jiamin Chen and Guanhong Chen and Tingqin Luo and Kaiyuan Zhang and Zhixin Yao and Qing Hua and Yuhao Jiang and Jin Chen and Pu Chen and Zhenyu Hu and Xingyu Li and Zhengxuan Jiang and Meng Cao and Tianfeng Long and Haozhe Wang and Mingzhang Wang and Yichen Zhang and Yiming Dai and Chenchen Zhang and Jiaying Wang and Xinying Liu and Xingzu Liu and Lingling Zhang and Xinjie Chen and Yujia Qin and Wangchunshu Zhou and Zhiyong Wu and Yang Liu and Jiaheng Liu and Lei Zhang and Shen Yan and Wenhao Huang and Zaiyuan Wang and Xiaolong Chang},
   journal={arXiv preprint arXiv:2606.11042},
   year={2026},

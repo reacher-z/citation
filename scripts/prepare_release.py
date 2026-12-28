@@ -24,6 +24,7 @@ FILES = (
     "data/papers.jsonl", "data/papers.csv", "data/papers.sqlite",
     "exports/papers.csl.json", "exports/papers.ris", "exports/papers.yaml",
     "hf_dataset/data/train.jsonl", "hf_dataset/data/train.parquet",
+    "exports/papers.ttl", "docs/citation-ro-crate.zip", "docs/openapi.json", "README.zh-CN.md",
 )
 BUNDLE = "yuxuan-citation-hub.mcpb"
 

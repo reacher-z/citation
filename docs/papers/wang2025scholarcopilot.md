@@ -9,6 +9,7 @@
 - **Pages:** 1281–1303
 - **DOI:** https://doi.org/10.52202/087201-0047
 - **PDF:** https://arxiv.org/pdf/2504.00824.pdf
+- **OpenAlex:** https://openalex.org/W4417228671
 - **Project Page:** https://tiger-ai-lab.github.io/ScholarCopilot/
 - **Source Code:** https://github.com/TIGER-AI-Lab/ScholarCopilot
 - **Canonical HTML:** https://yuxuan.world/citation/papers/wang2025scholarcopilot.html
@@ -35,7 +36,7 @@ Academic writing requires both coherent text generation and precise citation of 
 
 ```bibtex
 @inproceedings{wang2025scholarcopilot,
-  title={ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations},
+  title={{ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations}},
   author={Yubo Wang and Xueguang Ma and Ping Nie and Huaye Zeng and Zhiheng Lyu and Yuxuan Zhang and Benjamin Schneider and Yi Lu and Xiang Yue and Wenhu Chen},
   booktitle={Second Annual Conference on Language Modeling (COLM 2025)},
   pages={1281--1303},

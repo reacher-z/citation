@@ -24,10 +24,23 @@ from typing import Any
 from urllib.parse import urlparse
 import xml.etree.ElementTree as ET
 
+if __package__:
+    from .openapi_catalog import write_openapi_catalog
+    from .research_archive import build_research_archive
+    from .skill_discovery import write_skill_discovery
+else:
+    from openapi_catalog import write_openapi_catalog
+    from research_archive import build_research_archive
+    from skill_discovery import write_skill_discovery
+
 SITE_URL = "https://yuxuan.world/citation"
 REPO_URL = "https://github.com/reacher-z/citation"
 HF_DATASET = "https://huggingface.co/datasets/AgPerry/agentic-ai-citations"
 DATA_LICENSE = "https://creativecommons.org/publicdomain/zero/1.0/"
+REMOTE_MCP = "https://agperry-citation-mcp.hf.space/mcp"
+MCP_APP = "https://huggingface.co/spaces/AgPerry/citation-mcp"
+WEBSUB_HUB = "https://pubsubhubbub.appspot.com/"
+UBC = {"@type": "Organization", "@id": "https://ror.org/03rmrcq20", "name": "University of British Columbia"}
 DISTRIBUTIONS = (
     ("CITEME.bib", "Original BibTeX", "application/x-bibtex"),
     ("cleaned.bib", "Enriched BibTeX", "application/x-bibtex"),
@@ -38,6 +51,8 @@ DISTRIBUTIONS = (
     ("exports/papers.ris", "RIS", "application/x-research-info-systems"),
     ("exports/papers.yaml", "YAML", "application/yaml"),
     ("papers.sqlite", "SQLite full-text index", "application/vnd.sqlite3"),
+    ("exports/papers.ttl", "RDF bibliography", "text/turtle"),
+    ("citation-ro-crate.zip", "RO-Crate research archive", "application/zip"),
     ("llms-full.txt", "Single-file Markdown catalog", "text/plain"),
 )
 
@@ -894,6 +909,7 @@ def normalize_paper(
         "related_doi": raw.get("related_doi") or "",
         "arxiv_version": raw.get("arxiv_version") or "",
         "metadata_source": raw.get("metadata_source") or abs_url,
+        "openalex_id": sanitize_url(str(raw.get("openalex_id") or "")),
         "citekey": citekey,
         "entry_type": entry_type,
         "title": title,
@@ -997,6 +1013,7 @@ def normalize_paper(
                 abs_url,
                 html_url,
                 publication_url,
+                paper["openalex_id"],
                 f"https://doi.org/{doi}" if doi else "",
             ]
             if u
@@ -2207,10 +2224,11 @@ def render_paper_card(
         ]
     ).lower()
 
+    authors_attr = json.dumps([norm.lower() for norm in paper["authors"]], ensure_ascii=False)
     topics_attr = ",".join(paper["topics"])
     year_attr = str(paper["year"]) if paper["year"] else "undated"
 
-    return f"""<article class="paper-card" data-citekey="{esc(paper["citekey"])}" data-topics="{esc(topics_attr)}" data-year="{esc(year_attr)}" data-date="{esc(date_sort)}" data-index="{paper["index"]}" data-title="{esc(paper["title"].lower())}" data-search="{esc(search_blob)}">
+    return f"""<article class="paper-card" data-citekey="{esc(paper["citekey"])}" data-authors="{esc(authors_attr)}" data-topics="{esc(topics_attr)}" data-year="{esc(year_attr)}" data-date="{esc(date_sort)}" data-index="{paper["index"]}" data-title="{esc(paper["title"].lower())}" data-search="{esc(search_blob)}">
   <div class="paper-badges">{"".join(badges)}</div>
   <h3 class="paper-title"><a href="{paper_href}">{esc(paper["title"])}</a></h3>
   <p class="paper-authors">{highlight_authors_html(paper["authors"], has_et_al=paper["has_et_al"], limit=10)}</p>
@@ -2261,6 +2279,8 @@ def catalog_graph(
                 "@id": f"{base_url}/#author",
                 "name": AUTHOR_PROFILE["name"],
                 "jobTitle": AUTHOR_PROFILE["job_title"],
+                "affiliation": UBC,
+                "identifier": AUTHOR_PROFILE["orcid"],
                 "alternateName": AUTHOR_PROFILE["alternate_name"],
                 "url": AUTHOR_PROFILE["url"],
                 "sameAs": AUTHOR_PROFILE["same_as"],
@@ -2300,6 +2320,11 @@ def catalog_graph(
                 "url": canonical,
                 "sameAs": [HF_DATASET, REPO_URL],
                 "license": DATA_LICENSE,
+                "temporalCoverage": f"{min(years)}/{max(years)}" if years else None,
+                "subjectOf": [
+                    {"@type": "CreativeWork", "name": "Data Package", "url": f"{base_url}/datapackage.json"},
+                    {"@type": "CreativeWork", "name": "API definition", "url": f"{base_url}/openapi.json"},
+                ],
                 "version": generated_date,
                 "dateModified": generated_date,
                 "inLanguage": "en",
@@ -2344,6 +2369,10 @@ def generate_index_html(
     website = next(node for node in json_ld["@graph"] if node["@type"] == "WebSite")
     title = website["name"]
     description = website["description"]
+    data_links = "\n".join(
+        f'  <link rel="item" type="{media}" title="{esc(name)}" href="{path}">'
+        for path, name, media in DISTRIBUTIONS
+    )
 
     topic_cards_html = []
     for t in topics_ordered:
@@ -2411,6 +2440,13 @@ def generate_index_html(
 
   var cards = Array.prototype.slice.call(listEl.querySelectorAll('.paper-card'));
   var topicCards = Array.prototype.slice.call(document.querySelectorAll('[data-topic-card]'));
+  var byline = new Map();
+  cards.forEach(function(card) {{
+    JSON.parse(card.dataset.authors).forEach(function(name) {{
+      if (!byline.has(name)) byline.set(name, new Set());
+      byline.get(name).add(card);
+    }});
+  }});
 
   function syncFromQuery() {{
     try {{
@@ -2424,6 +2460,8 @@ def generate_index_html(
   function applyFilters() {{
     var q = (qInput ? qInput.value : '').trim().toLowerCase();
     q = q.replace(/^(?:doi:\\s*|https?:\\/\\/(?:dx\\.)?doi\\.org\\/)/, '');
+    if (/^10\\.\\d+\\//.test(q)) q = q.split(/[?#]/)[0];
+    var exactAuthor = byline.get(q.replace(/\\s+/g, ' '));
     var arxiv = q.match(/^(?:arxiv:\\s*|https?:\\/\\/arxiv\\.org\\/(?:abs|pdf|html)\\/|10\\.48550\\/arxiv\\.)([0-9]{{4}}\\.[0-9]{{4,5}})(?:v[0-9]+)?(?:\\.pdf)?$/);
     if (arxiv) q = arxiv[1];
     var terms = q ? q.split(/\\s+/).filter(Boolean) : [];
@@ -2443,7 +2481,9 @@ def generate_index_html(
       var ok = true;
       if (topic && cardTopics.indexOf(topic) === -1) ok = false;
       if (ok && year && cardYear !== year) ok = false;
-      if (ok && terms.length) {{
+      if (ok && exactAuthor) {{
+        ok = exactAuthor.has(card);
+      }} else if (ok && terms.length) {{
         for (var i = 0; i < terms.length; i++) {{
           if (search.indexOf(terms[i]) === -1) {{ ok = false; break; }}
         }}
@@ -2507,6 +2547,12 @@ def generate_index_html(
   <link rel="alternate" type="application/x-bibtex" title="Original BibTeX" href="CITEME.bib">
   <link rel="alternate" type="text/plain" title="Agent index" href="llms.txt">
   <link rel="describedby" type="application/ld+json" href="dataset.jsonld">
+  <link rel="describedby" type="application/json" href="datapackage.json">
+  <link rel="service-desc" type="application/json" href="openapi.json">
+  <link rel="type" href="https://schema.org/Dataset">
+  <link rel="type" href="https://schema.org/AboutPage">
+  <link rel="author" href="{esc(AUTHOR_PROFILE['orcid'])}">
+{data_links}
   <link rel="license" href="{DATA_LICENSE}">
   <link rel="stylesheet" href="style.css">
   <meta property="og:type" content="website">
@@ -2539,6 +2585,7 @@ def generate_index_html(
         <a class="btn" href="{esc(AUTHOR_PROFILE["url"])}" rel="noopener">yuxuan.world</a>
         <a class="btn" href="{REPO_URL}" rel="noopener">GitHub</a>
         <a class="btn" href="{HF_DATASET}" rel="noopener">Hugging Face dataset</a>
+        <a class="btn" href="{REPO_URL}/blob/main/README.zh-CN.md" lang="zh-Hans">中文指南</a>
         <a class="btn" href="{esc(AUTHOR_PROFILE["twitter"])}" rel="noopener">X ({esc(AUTHOR_PROFILE["handle"])})</a>
       </div>
 
@@ -2579,6 +2626,11 @@ def generate_index_html(
           <a class="endpoint-pill" href="papers.sqlite">SQLite</a>
           <a class="endpoint-pill" href="{HF_DATASET}/resolve/main/data/train.parquet">Parquet</a>
           <a class="endpoint-pill" href="CITATION.cff">Cite this catalog</a>
+          <a class="endpoint-pill" href="datapackage.json">Data Package</a>
+          <a class="endpoint-pill" href="exports/papers.ttl">RDF</a>
+          <a class="endpoint-pill" href="citation-ro-crate.zip">Research ZIP</a>
+          <a class="endpoint-pill" href="openapi.json">OpenAPI</a>
+          <a class="endpoint-pill" href="{MCP_APP}">Remote MCP</a>
           <a class="endpoint-pill" href="server.json">MCP manifest</a>
           <a class="endpoint-pill" href="{REPO_URL}/releases/latest">Offline packages</a>
           <a class="endpoint-pill" href="SHA256SUMS">Checksums</a>
@@ -2710,7 +2762,11 @@ def generate_paper_html(
         scholar_tags.append(f'  <meta name="citation_online_date" content="{esc(scholar_online_date)}">')
     if paper["arxiv_id"]:
         scholar_tags.append(f'  <meta name="citation_arxiv_id" content="{esc(paper["arxiv_id"])}">')
-    if paper["pdf_url"]:
+    if paper["abstract"]:
+        scholar_tags.append(f'  <meta name="citation_abstract" content="{esc(paper["abstract"])}">')
+    # Scholar requires a local PDF alongside the abstract. External PDFs
+    # remain available as ordinary links and in the structured record.
+    if paper["pdf_url"] and paper["pdf_url"].rsplit("/", 1)[0] == canonical.rsplit("/", 1)[0]:
         scholar_tags.append(f'  <meta name="citation_pdf_url" content="{esc(paper["pdf_url"])}">')
     scholar_tags.append(f'  <meta name="citation_abstract_html_url" content="{esc(canonical)}">')
     if paper["doi"]:
@@ -2751,7 +2807,9 @@ def generate_paper_html(
     author_entities = []
     for name in paper["authors"]:
         person: dict[str, Any] = {"@type": "Person", "name": name}
-        if is_primary_author(name):
+        if is_primary_author(name) or (
+            name == "Julian Zhang" and paper["citekey"] in {"zheng2026emoreward", "du2026rsi"}
+        ):
             person["url"] = AUTHOR_PROFILE["url"]
             person["sameAs"] = AUTHOR_PROFILE["same_as"]
         author_entities.append(person)
@@ -2839,6 +2897,8 @@ def generate_paper_html(
         action_buttons.append(f'<a class="btn btn-primary" href="{esc(paper["abs_url"])}" rel="noopener">{esc(paper["source_label"])}</a>')
     if paper["publication_url"] and paper["publication_url"] != paper["abs_url"]:
         action_buttons.append(f'<a class="btn" href="{esc(paper["publication_url"])}" rel="noopener">Published version</a>')
+    if paper["openalex_id"]:
+        action_buttons.append(f'<a class="btn" href="{esc(paper["openalex_id"])}" rel="noopener">OpenAlex</a>')
     if paper["pdf_url"]:
         action_buttons.append(f'<a class="btn" href="{esc(paper["pdf_url"])}" rel="noopener">Download PDF</a>')
     if paper["html_url"]:
@@ -3386,7 +3446,11 @@ def generate_sitemap_xml(
         add_url(f"{base_url}/api/v1/papers/{p['citekey']}.json", lastmod, "monthly", "0.7")
 
     # Machine-readable endpoints
-    for path in ("CITATION.cff", "dataset.jsonld", "papers.sqlite", "exports/papers.csv", ".well-known/mcp.json"):
+    for path in (
+        "CITATION.cff", "dataset.jsonld", "papers.sqlite", "exports/papers.csv", ".well-known/mcp.json",
+        "datapackage.json", "exports/papers.ttl", "citation-ro-crate.zip", "openapi.json", "README.zh-CN.md",
+        ".well-known/agent-skills/index.json", ".well-known/agent-skills/yuxuan-citations/SKILL.md",
+    ):
         add_url(f"{base_url}/{path}", generated_date, "monthly", "0.7")
     add_url(f"{base_url}/llms.txt", generated_date, "weekly", "0.9")
     add_url(f"{base_url}/.well-known/llms.txt", generated_date, "weekly", "0.8")
@@ -3424,6 +3488,7 @@ def generate_atom_feed(
         f"Latest papers, verified abstracts, and canonical BibTeX entries curated by {AUTHOR_PROFILE['name']}."
     )
     ET.SubElement(feed, "link", rel="self", type="application/atom+xml", href=f"{base_url}/feed.xml")
+    ET.SubElement(feed, "link", rel="hub", href=WEBSUB_HUB)
     ET.SubElement(feed, "link", rel="alternate", type="text/html", href=f"{base_url}/")
     ET.SubElement(feed, "updated").text = generated_ts
 
@@ -3447,6 +3512,8 @@ def generate_atom_feed(
 
         pub_ts = format_atom_timestamp(p["published_raw"], p["published_ymd"], p["year"], generated_ts)
         upd_ts = format_atom_timestamp(p["updated_raw"], p["updated_ymd"], p["year"], pub_ts)
+        if p["openalex_id"]:
+            ET.SubElement(entry, "link", rel="related", href=p["openalex_id"], title="OpenAlex")
         ET.SubElement(entry, "published").text = pub_ts
         ET.SubElement(entry, "updated").text = upd_ts
 
@@ -3538,6 +3605,7 @@ def generate_api_papers_json(
                     "bibtex": f"{base_url}/papers/{p['citekey']}.bib",
                     "publication": p["publication_url"] or None,
                     "metadata_source": p["metadata_source"] or None,
+                    "openalex": p["openalex_id"] or None,
                     "abstract": p["abs_url"] or None,
                     "pdf": p["pdf_url"] or None,
                     "arxiv_abs": p["abs_url"] if p["arxiv_id"] else None,
@@ -3566,6 +3634,12 @@ def generate_api_papers_json(
             "dataset": f"{base_url}/dataset.jsonld",
             "huggingface": HF_DATASET,
             "mcp": f"{base_url}/server.json",
+            "mcp_endpoint": REMOTE_MCP,
+            "openapi": f"{base_url}/openapi.json",
+            "datapackage": f"{base_url}/datapackage.json",
+            "archive": f"{base_url}/citation-ro-crate.zip",
+            "turtle": f"{base_url}/exports/papers.ttl",
+            "agent_skills": f"{base_url}/.well-known/agent-skills/index.json",
             "topics": f"{base_url}/api/v1/topics.json",
             "bibtex": f"{base_url}/CITEME.bib",
             "llms_txt": f"{base_url}/llms.txt",
@@ -3755,6 +3829,8 @@ def build_site(
             md_lines.append(f"- **DOI:** https://doi.org/{p['doi']}")
         if p["pdf_url"]:
             md_lines.append(f"- **PDF:** {p['pdf_url']}")
+        if p["openalex_id"]:
+            md_lines.append(f"- **OpenAlex:** {p['openalex_id']}")
         if p["project_url"]:
             md_lines.append(f"- **Project Page:** {p['project_url']}")
         if p["code_url"]:
@@ -3858,7 +3934,7 @@ def build_site(
     )
 
     copied_files: list[str] = []
-    for filename in ("CITEME.bib", "CITATION.cff", "llms.txt", "llms-full.txt", "codemeta.json", "server.json", "LICENSE", "LICENSE-DATA"):
+    for filename in ("CITEME.bib", "CITATION.cff", "datapackage.json", "README.zh-CN.md", "llms.txt", "llms-full.txt", "codemeta.json", "server.json", "LICENSE", "LICENSE-DATA"):
         src = repo_root / filename
         if src.exists() and src.is_file():
             shutil.copyfile(src, output_dir / filename)
@@ -3891,7 +3967,13 @@ def build_site(
                 shutil.copyfile(f, exports_dst / f.name)
                 copied_files.append(f"exports/{f.name}")
 
+    write_openapi_catalog(output_dir, base_url)
+    write_skill_discovery(repo_root, output_dir, base_url)
+    if (repo_root / "datapackage.json").exists():
+        (output_dir / "citation-ro-crate.zip").write_bytes(build_research_archive(repo_root))
     checksum_paths = {path for path, _, _ in DISTRIBUTIONS} | {
+        "datapackage.json", "openapi.json", ".well-known/agent-skills/index.json",
+        ".well-known/agent-skills/yuxuan-citations/SKILL.md",
         "dataset.jsonld", "CITATION.cff", "codemeta.json", "llms.txt", "server.json",
         ".well-known/ai-citation.json", "api/v1/topics.json", "LICENSE", "LICENSE-DATA",
     }

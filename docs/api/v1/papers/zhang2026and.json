@@ -54,6 +54,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/zhang2026and.bib",
     "publication": "https://arxiv.org/abs/2606.06113",
     "metadata_source": "https://arxiv.org/abs/2606.06113",
+    "openalex": "https://openalex.org/W7163668630",
     "abstract": "https://arxiv.org/abs/2606.06113",
     "pdf": "https://arxiv.org/pdf/2606.06113.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2606.06113",
@@ -65,5 +66,5 @@
     "extra": []
   },
   "bibtex": "@article{zhang2026and,\n  title={Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback},\n  author={Zhang, Huaisong and Yu, Hao and Zhang, Yuxuan and Wang, Jiahe and Chen, Xinrui and Cao, Haoxiang and Lu, Feng and Zhang, Wendong and Yu, Changqian and Yuan, Chun},\n  journal={arXiv preprint arXiv:2606.06113},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{zhang2026and,\n  title={Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback},\n  author={Huaisong Zhang and Hao Yu and Yuxuan Zhang and Jiahe Wang and Xinrui Chen and Haoxiang Cao and Feng Lu and Wendong Zhang and Changqian Yu and Chun Yuan},\n  journal={arXiv preprint arXiv:2606.06113},\n  year={2026},\n  eprint={2606.06113},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  doi={10.48550/arxiv.2606.06113},\n  url={https://arxiv.org/abs/2606.06113}\n}"
+  "bibtex_enriched": "@article{zhang2026and,\n  title={{Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback}},\n  author={Huaisong Zhang and Hao Yu and Yuxuan Zhang and Jiahe Wang and Xinrui Chen and Haoxiang Cao and Feng Lu and Wendong Zhang and Changqian Yu and Chun Yuan},\n  journal={arXiv preprint arXiv:2606.06113},\n  year={2026},\n  eprint={2606.06113},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  doi={10.48550/arxiv.2606.06113},\n  url={https://arxiv.org/abs/2606.06113}\n}"
 }

@@ -9,6 +9,10 @@
 - **Hugging Face Profile:** https://huggingface.co/AgPerry
 - **Hugging Face Dataset:** https://huggingface.co/datasets/AgPerry/agentic-ai-citations
 - **Hugging Face Space:** https://huggingface.co/spaces/AgPerry/agentic-ai-citations-hub
+- **Read-only MCP:** https://agperry-citation-mcp.hf.space/mcp
+- **Research archive:** https://yuxuan.world/citation/citation-ro-crate.zip
+- **Structured data:** https://yuxuan.world/citation/datapackage.json
+- **RDF:** https://yuxuan.world/citation/exports/papers.ttl
 - **Related Datasets:** https://huggingface.co/collections/AgPerry/agentic-ai-and-multimodal-research-citations-6b2fb1777e784c03580e57f4
 - **Enriched BibTeX:** https://yuxuan.world/citation/cleaned.bib
 - **Catalog License:** https://yuxuan.world/citation/LICENSE-DATA
@@ -19,7 +23,7 @@
 - **Compact Index:** https://raw.githubusercontent.com/reacher-z/citation/main/llms.txt
 - **Total Publications:** 50 (48 with arXiv preprints, 50 with full abstracts)
 - **Year Distribution:** 2026: 38, 2025: 9, 2024: 1, 2022: 1, 2021: 1
-- **Generated At:** 2026-12-26T00:00:00Z
+- **Generated At:** 2026-12-28T00:00:00Z
 
 ## Citation Verification Rules
 
@@ -63,6 +67,7 @@
 - **arXiv Abstract URL:** https://arxiv.org/abs/2612.39766
 - **arXiv PDF URL:** https://arxiv.org/pdf/2612.39766.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2612.39766
+- **OpenAlex:** https://openalex.org/W7254340424
 - **Code URL:** https://github.com/TIGER-AI-Lab/WebsiteBench
 - **Project URL:** https://website-bench.com/
 - **arXiv Comment:** Project page: https://website-bench.com/
@@ -105,6 +110,7 @@ Can AI agents rebuild a website simply by interacting with it? We introduce Webs
 - **arXiv Abstract URL:** https://arxiv.org/abs/2612.09747
 - **arXiv PDF URL:** https://arxiv.org/pdf/2612.09747.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2612.09747
+- **OpenAlex:** https://openalex.org/W7248844880
 - **Code URL:** https://github.com/EIT-NLP/Omni2Vec
 - **Project URL:** https://lux-1997.github.io/omni2vec/
 - **arXiv Comment:** Technical Report. Code: https://github.com/EIT-NLP/Omni2Vec
@@ -148,6 +154,7 @@ Recent advances in omni-modal large language models (Omni LLMs) offer unpreceden
 - **arXiv Abstract URL:** https://arxiv.org/abs/2611.06856
 - **arXiv PDF URL:** https://arxiv.org/pdf/2611.06856.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2611.06856
+- **OpenAlex:** https://openalex.org/W7225320024
 - **Code URL:** https://github.com/TIGER-AI-Lab/LongBanana
 - **Project URL:** https://long-banana.com/
 - **arXiv Comment:** NeurIPS 2026 Evaluations and Datasets Track. Project page: https://long-banana.com/
@@ -191,6 +198,7 @@ We introduce LongBanana, to our knowledge the first expert-designed and expert-v
 - **arXiv Abstract URL:** https://arxiv.org/abs/2611.06518
 - **arXiv PDF URL:** https://arxiv.org/pdf/2611.06518.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2611.06518
+- **OpenAlex:** https://openalex.org/W7225310889
 - **Code URL:** https://github.com/Tencent-Hunyuan/EmoReward
 - **Project URL:** https://emoreward-project.github.io/
 - **arXiv Comment:** 30 pages, 15 figures, webpage: https://emoreward-project.github.io/
@@ -234,6 +242,7 @@ Group Relative Policy Optimization (GRPO) has advanced generative model post-tra
 - **arXiv Abstract URL:** https://arxiv.org/abs/2611.03743
 - **arXiv PDF URL:** https://arxiv.org/pdf/2611.03743.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2611.03743
+- **OpenAlex:** https://openalex.org/W7225093219
 - **Code URL:** https://github.com/XMUDeepLIT/EvoMemState
 
 **TL;DR:** Introduces EvoMemState, a state-centric personal-agent memory framework that augments persistent facts with ontology-guided Relational States and RL-evolved Reasoning States to improve retrieval completeness and grounded responses.
@@ -274,6 +283,7 @@ Long-term memory enables large language model (LLM) agents to provide continuous
 - **arXiv Abstract URL:** https://arxiv.org/abs/2611.03634
 - **arXiv PDF URL:** https://arxiv.org/pdf/2611.03634.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2611.03634
+- **OpenAlex:** https://openalex.org/W7225151919
 - **Code URL:** https://github.com/aiming-lab/WebHarbor
 - **Project URL:** https://aiming-lab.github.io/WebHarbor/
 - **arXiv Comment:** 31 pages
@@ -316,6 +326,7 @@ GUI web agents require realistic and interactive environments that remain stable
 - **arXiv Abstract URL:** https://arxiv.org/abs/2610.33861
 - **arXiv PDF URL:** https://arxiv.org/pdf/2610.33861.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2610.33861
+- **OpenAlex:** https://openalex.org/W7223838716
 - **Code URL:** https://github.com/TIGER-AI-Lab/ReGE
 - **Project URL:** https://tiger-ai-lab.github.io/ReGE/
 
@@ -357,6 +368,7 @@ Repeated attempts at interactive tasks uncover facts, useful operations, and fai
 - **arXiv Abstract URL:** https://arxiv.org/abs/2610.30949
 - **arXiv PDF URL:** https://arxiv.org/pdf/2610.30949.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2610.30949
+- **OpenAlex:** https://openalex.org/W7223417630
 - **Code URL:** https://github.com/IQuestLab/IQuest-Q1
 - **arXiv Comment:** IQuest Report
 
@@ -398,6 +410,7 @@ We present IQuest-Q1, a sparse Mixture-of-Experts (MoE) agentic foundation model
 - **arXiv Abstract URL:** https://arxiv.org/abs/2610.25525
 - **arXiv PDF URL:** https://arxiv.org/pdf/2610.25525.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2610.25525
+- **OpenAlex:** https://openalex.org/W7223071094
 - **Code URL:** https://github.com/TIGER-AI-Lab/StopLoss
 - **Project URL:** https://tiger-ai-lab.github.io/StopLoss/
 
@@ -439,6 +452,7 @@ Coding agents keep working on runs that will fail verification, and asking a fro
 - **arXiv Abstract URL:** https://arxiv.org/abs/2610.21046
 - **arXiv PDF URL:** https://arxiv.org/pdf/2610.21046.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2610.21046
+- **OpenAlex:** https://openalex.org/W7222691579
 - **Code URL:** https://github.com/OpenLAIR/PremiseCheck
 - **Project URL:** https://openlair.github.io/premisecheck/
 - **arXiv Comment:** 29 pages, 19 figures, 23 tables. Code: https://github.com/OpenLAIR/PremiseCheck
@@ -481,6 +495,7 @@ Peer review is under strain from the growth of submissions, and review comments 
 - **arXiv Abstract URL:** https://arxiv.org/abs/2610.20951
 - **arXiv PDF URL:** https://arxiv.org/pdf/2610.20951.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2610.20951
+- **OpenAlex:** https://openalex.org/W7222712179
 - **Code URL:** https://github.com/OpenLAIR/lev
 - **Project URL:** https://openlair.github.io/lev/
 - **arXiv Comment:** 28 pages. Code: https://github.com/OpenLAIR/lev
@@ -524,6 +539,7 @@ Decision models answer typed questions about an input with one probability per o
 - **arXiv Abstract URL:** https://arxiv.org/abs/2610.02488
 - **arXiv PDF URL:** https://arxiv.org/pdf/2610.02488.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2610.02488
+- **OpenAlex:** https://openalex.org/W7220471974
 
 **TL;DR:** Introduces the Language Model Agent Machine (LAM), a resource-bounded abstraction establishing tight communication, memory-access, recomputation, and optimal verification-checkpointing bounds for LLM agent harnesses.
 
@@ -563,6 +579,7 @@ Language-model agents increasingly rely on harnesses that manage bounded context
 - **arXiv Abstract URL:** https://arxiv.org/abs/2609.36388
 - **arXiv PDF URL:** https://arxiv.org/pdf/2609.36388.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2609.36388
+- **OpenAlex:** https://openalex.org/W7214977243
 
 **TL;DR:** Studies graded persona dosing and introduces PersonaDose, a description-conditioned activation-steering controller calibrated against measured trait expression to hit targeted persona intensities while preserving coherence.
 
@@ -603,6 +620,7 @@ An activation-steering coefficient sets intervention strength, but requesting a 
 - **arXiv Abstract URL:** https://arxiv.org/abs/2609.35561
 - **arXiv PDF URL:** https://arxiv.org/pdf/2609.35561.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2609.35561
+- **OpenAlex:** https://openalex.org/W7214774070
 - **Code URL:** https://github.com/DorothyDUUU/RSI-Master
 
 **TL;DR:** Introduces RSI-Master, a recursive self-improvement framework combining a regularized Experiment OS with Reviewer-Guided Research Orchestration over a research DAG to prevent hacking and strategy lock-in during autonomous post-training.
@@ -643,6 +661,7 @@ Recursive self-improvement (RSI) seeks to enable AI systems to participate in im
 - **arXiv Abstract URL:** https://arxiv.org/abs/2609.34151
 - **arXiv PDF URL:** https://arxiv.org/pdf/2609.34151.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2609.34151
+- **OpenAlex:** https://openalex.org/W7214783591
 - **arXiv Comment:** 39 pages
 
 **TL;DR:** Proposes LOTS (Likelihood-Only Tool Scoring), a parameter-free tool-space evolution method estimating each tool's contribution from counterfactual answer-likelihood changes to maintain persistent, transferable task-specific tool spaces.
@@ -684,6 +703,7 @@ Self-evolving agents can continually improve their behavior, while tools define 
 - **arXiv Abstract URL:** https://arxiv.org/abs/2609.14857
 - **arXiv PDF URL:** https://arxiv.org/pdf/2609.14857.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2609.14857
+- **OpenAlex:** https://openalex.org/W7213359549
 - **Code URL:** https://github.com/IQuestLab/ModularRSI
 
 **TL;DR:** Presents ModularRSI, a benchmark-disjoint contrastive framework that decomposes an agent harness into five functional modules, evolves each independently on 2,000 external tasks, and integrates them for generalizable cross-model gains.
@@ -724,6 +744,7 @@ Recent work extends recursive self-improvement (RSI) to agent harnesses for long
 - **arXiv Abstract URL:** https://arxiv.org/abs/2609.07784
 - **arXiv PDF URL:** https://arxiv.org/pdf/2609.07784.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2609.07784
+- **OpenAlex:** https://openalex.org/W7212037045
 - **Project URL:** https://susan0803.github.io/xdaily/
 
 **TL;DR:** Introduces xDailyBench, a 248-task benchmark across 51 real-life consultation scenarios graded with binary rubrics that exposes implicit-requirement inference as a persistent bottleneck for frontier LLMs.
@@ -764,6 +785,7 @@ Large language models (LLMs) are increasingly used for everyday assistance, yet 
 - **arXiv Abstract URL:** https://arxiv.org/abs/2609.01437
 - **arXiv PDF URL:** https://arxiv.org/pdf/2609.01437.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2609.01437
+- **OpenAlex:** https://openalex.org/W7206192636
 - **Project URL:** https://self-developing-agents.github.io/
 - **arXiv Comment:** Project page: https://self-developing-agents.github.io/
 
@@ -806,6 +828,7 @@ As agents move from research prototypes to deployed tools, their capability incr
 - **arXiv Abstract URL:** https://arxiv.org/abs/2609.00365
 - **arXiv PDF URL:** https://arxiv.org/pdf/2609.00365.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2609.00365
+- **OpenAlex:** https://openalex.org/W7206206659
 - **Code URL:** https://github.com/OpenLAIR/dr-claw
 - **Project URL:** https://openlair.github.io/dr-claw/
 - **arXiv Comment:** Accepted to EMNLP 2026 System Demonstrations. Code: https://github.com/OpenLAIR/dr-claw
@@ -848,6 +871,7 @@ Command-line coding agents (e.g., Claude Code, Gemini CLI) can already read and 
 - **arXiv Abstract URL:** https://arxiv.org/abs/2608.31111
 - **arXiv PDF URL:** https://arxiv.org/pdf/2608.31111.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2608.31111
+- **OpenAlex:** https://openalex.org/W7204903604
 - **Project URL:** https://self-developing-agents.github.io/
 - **arXiv Comment:** https://self-developing-agents.github.io/
 
@@ -889,6 +913,7 @@ Many important forms of human learning begin with a vague goal, such as "become 
 - **arXiv Abstract URL:** https://arxiv.org/abs/2608.31100
 - **arXiv PDF URL:** https://arxiv.org/pdf/2608.31100.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2608.31100
+- **OpenAlex:** https://openalex.org/W7204896194
 - **Project URL:** https://self-developing-agents.github.io/
 
 **TL;DR:** Introduces S3Gym, an interactive benchmark across seven text-based games with executable verifiers diagnosing how effectively LLMs convert self-testing and self-judging into held-out self-improvement via ICL, memory, or training.
@@ -930,6 +955,7 @@ Large language models (LLMs) increasingly interact with external environments an
 - **arXiv Abstract URL:** https://arxiv.org/abs/2608.30530
 - **arXiv PDF URL:** https://arxiv.org/pdf/2608.30530.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2608.30530
+- **OpenAlex:** https://openalex.org/W7204878731
 - **Project URL:** https://huggingface.co/collections/Multilingual-Multimodal-NLP/webworld
 - **arXiv Comment:** EMNLP Main Conference
 
@@ -973,6 +999,7 @@ VLM-driven self-improvement of web code has a structural flaw: the model that pr
 - **arXiv Abstract URL:** https://arxiv.org/abs/2608.19583
 - **arXiv PDF URL:** https://arxiv.org/pdf/2608.19583.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2608.19583
+- **OpenAlex:** https://openalex.org/W7203952726
 - **Code URL:** https://github.com/hexuan21/VGI-Bench
 - **Project URL:** https://hexuan21.github.io/VGI-Bench/
 
@@ -1014,6 +1041,7 @@ Recent studies suggest that video generation models can exhibit certain forms of
 - **arXiv Abstract URL:** https://arxiv.org/abs/2608.17800
 - **arXiv PDF URL:** https://arxiv.org/pdf/2608.17800.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2608.17800
+- **OpenAlex:** https://openalex.org/W7203751154
 - **Project URL:** https://startupbench.github.io/
 
 **TL;DR:** Introduces StartupBench, an end-to-end general-purpose agent benchmark grounded in market-validated AI startup product workflows and fine-grained deliverable rubrics, where even top models complete only about 30% of tasks.
@@ -1054,6 +1082,7 @@ Recent advances in Large Language Models(LLMs) and agents have substantially imp
 - **arXiv Abstract URL:** https://arxiv.org/abs/2608.14015
 - **arXiv PDF URL:** https://arxiv.org/pdf/2608.14015.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2608.14015
+- **OpenAlex:** https://openalex.org/W7203603198
 - **Project URL:** https://fyycs.github.io/medclaw/
 
 **TL;DR:** Presents MedClaw, a context-evolving agent harness using reward-gated Heuristic Skill Distillation for long-horizon surgical video reasoning, together with MedClawBench featuring 1,123 doctor-grounded neurosurgery and lecture video questions.
@@ -1095,6 +1124,7 @@ Understanding tens-of-minutes surgical videos requires long-horizon temporal rea
 - **arXiv Abstract URL:** https://arxiv.org/abs/2607.15933
 - **arXiv PDF URL:** https://arxiv.org/pdf/2607.15933.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2607.15933
+- **OpenAlex:** https://openalex.org/W7169804944
 - **Code URL:** https://github.com/VQ-Research/Wasserstein-VQ
 - **Project URL:** https://vq-research.github.io/Wasserstein-VQ/
 - **arXiv Comment:** 33 pages, 17 figures, and 16 tables. arXiv admin note: substantial text overlap with arXiv:2506.15078
@@ -1138,6 +1168,7 @@ The effectiveness of modern visual representation learning and autoregressive mo
 - **arXiv Abstract URL:** https://arxiv.org/abs/2607.12463
 - **arXiv PDF URL:** https://arxiv.org/pdf/2607.12463.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2607.12463
+- **OpenAlex:** https://openalex.org/W7168372324
 - **Code URL:** https://github.com/TIGER-AI-Lab/FIM-Midtraining
 
 **TL;DR:** Introduces function-aware fill-in-the-middle (FIM) mid-training using program dependency graph masking on 2.6B tokens of repository code to boost SWE-bench coding-agent performance while curbing post-training capability erosion.
@@ -1176,6 +1207,7 @@ Coding agents must integrate external tool returns into ongoing reasoning - a ca
 - **Structured Record:** https://yuxuan.world/citation/api/v1/papers/zhangrewardharness.json
 - **OpenReview URL:** https://openreview.net/forum?id=tXv4YSeA2j
 - **PDF URL:** https://openreview.net/pdf?id=tXv4YSeA2j
+- **OpenAlex:** https://openalex.org/W7252443838
 - **Code URL:** https://github.com/TIGER-AI-Lab/RewardHarness
 - **Project URL:** https://rewardharness.com/
 
@@ -1217,6 +1249,7 @@ Aligning generative models with human preferences remains a central challenge. W
 - **arXiv Abstract URL:** https://arxiv.org/abs/2607.04733
 - **arXiv PDF URL:** https://arxiv.org/pdf/2607.04733.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2607.04733
+- **OpenAlex:** https://openalex.org/W7167580395
 - **arXiv Comment:** 23 pages, 6 figures
 
 **TL;DR:** Proposes LP-SFT, a local-preserving supervised fine-tuning objective applying a locally normalized KL loss over non-label top-K candidates to keep plausible base-endorsed alternatives alive while improving both pass@1 and pass@k.
@@ -1259,6 +1292,7 @@ Supervised fine-tuning (SFT) is widely used to adapt pretrained language models 
 - **arXiv Abstract URL:** https://arxiv.org/abs/2606.18195
 - **arXiv PDF URL:** https://arxiv.org/pdf/2606.18195.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2606.18195
+- **OpenAlex:** https://openalex.org/W7165002948
 - **Code URL:** https://github.com/xingzhejun/d-opsd-code
 - **arXiv Comment:** Accepted by NeurIPS 2026
 
@@ -1300,6 +1334,7 @@ On-policy self-distillation (OPSD) has proven effective for post-training large 
 - **arXiv Abstract URL:** https://arxiv.org/abs/2606.11700
 - **arXiv PDF URL:** https://arxiv.org/pdf/2606.11700.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2606.11700
+- **OpenAlex:** https://openalex.org/W7164404318
 
 **TL;DR:** Proposes CompRank, a token-efficient LLM reranking framework combining decoupled document states, segment-wise token compression, and decoding-free scoring to achieve 4.9x-9.5x speedup while retaining only 10.2% of document tokens.
 
@@ -1340,6 +1375,7 @@ Large language model (LLM) rerankers have become an important component of moder
 - **arXiv Abstract URL:** https://arxiv.org/abs/2606.11042
 - **arXiv PDF URL:** https://arxiv.org/pdf/2606.11042.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2606.11042
+- **OpenAlex:** https://openalex.org/W7164201053
 - **Project URL:** https://workflow-gym.github.io/
 
 **TL;DR:** Introduces Workflow-GYM, a benchmark for long-horizon computer-use GUI tasks in specialized professional software environments, revealing that even the strongest models only slightly exceed 30% end-to-end success.
@@ -1381,6 +1417,7 @@ Recent years have witnessed the rapid evolution of AI agents toward handling inc
 - **arXiv Abstract URL:** https://arxiv.org/abs/2606.06741
 - **arXiv PDF URL:** https://arxiv.org/pdf/2606.06741.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2606.06741
+- **OpenAlex:** https://openalex.org/W7163920704
 - **Code URL:** https://github.com/OpenLAIR/OpenSkill
 - **Project URL:** https://openlair.github.io/openskill/
 - **arXiv Comment:** 20 pages, 4 figures and 8 tables. Code is avalable at https://github.com/OpenLAIR/OpenSkill
@@ -1425,6 +1462,7 @@ Self-evolving agents requires adaptation after deployment, but existing approach
 - **arXiv Abstract URL:** https://arxiv.org/abs/2606.06113
 - **arXiv PDF URL:** https://arxiv.org/pdf/2606.06113.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2606.06113
+- **OpenAlex:** https://openalex.org/W7163668630
 - **Code URL:** https://github.com/nianbai006/SDG
 - **arXiv Comment:** Accepted at NeurIPS 2026
 
@@ -1467,6 +1505,7 @@ Despite generating increasingly photorealistic images, text-to-image (T2I) model
 - **arXiv Abstract URL:** https://arxiv.org/abs/2605.30288
 - **arXiv PDF URL:** https://arxiv.org/pdf/2605.30288.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2605.30288
+- **OpenAlex:** https://openalex.org/W7162762457
 - **Project URL:** https://huggingface.co/collections/Multilingual-Multimodal-NLP/mira
 
 **TL;DR:** Proposes MIRA, a source-aware mid-training data-selection framework that discovers per-source rubrics and distills them into scalable student scorers, matching full-corpus code benchmark performance with half the training tokens.
@@ -1508,6 +1547,7 @@ Mid-training has become an important stage in modern LLM development, using larg
 - **arXiv Abstract URL:** https://arxiv.org/abs/2605.08703
 - **arXiv PDF URL:** https://arxiv.org/pdf/2605.08703.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2605.08703
+- **OpenAlex:** https://openalex.org/W7160953393
 - **Code URL:** https://github.com/TIGER-AI-Lab/RewardHarness
 - **Project URL:** https://rewardharness.com
 - **arXiv Comment:** Project page: https://rewardharness.com
@@ -1552,6 +1592,7 @@ Aligning generative models with human preferences remains a central challenge. W
 - **arXiv Abstract URL:** https://arxiv.org/abs/2604.08523
 - **arXiv PDF URL:** https://arxiv.org/pdf/2604.08523.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2604.08523
+- **OpenAlex:** https://openalex.org/W7153165172
 - **Code URL:** https://github.com/TIGER-AI-Lab/ClawBench
 - **Project URL:** https://claw-bench.com
 - **arXiv Comment:** Project page: https://claw-bench.com
@@ -1594,6 +1635,7 @@ AI agents may be able to assist with emails and documents, but can they reliably
 - **arXiv Abstract URL:** https://arxiv.org/abs/2604.05117
 - **arXiv PDF URL:** https://arxiv.org/pdf/2604.05117.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2604.05117
+- **OpenAlex:** https://openalex.org/W7151851585
 - **Code URL:** https://github.com/reacher-z/vidground
 - **Project URL:** https://vidground.etuagi.com/
 
@@ -1636,6 +1678,7 @@ It is critical for vision-language models (VLMs) to comprehensively understand v
 - **arXiv Abstract URL:** https://arxiv.org/abs/2510.02190
 - **arXiv PDF URL:** https://arxiv.org/pdf/2510.02190.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2510.02190
+- **OpenAlex:** https://openalex.org/W4414823918
 - **Code URL:** https://github.com/EVIGBYEN/DrBench
 
 **TL;DR:** Introduces Dr. Bench, a multidimensional evaluation framework of 214 expert-curated tasks across 10 domains assessing long-form reports produced by Deep Research Agents on semantic quality, topical focus, and retrieval trustworthiness.
@@ -1677,6 +1720,7 @@ As an embodiment of intelligence evolution toward interconnected architectures, 
 - **arXiv Abstract URL:** https://arxiv.org/abs/2509.22799
 - **arXiv PDF URL:** https://arxiv.org/pdf/2509.22799.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2509.22799
+- **OpenAlex:** https://openalex.org/W4415331461
 - **Code URL:** https://github.com/TIGER-AI-Lab/VideoScore2
 - **Project URL:** https://tiger-ai-lab.github.io/VideoScore2/
 
@@ -1718,6 +1762,7 @@ Recent advances in text-to-video generation have produced increasingly realistic
 - **arXiv Abstract URL:** https://arxiv.org/abs/2508.20151
 - **arXiv PDF URL:** https://arxiv.org/pdf/2508.20151.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2508.20151
+- **OpenAlex:** https://openalex.org/W4414430436
 - **arXiv Comment:** 17 pages, 9 figures
 
 **TL;DR:** Introduces IntentionReasoner, a dedicated LLM safeguard model trained via SFT and multi-reward RL on 163K annotated queries for intent reasoning, safety classification, and selective query rewriting to boost safety while reducing over-refusal.
@@ -1758,6 +1803,7 @@ The rapid advancement of large language models (LLMs) has driven their adoption 
 - **arXiv Abstract URL:** https://arxiv.org/abs/2506.15078
 - **arXiv PDF URL:** https://arxiv.org/pdf/2506.15078.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2506.15078
+- **OpenAlex:** https://openalex.org/W4415333477
 - **Code URL:** https://github.com/VQ-Research/Wasserstein-VQ
 
 **TL;DR:** Demonstrates theoretically and empirically that aligning feature and code vector distributions with Wasserstein distance mitigates training instability and codebook collapse in vector quantization, achieving near-100% utilization.
@@ -1799,6 +1845,7 @@ The success of autoregressive models largely depends on the effectiveness of vec
 - **arXiv Abstract URL:** https://arxiv.org/abs/2505.24195
 - **arXiv PDF URL:** https://arxiv.org/pdf/2505.24195.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2505.24195
+- **OpenAlex:** https://openalex.org/W4416255835
 - **Code URL:** https://github.com/reacher-z/WikiGap
 
 **TL;DR:** Presents WikiGap, a user-centered interface surfacing complementary facts from French, Russian, and Chinese Wikipedia inside English Wikipedia, improving fact-finding accuracy, speed, and usability in a mixed-methods study.
@@ -1841,6 +1888,7 @@ With more than 11 times as many pageviews as the next largest edition, English W
 - **arXiv Abstract URL:** https://arxiv.org/abs/2505.20139
 - **arXiv PDF URL:** https://arxiv.org/pdf/2505.20139.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2505.20139
+- **OpenAlex:** https://openalex.org/W4414588192
 - **Code URL:** https://github.com/TIGER-AI-Lab/StructEval
 - **Project URL:** https://tiger-ai-lab.github.io/StructEval/
 - **arXiv Comment:** 24 pages, 8 figures, 14 tables
@@ -1884,6 +1932,7 @@ As Large Language Models (LLMs) become integral to software development workflow
 - **arXiv Abstract URL:** https://arxiv.org/abs/2505.12707
 - **arXiv PDF URL:** https://arxiv.org/pdf/2505.12707.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2505.12707
+- **OpenAlex:** https://openalex.org/W4417302086
 - **Project URL:** https://plaicraft.ai/
 - **arXiv Comment:** 9 pages, 8 figures
 
@@ -1922,6 +1971,7 @@ Advances in deep generative modeling have made it increasingly plausible to trai
 - **Structured Record:** https://yuxuan.world/citation/api/v1/papers/guan2025retri3d.json
 - **Proceedings URL:** https://proceedings.iclr.cc/paper_files/paper/2025/hash/4ec3ddc465c6d650c9c419fb91f1c00a-Abstract-Conference.html
 - **PDF URL:** https://proceedings.iclr.cc/paper_files/paper/2025/file/4ec3ddc465c6d650c9c419fb91f1c00a-Paper-Conference.pdf
+- **OpenAlex:** https://openalex.org/W7236514856
 - **Code URL:** https://github.com/GavinGuan95/Retri3DCode
 
 **TL;DR:** Proposes Retri3D, a representation-agnostic text-to-3D retrieval framework for NeRF and 3D Gaussian Splatting data stores using Neural Field Artifact Analysis and a Smart Camera Movement Module to extract clean multi-view embeddings.
@@ -1966,6 +2016,7 @@ Learnable 3D Neural Graphics Representations (3DNGR) have emerged as promising 3
 - **arXiv Abstract URL:** https://arxiv.org/abs/2504.00824
 - **arXiv PDF URL:** https://arxiv.org/pdf/2504.00824.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2504.00824
+- **OpenAlex:** https://openalex.org/W4417228671
 - **Code URL:** https://github.com/TIGER-AI-Lab/ScholarCopilot
 - **Project URL:** https://tiger-ai-lab.github.io/ScholarCopilot/
 
@@ -2007,6 +2058,7 @@ Academic writing requires both coherent text generation and precise citation of 
 - **arXiv Abstract URL:** https://arxiv.org/abs/2411.11799
 - **arXiv PDF URL:** https://arxiv.org/pdf/2411.11799.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2411.11799
+- **OpenAlex:** https://openalex.org/W4406260983
 - **Code URL:** https://github.com/simonZhou86/en_dran
 
 **TL;DR:** Proposes an edge-enhanced Dilated Residual Attention Network with a gradient operator and parameter-free softmax weighted nuclear-norm fusion strategy for fast multimodal medical image fusion evaluated on brain tumor classification.
@@ -2049,6 +2101,7 @@ Multimodal medical image fusion is a crucial task that combines complementary in
 - **arXiv Abstract URL:** https://arxiv.org/abs/2212.04661
 - **arXiv PDF URL:** https://arxiv.org/pdf/2212.04661.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2212.04661
+- **OpenAlex:** https://openalex.org/W4311250821
 - **Code URL:** https://github.com/simonZhou86/dilran
 - **arXiv Comment:** 8 pages, 8 figures, 3 tables
 
@@ -2090,6 +2143,7 @@ Medical images play an important role in clinical applications. Multimodal medic
 - **arXiv Abstract URL:** https://arxiv.org/abs/2104.06885
 - **arXiv PDF URL:** https://arxiv.org/pdf/2104.06885.pdf
 - **arXiv HTML URL:** https://arxiv.org/html/2104.06885
+- **OpenAlex:** https://openalex.org/W3197914730
 - **Code URL:** https://github.com/reacher-z/CelebHair
 
 **TL;DR:** Presents CelebHair, a large-scale CelebA-derived hairstyle recommendation dataset enriched with facial landmark features and deep CNN face-shape and hairstyle classifications.

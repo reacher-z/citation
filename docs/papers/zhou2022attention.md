@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2212.04661
 - **DOI:** https://doi.org/10.48550/arxiv.2212.04661
 - **PDF:** https://arxiv.org/pdf/2212.04661.pdf
+- **OpenAlex:** https://openalex.org/W4311250821
 - **Source Code:** https://github.com/simonZhou86/dilran
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zhou2022attention.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/zhou2022attention.bib
@@ -32,7 +33,7 @@ Medical images play an important role in clinical applications. Multimodal medic
 
 ```bibtex
 @article{zhou2022attention,
-  title={An Attention-based Multi-Scale Feature Learning Network for Multimodal Medical Image Fusion},
+  title={{An Attention-based Multi-Scale Feature Learning Network for Multimodal Medical Image Fusion}},
   author={Meng Zhou and Xiaolan Xu and Yuxuan Zhang},
   journal={arXiv preprint arXiv:2212.04661},
   year={2022},

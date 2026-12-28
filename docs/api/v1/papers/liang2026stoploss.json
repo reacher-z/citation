@@ -50,6 +50,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/liang2026stoploss.bib",
     "publication": "https://arxiv.org/abs/2610.25525",
     "metadata_source": "https://arxiv.org/abs/2610.25525",
+    "openalex": "https://openalex.org/W7223071094",
     "abstract": "https://arxiv.org/abs/2610.25525",
     "pdf": "https://arxiv.org/pdf/2610.25525.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2610.25525",
@@ -61,5 +62,5 @@
     "extra": []
   },
   "bibtex": "@article{liang2026stoploss,\n  title={StopLoss: Teaching Agents to Predict Failure and Stop Early},\n  author={Liang, Jiarong and Ma, Xueguang and Jiang, Dongfu and Zhang, Yuxuan and Nie, Ping and Chen, Wenhu},\n  journal={arXiv preprint arXiv:2610.25525},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{liang2026stoploss,\n  title={StopLoss: Teaching Agents to Predict Failure and Stop Early},\n  author={Jiarong Liang and Xueguang Ma and Dongfu Jiang and Yuxuan Zhang and Ping Nie and Wenhu Chen},\n  journal={arXiv preprint arXiv:2610.25525},\n  year={2026},\n  eprint={2610.25525},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2610.25525},\n  url={https://arxiv.org/abs/2610.25525}\n}"
+  "bibtex_enriched": "@article{liang2026stoploss,\n  title={{StopLoss: Teaching Agents to Predict Failure and Stop Early}},\n  author={Jiarong Liang and Xueguang Ma and Dongfu Jiang and Yuxuan Zhang and Ping Nie and Wenhu Chen},\n  journal={arXiv preprint arXiv:2610.25525},\n  year={2026},\n  eprint={2610.25525},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2610.25525},\n  url={https://arxiv.org/abs/2610.25525}\n}"
 }

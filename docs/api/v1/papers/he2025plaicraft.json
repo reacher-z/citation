@@ -61,6 +61,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/he2025plaicraft.bib",
     "publication": "https://arxiv.org/abs/2505.12707",
     "metadata_source": "https://arxiv.org/abs/2505.12707",
+    "openalex": "https://openalex.org/W4417302086",
     "abstract": "https://arxiv.org/abs/2505.12707",
     "pdf": "https://arxiv.org/pdf/2505.12707.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2505.12707",
@@ -72,5 +73,5 @@
     "extra": []
   },
   "bibtex": "@article{he2025plaicraft,\n  title={Plaicraft: Large-scale time-aligned vision-speech-action dataset for embodied ai},\n  author={He, Yingchen and Weilbach, Christian D and Wojciechowska, Martyna E and Zhang, Yuxuan and Wood, Frank},\n  journal={arXiv preprint arXiv:2505.12707},\n  year={2025}\n}",
-  "bibtex_enriched": "@article{he2025plaicraft,\n  title={PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI},\n  author={Yingchen He and Christian D. Weilbach and Martyna E. Wojciechowska and Yiyuan Sun and Jason Yoo and Yuxuan Zhang and Oluwanifemi A. Adekanye and Chia-Hong Hsu and Vasileios Lioutas and Frank Wood},\n  journal={arXiv preprint arXiv:2505.12707},\n  year={2025},\n  eprint={2505.12707},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  doi={10.48550/arxiv.2505.12707},\n  url={https://arxiv.org/abs/2505.12707}\n}"
+  "bibtex_enriched": "@article{he2025plaicraft,\n  title={{PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI}},\n  author={Yingchen He and Christian D. Weilbach and Martyna E. Wojciechowska and Yiyuan Sun and Jason Yoo and Yuxuan Zhang and Oluwanifemi A. Adekanye and Chia-Hong Hsu and Vasileios Lioutas and Frank Wood},\n  journal={arXiv preprint arXiv:2505.12707},\n  year={2025},\n  eprint={2505.12707},\n  archivePrefix={arXiv},\n  primaryClass={cs.LG},\n  doi={10.48550/arxiv.2505.12707},\n  url={https://arxiv.org/abs/2505.12707}\n}"
 }

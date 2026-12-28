@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2604.05117
 - **DOI:** https://doi.org/10.48550/arxiv.2604.05117
 - **PDF:** https://arxiv.org/pdf/2604.05117.pdf
+- **OpenAlex:** https://openalex.org/W7151851585
 - **Project Page:** https://vidground.etuagi.com/
 - **Source Code:** https://github.com/reacher-z/vidground
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zhang2026watch.html
@@ -33,7 +34,7 @@ It is critical for vision-language models (VLMs) to comprehensively understand v
 
 ```bibtex
 @article{zhang2026watch,
-  title={Watch Before You Answer: Learning from Visually Grounded Post-Training},
+  title={{Watch Before You Answer: Learning from Visually Grounded Post-Training}},
   author={Yuxuan Zhang and EunJeong Hwang and Huaisong Zhang and Penghui Du and Yiming Jia and Dongfu Jiang and Xuan He and Shenhui Zhang and Ping Nie and Peter West and Kelsey R. Allen},
   journal={arXiv preprint arXiv:2604.05117},
   year={2026},

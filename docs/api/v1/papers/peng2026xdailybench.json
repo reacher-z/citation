@@ -73,6 +73,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/peng2026xdailybench.bib",
     "publication": "https://arxiv.org/abs/2609.07784",
     "metadata_source": "https://arxiv.org/abs/2609.07784",
+    "openalex": "https://openalex.org/W7212037045",
     "abstract": "https://arxiv.org/abs/2609.07784",
     "pdf": "https://arxiv.org/pdf/2609.07784.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2609.07784",
@@ -84,5 +85,5 @@
     "extra": []
   },
   "bibtex": "@article{peng2026xdailybench,\n  title={xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems},\n  author={Peng, Yongchang and Gu, Qingshui and Zhu, Liya and Zhang, Ge and Wang, Duo and Wang, Haodong and Ding, Jingzhe and Yu, Tianhao and Gao, Letian and Zhong, Yongjie and others},\n  journal={arXiv preprint arXiv:2609.07784},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{peng2026xdailybench,\n  title={xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems},\n  author={Yongchang Peng and Qingshui Gu and Liya Zhu and Ge Zhang and Duo Wang and Haodong Wang and Jingzhe Ding and Tianhao Yu and Letian Gao and Yongjie Zhong and Chaoxin Li and Zixin Su and Jinchao Tao and Xingyu Ma and Xin'ao Guo and Feng Tian and Shiyuan Dong and Xiaoyan He and Sen Liu and Xin Chen and Jiajun Li and Zejia Zhang and Xi Lin and Wen Zhang and Yi Zhu and Duju Zeng and Xiang Gao and Yunyang Wang and Jiahao Wang and Yujia Qin and Jiaheng Liu and Shen Yan and Xiaolong Chang and Wenhao Huang},\n  journal={arXiv preprint arXiv:2609.07784},\n  year={2026},\n  eprint={2609.07784},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2609.07784},\n  url={https://arxiv.org/abs/2609.07784}\n}"
+  "bibtex_enriched": "@article{peng2026xdailybench,\n  title={{xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems}},\n  author={Yongchang Peng and Qingshui Gu and Liya Zhu and Ge Zhang and Duo Wang and Haodong Wang and Jingzhe Ding and Tianhao Yu and Letian Gao and Yongjie Zhong and Chaoxin Li and Zixin Su and Jinchao Tao and Xingyu Ma and Xin'ao Guo and Feng Tian and Shiyuan Dong and Xiaoyan He and Sen Liu and Xin Chen and Jiajun Li and Zejia Zhang and Xi Lin and Wen Zhang and Yi Zhu and Duju Zeng and Xiang Gao and Yunyang Wang and Jiahao Wang and Yujia Qin and Jiaheng Liu and Shen Yan and Xiaolong Chang and Wenhao Huang},\n  journal={arXiv preprint arXiv:2609.07784},\n  year={2026},\n  eprint={2609.07784},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2609.07784},\n  url={https://arxiv.org/abs/2609.07784}\n}"
 }

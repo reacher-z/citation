@@ -27,7 +27,7 @@
   <meta name="citation_publication_date" content="2026/12/06">
   <meta name="citation_online_date" content="2026/12/06">
   <meta name="citation_arxiv_id" content="2612.09747">
-  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2612.09747.pdf">
+  <meta name="citation_abstract" content="Recent advances in omni-modal large language models (Omni LLMs) offer unprecedented opportunities for learning unified representations across text, images, videos, and audio. However, how to effectively transfer their capabilities into general-purpose embedding models remains underexplored. We introduce Omni2Vec, the first fully open framework for transforming Omni LLMs into unified embedding models for any-to-any multimodal retrieval. Our training recipe combines balanced data exposure, source-homogeneous batching, and multi-positive contrastive learning to accommodate heterogeneous retrieval tasks. Using approximately three million training exposures exclusively from public datasets, Omni2Vec achieves an overall score of 54.7 across 190 tasks on MMEB-V3, outperforming all baselines in our public-data and comparable-scale evaluation. Through systematic experiments, we characterize the interplay between data and model scaling and identify effective strategies for training omni-modal embeddings, including KL distillation, which yields a 3.27-point improvement on video tasks under a matched training budget. Comparisons with models trained on substantially larger corpora suggest considerable potential for further scaling. Beyond semantic alignment, we demonstrate that target-modality preferences can be effectively controlled through lightweight query calibration without modifying the encoder or candidate index. We release the complete training and evaluation pipeline, including data construction recipes, training data, training logs, intermediate checkpoints, model weights, and comprehensive evaluation results, providing a fully reproducible foundation for future research on omni-modal embeddings. Code and models are available at https://github.com/EIT-NLP/Omni2Vec">
   <meta name="citation_abstract_html_url" content="https://yuxuan.world/citation/papers/lu2026omni2vec.html">
   <meta name="citation_doi" content="10.48550/arxiv.2612.09747">
   <meta name="citation_journal_title" content="arXiv preprint arXiv:2612.09747">
@@ -177,6 +177,7 @@
   "sameAs": [
     "https://arxiv.org/abs/2612.09747",
     "https://arxiv.org/html/2612.09747",
+    "https://openalex.org/W7248844880",
     "https://doi.org/10.48550/arxiv.2612.09747"
   ],
   "encoding": {
@@ -246,7 +247,7 @@
         <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>lu2026omni2vec</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Dec 6, 2026</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">arXiv preprint arXiv:2612.09747</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2612.09747" rel="noopener">arXiv:2612.09747</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.48550/arxiv.2612.09747" rel="noopener">10.48550/arxiv.2612.09747</a></div></div><div><div class="meta-item-label">Notes</div><div class="meta-item-value">Technical Report. Code: https://github.com/EIT-NLP/Omni2Vec</div></div>
       </div>
       <div class="paper-actions">
-        <a class="btn btn-primary" href="https://arxiv.org/abs/2612.09747" rel="noopener">arXiv</a><a class="btn" href="https://arxiv.org/pdf/2612.09747.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2612.09747" rel="noopener">arXiv HTML</a><a class="btn" href="https://lux-1997.github.io/omni2vec/" rel="noopener">Project Page</a><a class="btn" href="https://github.com/EIT-NLP/Omni2Vec" rel="noopener">Source Code</a><a class="btn" href="lu2026omni2vec.md">Markdown (.md)</a><a class="btn" href="lu2026omni2vec.bib">BibTeX (.bib)</a><a class="btn" href="../api/v1/papers/lu2026omni2vec.json">JSON</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2612.09747" rel="noopener">arXiv</a><a class="btn" href="https://openalex.org/W7248844880" rel="noopener">OpenAlex</a><a class="btn" href="https://arxiv.org/pdf/2612.09747.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2612.09747" rel="noopener">arXiv HTML</a><a class="btn" href="https://lux-1997.github.io/omni2vec/" rel="noopener">Project Page</a><a class="btn" href="https://github.com/EIT-NLP/Omni2Vec" rel="noopener">Source Code</a><a class="btn" href="lu2026omni2vec.md">Markdown (.md)</a><a class="btn" href="lu2026omni2vec.bib">BibTeX (.bib)</a><a class="btn" href="../api/v1/papers/lu2026omni2vec.json">JSON</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
       </div>
     </header>
 
@@ -286,7 +287,7 @@
           <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
         </div>
         <pre class="code-block"><code id="bibtex-enriched">@article{lu2026omni2vec,
-  title={Omni2Vec: From Omni-Modal Language Models to Unified Embeddings},
+  title={{Omni2Vec: From Omni-Modal Language Models to Unified Embeddings}},
   author={Xuan Lu and Haohang Huang and Qiang Li and Weixiong Lin and Anhao Zhao and Junlong Tong and Yuxuan Zhang and Rui Meng and Xiaoyu Shen},
   journal={arXiv preprint arXiv:2612.09747},
   year={2026},
@@ -335,7 +336,7 @@
   <div class="container footer-inner">
     <div>
       <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
-      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-26.
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-28.
     </div>
     <div class="footer-links">
       <a href="https://yuxuan.world">Homepage</a>

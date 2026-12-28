@@ -79,6 +79,58 @@ class OfflinePackageTest(unittest.TestCase):
         self.assertEqual(missing_meta["error"]["code"], -32602)
         self.assertTrue(invalid_limit["result"]["isError"])
 
+    def test_byline_and_doi_search(self):
+        def byline(name):
+            return [p["citekey"] for p in self.records if name in p["authors"]]
+
+        # A surname-only keyword hit must not conflate distinct bylines.
+        yuxuan = byline("Yuxuan Zhang")
+        julian = byline("Julian Zhang")
+        self.assertEqual(set(julian), {"zheng2026emoreward", "du2026rsi"})
+        self.assertTrue(set(yuxuan).isdisjoint(julian))
+        cases = [
+            ({"query": " Yuxuan   ZHANG "}, yuxuan),
+            ({"query": "julian zhang"}, julian),
+            ({"query": "Yinda Chen"}, byline("Yinda Chen")),
+            ({"query": "Julian Zhang", "limit": 1}, julian[:1]),
+            ({"query": "Julian Zhang", "topic": "multimodal"}, ["zheng2026emoreward"]),
+            ({"query": "Julian Zhang", "year": 2025}, []),
+            ({"query": "https://doi.org/10.52202/087202-0626?utm_source=ref#p1"}, ["zhangrewardharness"]),
+            ({"query": "http://dx.doi.org/10.18653/2026.EMNLP-DEMOS.82#p2"}, ["song2026dr"]),
+            ({"query": "https://doi.org/10.52202/nonexistent?query=Zhang"}, []),
+        ]
+        requests = [
+            rpc("tools/call", _meta=META, name="search_papers", arguments={"limit": 50, **args})
+            for args, _ in cases
+        ]
+        replies = self.offline(sys.executable, ROOT / "mcp_server/server.py", messages=requests).splitlines()
+        self.assertEqual(len(replies), len(cases))
+        for (args, expected), reply in zip(cases, replies):
+            with self.subTest(args=args):
+                data = json.loads(json.loads(reply)["result"]["content"][0]["text"])
+                self.assertEqual([p["citekey"] for p in data["results"]], expected)
+        keyword = self.offline(sys.executable, ROOT / "mcp_server/cli.py", "search", "agent harness", "--json")
+        self.assertGreater(json.loads(keyword)["count"], 0)
+
+    def test_abstract_hosts_in_text(self):
+        cli = ROOT / "mcp_server/cli.py"
+        subset = self.work / "abstract-hosts.json"
+        labels = {"zhangrewardharness": "OpenReview", "guan2025retri3d": "Proceedings",
+                  "zhang2026rewardharness": "arXiv"}
+        records = [p for p in self.records if p["citekey"] in labels]
+        self.assertEqual(len(records), len(labels))
+        subset.write_text(json.dumps(records), encoding="utf-8")
+        command = (sys.executable, cli, "--data-path", subset)
+        digest = self.offline(*command, "export", "--format", "md").decode()
+        search = self.offline(*command, "search", "").decode()
+        for paper in records:
+            key, url = paper["citekey"], paper["abs_url"]
+            with self.subTest(key=key):
+                show = self.offline(*command, "show", key).decode()
+                self.assertIn(f"{labels[key]}: {url}", show)
+                self.assertIn(f"{labels[key]}: {url}", search)
+                self.assertIn(f"**{labels[key]}**: {url}", digest)
+
     @unittest.skipUnless(shutil.which("uv"), "requires uv to build the distributions")
     def test_distributions(self):
         dist = self.work / "dist"

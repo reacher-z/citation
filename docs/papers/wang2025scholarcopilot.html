@@ -28,7 +28,7 @@
   <meta name="citation_publication_date" content="2025/04/01">
   <meta name="citation_online_date" content="2025/04/01">
   <meta name="citation_arxiv_id" content="2504.00824">
-  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2504.00824.pdf">
+  <meta name="citation_abstract" content="Academic writing requires both coherent text generation and precise citation of relevant literature. Although recent Retrieval-Augmented Generation (RAG) systems have significantly improved factual accuracy in general-purpose text generation, their ability to support professional academic writing remains limited. In this work, we introduce ScholarCopilot, a unified framework designed to enhance existing large language models for generating professional academic articles with accurate and contextually relevant citations. ScholarCopilot dynamically determines when to retrieve scholarly references by generating a retrieval token [RET], which is then used to query a citation database. The retrieved references are fed into the model to augment the generation process. We jointly optimize both the generation and citation tasks within a single framework to improve efficiency. Our model is built upon Qwen-2.5-7B and trained on 500K papers from arXiv. It achieves a top-1 retrieval accuracy of 40.1% on our evaluation dataset, outperforming baselines such as E5-Mistral-7B-Instruct (15.0%) and BM25 (9.8%). On a dataset of 1,000 academic writing samples, ScholarCopilot scores 16.2/25 in generation quality – measured across relevance, coherence, academic rigor, completeness, and innovation – significantly surpassing all existing models, including much larger ones like the Retrieval-Augmented Qwen2.5-72B-Instruct. Human studies further demonstrate that ScholarCopilot, despite being a 7B model, significantly outperforms ChatGPT, achieving 100% preference in citation quality and over 70% in overall usefulness.">
   <meta name="citation_abstract_html_url" content="https://yuxuan.world/citation/papers/wang2025scholarcopilot.html">
   <meta name="citation_doi" content="10.52202/087201-0047">
   <meta name="citation_conference_title" content="Second Annual Conference on Language Modeling (COLM 2025)">
@@ -183,7 +183,8 @@
   "sameAs": [
     "https://arxiv.org/abs/2504.00824",
     "https://arxiv.org/html/2504.00824",
-    "https://doi.org/10.52202/087201-0047"
+    "https://doi.org/10.52202/087201-0047",
+    "https://openalex.org/W4417228671"
   ],
   "encoding": {
     "@type": "MediaObject",
@@ -257,7 +258,7 @@
         <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>wang2025scholarcopilot</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Apr 1, 2025</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">COLM 2025</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2504.00824" rel="noopener">arXiv:2504.00824</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.52202/087201-0047" rel="noopener">10.52202/087201-0047</a></div></div><div><div class="meta-item-label">Pages</div><div class="meta-item-value">1281–1303</div></div><div><div class="meta-item-label">Publisher</div><div class="meta-item-value">COLM (Conference on Language Modeling)</div></div>
       </div>
       <div class="paper-actions">
-        <a class="btn btn-primary" href="https://arxiv.org/abs/2504.00824" rel="noopener">arXiv</a><a class="btn" href="https://doi.org/10.52202/087201-0047" rel="noopener">Published version</a><a class="btn" href="https://arxiv.org/pdf/2504.00824.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2504.00824" rel="noopener">arXiv HTML</a><a class="btn" href="https://tiger-ai-lab.github.io/ScholarCopilot/" rel="noopener">Project Page</a><a class="btn" href="https://github.com/TIGER-AI-Lab/ScholarCopilot" rel="noopener">Source Code</a><a class="btn" href="wang2025scholarcopilot.md">Markdown (.md)</a><a class="btn" href="wang2025scholarcopilot.bib">BibTeX (.bib)</a><a class="btn" href="../api/v1/papers/wang2025scholarcopilot.json">JSON</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2504.00824" rel="noopener">arXiv</a><a class="btn" href="https://doi.org/10.52202/087201-0047" rel="noopener">Published version</a><a class="btn" href="https://openalex.org/W4417228671" rel="noopener">OpenAlex</a><a class="btn" href="https://arxiv.org/pdf/2504.00824.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2504.00824" rel="noopener">arXiv HTML</a><a class="btn" href="https://tiger-ai-lab.github.io/ScholarCopilot/" rel="noopener">Project Page</a><a class="btn" href="https://github.com/TIGER-AI-Lab/ScholarCopilot" rel="noopener">Source Code</a><a class="btn" href="wang2025scholarcopilot.md">Markdown (.md)</a><a class="btn" href="wang2025scholarcopilot.bib">BibTeX (.bib)</a><a class="btn" href="../api/v1/papers/wang2025scholarcopilot.json">JSON</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
       </div>
     </header>
 
@@ -297,7 +298,7 @@
           <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
         </div>
         <pre class="code-block"><code id="bibtex-enriched">@inproceedings{wang2025scholarcopilot,
-  title={ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations},
+  title={{ScholarCopilot: Training Large Language Models for Academic Writing with Accurate Citations}},
   author={Yubo Wang and Xueguang Ma and Ping Nie and Huaye Zeng and Zhiheng Lyu and Yuxuan Zhang and Benjamin Schneider and Yi Lu and Xiang Yue and Wenhu Chen},
   booktitle={Second Annual Conference on Language Modeling (COLM 2025)},
   pages={1281--1303},
@@ -348,7 +349,7 @@
   <div class="container footer-inner">
     <div>
       <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
-      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-26.
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-28.
     </div>
     <div class="footer-links">
       <a href="https://yuxuan.world">Homepage</a>

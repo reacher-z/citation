@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2606.11700
 - **DOI:** https://doi.org/10.48550/arxiv.2606.11700
 - **PDF:** https://arxiv.org/pdf/2606.11700.pdf
+- **OpenAlex:** https://openalex.org/W7164404318
 - **Canonical HTML:** https://yuxuan.world/citation/papers/lu2026comprank.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/lu2026comprank.bib
 - **JSON:** https://yuxuan.world/citation/api/v1/papers/lu2026comprank.json
@@ -31,7 +32,7 @@ Large language model (LLM) rerankers have become an important component of moder
 
 ```bibtex
 @article{lu2026comprank,
-  title={CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring},
+  title={{CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring}},
   author={Xuan Lu and Haohang Huang and Yingqi Fan and Junlong Tong and Yuxuan Zhang and Ping Nie and Rui Meng and Xiaoyu Shen},
   journal={arXiv preprint arXiv:2606.11700},
   year={2026},

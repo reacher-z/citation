@@ -55,6 +55,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/xiang2026evomemstate.bib",
     "publication": "https://arxiv.org/abs/2611.03743",
     "metadata_source": "https://arxiv.org/abs/2611.03743",
+    "openalex": "https://openalex.org/W7225093219",
     "abstract": "https://arxiv.org/abs/2611.03743",
     "pdf": "https://arxiv.org/pdf/2611.03743.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2611.03743",
@@ -66,5 +67,5 @@
     "extra": []
   },
   "bibtex": "@article{xiang2026evomemstate,\n  title={EvoMemState: Evolving Memory State for Personal Agents},\n  author={Xiang, Zhishang and Tang, Yunbo and Liu, Zhongqiao and Chen, Junkai and Chen, Zerui and Hu, Qingguo and Zhang, Yuxuan and Grant, William and Zhang, Qinggang and Su, Jinsong},\n  journal={arXiv preprint arXiv:2611.03743},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{xiang2026evomemstate,\n  title={EvoMemState: Evolving Memory State for Personal Agents},\n  author={Zhishang Xiang and Yunbo Tang and Zhongqiao Liu and Junkai Chen and Zerui Chen and Qingguo Hu and Yuxuan Zhang and William Grant and Qinggang Zhang and Jinsong Su},\n  journal={arXiv preprint arXiv:2611.03743},\n  year={2026},\n  eprint={2611.03743},\n  archivePrefix={arXiv},\n  primaryClass={cs.IR},\n  doi={10.48550/arXiv.2611.03743},\n  url={https://arxiv.org/abs/2611.03743}\n}"
+  "bibtex_enriched": "@article{xiang2026evomemstate,\n  title={{EvoMemState: Evolving Memory State for Personal Agents}},\n  author={Zhishang Xiang and Yunbo Tang and Zhongqiao Liu and Junkai Chen and Zerui Chen and Qingguo Hu and Yuxuan Zhang and William Grant and Qinggang Zhang and Jinsong Su},\n  journal={arXiv preprint arXiv:2611.03743},\n  year={2026},\n  eprint={2611.03743},\n  archivePrefix={arXiv},\n  primaryClass={cs.IR},\n  doi={10.48550/arXiv.2611.03743},\n  url={https://arxiv.org/abs/2611.03743}\n}"
 }

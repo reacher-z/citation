@@ -68,6 +68,10 @@ class NpmPackageTests(unittest.TestCase):
           assert.equal(keys(p.title)[0], citekey);
           const ids = [p.abs_url, p.page_url, p.paper_url, p.title_bib, p.related_doi];
           if (doi) ids.push(doi, 'https://doi.org/' + doi.toUpperCase());
+          for (const value of [doi, p.related_doi].filter(Boolean)) {
+            ids.push('https://doi.org/' + value + '?utm_source=catalog',
+                     'https://dx.doi.org/' + value.toUpperCase() + '#section');
+          }
           if (arxiv_id) ids.push(arxiv_id, 'arXiv:' + arxiv_id + 'v2', 'https://arxiv.org/pdf/' + arxiv_id + '.pdf');
           for (const id of ids.filter(Boolean)) assert.deepEqual(keys(id), [citekey], id);
           const { bibtex } = getBibtex([citekey]);
@@ -79,6 +83,9 @@ class NpmPackageTests(unittest.TestCase):
         assert.deepEqual(keys(p.citekey, { year: p.year, topic: p.topics[0] }), [p.citekey]);
         assert.deepEqual(keys(p.citekey, { year: 1901 }), []);
         assert.deepEqual(keys('https://doi.org/10.0000/unknown'), []);
+        assert.deepEqual(keys('https://doi.org/10.0000/unknown?utm_source=WebsiteBench'), []);
+        assert.ok(keys('WebsiteBench').includes('zhang2026websitebench'));
+        assert.ok(keys('Zhang', { limit: 50 }).includes('zheng2026emoreward'));
         assert.deepEqual(keys('不存在的检索词'), []);
         assert.deepEqual(keys('⚠️'), []);
         assert.equal(keys('', { limit: 2 }).length, 2);
@@ -88,6 +95,32 @@ class NpmPackageTests(unittest.TestCase):
         """
         subprocess.run(["node", "--input-type=module", "-e", script], cwd=self.client,
                        check=True, timeout=60)
+
+    def test_author_search_uses_full_published_names_before_filters(self):
+        papers = sorted(self.catalog["papers"], key=lambda p: p["year"], reverse=True)
+        cases = [
+            ("Julian Zhang", "  JuLIan   ZhAng ", {}),
+            ("Yuxuan Zhang", "Yuxuan Zhang", {}),
+            ("Julian Zhang", "Julian Zhang", {"year": 2025}),
+            ("Julian Zhang", "Julian Zhang", {"topic": "multimodal-video-image"}),
+            ("Yuxuan Zhang", "Yuxuan Zhang", {"year": 2026, "topic": "agent-benchmarks"}),
+            ("Julian Zhang", "Julian Zhang", {"limit": 1}),
+        ]
+        replies = self.rpc(*(
+            {"id": i, "method": "tools/call", "params": {
+                "name": "search_papers", "arguments": {"query": query, "limit": 50, **filters},
+            }}
+            for i, (_, query, filters) in enumerate(cases)
+        ))
+        self.assertEqual(len(replies), len(cases))
+        for reply, (author, query, filters) in zip(replies, cases):
+            hits = json.loads(reply["result"]["content"][0]["text"])["results"]
+            expected = [
+                p["citekey"] for p in papers if author in p["authors"]
+                and ("year" not in filters or p["year"] == filters["year"])
+                and ("topic" not in filters or filters["topic"] in p["topics"])
+            ]
+            self.assertEqual([p["citekey"] for p in hits], expected[:filters.get("limit", 50)], query)
 
     def rpc(self, *messages):
         lines = [m if isinstance(m, str) else json.dumps({"jsonrpc": "2.0", **m}) for m in messages]

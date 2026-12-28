@@ -36,6 +36,8 @@ Each record includes the original BibTeX, an enriched citation, a summary and an
 
 [Browse the catalog](https://yuxuan.world/citation/) · [Open the Space](https://huggingface.co/spaces/AgPerry/agentic-ai-citations-hub) · [Related datasets](https://huggingface.co/collections/AgPerry/agentic-ai-and-multimodal-research-citations-6b2fb1777e784c03580e57f4) · [GitHub source](https://github.com/reacher-z/citation)
 
+[Search through MCP](https://huggingface.co/spaces/AgPerry/citation-mcp) · [Portable research archive](https://yuxuan.world/citation/citation-ro-crate.zip) · [Data Package](https://yuxuan.world/citation/datapackage.json) · [RDF](https://yuxuan.world/citation/exports/papers.ttl) · [中文使用指南](https://github.com/reacher-z/citation/blob/main/README.zh-CN.md)
+
 ## Find a citation
 
 Install the Python package with `python -m pip install datasets`. The single `train` split loads the entire catalog from Parquet, preserving dates as strings. JSON Lines contains the same records. When loading JSON Lines directly, keep `published` as text if your reader infers timestamps.

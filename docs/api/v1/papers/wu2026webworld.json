@@ -60,6 +60,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/wu2026webworld.bib",
     "publication": "https://aclanthology.org/2026.emnlp-main.612/",
     "metadata_source": "https://aclanthology.org/2026.emnlp-main.612.bib",
+    "openalex": "https://openalex.org/W7204878731",
     "abstract": "https://arxiv.org/abs/2608.30530",
     "pdf": "https://arxiv.org/pdf/2608.30530.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2608.30530",
@@ -71,5 +72,5 @@
     "extra": []
   },
   "bibtex": "@article{wu2026webworld,\n  title={WebWorld: The Browser as a World Model for Self-Improving Web Code},\n  author={Wu, Jiajun and Yang, Jian and Du, Yaxin and Zhang, Wei and Wang, Haowen and Cheng, Junhang and Zhang, Yuxuan and Zheng, Tuney and Liu, Xianglong and Zhou, Ming},\n  journal={arXiv preprint arXiv:2608.30530},\n  year={2026}\n}",
-  "bibtex_enriched": "@inproceedings{wu2026webworld,\n  title={WebWorld: The Browser as a World Model for Self-Improving Web Code},\n  author={Jiajun Wu and Jian Yang and Yaxin Du and Wei Zhang and Haowen Wang and Junhang Cheng and Yuxuan Zhang and Tuney Zheng and Xianglong Liu and Ming Zhou},\n  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},\n  pages={14080--14102},\n  year={2026},\n  eprint={2608.30530},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.18653/2026.emnlp-main.612},\n  url={https://aclanthology.org/2026.emnlp-main.612/},\n  address={Budapest, Hungary},\n  publisher={Association for Computational Linguistics}\n}"
+  "bibtex_enriched": "@inproceedings{wu2026webworld,\n  title={{WebWorld: The Browser as a World Model for Self-Improving Web Code}},\n  author={Jiajun Wu and Jian Yang and Yaxin Du and Wei Zhang and Haowen Wang and Junhang Cheng and Yuxuan Zhang and Tuney Zheng and Xianglong Liu and Ming Zhou},\n  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},\n  pages={14080--14102},\n  year={2026},\n  eprint={2608.30530},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.18653/2026.emnlp-main.612},\n  url={https://aclanthology.org/2026.emnlp-main.612/},\n  address={Budapest, Hungary},\n  publisher={Association for Computational Linguistics}\n}"
 }

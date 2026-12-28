@@ -9,6 +9,7 @@
 - **Pages:** 9386–9408
 - **DOI:** https://doi.org/10.18653/2026.findings-emnlp.447
 - **PDF:** https://arxiv.org/pdf/2604.08523.pdf
+- **OpenAlex:** https://openalex.org/W7153165172
 - **Project Page:** https://claw-bench.com
 - **Source Code:** https://github.com/TIGER-AI-Lab/ClawBench
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zhang2026clawbench.html
@@ -35,7 +36,7 @@ AI agents may be able to assist with emails and documents, but can they reliably
 
 ```bibtex
 @inproceedings{zhang2026clawbench,
-  title={ClawBench: Can AI Agents Complete Everyday Online Tasks?},
+  title={{ClawBench: Can AI Agents Complete Everyday Online Tasks?}},
   author={Yuxuan Zhang and Yubo Wang and Yipeng Zhu and Penghui Du and Junwen Miao and Xuan Lu and Zhuofeng Li and Xingwei Qu and Zhengkang Guo and Yuanzhe Shen and Dingjie Song and Han Zhou and Tuney Zheng and Xian Wu and Hao Yu and Songcheng Cai and Yi Lu and Yunzhuo Hao and Minyi Lei and Liang Chen and Kai Zou and Huifeng Yin and Wendong Xu and Dongfu Jiang and Ping Nie and Jiaheng Liu and Wenhu Chen and Kelsey R. Allen},
   booktitle={Findings of the Association for Computational Linguistics: EMNLP 2026},
   pages={9386--9408},

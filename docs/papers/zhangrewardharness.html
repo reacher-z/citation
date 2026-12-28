@@ -30,7 +30,7 @@
   <meta name="citation_author" content="Kelsey R Allen">
   <meta name="citation_publication_date" content="2026/07/08">
   <meta name="citation_online_date" content="2026/07/08">
-  <meta name="citation_pdf_url" content="https://openreview.net/pdf?id=tXv4YSeA2j">
+  <meta name="citation_abstract" content="Aligning generative models with human preferences remains a central challenge. While RLHF is widely adopted, it relies on large-scale preference data. This limitation is particularly evident in evaluating instruction-guided image edits, even though humans can often learn such preferences from only a few examples. We present RewardHarness, a self-evolving agentic reward framework that reframes reward modeling as context evolution rather than weight optimization. Instead of learning from large-scale annotations, RewardHarness aligns with human preferences by iteratively evolving a library of tools and skills from as few as 100 preference demonstrations. Given a source image, an edited image, and an editing instruction, an orchestrator agent selects the most relevant subset of tools and skills from the maintained library, and sub-agents invoke them to construct a reasoning chain that produces a reward score. By comparing predicted scores with ground-truth preferences and analyzing successes and failures in the reasoning process, the orchestrator automatically refines the library of tools and skills without additional human annotation. Using only 0.05% of the EditReward preference data, RewardHarness achieves 47.4% average accuracy on EditReward-Bench K=2/3/4 and GenAI-Bench, surpassing GPT-5 by 5.3 points. When used as a reward signal in FlowGRPO, RL-tuned models achieve 3.52 on ImgEdit-Bench. Project page: https://rewardharness.com/">
   <meta name="citation_abstract_html_url" content="https://yuxuan.world/citation/papers/zhangrewardharness.html">
   <meta name="citation_doi" content="10.52202/087202-0626">
   <meta name="citation_conference_title" content="Third Annual Conference on Language Modeling (COLM 2026)">
@@ -192,7 +192,8 @@
   "description": "Aligning generative models with human preferences remains a central challenge. While RLHF is widely adopted, it relies on large-scale preference data. This limitation is particularly evident in evaluating instruction-guided image edits…",
   "sameAs": [
     "https://openreview.net/forum?id=tXv4YSeA2j",
-    "https://doi.org/10.52202/087202-0626"
+    "https://doi.org/10.52202/087202-0626",
+    "https://openalex.org/W7252443838"
   ],
   "encoding": {
     "@type": "MediaObject",
@@ -266,7 +267,7 @@
         <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>zhangrewardharness</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Jul 8, 2026</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">COLM 2026</div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.52202/087202-0626" rel="noopener">10.52202/087202-0626</a></div></div><div><div class="meta-item-label">Pages</div><div class="meta-item-value">18849–18866</div></div><div><div class="meta-item-label">Publisher</div><div class="meta-item-value">COLM (Conference on Language Modeling)</div></div>
       </div>
       <div class="paper-actions">
-        <a class="btn btn-primary" href="https://openreview.net/forum?id=tXv4YSeA2j" rel="noopener">OpenReview</a><a class="btn" href="https://doi.org/10.52202/087202-0626" rel="noopener">Published version</a><a class="btn" href="https://openreview.net/pdf?id=tXv4YSeA2j" rel="noopener">Download PDF</a><a class="btn" href="https://rewardharness.com/" rel="noopener">Project Page</a><a class="btn" href="https://github.com/TIGER-AI-Lab/RewardHarness" rel="noopener">Source Code</a><a class="btn" href="zhangrewardharness.md">Markdown (.md)</a><a class="btn" href="zhangrewardharness.bib">BibTeX (.bib)</a><a class="btn" href="../api/v1/papers/zhangrewardharness.json">JSON</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+        <a class="btn btn-primary" href="https://openreview.net/forum?id=tXv4YSeA2j" rel="noopener">OpenReview</a><a class="btn" href="https://doi.org/10.52202/087202-0626" rel="noopener">Published version</a><a class="btn" href="https://openalex.org/W7252443838" rel="noopener">OpenAlex</a><a class="btn" href="https://openreview.net/pdf?id=tXv4YSeA2j" rel="noopener">Download PDF</a><a class="btn" href="https://rewardharness.com/" rel="noopener">Project Page</a><a class="btn" href="https://github.com/TIGER-AI-Lab/RewardHarness" rel="noopener">Source Code</a><a class="btn" href="zhangrewardharness.md">Markdown (.md)</a><a class="btn" href="zhangrewardharness.bib">BibTeX (.bib)</a><a class="btn" href="../api/v1/papers/zhangrewardharness.json">JSON</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
       </div>
     </header>
 
@@ -305,7 +306,7 @@
           <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
         </div>
         <pre class="code-block"><code id="bibtex-enriched">@inproceedings{zhangrewardharness,
-  title={RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations},
+  title={{RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations}},
   author={Yuxuan Zhang and Cong Wei and Penghui Du and Bo Li and Huaisong Zhang and Songcheng Cai and Yubo Wang and Dongfu Jiang and Yuyu Zhang and Changqian Yu and Ping Nie and Wenhu Chen and Kelsey R Allen},
   booktitle={Third Annual Conference on Language Modeling (COLM 2026)},
   pages={18849--18866},
@@ -353,7 +354,7 @@
   <div class="container footer-inner">
     <div>
       <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
-      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-26.
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-28.
     </div>
     <div class="footer-links">
       <a href="https://yuxuan.world">Homepage</a>

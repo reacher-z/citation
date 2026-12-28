@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2611.06856
 - **DOI:** https://doi.org/10.48550/arxiv.2611.06856
 - **PDF:** https://arxiv.org/pdf/2611.06856.pdf
+- **OpenAlex:** https://openalex.org/W7225320024
 - **Project Page:** https://long-banana.com/
 - **Source Code:** https://github.com/TIGER-AI-Lab/LongBanana
 - **Canonical HTML:** https://yuxuan.world/citation/papers/cao2026longbanana.html
@@ -33,7 +34,7 @@ We introduce LongBanana, to our knowledge the first expert-designed and expert-v
 
 ```bibtex
 @article{cao2026longbanana,
-  title={LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis},
+  title={{LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis}},
   author={Haoxiang Cao and Yuxuan Zhang and Penghui Du and Bo Li and Jiajiong Cao and Yingying Fan and Zimeng Wu and Yifu Luo and Mingzhe Zheng and Junwen Miao and Huaisong Zhang and Yang Yao and Yu Wang and Dongfu Jiang and Ping Nie and Wenhu Chen and Chaoqun Wang and Changqian Yu and Kelsey R. Allen},
   journal={arXiv preprint arXiv:2611.06856},
   year={2026},

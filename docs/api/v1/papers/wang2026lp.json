@@ -46,6 +46,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/wang2026lp.bib",
     "publication": "https://arxiv.org/abs/2607.04733",
     "metadata_source": "https://arxiv.org/abs/2607.04733v4",
+    "openalex": "https://openalex.org/W7167580395",
     "abstract": "https://arxiv.org/abs/2607.04733",
     "pdf": "https://arxiv.org/pdf/2607.04733.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2607.04733",
@@ -57,5 +58,5 @@
     "extra": []
   },
   "bibtex": "@article{wang2026lp,\n  title={LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure},\n  author={Wang, Yueyang and Bi, Baolong and Lu, Shuo and Zhang, Jingyuan and Shi, Jiajun},\n  journal={arXiv preprint arXiv:2607.04733},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{wang2026lp,\n  title={LP-SFT: Keeping Plausible Alternatives Alive in Supervised Fine-Tuning},\n  author={Yueyang Wang and Baolong Bi and Shuo Lu and Jingyuan Zhang and Jiajun Shi and Yuxuan Zhang},\n  journal={arXiv preprint arXiv:2607.04733},\n  year={2026},\n  eprint={2607.04733},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.48550/arxiv.2607.04733},\n  url={https://arxiv.org/abs/2607.04733}\n}"
+  "bibtex_enriched": "@article{wang2026lp,\n  title={{LP-SFT: Keeping Plausible Alternatives Alive in Supervised Fine-Tuning}},\n  author={Yueyang Wang and Baolong Bi and Shuo Lu and Jingyuan Zhang and Jiajun Shi and Yuxuan Zhang},\n  journal={arXiv preprint arXiv:2607.04733},\n  year={2026},\n  eprint={2607.04733},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  doi={10.48550/arxiv.2607.04733},\n  url={https://arxiv.org/abs/2607.04733}\n}"
 }

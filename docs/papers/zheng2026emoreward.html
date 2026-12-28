@@ -40,7 +40,7 @@
   <meta name="citation_publication_date" content="2026/11/04">
   <meta name="citation_online_date" content="2026/11/04">
   <meta name="citation_arxiv_id" content="2611.06518">
-  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2611.06518.pdf">
+  <meta name="citation_abstract" content="Group Relative Policy Optimization (GRPO) has advanced generative model post-training in verifiable domains such as code and mathematics, but evaluating video quality, especially emotional expression, often depends on subjective aesthetics and has no uniquely correct target. Existing approaches typically rely on fixed rewards for visual quality, motion quality, and text alignment that poorly capture emotional intent and can invite reward hacking, while RLHF is difficult to scale and subject to individual aesthetic differences that complicate the calibration of facial, body motion, and chromatic cues across narrative contexts. We introduce EmoReward, a new self-evolving training mechanism that distills evidence reliability from reward traces collected during an actual training run to adaptively guide multi-reward weight allocation in subsequent training by determining which emotional evidence to trust and how much to weight it. EmoReward first plans specific grounding cues from the emotional prompt to guide evaluation, then uses heterogeneous signal primitives to score the generated video during the act stage. Reflective Reward Gating calibrates their contributions through instance-level gates for phase, face confidence, conflict, and subtlety, then renormalizes weights over the active set to produce the sample&#x27;s fused reward. RewardMemory then estimates each primitive&#x27;s reliability from rollout scores and outcomes within each emotional regime in the finished training run, then fixes bounded multipliers that calibrate fusion weights in the next training run without updating reward models. Experiments on HunyuanVideo 1.5 show improvements across multiple RL algorithms and compare EmoReward with other agentic reward methods under SAGE-GRPO. Ablations and transfer experiments on SD 3.5 and FLUX further support adaptive reward calibration for visual generation.">
   <meta name="citation_abstract_html_url" content="https://yuxuan.world/citation/papers/zheng2026emoreward.html">
   <meta name="citation_doi" content="10.48550/arxiv.2611.06518">
   <meta name="citation_journal_title" content="arXiv preprint arXiv:2611.06518">
@@ -167,7 +167,19 @@
     },
     {
       "@type": "Person",
-      "name": "Julian Zhang"
+      "name": "Julian Zhang",
+      "url": "https://yuxuan.world",
+      "sameAs": [
+        "https://orcid.org/0009-0001-6983-5044",
+        "https://scholar.google.com/citations?user=CTY_8xgAAAAJ",
+        "https://www.semanticscholar.org/author/Yuxuan-Zhang/2191206519",
+        "https://huggingface.co/AgPerry",
+        "https://github.com/reacher-z",
+        "https://yuxuan.world",
+        "https://x.com/ReacherZhang",
+        "https://www.cs.ubc.ca/~reacher/",
+        "https://reacher-z.github.io/"
+      ]
     },
     {
       "@type": "Person",
@@ -243,6 +255,7 @@
   "sameAs": [
     "https://arxiv.org/abs/2611.06518",
     "https://arxiv.org/html/2611.06518",
+    "https://openalex.org/W7225310889",
     "https://doi.org/10.48550/arxiv.2611.06518"
   ],
   "encoding": {
@@ -312,7 +325,7 @@
         <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>zheng2026emoreward</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Nov 4, 2026</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">arXiv preprint arXiv:2611.06518</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2611.06518" rel="noopener">arXiv:2611.06518</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.48550/arxiv.2611.06518" rel="noopener">10.48550/arxiv.2611.06518</a></div></div><div><div class="meta-item-label">Notes</div><div class="meta-item-value">30 pages, 15 figures, webpage: https://emoreward-project.github.io/</div></div>
       </div>
       <div class="paper-actions">
-        <a class="btn btn-primary" href="https://arxiv.org/abs/2611.06518" rel="noopener">arXiv</a><a class="btn" href="https://arxiv.org/pdf/2611.06518.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2611.06518" rel="noopener">arXiv HTML</a><a class="btn" href="https://emoreward-project.github.io/" rel="noopener">Project Page</a><a class="btn" href="https://github.com/Tencent-Hunyuan/EmoReward" rel="noopener">Source Code</a><a class="btn" href="zheng2026emoreward.md">Markdown (.md)</a><a class="btn" href="zheng2026emoreward.bib">BibTeX (.bib)</a><a class="btn" href="../api/v1/papers/zheng2026emoreward.json">JSON</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2611.06518" rel="noopener">arXiv</a><a class="btn" href="https://openalex.org/W7225310889" rel="noopener">OpenAlex</a><a class="btn" href="https://arxiv.org/pdf/2611.06518.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2611.06518" rel="noopener">arXiv HTML</a><a class="btn" href="https://emoreward-project.github.io/" rel="noopener">Project Page</a><a class="btn" href="https://github.com/Tencent-Hunyuan/EmoReward" rel="noopener">Source Code</a><a class="btn" href="zheng2026emoreward.md">Markdown (.md)</a><a class="btn" href="zheng2026emoreward.bib">BibTeX (.bib)</a><a class="btn" href="../api/v1/papers/zheng2026emoreward.json">JSON</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
       </div>
     </header>
 
@@ -352,7 +365,7 @@
           <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
         </div>
         <pre class="code-block"><code id="bibtex-enriched">@article{zheng2026emoreward,
-  title={EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL},
+  title={{EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL}},
   author={Mingzhe Zheng and Yue Wu and Jing Tan and Chang Zou and Dengyang Jiang and Zeyue Tian and Xuanhua He and Ryan Xu and Yunyang Ge and Sihui Ji and Yunlong Lin and Kaihang Pan and Hongru Yan and Sixiang Chen and Dianyi Wang and Julian Zhang and Weijie Kong and Changlin Li and Lanqing Guo and Zhao Zhong and Qifeng Chen and Harry Yang},
   journal={arXiv preprint arXiv:2611.06518},
   year={2026},
@@ -401,7 +414,7 @@
   <div class="container footer-inner">
     <div>
       <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
-      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-26.
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-28.
     </div>
     <div class="footer-links">
       <a href="https://yuxuan.world">Homepage</a>

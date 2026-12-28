@@ -54,7 +54,7 @@ Can AI agents rebuild a website simply by interacting with it? We introduce Webs
 
 ```bibtex
 @article{zhang2026websitebench,
-  title={WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?},
+  title={{WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?}},
   author={Yuxuan Zhang and Yiwen Xie and Haoxiang Cao and Shaoyong Li and Hao Zhang and Dingjie Song and Junwen Miao and Tianlin Qu and Xinyang Bai and Yuxuan Wu and Jiarong Liang and Songcheng Cai and Qiulin Shang and Qiqi Lin and Rui-Jie Zhu and Cong Wei and Ruoxi Ning and Ziyang Wu and Yubo Wang and Cheng Luo and Haowen Xue and Yanfu Chen and Yulin Qiu and Liya Zhu and Zonglin Wu and Yipeng Zhu and Xinrui Qin and Xiangchao Chen and Zelin Zhao and Zining Huang and Yueyang Wang and Zehao Jin and Wenlong Deng and Jingyuan Zhang and Mingyang Gao and Jingzhe Ding and Xingwei Qu and Jiajun Shi and Keming Wu and Ziyan Jiang and Weicheng Gu and Xian Wu and Xueguang Ma and Wentao Ma and Yi Lu and Yuyu Zhang and Jimmy Lin and Haodong Duan and Rui Meng and Ge Zhang and Dongfu Jiang and Wenhu Chen and Ping Nie and Shen Yan and Kelsey R. Allen},
   journal={arXiv preprint arXiv:2612.39766},
   year={2026},
@@ -89,7 +89,7 @@ We introduce LongBanana, to our knowledge the first expert-designed and expert-v
 
 ```bibtex
 @article{cao2026longbanana,
-  title={LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis},
+  title={{LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis}},
   author={Haoxiang Cao and Yuxuan Zhang and Penghui Du and Bo Li and Jiajiong Cao and Yingying Fan and Zimeng Wu and Yifu Luo and Mingzhe Zheng and Junwen Miao and Huaisong Zhang and Yang Yao and Yu Wang and Dongfu Jiang and Ping Nie and Wenhu Chen and Chaoqun Wang and Changqian Yu and Kelsey R. Allen},
   journal={arXiv preprint arXiv:2611.06856},
   year={2026},
@@ -124,7 +124,7 @@ GUI web agents require realistic and interactive environments that remain stable
 
 ```bibtex
 @article{wang2026webharbor,
-  title={WebHarbor: Docking Real Websites for Evolving GUI Agent Environments},
+  title={{WebHarbor: Docking Real Websites for Evolving GUI Agent Environments}},
   author={Zhaoyang Wang and Qianhui Wu and Boyu Gou and Demi Wang and Jiacheng Zhang and Peichun Hua and Qize Li and Shi Qiu and Yifan Jiang and Yifan Zhang and Zexu Jin and Baolin Peng and Bolin Shen and Chetan Bansal and Dehan Kong and Deren Lei and Dongshen Peng and Fengqing Jiang and Hao Cheng and Haoqing Wang and Jiaming Shan and Jicheng Wang and Jingguang Zhou and Jixuan He and Kaide Zeng and Kangyu Zhu and Lama Moukheiber and Mufan Qiu and Peng Xia and Qihan Sun and Qingwei Lin and Qiushi Sun and Ruichen Zhang and Shuqing Luo and Si Qin and Sicheng Fan and Tao Xiong and Wenlin Yao and Xinyu Zhang and Xinyue Zeng and Xuanrui Li and Xuchao Zhang and Yian Wang and Yichao Liu and Yiming Liang and Yiyang Zhou and Yizhu Jiao and Yuetai Li and Yurun Chen and Yuxuan Zhang and Zheyuan Yang and Zhiyuan Yao and Zhongyang Li and Zihao Li and Zili Wang and Jianfeng Gao and Huaxiu Yao},
   journal={arXiv preprint arXiv:2611.03634},
   year={2026},
@@ -159,7 +159,7 @@ Peer review is under strain from the growth of submissions, and review comments 
 
 ```bibtex
 @article{song2026premisecheck,
-  title={PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews},
+  title={{PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews}},
   author={Dingjie Song and Zhiling Yan and Ziqian Zhang and Yuxuan Zhang and Lichao Sun},
   journal={arXiv preprint arXiv:2610.21046},
   year={2026},
@@ -194,7 +194,7 @@ Large language models (LLMs) are increasingly used for everyday assistance, yet 
 
 ```bibtex
 @article{peng2026xdailybench,
-  title={xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems},
+  title={{xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems}},
   author={Yongchang Peng and Qingshui Gu and Liya Zhu and Ge Zhang and Duo Wang and Haodong Wang and Jingzhe Ding and Tianhao Yu and Letian Gao and Yongjie Zhong and Chaoxin Li and Zixin Su and Jinchao Tao and Xingyu Ma and Xin'ao Guo and Feng Tian and Shiyuan Dong and Xiaoyan He and Sen Liu and Xin Chen and Jiajun Li and Zejia Zhang and Xi Lin and Wen Zhang and Yi Zhu and Duju Zeng and Xiang Gao and Yunyang Wang and Jiahao Wang and Yujia Qin and Jiaheng Liu and Shen Yan and Xiaolong Chang and Wenhao Huang},
   journal={arXiv preprint arXiv:2609.07784},
   year={2026},
@@ -229,7 +229,7 @@ As agents move from research prototypes to deployed tools, their capability incr
 
 ```bibtex
 @article{wu2026harnessdev,
-  title={HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?},
+  title={{HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?}},
   author={Yuhao Wu and Jingyuan Zhang and Jiajun Shi and Xinping Lei and Qingshui Gu and Yuxuan Zhang and Zexuan Wang and Chen He and Chen Huang and Maojia Song and Zhiyuan Zeng and Shaowen Wang and Jinkai Liu and Yunfeng Shi and Jiaheng Liu and Shen Yan and Wenhao Huang and Ge Zhang and Wenxuan Zhang},
   journal={arXiv preprint arXiv:2609.01437},
   year={2026},
@@ -264,7 +264,7 @@ Many important forms of human learning begin with a vague goal, such as "become 
 
 ```bibtex
 @article{wu2026aspire,
-  title={Aspire: Can Models Self-Evolve from Vague Goals?},
+  title={{Aspire: Can Models Self-Evolve from Vague Goals?}},
   author={Yuhao Wu and Jingyuan Zhang and Jiajun Shi and Yuxuan Zhang and Xinping Lei and Junting Zhou and Zexuan Wang and Yuchen Wu and Huan Zhou and Duo Wang and Yinzhu Piao and Yongchang Peng and Yunfeng Shi and Jin Chen and Zuo Wang and Jinkai Liu and Jiaheng Liu and Wenxuan Zhang and Shen Yan and Wenhao Huang and Ge Zhang},
   journal={arXiv preprint arXiv:2608.31111},
   year={2026},
@@ -299,7 +299,7 @@ Large language models (LLMs) increasingly interact with external environments an
 
 ```bibtex
 @article{shi2026s3gym,
-  title={S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?},
+  title={{S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?}},
   author={Jiajun Shi and Siyuan Tao and Yuhao Wu and Zexuan Wang and Jingyuan Zhang and Jiaheng Liu and Xinping Lei and Xinrong Zhang and Siyuan Fang and Zhewen Tan and Tianle Cai and Junhao Fang and Jiameng Huang and Yueyang Wang and Jinkai Liu and Yuxuan Zhang and Jian Yang and Zhoujun Li and Shen Yan and Wenhao Huang and Ge Zhang},
   journal={arXiv preprint arXiv:2608.31100},
   year={2026},
@@ -334,7 +334,7 @@ Recent studies suggest that video generation models can exhibit certain forms of
 
 ```bibtex
 @inproceedings{he2026vgi,
-  title={VGI-Bench: Probing Visual Intelligence in Video Generation Models},
+  title={{VGI-Bench: Probing Visual Intelligence in Video Generation Models}},
   author={Xuan He and Cong Wei and Yuhao Cheng and Linrui Ma and Yuxuan Zhang and Zuojun Li and Yuhao Wen and Jize Jiang and Zeyi Liu and Yuren Hao and Songcheng Cai and Keming Wu and Penghui Du and Kai Zou and Rui Yang and Chenkai Sun and Ke Yang and Ping Nie and Kelsey R Allen and Chenglong Wang and Michel Galley and Jianfeng Gao and ChengXiang Zhai},
   booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
   pages={40335--40371},
@@ -372,7 +372,7 @@ Recent advances in Large Language Models(LLMs) and agents have substantially imp
 
 ```bibtex
 @article{zhu2026startupbench,
-  title={StartupBench: Benchmarking General-Purpose Agents on Market-Validated End-to-End Workflows},
+  title={{StartupBench: Benchmarking General-Purpose Agents on Market-Validated End-to-End Workflows}},
   author={Liya Zhu and Xin Ma and Tao Liu and Haodong Wang and Ge Zhang and Jingzhe Ding and Qingshui Gu and Yongjie Zhong and Jinxiang Meng and Yuan Gao and Yunqiu Zhou and Hao Zhu and Jifeng He and Yongzhi Liao and Xinyi Zhang and Chaoxin Li and Yi Zhu and Xi Lin and Duju Zeng and Xiang Gao and Wen Zhang and Yunyang Wang and Duo Wang and Huan Zhou and Zuo Wang and Jin Chen and Kaiyuan Zhang and Chuqian Yu and Tianhao Yu and Longxiang Liu and Jianbo Xue and Huimin Che and Jiahao Wang and Yujia Qin and Jiaheng Liu and Shen Yan and Xiaolong Chang and Wenhao Huang},
   journal={arXiv preprint arXiv:2608.17800},
   year={2026},
@@ -407,7 +407,7 @@ Recent years have witnessed the rapid evolution of AI agents toward handling inc
 
 ```bibtex
 @article{zhu2026workflow,
-  title={Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields},
+  title={{Workflow-GYM: Towards Long-Horizon Evaluation of Computer-use Agentic tasks in Real-World Professional Fields}},
   author={Liya Zhu and Jingzhe Ding and Jian Zhang and Jianbo Xue and Shihao Liang and Ge Zhang and Yi Zhu and Duju Zeng and Xiang Gao and Qingshui Gu and Mailun Gao and Huimin Che and Yan Zhao and Peiheng Zhou and Haojun Wang and Chaobo Xian and Lili Le and Chi Wu and Yiwei Liu and Shengda Long and Jiale Yang and Fangzhi Xu and Sijin Wu and Haodong Duan and Chao He and Zhaojian Li and Minchao Wang and Huan Zhou and Jiani Hou and Chuqian Yu and Weiran Shi and Hongwan Gao and Jiamin Chen and Guanhong Chen and Tingqin Luo and Kaiyuan Zhang and Zhixin Yao and Qing Hua and Yuhao Jiang and Jin Chen and Pu Chen and Zhenyu Hu and Xingyu Li and Zhengxuan Jiang and Meng Cao and Tianfeng Long and Haozhe Wang and Mingzhang Wang and Yichen Zhang and Yiming Dai and Chenchen Zhang and Jiaying Wang and Xinying Liu and Xingzu Liu and Lingling Zhang and Xinjie Chen and Yujia Qin and Wangchunshu Zhou and Zhiyong Wu and Yang Liu and Jiaheng Liu and Lei Zhang and Shen Yan and Wenhao Huang and Zaiyuan Wang and Xiaolong Chang},
   journal={arXiv preprint arXiv:2606.11042},
   year={2026},
@@ -442,7 +442,7 @@ AI agents may be able to assist with emails and documents, but can they reliably
 
 ```bibtex
 @inproceedings{zhang2026clawbench,
-  title={ClawBench: Can AI Agents Complete Everyday Online Tasks?},
+  title={{ClawBench: Can AI Agents Complete Everyday Online Tasks?}},
   author={Yuxuan Zhang and Yubo Wang and Yipeng Zhu and Penghui Du and Junwen Miao and Xuan Lu and Zhuofeng Li and Xingwei Qu and Zhengkang Guo and Yuanzhe Shen and Dingjie Song and Han Zhou and Tuney Zheng and Xian Wu and Hao Yu and Songcheng Cai and Yi Lu and Yunzhuo Hao and Minyi Lei and Liang Chen and Kai Zou and Huifeng Yin and Wendong Xu and Dongfu Jiang and Ping Nie and Jiaheng Liu and Wenhu Chen and Kelsey R. Allen},
   booktitle={Findings of the Association for Computational Linguistics: EMNLP 2026},
   pages={9386--9408},
@@ -480,7 +480,7 @@ As an embodiment of intelligence evolution toward interconnected architectures, 
 
 ```bibtex
 @article{yao2025dr,
-  title={Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports},
+  title={{Dr. Bench: A Multidimensional Evaluation for Deep Research Agents, from Answers to Reports}},
   author={Yang Yao and Yixu Wang and Yuxuan Zhang and Yi Lu and Tianle Gu and Lingyu Li and Dingyi Zhao and Keming Wu and Haozhe Wang and Ping Nie and Yan Teng and Yingchun Wang},
   journal={arXiv preprint arXiv:2510.02190},
   year={2025},
@@ -515,7 +515,7 @@ As Large Language Models (LLMs) become integral to software development workflow
 
 ```bibtex
 @article{yang2025structeval,
-  title={StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs},
+  title={{StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs}},
   author={Jialin Yang and Dongfu Jiang and Lipeng He and Sherman Siu and Yuxuan Zhang and Disen Liao and Zhuofeng Li and Huaye Zeng and Yiming Jia and Haozhe Wang and Benjamin Schneider and Chi Ruan and Wentao Ma and Zhiheng Lyu and Yifei Wang and Yi Lu and Quy Duc Do and Ziyan Jiang and Ping Nie and Wenhu Chen},
   journal={arXiv preprint arXiv:2505.20139},
   year={2025},

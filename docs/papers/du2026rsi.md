@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2609.35561
 - **DOI:** https://doi.org/10.48550/arxiv.2609.35561
 - **PDF:** https://arxiv.org/pdf/2609.35561.pdf
+- **OpenAlex:** https://openalex.org/W7214774070
 - **Source Code:** https://github.com/DorothyDUUU/RSI-Master
 - **Canonical HTML:** https://yuxuan.world/citation/papers/du2026rsi.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/du2026rsi.bib
@@ -32,7 +33,7 @@ Recursive self-improvement (RSI) seeks to enable AI systems to participate in im
 
 ```bibtex
 @article{du2026rsi,
-  title={RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement},
+  title={{RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement}},
   author={Yaxin Du and Xiyuan Yang and Zhifan Zhou and Yujie Ge and Cheng Wang and Jiajun Wang and Sijie Chen and Zehui Liu and Yuxin Zhang and Weicheng Gu and Julian Zhang and Zixing Lei and Siheng Chen},
   journal={arXiv preprint arXiv:2609.35561},
   year={2026},

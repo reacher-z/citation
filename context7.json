@@ -1,0 +1,8 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Yuxuan Citation Hub",
+  "description": "Search an AI bibliography and retrieve original BibTeX by citekey, DOI, arXiv identifier or title. Includes a Python CLI, MCP server and Node.js library.",
+  "folders": [],
+  "excludeFolders": ["docs", "data", "exports", "ops", "tests", "build", "dist", "topics"],
+  "includeExtensions": [".bib"]
+}

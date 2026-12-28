@@ -68,6 +68,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/he2026vgi.bib",
     "publication": "https://aclanthology.org/2026.emnlp-main.1770/",
     "metadata_source": "https://aclanthology.org/2026.emnlp-main.1770.bib",
+    "openalex": "https://openalex.org/W7203952726",
     "abstract": "https://arxiv.org/abs/2608.19583",
     "pdf": "https://arxiv.org/pdf/2608.19583.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2608.19583",
@@ -79,5 +80,5 @@
     "extra": []
   },
   "bibtex": "@article{he2026vgi,\n  title={VGI-BENCH: Probing Visual Intelligence in Video Generation Models},\n  author={He, Xuan and Wei, Cong and Cheng, Yuhao and Ma, Linrui and Zhang, Yuxuan and Li, Zuojun and Wen, Yuhao and Liu, Zeyi and Hao, Yuren and Cai, Songcheng and others},\n  journal={arXiv preprint arXiv:2608.19583},\n  year={2026}\n}",
-  "bibtex_enriched": "@inproceedings{he2026vgi,\n  title={VGI-Bench: Probing Visual Intelligence in Video Generation Models},\n  author={Xuan He and Cong Wei and Yuhao Cheng and Linrui Ma and Yuxuan Zhang and Zuojun Li and Yuhao Wen and Jize Jiang and Zeyi Liu and Yuren Hao and Songcheng Cai and Keming Wu and Penghui Du and Kai Zou and Rui Yang and Chenkai Sun and Ke Yang and Ping Nie and Kelsey R Allen and Chenglong Wang and Michel Galley and Jianfeng Gao and ChengXiang Zhai},\n  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},\n  pages={40335--40371},\n  year={2026},\n  eprint={2608.19583},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  doi={10.18653/2026.emnlp-main.1770},\n  url={https://aclanthology.org/2026.emnlp-main.1770/},\n  address={Budapest, Hungary},\n  publisher={Association for Computational Linguistics}\n}"
+  "bibtex_enriched": "@inproceedings{he2026vgi,\n  title={{VGI-Bench: Probing Visual Intelligence in Video Generation Models}},\n  author={Xuan He and Cong Wei and Yuhao Cheng and Linrui Ma and Yuxuan Zhang and Zuojun Li and Yuhao Wen and Jize Jiang and Zeyi Liu and Yuren Hao and Songcheng Cai and Keming Wu and Penghui Du and Kai Zou and Rui Yang and Chenkai Sun and Ke Yang and Ping Nie and Kelsey R Allen and Chenglong Wang and Michel Galley and Jianfeng Gao and ChengXiang Zhai},\n  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},\n  pages={40335--40371},\n  year={2026},\n  eprint={2608.19583},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  doi={10.18653/2026.emnlp-main.1770},\n  url={https://aclanthology.org/2026.emnlp-main.1770/},\n  address={Budapest, Hungary},\n  publisher={Association for Computational Linguistics}\n}"
 }

@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2606.06113
 - **DOI:** https://doi.org/10.48550/arxiv.2606.06113
 - **PDF:** https://arxiv.org/pdf/2606.06113.pdf
+- **OpenAlex:** https://openalex.org/W7163668630
 - **Source Code:** https://github.com/nianbai006/SDG
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zhang2026and.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/zhang2026and.bib
@@ -32,7 +33,7 @@ Despite generating increasingly photorealistic images, text-to-image (T2I) model
 
 ```bibtex
 @article{zhang2026and,
-  title={Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback},
+  title={{Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback}},
   author={Huaisong Zhang and Hao Yu and Yuxuan Zhang and Jiahe Wang and Xinrui Chen and Haoxiang Cao and Feng Lu and Wendong Zhang and Changqian Yu and Chun Yuan},
   journal={arXiv preprint arXiv:2606.06113},
   year={2026},

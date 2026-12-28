@@ -53,7 +53,7 @@ Recent advances in omni-modal large language models (Omni LLMs) offer unpreceden
 
 ```bibtex
 @article{lu2026omni2vec,
-  title={Omni2Vec: From Omni-Modal Language Models to Unified Embeddings},
+  title={{Omni2Vec: From Omni-Modal Language Models to Unified Embeddings}},
   author={Xuan Lu and Haohang Huang and Qiang Li and Weixiong Lin and Anhao Zhao and Junlong Tong and Yuxuan Zhang and Rui Meng and Xiaoyu Shen},
   journal={arXiv preprint arXiv:2612.09747},
   year={2026},
@@ -88,7 +88,7 @@ We introduce LongBanana, to our knowledge the first expert-designed and expert-v
 
 ```bibtex
 @article{cao2026longbanana,
-  title={LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis},
+  title={{LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis}},
   author={Haoxiang Cao and Yuxuan Zhang and Penghui Du and Bo Li and Jiajiong Cao and Yingying Fan and Zimeng Wu and Yifu Luo and Mingzhe Zheng and Junwen Miao and Huaisong Zhang and Yang Yao and Yu Wang and Dongfu Jiang and Ping Nie and Wenhu Chen and Chaoqun Wang and Changqian Yu and Kelsey R. Allen},
   journal={arXiv preprint arXiv:2611.06856},
   year={2026},
@@ -123,7 +123,7 @@ Group Relative Policy Optimization (GRPO) has advanced generative model post-tra
 
 ```bibtex
 @article{zheng2026emoreward,
-  title={EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL},
+  title={{EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL}},
   author={Mingzhe Zheng and Yue Wu and Jing Tan and Chang Zou and Dengyang Jiang and Zeyue Tian and Xuanhua He and Ryan Xu and Yunyang Ge and Sihui Ji and Yunlong Lin and Kaihang Pan and Hongru Yan and Sixiang Chen and Dianyi Wang and Julian Zhang and Weijie Kong and Changlin Li and Lanqing Guo and Zhao Zhong and Qifeng Chen and Harry Yang},
   journal={arXiv preprint arXiv:2611.06518},
   year={2026},
@@ -158,7 +158,7 @@ Recent studies suggest that video generation models can exhibit certain forms of
 
 ```bibtex
 @inproceedings{he2026vgi,
-  title={VGI-Bench: Probing Visual Intelligence in Video Generation Models},
+  title={{VGI-Bench: Probing Visual Intelligence in Video Generation Models}},
   author={Xuan He and Cong Wei and Yuhao Cheng and Linrui Ma and Yuxuan Zhang and Zuojun Li and Yuhao Wen and Jize Jiang and Zeyi Liu and Yuren Hao and Songcheng Cai and Keming Wu and Penghui Du and Kai Zou and Rui Yang and Chenkai Sun and Ke Yang and Ping Nie and Kelsey R Allen and Chenglong Wang and Michel Galley and Jianfeng Gao and ChengXiang Zhai},
   booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
   pages={40335--40371},
@@ -196,7 +196,7 @@ Understanding tens-of-minutes surgical videos requires long-horizon temporal rea
 
 ```bibtex
 @article{fan2026medclaw,
-  title={MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning},
+  title={{MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning}},
   author={Yingying Fan and Penghui Du and Leyan Zhu and Runze He and Zimeng Wu and Yuxuan Zhang and Liang Chen and Jiahao Xie and Jiangtang Wang and Shuai Shao and Anchao Yang and Yutong Bai and Yan Wang},
   journal={arXiv preprint arXiv:2608.14015},
   year={2026},
@@ -231,7 +231,7 @@ The effectiveness of modern visual representation learning and autoregressive mo
 
 ```bibtex
 @article{fang2026distributional,
-  title={Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework},
+  title={{Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework}},
   author={Xianghong Fang and Litao Guo and Hengchao Chen and Yuxuan Zhang and XiaofanXia and Dingjie Song and Yexin Liu and Hao Wang and Harry Yang and Qiang Sun and Yuan Yuan},
   journal={arXiv preprint arXiv:2607.15933},
   year={2026},
@@ -265,7 +265,7 @@ Aligning generative models with human preferences remains a central challenge. W
 
 ```bibtex
 @inproceedings{zhangrewardharness,
-  title={RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations},
+  title={{RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations}},
   author={Yuxuan Zhang and Cong Wei and Penghui Du and Bo Li and Huaisong Zhang and Songcheng Cai and Yubo Wang and Dongfu Jiang and Yuyu Zhang and Changqian Yu and Ping Nie and Wenhu Chen and Kelsey R Allen},
   booktitle={Third Annual Conference on Language Modeling (COLM 2026)},
   pages={18849--18866},
@@ -299,7 +299,7 @@ Despite generating increasingly photorealistic images, text-to-image (T2I) model
 
 ```bibtex
 @article{zhang2026and,
-  title={Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback},
+  title={{Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback}},
   author={Huaisong Zhang and Hao Yu and Yuxuan Zhang and Jiahe Wang and Xinrui Chen and Haoxiang Cao and Feng Lu and Wendong Zhang and Changqian Yu and Chun Yuan},
   journal={arXiv preprint arXiv:2606.06113},
   year={2026},
@@ -334,7 +334,7 @@ Aligning generative models with human preferences remains a central challenge. W
 
 ```bibtex
 @article{zhang2026rewardharness,
-  title={RewardHarness: Self-Evolving Agentic Post-Training},
+  title={{RewardHarness: Self-Evolving Agentic Post-Training}},
   author={Yuxuan Zhang and Cong Wei and Penghui Du and Bo Li and Junwen Miao and Huaisong Zhang and Songcheng Cai and Yubo Wang and Dongfu Jiang and Yuyu Zhang and Changqian Yu and Ping Nie and Wenhu Chen and Kelsey R. Allen},
   journal={arXiv preprint arXiv:2605.08703},
   year={2026},
@@ -369,7 +369,7 @@ It is critical for vision-language models (VLMs) to comprehensively understand v
 
 ```bibtex
 @article{zhang2026watch,
-  title={Watch Before You Answer: Learning from Visually Grounded Post-Training},
+  title={{Watch Before You Answer: Learning from Visually Grounded Post-Training}},
   author={Yuxuan Zhang and EunJeong Hwang and Huaisong Zhang and Penghui Du and Yiming Jia and Dongfu Jiang and Xuan He and Shenhui Zhang and Ping Nie and Peter West and Kelsey R. Allen},
   journal={arXiv preprint arXiv:2604.05117},
   year={2026},
@@ -404,7 +404,7 @@ Recent advances in text-to-video generation have produced increasingly realistic
 
 ```bibtex
 @article{he2025videoscore2,
-  title={VideoScore2: Think before You Score in Generative Video Evaluation},
+  title={{VideoScore2: Think before You Score in Generative Video Evaluation}},
   author={Xuan He and Dongfu Jiang and Ping Nie and Minghao Liu and Zhengxuan Jiang and Mingyi Su and Wentao Ma and Junru Lin and Chun Ye and Yi Lu and Keming Wu and Benjamin Schneider and Quy Duc Do and Zhuofeng Li and Yiming Jia and Yuxuan Zhang and Guo Cheng and Haozhe Wang and Wangchunshu Zhou and Qunshu Lin and Yuanxing Zhang and Ge Zhang and Wenhao Huang and Wenhu Chen},
   journal={arXiv preprint arXiv:2509.22799},
   year={2025},
@@ -439,7 +439,7 @@ The success of autoregressive models largely depends on the effectiveness of vec
 
 ```bibtex
 @article{fang2025enhancing,
-  title={Enhancing Vector Quantization with Distributional Matching: A Theoretical and Empirical Study},
+  title={{Enhancing Vector Quantization with Distributional Matching: A Theoretical and Empirical Study}},
   author={Xianghong Fang and Litao Guo and Hengchao Chen and Yuxuan Zhang and XiaofanXia and Dingjie Song and Yexin Liu and Hao Wang and Harry Yang and Yuan Yuan and Qiang Sun},
   journal={arXiv preprint arXiv:2506.15078},
   year={2025},
@@ -474,7 +474,7 @@ Advances in deep generative modeling have made it increasingly plausible to trai
 
 ```bibtex
 @article{he2025plaicraft,
-  title={PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI},
+  title={{PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI}},
   author={Yingchen He and Christian D. Weilbach and Martyna E. Wojciechowska and Yiyuan Sun and Jason Yoo and Yuxuan Zhang and Oluwanifemi A. Adekanye and Chia-Hong Hsu and Vasileios Lioutas and Frank Wood},
   journal={arXiv preprint arXiv:2505.12707},
   year={2025},

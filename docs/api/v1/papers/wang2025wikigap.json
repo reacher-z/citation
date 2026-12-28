@@ -51,6 +51,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/wang2025wikigap.bib",
     "publication": "https://arxiv.org/abs/2505.24195",
     "metadata_source": "https://arxiv.org/abs/2505.24195",
+    "openalex": "https://openalex.org/W4416255835",
     "abstract": "https://arxiv.org/abs/2505.24195",
     "pdf": "https://arxiv.org/pdf/2505.24195.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2505.24195",
@@ -62,5 +63,5 @@
     "extra": []
   },
   "bibtex": "@article{wang2025wikigap,\n  title={WikiGap: Promoting epistemic equity by surfacing knowledge gaps between English Wikipedia and other language editions},\n  author={Wang, Zining and Zhang, Yuxuan and Yoon, Dongwook and Vincent, Nicholas and Samir, Farhan and Shwartz, Vered},\n  journal={arXiv preprint arXiv:2505.24195},\n  year={2025}\n}",
-  "bibtex_enriched": "@article{wang2025wikigap,\n  title={WikiGap: Promoting Epistemic Equity by Surfacing Knowledge Gaps Between English Wikipedia and other Language Editions},\n  author={Zining Wang and Yuxuan Zhang and Dongwook Yoon and Nicholas Vincent and Farhan Samir and Vered Shwartz},\n  journal={arXiv preprint arXiv:2505.24195},\n  year={2025},\n  eprint={2505.24195},\n  archivePrefix={arXiv},\n  primaryClass={cs.HC},\n  doi={10.48550/arxiv.2505.24195},\n  url={https://arxiv.org/abs/2505.24195}\n}"
+  "bibtex_enriched": "@article{wang2025wikigap,\n  title={{WikiGap: Promoting Epistemic Equity by Surfacing Knowledge Gaps Between English Wikipedia and other Language Editions}},\n  author={Zining Wang and Yuxuan Zhang and Dongwook Yoon and Nicholas Vincent and Farhan Samir and Vered Shwartz},\n  journal={arXiv preprint arXiv:2505.24195},\n  year={2025},\n  eprint={2505.24195},\n  archivePrefix={arXiv},\n  primaryClass={cs.HC},\n  doi={10.48550/arxiv.2505.24195},\n  url={https://arxiv.org/abs/2505.24195}\n}"
 }

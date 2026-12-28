@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2609.14857
 - **DOI:** https://doi.org/10.48550/arxiv.2609.14857
 - **PDF:** https://arxiv.org/pdf/2609.14857.pdf
+- **OpenAlex:** https://openalex.org/W7213359549
 - **Source Code:** https://github.com/IQuestLab/ModularRSI
 - **Canonical HTML:** https://yuxuan.world/citation/papers/wu2026modularrsi.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/wu2026modularrsi.bib
@@ -32,7 +33,7 @@ Recent work extends recursive self-improvement (RSI) to agent harnesses for long
 
 ```bibtex
 @article{wu2026modularrsi,
-  title={ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement},
+  title={{ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement}},
   author={Siwei Wu and Jincheng Ren and Yizhi Li and Haau-Sing Li and Chengran Yang and Xudong Ma and Yuxuan Zhang and Weicheng Gu and Jian Yang and Riza Batista-Navarro and Chuanyi Zhang and Xianglong Liu and Ming Zhou and Bryan Dai and Chenghua Lin},
   journal={arXiv preprint arXiv:2609.14857},
   year={2026},

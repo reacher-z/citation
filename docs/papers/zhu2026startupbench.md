@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2608.17800
 - **DOI:** https://doi.org/10.48550/arxiv.2608.17800
 - **PDF:** https://arxiv.org/pdf/2608.17800.pdf
+- **OpenAlex:** https://openalex.org/W7203751154
 - **Project Page:** https://startupbench.github.io/
 - **Canonical HTML:** https://yuxuan.world/citation/papers/zhu2026startupbench.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/zhu2026startupbench.bib
@@ -32,7 +33,7 @@ Recent advances in Large Language Models(LLMs) and agents have substantially imp
 
 ```bibtex
 @article{zhu2026startupbench,
-  title={StartupBench: Benchmarking General-Purpose Agents on Market-Validated End-to-End Workflows},
+  title={{StartupBench: Benchmarking General-Purpose Agents on Market-Validated End-to-End Workflows}},
   author={Liya Zhu and Xin Ma and Tao Liu and Haodong Wang and Ge Zhang and Jingzhe Ding and Qingshui Gu and Yongjie Zhong and Jinxiang Meng and Yuan Gao and Yunqiu Zhou and Hao Zhu and Jifeng He and Yongzhi Liao and Xinyi Zhang and Chaoxin Li and Yi Zhu and Xi Lin and Duju Zeng and Xiang Gao and Wen Zhang and Yunyang Wang and Duo Wang and Huan Zhou and Zuo Wang and Jin Chen and Kaiyuan Zhang and Chuqian Yu and Tianhao Yu and Longxiang Liu and Jianbo Xue and Huimin Che and Jiahao Wang and Yujia Qin and Jiaheng Liu and Shen Yan and Xiaolong Chang and Wenhao Huang},
   journal={arXiv preprint arXiv:2608.17800},
   year={2026},

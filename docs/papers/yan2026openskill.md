@@ -9,6 +9,7 @@
 - **Pages:** 25602–25618
 - **DOI:** https://doi.org/10.18653/2026.emnlp-main.1118
 - **PDF:** https://arxiv.org/pdf/2606.06741.pdf
+- **OpenAlex:** https://openalex.org/W7163920704
 - **Project Page:** https://openlair.github.io/openskill/
 - **Source Code:** https://github.com/OpenLAIR/OpenSkill
 - **Canonical HTML:** https://yuxuan.world/citation/papers/yan2026openskill.html
@@ -35,7 +36,7 @@ Self-evolving agents requires adaptation after deployment, but existing approach
 
 ```bibtex
 @inproceedings{yan2026openskill,
-  title={OpenSkill: Open-World Self-Evolution for LLM Agents},
+  title={{OpenSkill: Open-World Self-Evolution for LLM Agents}},
   author={Zhiling Yan and Dingjie Song and Hanrong Zhang and Wei Liang and Yuxuan Zhang and Yutong Dai and Lifang He and Philip S. Yu and Ran Xu and Xiang Li and Lichao Sun},
   booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
   pages={25602--25618},

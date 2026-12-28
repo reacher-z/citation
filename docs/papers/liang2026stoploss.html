@@ -24,7 +24,7 @@
   <meta name="citation_publication_date" content="2026/10/18">
   <meta name="citation_online_date" content="2026/10/18">
   <meta name="citation_arxiv_id" content="2610.25525">
-  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2610.25525.pdf">
+  <meta name="citation_abstract" content="Coding agents keep working on runs that will fail verification, and asking a frontier model to watch for this is expensive in its own right. We introduce StopLoss, a small external monitor that learns failure recognition from completed trajectories and their verifier outcomes. The name is inspired by the stop-loss order in finance: StopLoss ends a run early when the run is likely to fail, which saves resources. Final outcomes label earlier local windows, so a fine-tuned language model can score the most recent tool steps in a single forward pass, and a threshold calibrated on successful runs turns that score into an abort decision without changing the executor. Trained on GPT-family SWE-rebench trajectories and evaluated on SWE-bench Verified and a SWE-bench Pro subset with GPT and Claude executors, StopLoss is compared against six general-purpose judges reading identical windows. Outcome supervision lifts failure prediction from near chance to a useful signal at the first check, at one to two orders of magnitude lower cost per check than any tested judge. This translates into savings: relative to completing every task, StopLoss lowers cost per retained solve by 4.5% on Verified while preserving 99% of successful runs, and by up to 31% on the costlier Pro subset, reaching 48% with a Qwen3-8B backbone, and in all four settings its cost per retained solve is below that of every judge policy. Outcome-trained small monitors can make failure recognition cheap enough for early stopping to pay for itself.">
   <meta name="citation_abstract_html_url" content="https://yuxuan.world/citation/papers/liang2026stoploss.html">
   <meta name="citation_doi" content="10.48550/arxiv.2610.25525">
   <meta name="citation_journal_title" content="arXiv preprint arXiv:2610.25525">
@@ -152,6 +152,7 @@
   "sameAs": [
     "https://arxiv.org/abs/2610.25525",
     "https://arxiv.org/html/2610.25525",
+    "https://openalex.org/W7223071094",
     "https://doi.org/10.48550/arxiv.2610.25525"
   ],
   "encoding": {
@@ -221,7 +222,7 @@
         <div><div class="meta-item-label">BibTeX Citekey</div><div class="meta-item-value"><code>liang2026stoploss</code></div></div><div><div class="meta-item-label">Publication Date</div><div class="meta-item-value">Oct 18, 2026</div></div><div><div class="meta-item-label">Venue</div><div class="meta-item-value">arXiv preprint arXiv:2610.25525</div></div><div><div class="meta-item-label">arXiv Identifier</div><div class="meta-item-value"><a href="https://arxiv.org/abs/2610.25525" rel="noopener">arXiv:2610.25525</a></div></div><div><div class="meta-item-label">DOI</div><div class="meta-item-value"><a href="https://doi.org/10.48550/arxiv.2610.25525" rel="noopener">10.48550/arxiv.2610.25525</a></div></div>
       </div>
       <div class="paper-actions">
-        <a class="btn btn-primary" href="https://arxiv.org/abs/2610.25525" rel="noopener">arXiv</a><a class="btn" href="https://arxiv.org/pdf/2610.25525.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2610.25525" rel="noopener">arXiv HTML</a><a class="btn" href="https://tiger-ai-lab.github.io/StopLoss/" rel="noopener">Project Page</a><a class="btn" href="https://github.com/TIGER-AI-Lab/StopLoss" rel="noopener">Source Code</a><a class="btn" href="liang2026stoploss.md">Markdown (.md)</a><a class="btn" href="liang2026stoploss.bib">BibTeX (.bib)</a><a class="btn" href="../api/v1/papers/liang2026stoploss.json">JSON</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
+        <a class="btn btn-primary" href="https://arxiv.org/abs/2610.25525" rel="noopener">arXiv</a><a class="btn" href="https://openalex.org/W7223071094" rel="noopener">OpenAlex</a><a class="btn" href="https://arxiv.org/pdf/2610.25525.pdf" rel="noopener">Download PDF</a><a class="btn" href="https://arxiv.org/html/2610.25525" rel="noopener">arXiv HTML</a><a class="btn" href="https://tiger-ai-lab.github.io/StopLoss/" rel="noopener">Project Page</a><a class="btn" href="https://github.com/TIGER-AI-Lab/StopLoss" rel="noopener">Source Code</a><a class="btn" href="liang2026stoploss.md">Markdown (.md)</a><a class="btn" href="liang2026stoploss.bib">BibTeX (.bib)</a><a class="btn" href="../api/v1/papers/liang2026stoploss.json">JSON</a><a class="btn" href="../CITEME.bib">Full CITEME.bib</a>
       </div>
     </header>
 
@@ -261,7 +262,7 @@
           <button type="button" class="btn btn-sm copy-btn" data-copy-target="bibtex-enriched">Copy Enriched BibTeX</button>
         </div>
         <pre class="code-block"><code id="bibtex-enriched">@article{liang2026stoploss,
-  title={StopLoss: Teaching Agents to Predict Failure and Stop Early},
+  title={{StopLoss: Teaching Agents to Predict Failure and Stop Early}},
   author={Jiarong Liang and Xueguang Ma and Dongfu Jiang and Yuxuan Zhang and Ping Nie and Wenhu Chen},
   journal={arXiv preprint arXiv:2610.25525},
   year={2026},
@@ -310,7 +311,7 @@
   <div class="container footer-inner">
     <div>
       <strong>Yuxuan Zhang</strong> — Scholarly Publication &amp; Citation Portal (50 papers).<br>
-      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-26.
+      Canonical BibTeX sourced from <a href="https://github.com/reacher-z/citation">reacher-z/citation</a> · Static SSR HTML with Schema.org JSON-LD &amp; Google Scholar meta tags · Updated 2026-12-28.
     </div>
     <div class="footer-links">
       <a href="https://yuxuan.world">Homepage</a>

@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2610.33861
 - **DOI:** https://doi.org/10.48550/arxiv.2610.33861
 - **PDF:** https://arxiv.org/pdf/2610.33861.pdf
+- **OpenAlex:** https://openalex.org/W7223838716
 - **Project Page:** https://tiger-ai-lab.github.io/ReGE/
 - **Source Code:** https://github.com/TIGER-AI-Lab/ReGE
 - **Canonical HTML:** https://yuxuan.world/citation/papers/liang2026rege.html
@@ -33,7 +34,7 @@ Repeated attempts at interactive tasks uncover facts, useful operations, and fai
 
 ```bibtex
 @article{liang2026rege,
-  title={ReGE: Stronger Agents through Experience Synthesis},
+  title={{ReGE: Stronger Agents through Experience Synthesis}},
   author={Jiarong Liang and Yubo Wang and Zijie Liu and Yuxuan Zhang and Ping Nie and Wenhu Chen},
   journal={arXiv preprint arXiv:2610.33861},
   year={2026},

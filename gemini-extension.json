@@ -1,0 +1,12 @@
+{
+  "name": "yuxuan-citation-hub",
+  "version": "1.0.1",
+  "description": "Search Yuxuan Zhang's curated AI bibliography offline and retrieve original BibTeX entries.",
+  "mcpServers": {
+    "yuxuan-citation-hub": {
+      "command": "python3",
+      "args": ["-I", "-B", "${extensionPath}/mcp_server/server.py"],
+      "timeout": 30000
+    }
+  }
+}

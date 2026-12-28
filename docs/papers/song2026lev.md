@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2610.20951
 - **DOI:** https://doi.org/10.48550/arxiv.2610.20951
 - **PDF:** https://arxiv.org/pdf/2610.20951.pdf
+- **OpenAlex:** https://openalex.org/W7222712179
 - **Project Page:** https://openlair.github.io/lev/
 - **Source Code:** https://github.com/OpenLAIR/lev
 - **Canonical HTML:** https://yuxuan.world/citation/papers/song2026lev.html
@@ -33,7 +34,7 @@ Decision models answer typed questions about an input with one probability per o
 
 ```bibtex
 @article{song2026lev,
-  title={LEV: Thinking Fast and Deep with Looped Decision Models},
+  title={{LEV: Thinking Fast and Deep with Looped Decision Models}},
   author={Dingjie Song and Zhiling Yan and Yuxuan Zhang and Lichao Sun},
   journal={arXiv preprint arXiv:2610.20951},
   year={2026},

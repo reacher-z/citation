@@ -51,6 +51,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/fang2025enhancing.bib",
     "publication": "https://arxiv.org/abs/2506.15078",
     "metadata_source": "https://arxiv.org/abs/2506.15078",
+    "openalex": "https://openalex.org/W4415333477",
     "abstract": "https://arxiv.org/abs/2506.15078",
     "pdf": "https://arxiv.org/pdf/2506.15078.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2506.15078",
@@ -62,5 +63,5 @@
     "extra": []
   },
   "bibtex": "@article{fang2025enhancing,\n  title={Enhancing vector quantization with distributional matching: A theoretical and empirical study},\n  author={Fang, Xianghong and Guo, Litao and Chen, Hengchao and Zhang, Yuxuan and Song, Dingjie and Liu, Yexin and Wang, Hao and Yang, Harry and Yuan, Yuan and Sun, Qiang and others},\n  journal={arXiv preprint arXiv:2506.15078},\n  year={2025}\n}",
-  "bibtex_enriched": "@article{fang2025enhancing,\n  title={Enhancing Vector Quantization with Distributional Matching: A Theoretical and Empirical Study},\n  author={Xianghong Fang and Litao Guo and Hengchao Chen and Yuxuan Zhang and XiaofanXia and Dingjie Song and Yexin Liu and Hao Wang and Harry Yang and Yuan Yuan and Qiang Sun},\n  journal={arXiv preprint arXiv:2506.15078},\n  year={2025},\n  eprint={2506.15078},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  doi={10.48550/arxiv.2506.15078},\n  url={https://arxiv.org/abs/2506.15078}\n}"
+  "bibtex_enriched": "@article{fang2025enhancing,\n  title={{Enhancing Vector Quantization with Distributional Matching: A Theoretical and Empirical Study}},\n  author={Xianghong Fang and Litao Guo and Hengchao Chen and Yuxuan Zhang and XiaofanXia and Dingjie Song and Yexin Liu and Hao Wang and Harry Yang and Yuan Yuan and Qiang Sun},\n  journal={arXiv preprint arXiv:2506.15078},\n  year={2025},\n  eprint={2506.15078},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  doi={10.48550/arxiv.2506.15078},\n  url={https://arxiv.org/abs/2506.15078}\n}"
 }

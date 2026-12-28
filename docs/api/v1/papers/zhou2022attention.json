@@ -42,6 +42,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/zhou2022attention.bib",
     "publication": "https://arxiv.org/abs/2212.04661",
     "metadata_source": "https://arxiv.org/abs/2212.04661",
+    "openalex": "https://openalex.org/W4311250821",
     "abstract": "https://arxiv.org/abs/2212.04661",
     "pdf": "https://arxiv.org/pdf/2212.04661.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2212.04661",
@@ -53,5 +54,5 @@
     "extra": []
   },
   "bibtex": "@article{zhou2022attention,\n  title={An attention-based multi-scale feature learning network for multimodal medical image fusion},\n  author={Zhou, Meng and Xu, Xiaolan and Zhang, Yuxuan},\n  journal={arXiv preprint arXiv:2212.04661},\n  year={2022}\n}",
-  "bibtex_enriched": "@article{zhou2022attention,\n  title={An Attention-based Multi-Scale Feature Learning Network for Multimodal Medical Image Fusion},\n  author={Meng Zhou and Xiaolan Xu and Yuxuan Zhang},\n  journal={arXiv preprint arXiv:2212.04661},\n  year={2022},\n  eprint={2212.04661},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  doi={10.48550/arxiv.2212.04661},\n  url={https://arxiv.org/abs/2212.04661}\n}"
+  "bibtex_enriched": "@article{zhou2022attention,\n  title={{An Attention-based Multi-Scale Feature Learning Network for Multimodal Medical Image Fusion}},\n  author={Meng Zhou and Xiaolan Xu and Yuxuan Zhang},\n  journal={arXiv preprint arXiv:2212.04661},\n  year={2022},\n  eprint={2212.04661},\n  archivePrefix={arXiv},\n  primaryClass={cs.CV},\n  doi={10.48550/arxiv.2212.04661},\n  url={https://arxiv.org/abs/2212.04661}\n}"
 }

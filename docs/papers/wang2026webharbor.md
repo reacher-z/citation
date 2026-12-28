@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2611.03634
 - **DOI:** https://doi.org/10.48550/arxiv.2611.03634
 - **PDF:** https://arxiv.org/pdf/2611.03634.pdf
+- **OpenAlex:** https://openalex.org/W7225151919
 - **Project Page:** https://aiming-lab.github.io/WebHarbor/
 - **Source Code:** https://github.com/aiming-lab/WebHarbor
 - **Canonical HTML:** https://yuxuan.world/citation/papers/wang2026webharbor.html
@@ -33,7 +34,7 @@ GUI web agents require realistic and interactive environments that remain stable
 
 ```bibtex
 @article{wang2026webharbor,
-  title={WebHarbor: Docking Real Websites for Evolving GUI Agent Environments},
+  title={{WebHarbor: Docking Real Websites for Evolving GUI Agent Environments}},
   author={Zhaoyang Wang and Qianhui Wu and Boyu Gou and Demi Wang and Jiacheng Zhang and Peichun Hua and Qize Li and Shi Qiu and Yifan Jiang and Yifan Zhang and Zexu Jin and Baolin Peng and Bolin Shen and Chetan Bansal and Dehan Kong and Deren Lei and Dongshen Peng and Fengqing Jiang and Hao Cheng and Haoqing Wang and Jiaming Shan and Jicheng Wang and Jingguang Zhou and Jixuan He and Kaide Zeng and Kangyu Zhu and Lama Moukheiber and Mufan Qiu and Peng Xia and Qihan Sun and Qingwei Lin and Qiushi Sun and Ruichen Zhang and Shuqing Luo and Si Qin and Sicheng Fan and Tao Xiong and Wenlin Yao and Xinyu Zhang and Xinyue Zeng and Xuanrui Li and Xuchao Zhang and Yian Wang and Yichao Liu and Yiming Liang and Yiyang Zhou and Yizhu Jiao and Yuetai Li and Yurun Chen and Yuxuan Zhang and Zheyuan Yang and Zhiyuan Yao and Zhongyang Li and Zihao Li and Zili Wang and Jianfeng Gao and Huaxiu Yao},
   journal={arXiv preprint arXiv:2611.03634},
   year={2026},

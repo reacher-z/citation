@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2610.21046
 - **DOI:** https://doi.org/10.48550/arxiv.2610.21046
 - **PDF:** https://arxiv.org/pdf/2610.21046.pdf
+- **OpenAlex:** https://openalex.org/W7222691579
 - **Project Page:** https://openlair.github.io/premisecheck/
 - **Source Code:** https://github.com/OpenLAIR/PremiseCheck
 - **Canonical HTML:** https://yuxuan.world/citation/papers/song2026premisecheck.html
@@ -33,7 +34,7 @@ Peer review is under strain from the growth of submissions, and review comments 
 
 ```bibtex
 @article{song2026premisecheck,
-  title={PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews},
+  title={{PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews}},
   author={Dingjie Song and Zhiling Yan and Ziqian Zhang and Yuxuan Zhang and Lichao Sun},
   journal={arXiv preprint arXiv:2610.21046},
   year={2026},

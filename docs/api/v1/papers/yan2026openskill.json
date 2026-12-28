@@ -52,6 +52,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/yan2026openskill.bib",
     "publication": "https://aclanthology.org/2026.emnlp-main.1118/",
     "metadata_source": "https://aclanthology.org/2026.emnlp-main.1118.bib",
+    "openalex": "https://openalex.org/W7163920704",
     "abstract": "https://arxiv.org/abs/2606.06741",
     "pdf": "https://arxiv.org/pdf/2606.06741.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2606.06741",
@@ -63,5 +64,5 @@
     "extra": []
   },
   "bibtex": "@article{yan2026openskill,\n  title={OpenSkill: Open-World Self-Evolution for LLM Agents},\n  author={Yan, Zhiling and Song, Dingjie and Zhang, Hanrong and Liang, Wei and Zhang, Yuxuan and Dai, Yutong and He, Lifang and Yu, Philip S and Xu, Ran and Li, Xiang and others},\n  journal={arXiv preprint arXiv:2606.06741},\n  year={2026}\n}",
-  "bibtex_enriched": "@inproceedings{yan2026openskill,\n  title={OpenSkill: Open-World Self-Evolution for LLM Agents},\n  author={Zhiling Yan and Dingjie Song and Hanrong Zhang and Wei Liang and Yuxuan Zhang and Yutong Dai and Lifang He and Philip S. Yu and Ran Xu and Xiang Li and Lichao Sun},\n  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},\n  pages={25602--25618},\n  year={2026},\n  eprint={2606.06741},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.18653/2026.emnlp-main.1118},\n  url={https://aclanthology.org/2026.emnlp-main.1118/},\n  address={Budapest, Hungary},\n  publisher={Association for Computational Linguistics}\n}"
+  "bibtex_enriched": "@inproceedings{yan2026openskill,\n  title={{OpenSkill: Open-World Self-Evolution for LLM Agents}},\n  author={Zhiling Yan and Dingjie Song and Hanrong Zhang and Wei Liang and Yuxuan Zhang and Yutong Dai and Lifang He and Philip S. Yu and Ran Xu and Xiang Li and Lichao Sun},\n  booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},\n  pages={25602--25618},\n  year={2026},\n  eprint={2606.06741},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.18653/2026.emnlp-main.1118},\n  url={https://aclanthology.org/2026.emnlp-main.1118/},\n  address={Budapest, Hungary},\n  publisher={Association for Computational Linguistics}\n}"
 }

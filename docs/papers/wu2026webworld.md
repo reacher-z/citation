@@ -9,6 +9,7 @@
 - **Pages:** 14080–14102
 - **DOI:** https://doi.org/10.18653/2026.emnlp-main.612
 - **PDF:** https://arxiv.org/pdf/2608.30530.pdf
+- **OpenAlex:** https://openalex.org/W7204878731
 - **Project Page:** https://huggingface.co/collections/Multilingual-Multimodal-NLP/webworld
 - **Canonical HTML:** https://yuxuan.world/citation/papers/wu2026webworld.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/wu2026webworld.bib
@@ -34,7 +35,7 @@ VLM-driven self-improvement of web code has a structural flaw: the model that pr
 
 ```bibtex
 @inproceedings{wu2026webworld,
-  title={WebWorld: The Browser as a World Model for Self-Improving Web Code},
+  title={{WebWorld: The Browser as a World Model for Self-Improving Web Code}},
   author={Jiajun Wu and Jian Yang and Yaxin Du and Wei Zhang and Haowen Wang and Junhang Cheng and Yuxuan Zhang and Tuney Zheng and Xianglong Liu and Ming Zhou},
   booktitle={Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing},
   pages={14080--14102},

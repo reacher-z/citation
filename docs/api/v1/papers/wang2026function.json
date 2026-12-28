@@ -53,6 +53,7 @@
     "bibtex": "https://yuxuan.world/citation/papers/wang2026function.bib",
     "publication": "https://arxiv.org/abs/2607.12463",
     "metadata_source": "https://arxiv.org/abs/2607.12463",
+    "openalex": "https://openalex.org/W7168372324",
     "abstract": "https://arxiv.org/abs/2607.12463",
     "pdf": "https://arxiv.org/pdf/2607.12463.pdf",
     "arxiv_abs": "https://arxiv.org/abs/2607.12463",
@@ -64,5 +65,5 @@
     "extra": []
   },
   "bibtex": "@article{wang2026function,\n  title={Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models},\n  author={Wang, Yubo and Liang, Jiarong and Zhang, Yuxuan and Liu, Xuye and Wei, Cong and Zhang, Yuyu and Nie, Ping and Chen, Wenhu},\n  journal={arXiv preprint arXiv:2607.12463},\n  year={2026}\n}",
-  "bibtex_enriched": "@article{wang2026function,\n  title={Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models},\n  author={Yubo Wang and Jiarong Liang and Yuxuan Zhang and Xuye Liu and Cong Wei and Yuyu Zhang and Ping Nie and Wenhu Chen},\n  journal={arXiv preprint arXiv:2607.12463},\n  year={2026},\n  eprint={2607.12463},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2607.12463},\n  url={https://arxiv.org/abs/2607.12463}\n}"
+  "bibtex_enriched": "@article{wang2026function,\n  title={{Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models}},\n  author={Yubo Wang and Jiarong Liang and Yuxuan Zhang and Xuye Liu and Cong Wei and Yuyu Zhang and Ping Nie and Wenhu Chen},\n  journal={arXiv preprint arXiv:2607.12463},\n  year={2026},\n  eprint={2607.12463},\n  archivePrefix={arXiv},\n  primaryClass={cs.AI},\n  doi={10.48550/arxiv.2607.12463},\n  url={https://arxiv.org/abs/2607.12463}\n}"
 }

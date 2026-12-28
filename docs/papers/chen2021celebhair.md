@@ -9,6 +9,7 @@
 - **Pages:** 323–336
 - **DOI:** https://doi.org/10.1007/978-3-030-82153-1_27
 - **PDF:** https://arxiv.org/pdf/2104.06885.pdf
+- **OpenAlex:** https://openalex.org/W3197914730
 - **Source Code:** https://github.com/reacher-z/CelebHair
 - **Canonical HTML:** https://yuxuan.world/citation/papers/chen2021celebhair.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/chen2021celebhair.bib
@@ -36,12 +37,11 @@ In this paper, we present a new large-scale dataset for hairstyle recommendation
 
 ```bibtex
 @inproceedings{chen2021celebhair,
-  title={Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba},
+  title={{Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba}},
   author={Yutao Chen and Yuxuan Zhang and Zhongrui Huang and Zhenyao Luo and Jinpeng Chen},
   booktitle={Knowledge Science, Engineering and Management},
   pages={323--336},
   year={2021},
-  organization={Springer},
   eprint={2104.06885},
   archivePrefix={arXiv},
   doi={10.1007/978-3-030-82153-1_27},

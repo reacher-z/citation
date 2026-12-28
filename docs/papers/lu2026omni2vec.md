@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2612.09747
 - **DOI:** https://doi.org/10.48550/arxiv.2612.09747
 - **PDF:** https://arxiv.org/pdf/2612.09747.pdf
+- **OpenAlex:** https://openalex.org/W7248844880
 - **Project Page:** https://lux-1997.github.io/omni2vec/
 - **Source Code:** https://github.com/EIT-NLP/Omni2Vec
 - **Canonical HTML:** https://yuxuan.world/citation/papers/lu2026omni2vec.html
@@ -33,7 +34,7 @@ Recent advances in omni-modal large language models (Omni LLMs) offer unpreceden
 
 ```bibtex
 @article{lu2026omni2vec,
-  title={Omni2Vec: From Omni-Modal Language Models to Unified Embeddings},
+  title={{Omni2Vec: From Omni-Modal Language Models to Unified Embeddings}},
   author={Xuan Lu and Haohang Huang and Qiang Li and Weixiong Lin and Anhao Zhao and Junlong Tong and Yuxuan Zhang and Rui Meng and Xiaoyu Shen},
   journal={arXiv preprint arXiv:2612.09747},
   year={2026},

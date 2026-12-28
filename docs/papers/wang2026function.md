@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2607.12463
 - **DOI:** https://doi.org/10.48550/arxiv.2607.12463
 - **PDF:** https://arxiv.org/pdf/2607.12463.pdf
+- **OpenAlex:** https://openalex.org/W7168372324
 - **Source Code:** https://github.com/TIGER-AI-Lab/FIM-Midtraining
 - **Canonical HTML:** https://yuxuan.world/citation/papers/wang2026function.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/wang2026function.bib
@@ -32,7 +33,7 @@ Coding agents must integrate external tool returns into ongoing reasoning - a ca
 
 ```bibtex
 @article{wang2026function,
-  title={Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models},
+  title={{Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models}},
   author={Yubo Wang and Jiarong Liang and Yuxuan Zhang and Xuye Liu and Cong Wei and Yuyu Zhang and Ping Nie and Wenhu Chen},
   journal={arXiv preprint arXiv:2607.12463},
   year={2026},

@@ -7,6 +7,7 @@
 - **arXiv:** https://arxiv.org/abs/2611.03743
 - **DOI:** https://doi.org/10.48550/arXiv.2611.03743
 - **PDF:** https://arxiv.org/pdf/2611.03743.pdf
+- **OpenAlex:** https://openalex.org/W7225093219
 - **Source Code:** https://github.com/XMUDeepLIT/EvoMemState
 - **Canonical HTML:** https://yuxuan.world/citation/papers/xiang2026evomemstate.html
 - **Original BibTeX:** https://yuxuan.world/citation/papers/xiang2026evomemstate.bib
@@ -32,7 +33,7 @@ Long-term memory enables large language model (LLM) agents to provide continuous
 
 ```bibtex
 @article{xiang2026evomemstate,
-  title={EvoMemState: Evolving Memory State for Personal Agents},
+  title={{EvoMemState: Evolving Memory State for Personal Agents}},
   author={Zhishang Xiang and Yunbo Tang and Zhongqiao Liu and Junkai Chen and Zerui Chen and Qingguo Hu and Yuxuan Zhang and William Grant and Qinggang Zhang and Jinsong Su},
   journal={arXiv preprint arXiv:2611.03743},
   year={2026},
