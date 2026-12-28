@@ -2074,12 +2074,22 @@ def write_topic_markdowns(root: Path, dataset: dict[str, Any]) -> None:
 # ---------------------------------------------------------------------------
 
 
+def catalog_reference(root: Path) -> dict[str, Any]:
+    """The DOI identifies one HF snapshot. A changed corpus needs a new citation decision."""
+    record = json.loads((root / "data" / "catalog_citation.json").read_bytes())
+    current = (root / "data" / "papers.jsonl").read_bytes()
+    record["matches_catalog"] = hashlib.sha256(current).hexdigest() == record["records_sha256"]
+    return record
+
+
 def write_readme(root: Path, dataset: dict[str, Any]) -> None:
     stats = dataset["stats"]
     papers = dataset["papers"]
     topics = dataset["topics"]
     topic_map = {t["slug"]: t for t in topics}
     year_span = f"{stats['year_min']}–{stats['year_max']}"
+    edition = catalog_reference(root)
+    cite_label = "Cite the dataset" if edition["matches_catalog"] else "Previous dataset edition"
 
     lines: list[str] = [
         f"# {AUTHOR_NAME} · AI research bibliography",
@@ -2107,6 +2117,11 @@ def write_readme(root: Path, dataset: dict[str, Any]) -> None:
         ),
         "",
         f"Code is [MIT](LICENSE) and catalog metadata is [CC0](LICENSE-DATA). See [CITATION.cff](CITATION.cff) to cite the dataset.",
+        "",
+        f"**{cite_label}** · {edition['creator']} ({edition['year']}). "
+        f"*{edition['title']}*. {edition['publisher']}. [DOI {edition['doi']}](https://doi.org/{edition['doi']}) · "
+        f"[Archived revision {edition['revision'][:7]}]({edition['url']}/tree/{edition['revision']}). "
+        "Use the paper’s own citation when referring to a specific study.",
         "",
         "## Search, connect or download",
         "",
@@ -2397,6 +2412,7 @@ def write_readme(root: Path, dataset: dict[str, Any]) -> None:
 
 
 def write_llms_txt(root: Path, dataset: dict[str, Any]) -> None:
+    edition = catalog_reference(root)
     stats = dataset["stats"]
     papers = dataset["papers"]
     topics = dataset["topics"]
@@ -2420,6 +2436,9 @@ def write_llms_txt(root: Path, dataset: dict[str, Any]) -> None:
         f"- [Enriched BibTeX]({SITE_URL}/cleaned.bib) — Full bylines, venues, DOIs and source URLs.",
         f"- [Search the catalog]({SITE_URL}/) — Filter by topic or year.",
         f"- [CITATION.cff]({SITE_URL}/CITATION.cff) — Cite the catalog itself.",
+        f"- [Dataset DOI {edition['doi']}](https://doi.org/{edition['doi']}) — "
+        f"{edition['creator']}, {edition['title']} ({edition['publisher']}, revision {edition['revision'][:7]}). "
+        "Use individual paper identifiers for article citations.",
         "",
         "## Data and tools",
         "",
@@ -2679,6 +2698,7 @@ def write_discovery_manifest(root: Path, dataset: dict[str, Any]) -> None:
         "raw_base_url": f"{RAW_BASE_URL}/",
         "cdn_base_url": f"https://cdn.jsdelivr.net/gh/{REPO_OWNER}/{REPO_NAME}@main/",
         "updated": dataset["generated_at"][:10],
+        "dataset_citation": catalog_reference(root),
         "portfolio": {
             "title": f"{AUTHOR_NAME} Research Bibliography and Citation Catalog",
             "description": f"AI research papers curated by {AUTHOR_NAME}. Use each paper’s byline for attribution.",

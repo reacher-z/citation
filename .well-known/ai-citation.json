@@ -7,6 +7,17 @@
   "raw_base_url": "https://raw.githubusercontent.com/reacher-z/citation/main/",
   "cdn_base_url": "https://cdn.jsdelivr.net/gh/reacher-z/citation@main/",
   "updated": "2026-12-28",
+  "dataset_citation": {
+    "doi": "10.57967/hf/12847",
+    "title": "agentic-ai-citations",
+    "creator": "Yuxuan Zhang",
+    "year": 2026,
+    "publisher": "Hugging Face",
+    "url": "https://huggingface.co/datasets/AgPerry/agentic-ai-citations",
+    "revision": "602eb9a606b7a42a2923718038871436e4b14f54",
+    "records_sha256": "710739d8978a29ae5d7186de3c9e323c001358c45355f85c7215d0265956e9a3",
+    "matches_catalog": true
+  },
   "portfolio": {
     "title": "Yuxuan Zhang Research Bibliography and Citation Catalog",
     "description": "AI research papers curated by Yuxuan Zhang. Use each paper’s byline for attribution.",

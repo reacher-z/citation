@@ -5,6 +5,16 @@ separate semantic versions in `pyproject.toml`, `npm_package/package.json`,
 `mcp_server/__init__.py`, and `server.json`. Keep the package names, versions and
 registry namespace consistent.
 
+## Dataset DOI
+
+[10.57967/hf/12847](https://doi.org/10.57967/hf/12847) identifies the
+[December 28 dataset](https://huggingface.co/datasets/AgPerry/agentic-ai-citations/tree/602eb9a606b7a42a2923718038871436e4b14f54).
+The record in `data/catalog_citation.json` binds it to the SHA-256 of that
+revision’s `data/papers.jsonl`. When the corpus changes, keep this link
+as an earlier edition or add a separately registered version. Update
+`CITATION.cff` and any snapshot-specific links together. Each paper retains
+its own citation identifiers.
+
 ## Rebuild
 
 Set the catalog version and date in `CITATION.cff` and `codemeta.json`. Use

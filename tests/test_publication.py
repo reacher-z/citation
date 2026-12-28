@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import sqlite3
 import sys
+import tempfile
 import unittest
 from urllib.parse import urljoin, urlsplit
 from xml.etree import ElementTree as ET
@@ -14,7 +15,8 @@ from xml.etree import ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from mcp_server import load_corpus
-from scripts.build_all import SITE_URL, parse_bibtex_file
+from scripts.build_all import SITE_URL, catalog_reference, parse_bibtex_file
+from scripts.build_site import catalog_graph
 
 
 DOCS = ROOT / "docs"
@@ -66,6 +68,30 @@ class PublicationTests(unittest.TestCase):
         self.assertCountEqual(self.source, self.papers)
         self.assertEqual(self.api["count"], len(self.source))
         self.assertEqual(self.manifest["portfolio"]["paper_count"], len(self.source))
+
+    def test_dataset_identifier_is_bound_to_the_registered_snapshot(self):
+        edition = catalog_reference(ROOT)
+        self.assertEqual(edition, self.manifest["dataset_citation"])
+        graph = read(DOCS / "dataset.jsonld")["@graph"]
+        dataset = next(node for node in graph if node["@type"] == "Dataset")
+        if edition["matches_catalog"]:
+            self.assertEqual(dataset["identifier"], "https://doi.org/" + edition["doi"])
+            self.assertIn(edition["url"] + "/tree/" + edition["revision"], dataset["sameAs"])
+            self.assertIn(edition["doi"], (ROOT / "CITATION.cff").read_text())
+        else:
+            self.assertNotIn("identifier", dataset)
+        self.assertNotIn(edition["doi"].lower(), {p["doi"].lower() for p in self.papers.values()})
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            (root / "data").mkdir()
+            ref = Path("data/catalog_citation.json")
+            (root / ref).write_bytes((ROOT / ref).read_bytes())
+            (root / "data/papers.jsonl").write_bytes(b"changed snapshot")
+            changed = catalog_reference(root)
+            self.assertFalse(changed["matches_catalog"])
+            data = catalog_graph(list(self.papers.values()), [], SITE_URL, "2026-12-28", changed)
+            entity = next(n for n in data["@graph"] if n["@type"] == "Dataset")
+            self.assertNotIn("identifier", entity)
 
     def test_api_paper_and_html_agree(self):
         templates = self.manifest["url_templates"]

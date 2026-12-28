@@ -12,6 +12,7 @@ Each paper below links to a Markdown record with the abstract, original BibTeX a
 - [Enriched BibTeX](https://yuxuan.world/citation/cleaned.bib) — Full bylines, venues, DOIs and source URLs.
 - [Search the catalog](https://yuxuan.world/citation/) — Filter by topic or year.
 - [CITATION.cff](https://yuxuan.world/citation/CITATION.cff) — Cite the catalog itself.
+- [Dataset DOI 10.57967/hf/12847](https://doi.org/10.57967/hf/12847) — Yuxuan Zhang, agentic-ai-citations (Hugging Face, revision 602eb9a). Use individual paper identifiers for article citations.
 
 ## Data and tools
 

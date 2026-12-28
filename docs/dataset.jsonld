@@ -71,7 +71,8 @@
       "url": "https://yuxuan.world/citation/",
       "sameAs": [
         "https://huggingface.co/datasets/AgPerry/agentic-ai-citations",
-        "https://github.com/reacher-z/citation"
+        "https://github.com/reacher-z/citation",
+        "https://huggingface.co/datasets/AgPerry/agentic-ai-citations/tree/602eb9a606b7a42a2923718038871436e4b14f54"
       ],
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
       "temporalCoverage": "2021/2026",
@@ -186,7 +187,9 @@
           "encodingFormat": "application/vnd.apache.parquet",
           "contentUrl": "https://huggingface.co/datasets/AgPerry/agentic-ai-citations/resolve/main/data/train.parquet"
         }
-      ]
+      ],
+      "identifier": "https://doi.org/10.57967/hf/12847",
+      "alternateName": "agentic-ai-citations"
     }
   ]
 }

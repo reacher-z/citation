@@ -100,7 +100,8 @@
     "https://registry.modelcontextprotocol.io/v0.1/servers/io.github.reacher-z%2Fcitation/versions/latest",
     "https://yuxuan.world/citation/datapackage.json",
     "https://yuxuan.world/citation/openapi.json",
-    "https://www.skills.sh/reacher-z/citation/yuxuan-citations"
+    "https://www.skills.sh/reacher-z/citation/yuxuan-citations",
+    "https://doi.org/10.57967/hf/12847"
   ],
   "keywords": [
     "bibliography",

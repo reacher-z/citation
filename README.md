@@ -10,6 +10,8 @@ Use [`CITEME.bib`](CITEME.bib) for the original entries. The [enriched bibliogra
 
 Code is [MIT](LICENSE) and catalog metadata is [CC0](LICENSE-DATA). See [CITATION.cff](CITATION.cff) to cite the dataset.
 
+**Cite the dataset** · Yuxuan Zhang (2026). *agentic-ai-citations*. Hugging Face. [DOI 10.57967/hf/12847](https://doi.org/10.57967/hf/12847) · [Archived revision 602eb9a](https://huggingface.co/datasets/AgPerry/agentic-ai-citations/tree/602eb9a606b7a42a2923718038871436e4b14f54). Use the paper’s own citation when referring to a specific study.
+
 ## Search, connect or download
 
 - [Search by title, author, DOI or arXiv ID](https://huggingface.co/spaces/AgPerry/citation-mcp). Connect a read-only MCP client to `https://agperry-citation-mcp.hf.space/mcp` for `search` and `fetch`. [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.reacher-z%2Fcitation/versions/latest) · [Client settings](hf_mcp/README.md)

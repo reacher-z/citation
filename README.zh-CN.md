@@ -4,6 +4,8 @@
 
 Yuxuan Zhang 整理了 2021 至 2026 年间的 50 条论文记录，涉及智能体、网页与图形界面评测、多模态学习、检索等方向。其中包含合作者的研究。引用时请逐篇核对作者和版本，同一项研究的预印本与会议论文可能各有一条记录。
 
+引用整个数据集时，请使用 [DOI 10.57967/hf/12847](https://doi.org/10.57967/hf/12847)，对应 Hugging Face 的 [602eb9a 版本](https://huggingface.co/datasets/AgPerry/agentic-ai-citations/tree/602eb9a606b7a42a2923718038871436e4b14f54)。引用单篇论文时，请使用该论文的作者、出处和标识符。
+
 ## 按引用键查一篇论文
 
 以 WebsiteBench 为例，打开[论文页](https://yuxuan.world/citation/papers/zhang2026websitebench.html)可以查看完整作者名单、摘要、代码和项目链接。将下列网址中的 `zhang2026websitebench` 换成其他引用键即可读取相应记录。

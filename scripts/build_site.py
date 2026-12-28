@@ -2260,6 +2260,7 @@ def catalog_graph(
     topics_ordered: list[dict[str, Any]],
     base_url: str,
     generated_date: str,
+    citation: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     canonical = f"{base_url}/"
     years = sorted({p["year"] for p in papers if p["year"]}, reverse=True)
@@ -2349,6 +2350,11 @@ def catalog_graph(
             },
         ],
     }
+    if citation and citation.get("matches_catalog"):
+        described = next(node for node in json_ld["@graph"] if node["@type"] == "Dataset")
+        described["identifier"] = f"https://doi.org/{citation['doi']}"
+        described["alternateName"] = citation["title"]
+        described["sameAs"].append(f"{citation['url']}/tree/{citation['revision']}")
     return json_ld
 
 
@@ -2358,6 +2364,7 @@ def generate_index_html(
     topic_meta: dict[str, dict[str, str]],
     base_url: str,
     generated_date: str,
+    citation: dict[str, Any] | None = None,
 ) -> str:
     canonical = f"{base_url}/"
     years = sorted({p["year"] for p in papers if p["year"]}, reverse=True)
@@ -2365,7 +2372,12 @@ def generate_index_html(
     doi_count = sum(1 for p in papers if p["doi"])
     with_code = sum(1 for p in papers if p["code_url"])
     with_project = sum(1 for p in papers if p["project_url"])
-    json_ld = catalog_graph(papers, topics_ordered, base_url, generated_date)
+    json_ld = catalog_graph(papers, topics_ordered, base_url, generated_date, citation)
+    dataset_link = ""
+    if citation:
+        label = "Dataset DOI" if citation.get("matches_catalog") else "Previous edition"
+        dataset_link = (f'<a class="endpoint-pill" href="https://doi.org/{esc(citation["doi"])}">'
+                        f'{label} {esc(citation["doi"])}</a>')
     website = next(node for node in json_ld["@graph"] if node["@type"] == "WebSite")
     title = website["name"]
     description = website["description"]
@@ -2626,6 +2638,7 @@ def generate_index_html(
           <a class="endpoint-pill" href="papers.sqlite">SQLite</a>
           <a class="endpoint-pill" href="{HF_DATASET}/resolve/main/data/train.parquet">Parquet</a>
           <a class="endpoint-pill" href="CITATION.cff">Cite this catalog</a>
+          {dataset_link}
           <a class="endpoint-pill" href="datapackage.json">Data Package</a>
           <a class="endpoint-pill" href="exports/papers.ttl">RDF</a>
           <a class="endpoint-pill" href="citation-ro-crate.zip">Research ZIP</a>
@@ -3797,12 +3810,16 @@ def build_site(
     (output_dir / "style.css").write_text(generate_css(), encoding="utf-8")
 
     # 3. docs/index.html
+    manifest_path = repo_root / ".well-known/ai-citation.json"
+    citation = None
+    if manifest_path.is_file() and data_path.resolve() == (repo_root / "data/papers.json").resolve():
+        citation = json.loads(manifest_path.read_bytes()).get("dataset_citation")
     (output_dir / "index.html").write_text(
-        generate_index_html(papers, topics_ordered, topic_meta, base_url, generated_date),
+        generate_index_html(papers, topics_ordered, topic_meta, base_url, generated_date, citation),
         encoding="utf-8",
     )
 
-    graph = catalog_graph(papers, topics_ordered, base_url, generated_date)
+    graph = catalog_graph(papers, topics_ordered, base_url, generated_date, citation)
     (output_dir / "dataset.jsonld").write_text(render_json_ld(graph) + "\n", encoding="utf-8")
 
     # 4. docs/papers/<citekey>.html, .md (llmstxt.org twin), and .bib (standalone BibTeX)

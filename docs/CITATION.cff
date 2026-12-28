@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "Cite individual papers using their original entries in CITEME.bib. Cite this dataset when referring to the catalog as a whole."
 type: dataset
+doi: "10.57967/hf/12847"
 title: "Yuxuan Zhang Research Bibliography and Citation Catalog"
 version: "2026.12.28"
 date-released: "2026-12-28"
