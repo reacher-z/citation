@@ -135,7 +135,7 @@
         "schema": {
           "$ref": "#/components/schemas/Citekey"
         },
-        "example": "zhang2026websitebench"
+        "example": "zhang2026rsibench"
       }
     },
     "responses": {

@@ -2,15 +2,15 @@
 
 [中文使用指南](README.zh-CN.md)
 
-[**Download CITEME.bib**](https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib) · [Search 50 papers](https://yuxuan.world/citation/) · [Hugging Face](https://huggingface.co/datasets/AgPerry/agentic-ai-citations) · [Agent index](llms.txt) · [Offline tools](https://github.com/reacher-z/citation/releases/latest)
+[**Download CITEME.bib**](https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib) · [Search 51 papers](https://yuxuan.world/citation/) · [Hugging Face](https://huggingface.co/datasets/AgPerry/agentic-ai-citations) · [Agent index](llms.txt) · [Offline tools](https://github.com/reacher-z/citation/releases/latest)
 
-[Yuxuan Zhang, Frontier Lab Research Scientist](https://yuxuan.world) curates this collection of 50 papers (2021–2026). It includes work by collaborators. Check each paper’s author list before citing it.
+[Yuxuan Zhang, Frontier Lab Research Scientist](https://yuxuan.world) curates this collection of 51 papers (2021–2026). It includes work by collaborators. Check each paper’s author list before citing it.
 
 Use [`CITEME.bib`](CITEME.bib) for the original entries. The [enriched bibliography](data/cleaned.bib) keeps the same keys and adds full author lists, publication details and identifiers from the linked records. Download [CSL-JSON](https://yuxuan.world/citation/exports/papers.csl.json), [RIS](https://yuxuan.world/citation/exports/papers.ris) or [Parquet](https://huggingface.co/datasets/AgPerry/agentic-ai-citations/resolve/main/data/train.parquet) for other tools.
 
 Code is [MIT](LICENSE) and catalog metadata is [CC0](LICENSE-DATA). See [CITATION.cff](CITATION.cff) to cite the dataset.
 
-**Cite the dataset** · Yuxuan Zhang (2026). *agentic-ai-citations*. Hugging Face. [DOI 10.57967/hf/12847](https://doi.org/10.57967/hf/12847) · [Archived revision 602eb9a](https://huggingface.co/datasets/AgPerry/agentic-ai-citations/tree/602eb9a606b7a42a2923718038871436e4b14f54). Use the paper’s own citation when referring to a specific study.
+**Previous dataset edition** · Yuxuan Zhang (2026). *agentic-ai-citations*. Hugging Face. [DOI 10.57967/hf/12847](https://doi.org/10.57967/hf/12847) · [Archived revision 602eb9a](https://huggingface.co/datasets/AgPerry/agentic-ai-citations/tree/602eb9a606b7a42a2923718038871436e4b14f54). Use the paper’s own citation when referring to a specific study.
 
 ## Search, connect or download
 
@@ -36,7 +36,7 @@ gemini mcp list
 
 ## Research Overview & Intellectual Themes
 
-Modern artificial intelligence research is shifting from single-turn language generation toward autonomous, tool-using agents that perceive rich environments, sustain multi-step state, verify their own outputs, and improve over time. This publication catalog brings together **50 papers spanning 2021–2026** across five tightly interconnected research pillars:
+Modern artificial intelligence research is shifting from single-turn language generation toward autonomous, tool-using agents that perceive rich environments, sustain multi-step state, verify their own outputs, and improve over time. This publication catalog brings together **51 papers spanning 2021–2026** across five tightly interconnected research pillars:
 
 1. **Agentic AI Benchmarks & Real-World Evaluation:** Standard static benchmarks rarely capture the messiness of long-horizon digital work. Works such as *WebsiteBench*, *ClawBench*, *StartupBench*, *Workflow-GYM*, *xDailyBench*, *Dr. Bench*, and *StructEval* measure whether frontier agents can rebuild full-stack websites through browser exploration, complete everyday online workflows across live platforms, execute market-validated professional deliverables, synthesize deep research reports, and adhere to strict structural output schemas.
 2. **Self-Evolving Agents & Agent Harnesses:** An agent's reliability depends heavily on the model-external harness orchestrating bounded context, tools, verification, and retries. Contributions including *HarnessDev*, *ModularRSI*, *RSI-Master*, *OpenSkill*, *Aspire*, *S3Gym*, *ReGE*, *StopLoss*, *Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization*, *IQuest-Q1*, and the *Language Model Agent Machine (LAM)* formalize harness resource costs, synthesize execution experience into reusable skills, predict trajectory failures early, and test whether models can recursively design and evolve their own execution infrastructure.
@@ -53,7 +53,7 @@ Modern artificial intelligence research is shifting from single-turn language ge
 | Resource | Raw / Live URL | Best For |
 |---|---|---|
 | **Compact Agent Index (`llms.txt`)** | `https://raw.githubusercontent.com/reacher-z/citation/main/llms.txt` | Web & Deep Research agents (first fetch) |
-| **Complete Single-File Digest (`llms-full.txt`)** | `https://raw.githubusercontent.com/reacher-z/citation/main/llms-full.txt` | Single-shot RAG ingestion (all 50 abstracts + BibTeX) |
+| **Complete Single-File Digest (`llms-full.txt`)** | `https://raw.githubusercontent.com/reacher-z/citation/main/llms-full.txt` | Single-shot RAG ingestion (all 51 abstracts + BibTeX) |
 | **Canonical BibTeX (`CITEME.bib`)** | `https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib` | Verbatim LaTeX citation source of truth |
 | **Enriched BibTeX (`data/cleaned.bib`)** | `https://raw.githubusercontent.com/reacher-z/citation/main/data/cleaned.bib` | Full author rosters + arXiv eprint/DOI/URL fields |
 | **Static JSON API (`api/v1/papers.json`)** | `https://yuxuan.world/citation/api/v1/papers.json` | Web clients, browsers, and HTTP tooling |
@@ -94,8 +94,8 @@ Each thematic guide provides a scholarly overview, comparative summary table, ve
 
 | Research Theme | Papers | Markdown Guide | Web Page | Scope |
 |---|---:|---|---|---|
-| **Agent Benchmarks & Real-World Evaluation** | 14 | [`topics/agent-benchmarks.md`](topics/agent-benchmarks.md) | [Browse](https://yuxuan.world/citation/topics/agent-benchmarks.html) | Benchmarks and evaluation frameworks measuring real-world end-to-end agent workflows, structured output fidelity, everyday consultation, deep research reporting, and self-improvement capabilities. |
-| **Self-Evolving Agents & Agent Harnesses** | 19 | [`topics/self-evolving-agents.md`](topics/self-evolving-agents.md) | [Browse](https://yuxuan.world/citation/topics/self-evolving-agents.html) | Recursive self-improvement, agent harness engineering and cost theory, tool-space optimization, experience synthesis, early failure prediction, and agentic CLI foundation models. |
+| **Agent Benchmarks & Real-World Evaluation** | 15 | [`topics/agent-benchmarks.md`](topics/agent-benchmarks.md) | [Browse](https://yuxuan.world/citation/topics/agent-benchmarks.html) | Benchmarks and evaluation frameworks measuring real-world end-to-end agent workflows, structured output fidelity, everyday consultation, deep research reporting, and self-improvement capabilities. |
+| **Self-Evolving Agents & Agent Harnesses** | 20 | [`topics/self-evolving-agents.md`](topics/self-evolving-agents.md) | [Browse](https://yuxuan.world/citation/topics/self-evolving-agents.html) | Recursive self-improvement, agent harness engineering and cost theory, tool-space optimization, experience synthesis, early failure prediction, and agentic CLI foundation models. |
 | **GUI, Browser & Web Agent Environments** | 5 | [`topics/gui-web-agents.md`](topics/gui-web-agents.md) | [Browse](https://yuxuan.world/citation/topics/gui-web-agents.html) | Executable dockerized website sandboxes, browser-as-world-model self-improvement, website rebuilding via exploration, everyday online workflows, and long-horizon GUI computer-use evaluation. |
 | **Post-Training, Reward Modeling & Reasoning** | 18 | [`topics/post-training-reasoning.md`](topics/post-training-reasoning.md) | [Browse](https://yuxuan.world/citation/topics/post-training-reasoning.html) | Self-evolving agentic reward calibration, local-preserving SFT, function-aware coding mid-training, on-policy self-distillation for diffusion LLMs, looped decision models, activation steering, and intent-reasoning safeguards. |
 | **Multimodal Video, Image Synthesis & Visual Evaluation** | 13 | [`topics/multimodal-video-image.md`](topics/multimodal-video-image.md) | [Browse](https://yuxuan.world/citation/topics/multimodal-video-image.html) | Long-context multi-reference image synthesis, structured text-to-image defect grounding, generative video evaluation and visual intelligence probing, visually grounded video post-training, and embodied multimodal data. |
@@ -107,9 +107,14 @@ Each thematic guide provides a scholarly overview, comparative summary table, ve
 
 ## Complete Chronological Paper Catalog
 
-All **50 publications** grouped reverse-chronologically by year (2026: 38, 2025: 9, 2024: 1, 2022: 1, 2021: 1). Every title links to its dedicated static page at `https://yuxuan.world/citation/papers/<citekey>.html`.
+All **51 publications** grouped reverse-chronologically by year (2026: 39, 2025: 9, 2024: 1, 2022: 1, 2021: 1). Every title links to its dedicated static page at `https://yuxuan.world/citation/papers/<citekey>.html`.
 
-### 2026 (38 papers)
+### 2026 (39 papers)
+
+- **[RSIBench: Can AI Agents Improve Their Own Harnesses?](https://yuxuan.world/citation/papers/zhang2026rsibench.html)** (`zhang2026rsibench`)<br>
+  *Yuxuan Zhang, Haoxiang Cao, Weicheng Gu, Weichu Xie, Hao Zhang, et al. (62 authors)* · 2026-12-24 · arXiv preprint arXiv:2612.41450 · [Agent Benchmarks](topics/agent-benchmarks.md) · [Self-Evolving Agents](topics/self-evolving-agents.md)<br>
+  [arXiv](https://arxiv.org/abs/2612.41450) · [PDF](https://arxiv.org/pdf/2612.41450.pdf) · [Code](https://github.com/AgentExams/RSIBench) · [Project](https://rsigym.org/) · [Page](https://yuxuan.world/citation/papers/zhang2026rsibench.html)<br>
+  Introduces RSIBench, a 100-task benchmark across Terminal, Environment Learning, Software Engineering, and Science evaluating whether coding agents with fixed weights can iteratively revise their own Pi harness and generalize gains to held-out tasks.
 
 - **[WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](https://yuxuan.world/citation/papers/zhang2026websitebench.html)** (`zhang2026websitebench`)<br>
   *Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, Hao Zhang, et al. (55 authors)* · 2026-12-23 · arXiv preprint arXiv:2612.39766 · [Agent Benchmarks](topics/agent-benchmarks.md) · [GUI & Web Agents](topics/gui-web-agents.md)<br>
@@ -385,7 +390,7 @@ Several closely related papers share title prefixes. Always verify the exact Bib
 
 | Format | Repository Path | Live / Raw Endpoint | Description |
 |---|---|---|---|
-| BibTeX (Original) | [`CITEME.bib`](CITEME.bib) | `https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib` | Verbatim source-of-truth BibTeX (50 entries) |
+| BibTeX (Original) | [`CITEME.bib`](CITEME.bib) | `https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib` | Verbatim source-of-truth BibTeX (51 entries) |
 | BibTeX (Enriched) | [`data/cleaned.bib`](data/cleaned.bib) | `https://raw.githubusercontent.com/reacher-z/citation/main/data/cleaned.bib` | Enriched BibTeX with full authors, eprint, primaryClass, DOI, URL |
 | Canonical JSON | [`data/papers.json`](data/papers.json) | `https://raw.githubusercontent.com/reacher-z/citation/main/data/papers.json` | Full structured catalog with topic index and aggregate statistics |
 | Static JSON API | `docs/api/v1/papers.json` | `https://yuxuan.world/citation/api/v1/papers.json` | CORS-friendly static API served on GitHub Pages |
@@ -393,7 +398,7 @@ Several closely related papers share title prefixes. Always verify the exact Bib
 | UTF-8 CSV | [`data/papers.csv`](data/papers.csv) | `https://raw.githubusercontent.com/reacher-z/citation/main/data/papers.csv` | Flat tabular export for Pandas, R, and spreadsheet analysis |
 | SQLite + FTS5 | [`data/papers.sqlite`](data/papers.sqlite) | `https://raw.githubusercontent.com/reacher-z/citation/main/data/papers.sqlite` | Relational schema (`papers`, `topics`, `paper_topics`) + `papers_fts` FTS5 index |
 | `llms.txt` | [`llms.txt`](llms.txt) | `https://yuxuan.world/citation/llms.txt` | llmstxt.org compliant discovery manifest |
-| `llms-full.txt` | [`llms-full.txt`](llms-full.txt) | `https://yuxuan.world/citation/llms-full.txt` | Complete zero-truncation Markdown corpus (all 50 papers) |
+| `llms-full.txt` | [`llms-full.txt`](llms-full.txt) | `https://yuxuan.world/citation/llms-full.txt` | Complete zero-truncation Markdown corpus (all 51 papers) |
 | Topic Guides | [`topics/`](topics/) | `https://yuxuan.world/citation/topics/` | 8 annotated topic bibliographies with tables & BibTeX |
 
 ---

@@ -54,6 +54,21 @@ TAXONOMY: dict[str, str] = {
 # Verified thematic assignments, concise keywords, and strictly factual 1-sentence
 # TL;DRs derived solely from verified titles and abstracts.
 CURATED_ANNOTATIONS: dict[str, dict[str, Any]] = {
+    "zhang2026rsibench": {
+        "topics": ["agent-benchmarks", "self-evolving-agents"],
+        "keywords": [
+            "recursive self-improvement",
+            "agent harness",
+            "coding agents",
+            "held-out generalization",
+            "self-evolving agents",
+        ],
+        "tldr": (
+            "Introduces RSIBench, a 100-task benchmark across Terminal, Environment Learning, "
+            "Software Engineering, and Science evaluating whether coding agents with fixed weights "
+            "can iteratively revise their own Pi harness and generalize gains to held-out tasks."
+        ),
+    },
     "zhang2026websitebench": {
         "topics": ["agent-benchmarks", "gui-web-agents"],
         "keywords": [

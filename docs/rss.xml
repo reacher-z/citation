@@ -6,6 +6,20 @@
     <description>Canonical bibliography, verified abstracts, and BibTeX entries curated by Yuxuan Zhang.</description>
     <language>en</language>
     <item>
+      <title>RSIBench: Can AI Agents Improve Their Own Harnesses?</title>
+      <link>https://yuxuan.world/citation/papers/zhang2026rsibench.html</link>
+      <guid isPermaLink="true">https://yuxuan.world/citation/papers/zhang2026rsibench.html</guid>
+      <description>Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/
+
+BibTeX:
+@article{zhang2026rsibench,
+  title={RSIBench: Can AI Agents Improve Their Own Harnesses?},
+  author={Zhang, Yuxuan and Cao, Haoxiang and Gu, Weicheng and Xie, Weichu and Zhang, Hao and Xie, Yiwen and Xiang, Zhishang and Miao, Junwen and Song, Dingjie and Huang, Zining and Zhu, Liya and Liang, Jiarong and Wei, Cong and Zhu, Rui-Jie and Ning, Ruoxi and Huang, Haohang and Lu, Xuan and Deng, Wenlong and Ding, Jingzhe and Luo, Yifu and Jin, Zehao and Zhao, Zelin and Yu, Hao and Liu, Shukai and Wu, Siwei and Lyu, Zhiheng and Shi, Jiajun and Wang, Yu and Wang, Yueyang and Wu, Yuxuan and Zhang, Jingyuan and Zhou, Han and Du, Penghui and Qu, Xingwei and Duan, Haodong and Wu, Ziyang and Luo, Cheng and Feng, Jun and Zhang, Yuyu and Zhang, Mohan and Shen, Xiaoyu and Du, Yaxin and Yang, Chengyi and Yan, Zhiling and Li, Yuwen and Luo, Haotian and Wu, Xian and Wu, Jiajun and Li, Shaoyong and Zhu, Yipeng and Guo, Zhengkang and Zheng, Tuney and Yang, Jian and Wu, Yuhao and Lin, Chenghua and Zhang, Ge and Jiang, Dongfu and Nie, Ping and Meng, Rui and Chen, Wenhu and Yan, Shen and Allen, Kelsey R.},
+  journal={arXiv preprint arXiv:2612.41450},
+  year={2026}
+}</description>
+    </item>
+    <item>
       <title>WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?</title>
       <link>https://yuxuan.world/citation/papers/zhang2026websitebench.html</link>
       <guid isPermaLink="true">https://yuxuan.world/citation/papers/zhang2026websitebench.html</guid>

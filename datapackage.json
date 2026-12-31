@@ -3,7 +3,7 @@
   "name": "agentic-ai-citations",
   "id": "https://yuxuan.world/citation/#dataset",
   "title": "Yuxuan Zhang Research Bibliography and Citation Catalog",
-  "description": "50 citation records curated by Yuxuan Zhang. Join the CSV and JSON Lines records by citekey. Use CITEME.bib for original entries.",
+  "description": "51 citation records curated by Yuxuan Zhang. Join the CSV and JSON Lines records by citekey. Use CITEME.bib for original entries.",
   "homepage": "https://yuxuan.world/citation/",
   "created": "2026-12-28T00:00:00Z",
   "contributors": [
@@ -35,8 +35,8 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 124178,
-      "hash": "sha256:1aecb65edf49a4b3f8fae8150e6dbbd7e8f44725f7b76636077bf4903f566566",
+      "bytes": 127482,
+      "hash": "sha256:53f223126bbd1058a29da0d1b711555e24ba3fe783ec5f82e4591ab8a39f3b89",
       "type": "table",
       "schema": {
         "fields": [
@@ -171,8 +171,8 @@
       "format": "bib",
       "mediatype": "application/x-bibtex",
       "encoding": "utf-8",
-      "bytes": 17510,
-      "hash": "sha256:b32dce5018943c629007756e5552a4209d94a16aff1d181bbca10bb8d2d3dec3"
+      "bytes": 18671,
+      "hash": "sha256:dc2349be45d77f3cd40036adc06174e59e0a0db8a274c7cba8241ad70259235d"
     },
     {
       "name": "papers-jsonl",
@@ -181,8 +181,8 @@
       "format": "jsonl",
       "mediatype": "application/x-ndjson",
       "encoding": "utf-8",
-      "bytes": 262515,
-      "hash": "sha256:710739d8978a29ae5d7186de3c9e323c001358c45355f85c7215d0265956e9a3"
+      "bytes": 271660,
+      "hash": "sha256:f748c6da0da76dbf18ad5454517fd9bed3fbb0f0391598832471a8022b86e2a1"
     },
     {
       "name": "catalog",
@@ -191,8 +191,8 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 315194,
-      "hash": "sha256:6eb0b5c2069b48c98146f557794600e0f7e8ed8bab3b3d09f2e4d7c0b75a9b2e"
+      "bytes": 325514,
+      "hash": "sha256:03a2e44d5c0a25431f4e6ff7fb25768535df06ba666a5a9c9780baea53330d40"
     },
     {
       "name": "csl-json",
@@ -201,8 +201,8 @@
       "format": "json",
       "mediatype": "application/vnd.citationstyles.csl+json",
       "encoding": "utf-8",
-      "bytes": 158595,
-      "hash": "sha256:0738dea0182b59308f966f2f92044b0130b08a16b5532f6695e6fb7a53ba4d05"
+      "bytes": 164992,
+      "hash": "sha256:c5a89c386f9b0a2984b2dfcb05fd68fb1b65c089404885bb5d396d9f38d06363"
     },
     {
       "name": "ris",
@@ -211,8 +211,8 @@
       "format": "ris",
       "mediatype": "application/x-research-info-systems",
       "encoding": "utf-8",
-      "bytes": 108625,
-      "hash": "sha256:1a9260e856c5751044a5074395cacc20b4080c7312904878f6b512e5b59ecbf5"
+      "bytes": 111862,
+      "hash": "sha256:55185693f52d103840a76b5d52c08ab268581b337f77bcdb610f013db94f959f"
     },
     {
       "name": "yaml",
@@ -221,8 +221,8 @@
       "format": "yaml",
       "mediatype": "application/yaml",
       "encoding": "utf-8",
-      "bytes": 45973,
-      "hash": "sha256:0f2590d8420bc6eab893e37f3a30de69589c22fe31cf0c6d787e077151e3c70b"
+      "bytes": 47495,
+      "hash": "sha256:1f1684edbb46514824c01da7042f539a968e308e99b9748fb65a4c8e71ec5e6a"
     }
   ]
 }

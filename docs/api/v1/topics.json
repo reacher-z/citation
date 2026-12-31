@@ -9,8 +9,9 @@
       "name": "Agent Benchmarks & Real-World Evaluation",
       "description": "Benchmarks and evaluation frameworks measuring real-world end-to-end agent workflows, structured output fidelity, everyday consultation, deep research reporting, and self-improvement capabilities.",
       "url": "https://yuxuan.world/citation/topics/agent-benchmarks.html",
-      "paper_count": 14,
+      "paper_count": 15,
       "citekeys": [
+        "zhang2026rsibench",
         "zhang2026websitebench",
         "cao2026longbanana",
         "wang2026webharbor",
@@ -27,6 +28,13 @@
         "yang2025structeval"
       ],
       "papers": [
+        {
+          "citekey": "zhang2026rsibench",
+          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+          "year": 2026,
+          "published": "2026-12-24",
+          "url": "https://yuxuan.world/citation/papers/zhang2026rsibench.html"
+        },
         {
           "citekey": "zhang2026websitebench",
           "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
@@ -132,8 +140,9 @@
       "name": "Self-Evolving Agents & Agent Harnesses",
       "description": "Recursive self-improvement, agent harness engineering and cost theory, tool-space optimization, experience synthesis, early failure prediction, and agentic CLI foundation models.",
       "url": "https://yuxuan.world/citation/topics/self-evolving-agents.html",
-      "paper_count": 19,
+      "paper_count": 20,
       "citekeys": [
+        "zhang2026rsibench",
         "zheng2026emoreward",
         "xiang2026evomemstate",
         "liang2026rege",
@@ -155,6 +164,13 @@
         "zhang2026rewardharness"
       ],
       "papers": [
+        {
+          "citekey": "zhang2026rsibench",
+          "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+          "year": 2026,
+          "published": "2026-12-24",
+          "url": "https://yuxuan.world/citation/papers/zhang2026rsibench.html"
+        },
         {
           "citekey": "zheng2026emoreward",
           "title": "EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL",

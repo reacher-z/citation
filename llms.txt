@@ -1,12 +1,12 @@
 # Yuxuan Zhang, Frontier Lab Research Scientist — Research bibliography
 
-> Yuxuan Zhang curates 50 research papers (2021–2026) on AI agents, benchmarks, multimodal learning, retrieval and evaluation. Some entries are by collaborators. Use the author list of each paper for attribution.
+> Yuxuan Zhang curates 51 research papers (2021–2026) on AI agents, benchmarks, multimodal learning, retrieval and evaluation. Some entries are by collaborators. Use the author list of each paper for attribution.
 
 Each paper below links to a Markdown record with the abstract, original BibTeX and enriched metadata. Use the exact citekey to download one record as `papers/{citekey}.bib` or `api/v1/papers/{citekey}.json`.
 
 ## Citation sources
 
-- [CITEME.bib](https://yuxuan.world/citation/CITEME.bib) — Original BibTeX, with all 50 citation keys.
+- [CITEME.bib](https://yuxuan.world/citation/CITEME.bib) — Original BibTeX, with all 51 citation keys.
 - [Raw GitHub copy](https://raw.githubusercontent.com/reacher-z/citation/main/CITEME.bib) — Identical file for direct downloads.
 - [Complete digest](https://yuxuan.world/citation/llms-full.txt) — All abstracts, author lists and original BibTeX in one file.
 - [Enriched BibTeX](https://yuxuan.world/citation/cleaned.bib) — Full bylines, venues, DOIs and source URLs.
@@ -40,8 +40,8 @@ Each paper below links to a Markdown record with the abstract, original BibTeX a
 
 ## Topics
 
-- [Agent Benchmarks & Real-World Evaluation](https://raw.githubusercontent.com/reacher-z/citation/main/topics/agent-benchmarks.md) — 14 papers.
-- [Self-Evolving Agents & Agent Harnesses](https://raw.githubusercontent.com/reacher-z/citation/main/topics/self-evolving-agents.md) — 19 papers.
+- [Agent Benchmarks & Real-World Evaluation](https://raw.githubusercontent.com/reacher-z/citation/main/topics/agent-benchmarks.md) — 15 papers.
+- [Self-Evolving Agents & Agent Harnesses](https://raw.githubusercontent.com/reacher-z/citation/main/topics/self-evolving-agents.md) — 20 papers.
 - [GUI, Browser & Web Agent Environments](https://raw.githubusercontent.com/reacher-z/citation/main/topics/gui-web-agents.md) — 5 papers.
 - [Post-Training, Reward Modeling & Reasoning](https://raw.githubusercontent.com/reacher-z/citation/main/topics/post-training-reasoning.md) — 18 papers.
 - [Multimodal Video, Image Synthesis & Visual Evaluation](https://raw.githubusercontent.com/reacher-z/citation/main/topics/multimodal-video-image.md) — 13 papers.
@@ -51,6 +51,7 @@ Each paper below links to a Markdown record with the abstract, original BibTeX a
 
 ## Papers
 
+- [RSIBench: Can AI Agents Improve Their Own Harnesses?](https://yuxuan.world/citation/papers/zhang2026rsibench.md) — `zhang2026rsibench` · 2026 · arXiv:2612.41450
 - [WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?](https://yuxuan.world/citation/papers/zhang2026websitebench.md) — `zhang2026websitebench` · 2026 · arXiv:2612.39766
 - [Omni2Vec: From Omni-Modal Language Models to Unified Embeddings](https://yuxuan.world/citation/papers/lu2026omni2vec.md) — `lu2026omni2vec` · 2026 · arXiv:2612.09747
 - [LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis](https://yuxuan.world/citation/papers/cao2026longbanana.md) — `cao2026longbanana` · 2026 · arXiv:2611.06856
@@ -117,4 +118,3 @@ Each paper below links to a Markdown record with the abstract, original BibTeX a
 - [Sitemap](https://yuxuan.world/citation/sitemap.xml)
 - [Gist mirror](https://gist.github.com/reacher-z/b0c8bbd80576ccd3e08945415091f1e4)
 - [jsDelivr BibTeX mirror](https://cdn.jsdelivr.net/gh/reacher-z/citation@main/CITEME.bib)
-- [Archived CITEME.bib](https://archive.softwareheritage.org/api/1/content/sha1_git:ef8aaf0bb2affaedfd1cd552ee1ee3bf3d1aa2ff/raw/) — Verified Software Heritage copy.

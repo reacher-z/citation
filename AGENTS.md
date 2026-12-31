@@ -2,7 +2,7 @@
 
 This repository (`https://github.com/reacher-z/citation`, hosted at `https://yuxuan.world/citation/`) is the canonical, machine-readable bibliography and citation hub for **Yuxuan Zhang** (`reacher-z`, CS PhD Student @ UBC | Agentic AI Researcher @ Natural and Artificial Intelligence Lab | Tiger Lab @ Waterloo | `https://yuxuan.world` | X: `@ReacherZhang`).
 
-It contains **50 verified publications (2021–2026)** spanning agentic AI, LLM & web/GUI benchmarks, self-evolving agents, agent harnesses, computer-use agents, multimodal post-training & evaluation, vector quantization, and scholarly citation assistants.
+It contains **51 verified publications (2021–2026)** spanning agentic AI, LLM & web/GUI benchmarks, self-evolving agents, agent harnesses, computer-use agents, multimodal post-training & evaluation, vector quantization, and scholarly citation assistants.
 
 This guide is written for **Claude Code, Codex, Cursor, Antigravity, OpenClaw, and Perplexity / Deep Research agents**.
 

@@ -16,23 +16,23 @@
     "url": "https://huggingface.co/datasets/AgPerry/agentic-ai-citations",
     "revision": "602eb9a606b7a42a2923718038871436e4b14f54",
     "records_sha256": "710739d8978a29ae5d7186de3c9e323c001358c45355f85c7215d0265956e9a3",
-    "matches_catalog": true
+    "matches_catalog": false
   },
   "portfolio": {
     "title": "Yuxuan Zhang Research Bibliography and Citation Catalog",
     "description": "AI research papers curated by Yuxuan Zhang. Use each paper’s byline for attribution.",
-    "paper_count": 50,
+    "paper_count": 51,
     "year_range": {
       "min": 2021,
       "max": 2026
     },
     "identifier_coverage": {
-      "abstracts_verified": 50,
-      "arxiv_ids": 48,
-      "dois": 49,
+      "abstracts_verified": 51,
+      "arxiv_ids": 49,
+      "dois": 50,
       "openalex_ids": 50,
-      "project_pages": 30,
-      "code_repositories": 34
+      "project_pages": 31,
+      "code_repositories": 35
     },
     "canonical_source": "CITEME.bib"
   },
@@ -69,10 +69,9 @@
       "media_type": "application/x-bibtex",
       "canonical": true,
       "description": "Original bibliography",
-      "sha256": "b32dce5018943c629007756e5552a4209d94a16aff1d181bbca10bb8d2d3dec3",
-      "bytes": 17510,
-      "cdn_url": "https://cdn.jsdelivr.net/gh/reacher-z/citation@main/CITEME.bib",
-      "archive_url": "https://archive.softwareheritage.org/api/1/content/sha1_git:ef8aaf0bb2affaedfd1cd552ee1ee3bf3d1aa2ff/raw/"
+      "sha256": "dc2349be45d77f3cd40036adc06174e59e0a0db8a274c7cba8241ad70259235d",
+      "bytes": 18671,
+      "cdn_url": "https://cdn.jsdelivr.net/gh/reacher-z/citation@main/CITEME.bib"
     },
     "bibtex_enriched": {
       "url": "https://yuxuan.world/citation/cleaned.bib",
@@ -257,13 +256,13 @@
       "slug": "agent-benchmarks",
       "name": "Agent Benchmarks & Real-World Evaluation",
       "url": "https://yuxuan.world/citation/topics/agent-benchmarks.html",
-      "paper_count": 14
+      "paper_count": 15
     },
     {
       "slug": "self-evolving-agents",
       "name": "Self-Evolving Agents & Agent Harnesses",
       "url": "https://yuxuan.world/citation/topics/self-evolving-agents.html",
-      "paper_count": 19
+      "paper_count": 20
     },
     {
       "slug": "gui-web-agents",

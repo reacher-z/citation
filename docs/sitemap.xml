@@ -61,6 +61,30 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://yuxuan.world/citation/papers/zhang2026rsibench.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://yuxuan.world/citation/papers/zhang2026rsibench.md</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://yuxuan.world/citation/papers/zhang2026rsibench.bib</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://yuxuan.world/citation/api/v1/papers/zhang2026rsibench.json</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://yuxuan.world/citation/papers/zhang2026websitebench.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>

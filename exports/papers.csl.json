@@ -1,5 +1,272 @@
 [
   {
+    "id": "zhang2026rsibench",
+    "type": "article",
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "author": [
+      {
+        "given": "Yuxuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Haoxiang",
+        "family": "Cao"
+      },
+      {
+        "given": "Weicheng",
+        "family": "Gu"
+      },
+      {
+        "given": "Weichu",
+        "family": "Xie"
+      },
+      {
+        "given": "Hao",
+        "family": "Zhang"
+      },
+      {
+        "given": "Yiwen",
+        "family": "Xie"
+      },
+      {
+        "given": "Zhishang",
+        "family": "Xiang"
+      },
+      {
+        "given": "Junwen",
+        "family": "Miao"
+      },
+      {
+        "given": "Dingjie",
+        "family": "Song"
+      },
+      {
+        "given": "Zining",
+        "family": "Huang"
+      },
+      {
+        "given": "Liya",
+        "family": "Zhu"
+      },
+      {
+        "given": "Jiarong",
+        "family": "Liang"
+      },
+      {
+        "given": "Cong",
+        "family": "Wei"
+      },
+      {
+        "given": "Rui-Jie",
+        "family": "Zhu"
+      },
+      {
+        "given": "Ruoxi",
+        "family": "Ning"
+      },
+      {
+        "given": "Haohang",
+        "family": "Huang"
+      },
+      {
+        "given": "Xuan",
+        "family": "Lu"
+      },
+      {
+        "given": "Wenlong",
+        "family": "Deng"
+      },
+      {
+        "given": "Jingzhe",
+        "family": "Ding"
+      },
+      {
+        "given": "Yifu",
+        "family": "Luo"
+      },
+      {
+        "given": "Zehao",
+        "family": "Jin"
+      },
+      {
+        "given": "Zelin",
+        "family": "Zhao"
+      },
+      {
+        "given": "Hao",
+        "family": "Yu"
+      },
+      {
+        "given": "Shukai",
+        "family": "Liu"
+      },
+      {
+        "given": "Siwei",
+        "family": "Wu"
+      },
+      {
+        "given": "Zhiheng",
+        "family": "Lyu"
+      },
+      {
+        "given": "Jiajun",
+        "family": "Shi"
+      },
+      {
+        "given": "Yu",
+        "family": "Wang"
+      },
+      {
+        "given": "Yueyang",
+        "family": "Wang"
+      },
+      {
+        "given": "Yuxuan",
+        "family": "Wu"
+      },
+      {
+        "given": "Jingyuan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Han",
+        "family": "Zhou"
+      },
+      {
+        "given": "Penghui",
+        "family": "Du"
+      },
+      {
+        "given": "Xingwei",
+        "family": "Qu"
+      },
+      {
+        "given": "Haodong",
+        "family": "Duan"
+      },
+      {
+        "given": "Ziyang",
+        "family": "Wu"
+      },
+      {
+        "given": "Cheng",
+        "family": "Luo"
+      },
+      {
+        "given": "Jun",
+        "family": "Feng"
+      },
+      {
+        "given": "Yuyu",
+        "family": "Zhang"
+      },
+      {
+        "given": "Mohan",
+        "family": "Zhang"
+      },
+      {
+        "given": "Xiaoyu",
+        "family": "Shen"
+      },
+      {
+        "given": "Yaxin",
+        "family": "Du"
+      },
+      {
+        "given": "Chengyi",
+        "family": "Yang"
+      },
+      {
+        "given": "Zhiling",
+        "family": "Yan"
+      },
+      {
+        "given": "Yuwen",
+        "family": "Li"
+      },
+      {
+        "given": "Haotian",
+        "family": "Luo"
+      },
+      {
+        "given": "Xian",
+        "family": "Wu"
+      },
+      {
+        "given": "Jiajun",
+        "family": "Wu"
+      },
+      {
+        "given": "Shaoyong",
+        "family": "Li"
+      },
+      {
+        "given": "Yipeng",
+        "family": "Zhu"
+      },
+      {
+        "given": "Zhengkang",
+        "family": "Guo"
+      },
+      {
+        "given": "Tuney",
+        "family": "Zheng"
+      },
+      {
+        "given": "Jian",
+        "family": "Yang"
+      },
+      {
+        "given": "Yuhao",
+        "family": "Wu"
+      },
+      {
+        "given": "Chenghua",
+        "family": "Lin"
+      },
+      {
+        "given": "Ge",
+        "family": "Zhang"
+      },
+      {
+        "given": "Dongfu",
+        "family": "Jiang"
+      },
+      {
+        "given": "Ping",
+        "family": "Nie"
+      },
+      {
+        "given": "Rui",
+        "family": "Meng"
+      },
+      {
+        "given": "Wenhu",
+        "family": "Chen"
+      },
+      {
+        "given": "Shen",
+        "family": "Yan"
+      },
+      {
+        "given": "Kelsey R.",
+        "family": "Allen"
+      }
+    ],
+    "URL": "https://arxiv.org/abs/2612.41450",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "archive": "arXiv",
+    "archive_location": "2612.41450",
+    "DOI": "10.48550/arXiv.2612.41450",
+    "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/"
+  },
+  {
     "id": "zhang2026websitebench",
     "type": "article",
     "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",

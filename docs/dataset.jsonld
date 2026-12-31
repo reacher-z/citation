@@ -35,7 +35,7 @@
       "@id": "https://yuxuan.world/citation/#website",
       "url": "https://yuxuan.world/citation/",
       "name": "Yuxuan Zhang — Research Publications & Citation Index",
-      "description": "Yuxuan Zhang curates 50 AI papers (2021–2026) on agents, benchmarks, multimodal learning and retrieval. Search abstracts and download citations.",
+      "description": "Yuxuan Zhang curates 51 AI papers (2021–2026) on agents, benchmarks, multimodal learning and retrieval. Search abstracts and download citations.",
       "inLanguage": "en",
       "author": {
         "@id": "https://yuxuan.world/citation/#author"
@@ -53,7 +53,7 @@
       "@type": "DataCatalog",
       "@id": "https://yuxuan.world/citation/#catalog",
       "name": "Yuxuan Zhang Research Publication & Citation Catalog",
-      "description": "Yuxuan Zhang curates 50 AI papers (2021–2026) on agents, benchmarks, multimodal learning and retrieval. Search abstracts and download citations.",
+      "description": "Yuxuan Zhang curates 51 AI papers (2021–2026) on agents, benchmarks, multimodal learning and retrieval. Search abstracts and download citations.",
       "url": "https://yuxuan.world/citation/",
       "inLanguage": "en",
       "creator": {
@@ -67,12 +67,11 @@
       "@type": "Dataset",
       "@id": "https://yuxuan.world/citation/#dataset",
       "name": "Yuxuan Zhang BibTeX & Scholarly Metadata Dataset",
-      "description": "Yuxuan Zhang curates 50 AI papers (2021–2026) on agents, benchmarks, multimodal learning and retrieval. Search abstracts and download citations.",
+      "description": "Yuxuan Zhang curates 51 AI papers (2021–2026) on agents, benchmarks, multimodal learning and retrieval. Search abstracts and download citations.",
       "url": "https://yuxuan.world/citation/",
       "sameAs": [
         "https://huggingface.co/datasets/AgPerry/agentic-ai-citations",
-        "https://github.com/reacher-z/citation",
-        "https://huggingface.co/datasets/AgPerry/agentic-ai-citations/tree/602eb9a606b7a42a2923718038871436e4b14f54"
+        "https://github.com/reacher-z/citation"
       ],
       "license": "https://creativecommons.org/publicdomain/zero/1.0/",
       "temporalCoverage": "2021/2026",
@@ -187,9 +186,7 @@
           "encodingFormat": "application/vnd.apache.parquet",
           "contentUrl": "https://huggingface.co/datasets/AgPerry/agentic-ai-citations/resolve/main/data/train.parquet"
         }
-      ],
-      "identifier": "https://doi.org/10.57967/hf/12847",
-      "alternateName": "agentic-ai-citations"
+      ]
     }
   ]
 }

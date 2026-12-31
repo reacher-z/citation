@@ -38,7 +38,7 @@ import urllib.parse
 import xml.etree.ElementTree as ET
 from typing import Any, Dict, List, Optional, Sequence, Set, Tuple
 
-EXPECTED_PAPER_COUNT = 50
+EXPECTED_PAPER_COUNT = 51
 REQUIRED_AI_BOTS = [
     "GPTBot",
     "OAI-SearchBot",

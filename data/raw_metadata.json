@@ -1,10 +1,109 @@
 {
-  "count": 50,
-  "arxiv_matched": 46,
+  "count": 51,
+  "arxiv_matched": 47,
   "arxiv_unmatched": [],
   "papers": [
     {
       "index": 1,
+      "citekey": "zhang2026rsibench",
+      "entry_type": "article",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "authors_bib": "Zhang, Yuxuan and Cao, Haoxiang and Gu, Weicheng and Xie, Weichu and Zhang, Hao and Xie, Yiwen and Xiang, Zhishang and Miao, Junwen and Song, Dingjie and Huang, Zining and Zhu, Liya and Liang, Jiarong and Wei, Cong and Zhu, Rui-Jie and Ning, Ruoxi and Huang, Haohang and Lu, Xuan and Deng, Wenlong and Ding, Jingzhe and Luo, Yifu and Jin, Zehao and Zhao, Zelin and Yu, Hao and Liu, Shukai and Wu, Siwei and Lyu, Zhiheng and Shi, Jiajun and Wang, Yu and Wang, Yueyang and Wu, Yuxuan and Zhang, Jingyuan and Zhou, Han and Du, Penghui and Qu, Xingwei and Duan, Haodong and Wu, Ziyang and Luo, Cheng and Feng, Jun and Zhang, Yuyu and Zhang, Mohan and Shen, Xiaoyu and Du, Yaxin and Yang, Chengyi and Yan, Zhiling and Li, Yuwen and Luo, Haotian and Wu, Xian and Wu, Jiajun and Li, Shaoyong and Zhu, Yipeng and Guo, Zhengkang and Zheng, Tuney and Yang, Jian and Wu, Yuhao and Lin, Chenghua and Zhang, Ge and Jiang, Dongfu and Nie, Ping and Meng, Rui and Chen, Wenhu and Yan, Shen and Allen, Kelsey R.",
+      "venue_bib": "arXiv preprint arXiv:2612.41450",
+      "year": 2026,
+      "pages": null,
+      "volume": null,
+      "organization": null,
+      "arxiv_id": "2612.41450",
+      "bibtex": "@article{zhang2026rsibench,\n  title={RSIBench: Can AI Agents Improve Their Own Harnesses?},\n  author={Zhang, Yuxuan and Cao, Haoxiang and Gu, Weicheng and Xie, Weichu and Zhang, Hao and Xie, Yiwen and Xiang, Zhishang and Miao, Junwen and Song, Dingjie and Huang, Zining and Zhu, Liya and Liang, Jiarong and Wei, Cong and Zhu, Rui-Jie and Ning, Ruoxi and Huang, Haohang and Lu, Xuan and Deng, Wenlong and Ding, Jingzhe and Luo, Yifu and Jin, Zehao and Zhao, Zelin and Yu, Hao and Liu, Shukai and Wu, Siwei and Lyu, Zhiheng and Shi, Jiajun and Wang, Yu and Wang, Yueyang and Wu, Yuxuan and Zhang, Jingyuan and Zhou, Han and Du, Penghui and Qu, Xingwei and Duan, Haodong and Wu, Ziyang and Luo, Cheng and Feng, Jun and Zhang, Yuyu and Zhang, Mohan and Shen, Xiaoyu and Du, Yaxin and Yang, Chengyi and Yan, Zhiling and Li, Yuwen and Luo, Haotian and Wu, Xian and Wu, Jiajun and Li, Shaoyong and Zhu, Yipeng and Guo, Zhengkang and Zheng, Tuney and Yang, Jian and Wu, Yuhao and Lin, Chenghua and Zhang, Ge and Jiang, Dongfu and Nie, Ping and Meng, Rui and Chen, Wenhu and Yan, Shen and Allen, Kelsey R.},\n  journal={arXiv preprint arXiv:2612.41450},\n  year={2026}\n}",
+      "arxiv": {
+        "arxiv_id": "2612.41450",
+        "version": "v1",
+        "title_arxiv": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+        "abstract": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised harness to solve tasks and propose the next revision. Unlike most prior work, we evaluate the final harness on held-out tasks. We evaluate seven models on 100 tasks across Terminal, Environment Learning, Software Engineering, and Science. We define RSI lift as the final harness's held-out score minus the initial harness's held-out score. Claude Opus 5 achieves an RSI lift of +8.33 percentage points (pp) across all held-out tasks. However, for GPT-5.5, the overall gain is small (+0.55 pp) and uneven: it improves on Science training tasks but loses 8.33 pp on held-out tasks, and cross-domain transfer varies across source-target pairs, underscoring the importance of evaluating RSI on held-out tasks. Overall, RSIBench provides an empirical testbed for a concrete step toward RSI: whether a model can revise its own harness under an inherited loop and generalize those gains to unseen tasks. Code and data are available on the project page: https://rsigym.org/",
+        "authors_full": [
+          "Yuxuan Zhang",
+          "Haoxiang Cao",
+          "Weicheng Gu",
+          "Weichu Xie",
+          "Hao Zhang",
+          "Yiwen Xie",
+          "Zhishang Xiang",
+          "Junwen Miao",
+          "Dingjie Song",
+          "Zining Huang",
+          "Liya Zhu",
+          "Jiarong Liang",
+          "Cong Wei",
+          "Rui-Jie Zhu",
+          "Ruoxi Ning",
+          "Haohang Huang",
+          "Xuan Lu",
+          "Wenlong Deng",
+          "Jingzhe Ding",
+          "Yifu Luo",
+          "Zehao Jin",
+          "Zelin Zhao",
+          "Hao Yu",
+          "Shukai Liu",
+          "Siwei Wu",
+          "Zhiheng Lyu",
+          "Jiajun Shi",
+          "Yu Wang",
+          "Yueyang Wang",
+          "Yuxuan Wu",
+          "Jingyuan Zhang",
+          "Han Zhou",
+          "Penghui Du",
+          "Xingwei Qu",
+          "Haodong Duan",
+          "Ziyang Wu",
+          "Cheng Luo",
+          "Jun Feng",
+          "Yuyu Zhang",
+          "Mohan Zhang",
+          "Xiaoyu Shen",
+          "Yaxin Du",
+          "Chengyi Yang",
+          "Zhiling Yan",
+          "Yuwen Li",
+          "Haotian Luo",
+          "Xian Wu",
+          "Jiajun Wu",
+          "Shaoyong Li",
+          "Yipeng Zhu",
+          "Zhengkang Guo",
+          "Tuney Zheng",
+          "Jian Yang",
+          "Yuhao Wu",
+          "Chenghua Lin",
+          "Ge Zhang",
+          "Dongfu Jiang",
+          "Ping Nie",
+          "Rui Meng",
+          "Wenhu Chen",
+          "Shen Yan",
+          "Kelsey R. Allen"
+        ],
+        "published": "2026-12-24T18:59:37Z",
+        "updated": "2026-12-24T18:59:37Z",
+        "primary_category": "cs.CL",
+        "categories": [
+          "cs.CL"
+        ],
+        "comment": "Project page: https://rsigym.org/",
+        "doi": "",
+        "journal_ref": "",
+        "abs_url": "https://arxiv.org/abs/2612.41450",
+        "pdf_url": "https://arxiv.org/pdf/2612.41450.pdf",
+        "html_url": "https://arxiv.org/html/2612.41450",
+        "extracted_urls": [
+          "https://rsigym.org/"
+        ]
+      }
+    },
+    {
+      "index": 2,
       "citekey": "zhang2026websitebench",
       "entry_type": "article",
       "title": "WebsiteBench: Can AI Agents Rebuild Websites through Browser Exploration?",
@@ -97,7 +196,7 @@
       }
     },
     {
-      "index": 2,
+      "index": 3,
       "citekey": "lu2026omni2vec",
       "entry_type": "article",
       "title": "Omni2Vec: From Omni-Modal Language Models to Unified Embeddings",
@@ -145,7 +244,7 @@
       }
     },
     {
-      "index": 3,
+      "index": 4,
       "citekey": "cao2026longbanana",
       "entry_type": "article",
       "title": "LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis",
@@ -203,7 +302,7 @@
       }
     },
     {
-      "index": 4,
+      "index": 5,
       "citekey": "zheng2026emoreward",
       "entry_type": "article",
       "title": "EmoReward: Self-Evolving Reward Calibration for Emotional Video Generation RL",
@@ -263,7 +362,7 @@
       }
     },
     {
-      "index": 5,
+      "index": 6,
       "citekey": "xiang2026evomemstate",
       "entry_type": "article",
       "title": "EvoMemState: Evolving Memory State for Personal Agents",
@@ -311,7 +410,7 @@
       }
     },
     {
-      "index": 6,
+      "index": 7,
       "citekey": "wang2026webharbor",
       "entry_type": "article",
       "title": "WebHarbor: Docking real websites for evolving GUI agent environments",
@@ -407,7 +506,7 @@
       }
     },
     {
-      "index": 7,
+      "index": 8,
       "citekey": "liang2026rege",
       "entry_type": "article",
       "title": "ReGE: Stronger Agents through Experience Synthesis",
@@ -448,7 +547,7 @@
       }
     },
     {
-      "index": 8,
+      "index": 9,
       "citekey": "yang2026iquest",
       "entry_type": "article",
       "title": "IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems",
@@ -660,7 +759,7 @@
       }
     },
     {
-      "index": 9,
+      "index": 10,
       "citekey": "liang2026stoploss",
       "entry_type": "article",
       "title": "StopLoss: Teaching Agents to Predict Failure and Stop Early",
@@ -701,7 +800,7 @@
       }
     },
     {
-      "index": 10,
+      "index": 11,
       "citekey": "song2026premisecheck",
       "entry_type": "article",
       "title": "PremiseCheck: Efficient Fact-Checking of Human and AI Peer Reviews",
@@ -745,7 +844,7 @@
       }
     },
     {
-      "index": 11,
+      "index": 12,
       "citekey": "song2026lev",
       "entry_type": "article",
       "title": "LEV: Thinking Fast and Deep with Looped Decision Models",
@@ -788,7 +887,7 @@
       }
     },
     {
-      "index": 12,
+      "index": 13,
       "citekey": "zhao2026harnessing",
       "entry_type": "article",
       "title": "Harnessing LLMs as Agents: What Does It Cost?",
@@ -828,7 +927,7 @@
       }
     },
     {
-      "index": 13,
+      "index": 14,
       "citekey": "jin2026persona",
       "entry_type": "article",
       "title": "Persona Dosing: Calibrated Activation Steering for Graded Trait Control",
@@ -870,7 +969,7 @@
       }
     },
     {
-      "index": 14,
+      "index": 15,
       "citekey": "du2026rsi",
       "entry_type": "article",
       "title": "RSI-Master: Structuring experiments to guide autonomous model improvement",
@@ -918,7 +1017,7 @@
       }
     },
     {
-      "index": 15,
+      "index": 16,
       "citekey": "zhang2026self",
       "entry_type": "article",
       "title": "Self-Evolving Agents via Likelihood-Guided Tool-Space Optimization",
@@ -960,7 +1059,7 @@
       }
     },
     {
-      "index": 16,
+      "index": 17,
       "citekey": "wu2026modularrsi",
       "entry_type": "article",
       "title": "ModularRSI: Modular and generalizable recursive harness self-improvement",
@@ -1010,7 +1109,7 @@
       }
     },
     {
-      "index": 17,
+      "index": 18,
       "citekey": "peng2026xdailybench",
       "entry_type": "article",
       "title": "xDailyBench: Benchmarking LLMs on Professional Consultation for Real-Life Problems",
@@ -1079,7 +1178,7 @@
       }
     },
     {
-      "index": 18,
+      "index": 19,
       "citekey": "wu2026harnessdev",
       "entry_type": "article",
       "title": "HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?",
@@ -1136,7 +1235,7 @@
       }
     },
     {
-      "index": 19,
+      "index": 20,
       "citekey": "song2026dr",
       "entry_type": "article",
       "title": "Dr. Claw: An AI Scientist Workspace for Vibe Research",
@@ -1189,7 +1288,7 @@
       }
     },
     {
-      "index": 20,
+      "index": 21,
       "citekey": "wu2026aspire",
       "entry_type": "article",
       "title": "Aspire: Can Models Self-Evolve from Vague Goals?",
@@ -1247,7 +1346,7 @@
       }
     },
     {
-      "index": 21,
+      "index": 22,
       "citekey": "shi2026s3gym",
       "entry_type": "article",
       "title": "S3Gym: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement?",
@@ -1303,7 +1402,7 @@
       }
     },
     {
-      "index": 22,
+      "index": 23,
       "citekey": "wu2026webworld",
       "entry_type": "article",
       "title": "WebWorld: The Browser as a World Model for Self-Improving Web Code",
@@ -1349,7 +1448,7 @@
       }
     },
     {
-      "index": 23,
+      "index": 24,
       "citekey": "he2026vgi",
       "entry_type": "article",
       "title": "VGI-BENCH: Probing Visual Intelligence in Video Generation Models",
@@ -1410,7 +1509,7 @@
       }
     },
     {
-      "index": 24,
+      "index": 25,
       "citekey": "zhu2026startupbench",
       "entry_type": "article",
       "title": "StartupBench: Benchmarking General-Purpose Agents on Market-Validated End-to-End Workflows",
@@ -1483,7 +1582,7 @@
       }
     },
     {
-      "index": 25,
+      "index": 26,
       "citekey": "fan2026medclaw",
       "entry_type": "article",
       "title": "MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning",
@@ -1534,7 +1633,7 @@
       }
     },
     {
-      "index": 26,
+      "index": 27,
       "citekey": "fang2026distributional",
       "entry_type": "article",
       "title": "Distributional Matching for Vector Quantization: A Unified Theoretical and Empirical Framework",
@@ -1580,7 +1679,7 @@
       }
     },
     {
-      "index": 27,
+      "index": 28,
       "citekey": "wang2026function",
       "entry_type": "article",
       "title": "Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models",
@@ -1624,7 +1723,7 @@
       }
     },
     {
-      "index": 28,
+      "index": 29,
       "citekey": "wang2026lp",
       "entry_type": "article",
       "title": "LP-SFT: Local-Preserving Supervised Fine-Tuning via Multimodal Entropy Structure",
@@ -1666,7 +1765,7 @@
       }
     },
     {
-      "index": 29,
+      "index": 30,
       "citekey": "luo2026learning",
       "entry_type": "article",
       "title": "Learning from the Self-future: On-policy Self-distillation for dLLMs",
@@ -1710,7 +1809,7 @@
       }
     },
     {
-      "index": 30,
+      "index": 31,
       "citekey": "lu2026comprank",
       "entry_type": "article",
       "title": "CompRank: Efficient LLM Reranking via Token-Level Compression and Decoding-Free Scoring",
@@ -1753,7 +1852,7 @@
       }
     },
     {
-      "index": 31,
+      "index": 32,
       "citekey": "zhu2026workflow",
       "entry_type": "article",
       "title": "Workflow-gym: Towards long-horizon evaluation of computer-use agentic tasks in real-world professional fields",
@@ -1854,7 +1953,7 @@
       }
     },
     {
-      "index": 32,
+      "index": 33,
       "citekey": "yan2026openskill",
       "entry_type": "article",
       "title": "OpenSkill: Open-World Self-Evolution for LLM Agents",
@@ -1904,7 +2003,7 @@
       }
     },
     {
-      "index": 33,
+      "index": 34,
       "citekey": "zhang2026and",
       "entry_type": "article",
       "title": "Where, What, Why, and Importance: Structured Defect Grounding for Text-to-Image Feedback",
@@ -1949,7 +2048,7 @@
       }
     },
     {
-      "index": 34,
+      "index": 35,
       "citekey": "wang2026mira",
       "entry_type": "article",
       "title": "MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection",
@@ -1996,7 +2095,7 @@
       }
     },
     {
-      "index": 35,
+      "index": 36,
       "citekey": "zhang2026rewardharness",
       "entry_type": "article",
       "title": "RewardHarness: Self-Evolving Agentic Post-Training",
@@ -2051,7 +2150,7 @@
       }
     },
     {
-      "index": 36,
+      "index": 37,
       "citekey": "zhang2026clawbench",
       "entry_type": "article",
       "title": "ClawBench: Can AI Agents Complete Everyday Online Tasks?",
@@ -2117,7 +2216,7 @@
       }
     },
     {
-      "index": 37,
+      "index": 38,
       "citekey": "zhang2026watch",
       "entry_type": "article",
       "title": "Watch before you answer: Learning from visually grounded post-training",
@@ -2167,7 +2266,7 @@
       }
     },
     {
-      "index": 38,
+      "index": 39,
       "citekey": "yao2025dr",
       "entry_type": "article",
       "title": "Dr. bench: A multidimensional evaluation for deep research agents, from answers to reports",
@@ -2215,7 +2314,7 @@
       }
     },
     {
-      "index": 39,
+      "index": 40,
       "citekey": "he2025videoscore2",
       "entry_type": "article",
       "title": "Videoscore2: Think before you score in generative video evaluation",
@@ -2278,7 +2377,7 @@
       }
     },
     {
-      "index": 40,
+      "index": 41,
       "citekey": "shen2025intentionreasoner",
       "entry_type": "article",
       "title": "Intentionreasoner: Facilitating adaptive llm safeguards through intent reasoning and selective query refinement",
@@ -2321,7 +2420,7 @@
       }
     },
     {
-      "index": 41,
+      "index": 42,
       "citekey": "fang2025enhancing",
       "entry_type": "article",
       "title": "Enhancing vector quantization with distributional matching: A theoretical and empirical study",
@@ -2368,7 +2467,7 @@
       }
     },
     {
-      "index": 42,
+      "index": 43,
       "citekey": "wang2025wikigap",
       "entry_type": "article",
       "title": "WikiGap: Promoting epistemic equity by surfacing knowledge gaps between English Wikipedia and other language editions",
@@ -2410,7 +2509,7 @@
       }
     },
     {
-      "index": 43,
+      "index": 44,
       "citekey": "yang2025structeval",
       "entry_type": "article",
       "title": "StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs",
@@ -2467,7 +2566,7 @@
       }
     },
     {
-      "index": 44,
+      "index": 45,
       "citekey": "he2025plaicraft",
       "entry_type": "article",
       "title": "Plaicraft: Large-scale time-aligned vision-speech-action dataset for embodied ai",
@@ -2514,7 +2613,7 @@
       }
     },
     {
-      "index": 45,
+      "index": 46,
       "citekey": "guan2025retri3d",
       "entry_type": "inproceedings",
       "title": "Retri3D: 3D Neural Graphics Representation Retrieval",
@@ -2528,7 +2627,7 @@
       "bibtex": "@inproceedings{guan2025retri3d,\n  title={Retri3D: 3D Neural Graphics Representation Retrieval},\n  author={Guan, Yushi and Kwan, Daniel and Dandurand, Jean and Yan, Xi and Liang, Ruofan and Zhang, Yuxuan and Jain, Nilesh and Ahuja, Nilesh and Panneer, Selvakumar and Vijaykumar, Nandita},\n  booktitle={International Conference on Learning Representations},\n  volume={2025},\n  pages={31771--31813},\n  year={2025}\n}"
     },
     {
-      "index": 46,
+      "index": 47,
       "citekey": "wang2025scholarcopilot",
       "entry_type": "article",
       "title": "Scholarcopilot: Training large language models for academic writing with accurate citations",
@@ -2573,7 +2672,7 @@
       }
     },
     {
-      "index": 47,
+      "index": 48,
       "citekey": "zhou2024edge",
       "entry_type": "inproceedings",
       "title": "Edge-enhanced dilated residual attention network for multimodal medical image fusion",
@@ -2587,7 +2686,7 @@
       "bibtex": "@inproceedings{zhou2024edge,\n  title={Edge-enhanced dilated residual attention network for multimodal medical image fusion},\n  author={Zhou, Meng and Zhang, Yuxuan and Xu, Xiaolan and Wang, Jiayi and Khalvati, Farzad},\n  booktitle={2024 IEEE international conference on bioinformatics and biomedicine (BIBM)},\n  pages={4108--4111},\n  year={2024},\n  organization={IEEE}\n}"
     },
     {
-      "index": 48,
+      "index": 49,
       "citekey": "zhou2022attention",
       "entry_type": "article",
       "title": "An attention-based multi-scale feature learning network for multimodal medical image fusion",
@@ -2625,7 +2724,7 @@
       }
     },
     {
-      "index": 49,
+      "index": 50,
       "citekey": "chen2021celebhair",
       "entry_type": "inproceedings",
       "title": "Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba",
@@ -2639,7 +2738,7 @@
       "bibtex": "@inproceedings{chen2021celebhair,\n  title={Celebhair: A new large-scale dataset for hairstyle recommendation based on celeba},\n  author={Chen, Yutao and Zhang, Yuxuan and Huang, Zhongrui and Luo, Zhenyao and Chen, Jinpeng},\n  booktitle={International Conference on Knowledge Science, Engineering and Management},\n  pages={323--336},\n  year={2021},\n  organization={Springer}\n}"
     },
     {
-      "index": 50,
+      "index": 51,
       "citekey": "zhangrewardharness",
       "entry_type": "inproceedings",
       "title": "RewardHarness: Learning Human Preferences for Image Editing with Only 100 Demonstrations",
