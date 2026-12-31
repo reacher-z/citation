@@ -28,9 +28,9 @@ configs:
 
 # Agentic AI & Multimodal Research Citation Corpus
 
-This collection contains **50 citation records from 2021–2026**. [Yuxuan Zhang](https://yuxuan.world/) ([ORCID](https://orcid.org/0009-0001-6983-5044)) curates it under [AgPerry](https://huggingface.co/AgPerry). Some entries cover collaborators’ work. Use each record’s `authors` list for attribution.
+This collection contains **51 citation records from 2021–2026**. [Yuxuan Zhang](https://yuxuan.world/) ([ORCID](https://orcid.org/0009-0001-6983-5044)) curates it under [AgPerry](https://huggingface.co/AgPerry). Some entries cover collaborators’ work. Use each record’s `authors` list for attribution.
 
-Each record includes the original BibTeX, an enriched citation, a summary and an abstract. Across the collection, 48 records have arXiv identifiers and 49 have DOIs. The records cover agent benchmarks, self-evolving agents, browser and GUI agents, multimodal evaluation, retrieval, scientific writing and related research.
+Each record includes the original BibTeX, an enriched citation, a summary and an abstract. Across the collection, 49 records have arXiv identifiers and 50 have DOIs. The records cover agent benchmarks, self-evolving agents, browser and GUI agents, multimodal evaluation, retrieval, scientific writing and related research.
 
 [Download CITEME.bib](https://huggingface.co/datasets/AgPerry/agentic-ai-citations/resolve/main/CITEME.bib) · [JSON Lines](https://huggingface.co/datasets/AgPerry/agentic-ai-citations/resolve/main/data/train.jsonl) · [Parquet](https://huggingface.co/datasets/AgPerry/agentic-ai-citations/resolve/main/data/train.parquet) · [SQLite](https://huggingface.co/datasets/AgPerry/agentic-ai-citations/resolve/main/data/papers.sqlite)
 
